@@ -14,12 +14,12 @@
  * hashed JS/CSS and brand images — is cached.
  */
 
-// 20261129143501 is replaced with the build timestamp by the swVersion() plugin in
+// 20261129194838 is replaced with the build timestamp by the swVersion() plugin in
 // vite.config.js. It MUST change every deploy: the activate handler deletes any
 // cache whose key does not start with VERSION, so a constant version means an
 // old shell can never be evicted. That is how a user ends up pinned to a build
 // from before a fix and reports the bug as still present.
-const VERSION = "nt-20261129143501";
+const VERSION = "nt-20261129194838";
 const SHELL = `${VERSION}-shell`;
 
 // Anything the app cannot function without. Scope-relative so this works under
@@ -64,8 +64,13 @@ self.addEventListener("fetch", (event) => {
   // Navigations: network first so a deploy is picked up immediately, falling
   // back to the cached shell when offline.
   if (req.mode === "navigate") {
+    // no-store: a plain fetch() reads the browser's HTTP cache, and GitHub Pages
+    // serves the page with a ten-minute max-age, so for ten minutes after a
+    // deploy the page came up on the OLD build, the new worker then took over
+    // and src/main.jsx reloaded it: the sign-in page loaded twice (founder,
+    // 29 Nov 2026). The website's own worker does the same (website/sw.js).
     event.respondWith(
-      fetch(req)
+      fetch(req, { cache: "no-store" })
         .then((res) => {
           const copy = res.clone();
           caches.open(SHELL).then((c) => c.put("./index.html", copy)).catch(() => {});
@@ -98,6 +103,9 @@ self.addEventListener("fetch", (event) => {
 // old builds until they happened to reopen the app.
 self.addEventListener("message", (event) => {
   if (event.data === "SKIP_WAITING") self.skipWaiting();
+  // src/main.jsx asks a worker that has just taken over which build it is, and
+  // reloads the page only if the page is running a different one.
+  if (event.data === "NT_VERSION" && event.ports && event.ports[0]) event.ports[0].postMessage(VERSION);
 });
 
 // ─── WEB PUSH (notifications plan R2, §3.2 item 5, §7.6) ─────────────────

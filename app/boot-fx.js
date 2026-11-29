@@ -88,6 +88,11 @@
   function leave() {
     if (leaving || gone) return;
     leaving = true; api.active = false;
+    // The sign-in card's dot logo (src/components/DotLogo.jsx) reads this: when
+    // the logo was just built here, it shows itself already built instead of
+    // building a second time, which looked like the page refreshing (founder,
+    // 29 Nov 2026).
+    if (shapesDone()) api.shownAt = Date.now();
     cover.style.opacity = '0';
     setTimeout(remove, FADE_MS + 40);
   }
