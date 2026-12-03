@@ -1,0 +1,3912 @@
+{
+ "d_basics_01": {
+  "q": "Du äger 3 aktier i en kaffekedja. Du går in i en av dess butiker och vill ta med dig en kaffemaskin hem, eftersom du är delägare. Vad är fel med det?",
+  "options": [
+   "Inget är fel, delägare får hämta ut bolagets saker",
+   "Aktier räknas som ägande först efter att du haft dem ett år",
+   "Du äger en del av bolaget, inte direkt dess utrustning",
+   "Du skulle behöva minst 100 aktier för att få göra så"
+  ],
+  "explanation": "Bolaget äger sina maskiner, butiker och varulager, och en aktie ger dig en andel i bolaget som helhet: en röst och den vinst bolaget väljer att dela ut. Den ger dig inte rätt att gå därifrån med dess saker."
+ },
+ "d_basics_02": {
+  "q": "En bagerikedja behöver 40 miljoner NT för att öppna nya filialer. Den skaffar pengarna genom att ge ut nya aktier till investerare i stället för att låna av en bank. Vad är baksidan för bageriet?",
+  "options": [
+   "Pengarna behöver aldrig betalas tillbaka, men ägandet delas",
+   "Pengarna måste betalas tillbaka varje månad, med ränta",
+   "Bageriet behåller allt ägande och betalar inte tillbaka något",
+   "Bageriet måste köpa tillbaka aktierna inom tolv månader"
+  ],
+  "explanation": "Att ge ut aktier ger pengar som bolaget aldrig behöver betala tillbaka, till skillnad från ett lån. Priset för det är utspädning: de ursprungliga ägarna har nu en mindre del av samma företag."
+ },
+ "d_basics_03": {
+  "q": "Du köper aktier för 200 NT i en biltillverkare som varit noterad i många år. Vem får egentligen dina 200 NT?",
+  "options": [
+   "Biltillverkaren, som använder pengarna till att bygga fler bilar",
+   "En annan investerare som sålde just de aktierna",
+   "Börsen, som behåller pengarna som sin egen avgift",
+   "Staten, som håller pengarna tills du säljer igen"
+  ],
+  "explanation": "Ett bolag får pengar bara när det självt ger ut aktier, vilket för ett länge noterat bolag hände för flera år sedan. Efter det byter samma aktier ägare mellan investerare, så dina pengar går till den som sålde dem till dig."
+ },
+ "d_basics_04": {
+  "q": "Någon säger att börsen varje morgon bestämmer vad varje aktie ska kosta den dagen. Varför är det fel?",
+  "options": [
+   "Börsen sätter priserna en gång i veckan, inte varje morgon",
+   "Cheferna på varje bolag sätter sitt eget aktiepris",
+   "Staten sätter priset på varje noterat bolag",
+   "Priserna kommer från köpare och säljare som gör upp affärer"
+  ],
+  "explanation": "En börs är platsen där köp- och säljordrar matchas, inte en kommitté som bestämmer priser. Priset du ser är helt enkelt vad den senaste köparen och säljaren kom överens om."
+ },
+ "d_basics_05": {
+  "q": "Bolag A handlas för 800 NT per aktie och Bolag B för 20 NT per aktie. Vilket bolag är värt mest totalt?",
+  "options": [
+   "Bolag A, eftersom dess aktiepris är mycket högre",
+   "Bolag B, eftersom billigare aktier alltid säljer mer",
+   "Det går inte att säga förrän du vet hur många aktier vart och ett har",
+   "De måste vara värda lika mycket om båda är noterade"
+  ],
+  "explanation": "Ett bolags totala värde är aktiepriset gånger antalet utgivna aktier, så priset ensamt avgör ingenting. Ett högt pris per aktie kan bara betyda att bolaget delats upp i färre, större bitar."
+ },
+ "d_basics_06": {
+  "q": "Ett bolags aktier handlas för 60 NT. Det gör en split två mot en, så varje ägare får dubbelt så många aktier som kostar 30 NT styck. Vad har hänt med värdet på ditt innehav?",
+  "options": [
+   "Det har fördubblats, eftersom du nu har dubbelt så många",
+   "Det är oförändrat, samma värde är bara uppdelat i fler bitar",
+   "Det har halverats, eftersom varje aktie är värd mindre nu",
+   "Det ändras bara om bolaget tjänar mer nästa år"
+  ],
+  "explanation": "En split ändrar hur många bitar kakan skärs i, inte hur stor kakan är. Dubbelt så många aktier till halva priset är samma andel i samma bolag."
+ },
+ "d_basics_07": {
+  "q": "Du äger 50 vanliga aktier i en matvarukedja. Vad av följande ger de dig faktiskt?",
+  "options": [
+   "En röst i frågor som aktieägarna får rösta om på stämmor",
+   "En garanterad kontant utbetalning av vinsten varje kvartal",
+   "En laglig rätt till rabatt i den kedjans kassor",
+   "Ett ord med i laget om vad närmaste butik har på hyllorna"
+  ],
+  "explanation": "Vanliga aktier ger normalt en röst på bolagsstämman, i frågor som vilka som sitter i styrelsen. De lovar ingen utbetalning och ger ingen kontroll över hur verksamheten sköts från dag till dag."
+ },
+ "d_basics_08": {
+  "q": "Du har aktier för 100 NT i ett bolag som går i konkurs med stora skulder till sina leverantörer. Hur mycket kan du som mest förlora?",
+  "options": [
+   "En del av skulderna, uppdelade mellan alla aktieägare",
+   "De 100 NT, plus alla utdelningar du redan fått",
+   "Ingenting, eftersom aktieägare får betalt före långivare",
+   "De 100 NT du satte in, och inget mer än så"
+  ],
+  "explanation": "Aktieägare har begränsat ansvar, så ett innehav kan falla till noll men bolagets skulder förs aldrig över på dem personligen. Baksidan är att aktieägare står sist i kön, efter långivare och leverantörer."
+ },
+ "d_basics_09": {
+  "q": "Ett noterat bolag meddelade ingenting i dag och ändrade inget i sin verksamhet, men ändå stängde aktiekursen 3% lägre. Hur är det möjligt?",
+  "options": [
+   "Börsen sänkte priset för att locka nya köpare",
+   "Fler ville sälja än köpa till det gamla priset",
+   "En aktie tappar automatiskt lite av sitt värde varje dag",
+   "Priserna sjunker alltid med en fast summa vid stängning"
+  ],
+  "explanation": "Priser rör sig efter vad köpare och säljare faktiskt gör, inte bara efter nyheter om bolaget. Om ingen vill betala det gamla priset måste en säljare som vill ut acceptera ett lägre."
+ },
+ "d_basics_10": {
+  "q": "Varje affär har en köpare och en säljare. En aktie byter ägare för 45 NT. Vad säger det priset om de två personerna?",
+  "options": [
+   "Båda tror att priset kommer att stiga härifrån",
+   "Båda är överens om att bolaget är värt exakt det per aktie",
+   "Bara att båda var villiga att handla till det priset",
+   "Säljaren tvingades sälja av börsens regler"
+  ],
+  "explanation": "En affär kräver enighet om priset och inget annat: den ena kan köpa på en känsla medan den andra bara behöver pengar. Därför är ett pris en mötesplats mellan två personer, inte ett omdöme om vad ett bolag är värt."
+ },
+ "d_charts_01": {
+  "q": "Ett dagsljus öppnar på NT 40, stänger på NT 43, med en högsta nivå på NT 45 och en lägsta på NT 39. Vilka priser täcker den fyllda kroppen?",
+  "options": [
+   "NT 39 till NT 45, hela dagens spann",
+   "NT 40 till NT 43, öppning och stängning",
+   "NT 43 till NT 45, den övre delen av dagen",
+   "NT 39 till NT 40, den nedre delen av dagen"
+  ],
+  "explanation": "Kroppen går från öppning till stängning, så den täcker NT 40 till NT 43. De tunna vekarna visar resten, upp till toppen på NT 45 och ner till bottnen på NT 39."
+ },
+ "d_charts_02": {
+  "q": "Volymstapeln under dagens ljus är den högsta på hela månadens diagram. Vad säger den höga stapeln, ensam?",
+  "options": [
+   "Aktiens pris steg garanterat i dag",
+   "Aktiens pris föll garanterat i dag",
+   "Köparna var betydligt fler än säljarna",
+   "Många aktier bytte ägare under dagen"
+  ],
+  "explanation": "Volym räknar aktierna som bytte ägare, inte åt vilket håll priset rörde sig. Varje affär har en köpare och en säljare, så en hög stapel betyder en livlig dag, inte en vinnande."
+ },
+ "d_charts_03": {
+  "q": "Två aktier slutade båda 1% upp. Aktie A har en liten kropp med en lång övre veke, Aktie B har en fyllig kropp nästan utan veke. Vad visar skillnaden?",
+  "options": [
+   "Aktie A handlades mycket högre under dagen och trycktes sedan tillbaka",
+   "Aktie A betalade ut en utdelning mitt under dagen",
+   "Aktie A bytte ägare mycket oftare än Aktie B",
+   "Aktie A:s stängningskurs måste ha registrerats fel"
+  ],
+  "explanation": "En lång övre veke markerar en topp som priset nådde men inte kunde hålla. Samma vinst vid stängning, mycket olika handelsdag, och det är precis det vekarna finns till för att visa."
+ },
+ "d_charts_04": {
+  "q": "En aktie har stigit från NT 20 till NT 30 på sex månader, med svängningar åt båda hållen de flesta veckor. I dag föll den NT 0.40. Vilken tolkning är rimlig?",
+  "options": [
+   "Upptrenden är över, riktningen har vänt",
+   "En liten nedgångsdag ryms i den vanliga svängningen",
+   "Aktien har varit i en nedtrend hela tiden",
+   "Dåliga nyheter på bolaget orsakade dagens fall"
+  ],
+  "explanation": "En trend är formen över många handelsdagar, brus är den lilla svängningen inuti den. En nedgång på NT 0.40 för en aktie som stigit NT 10 är brus, inte en vändning."
+ },
+ "d_charts_05": {
+  "q": "En aktie öppnar 12% över gårdagens stängning och lämnar ett stort gap i diagrammet. Vad säger diagrammet självt om orsaken?",
+  "options": [
+   "Bolaget måste ha rapporterat väldigt starka vinster",
+   "En stor investerare måste ha köpt en stor andel",
+   "Ett så stort gap betyder alltid ett uppköpsbud",
+   "Ingenting, ett diagram visar vad som hände, inte varför"
+  ],
+  "explanation": "Ett diagram är en logg över pris och volym, så det visar rörelsen men aldrig orsaken. För att få veta varför måste du gå till nyheterna, rapporten eller pressmeddelandet."
+ },
+ "d_charts_06": {
+  "q": "En liten gruvaktie handlades i 200,000 aktier i dag och en jättebank i 3 miljoner. Hur ska du avgöra om någon av dagarnas volym var ovanlig?",
+  "options": [
+   "Jämför var och en med sin egen normala dagsvolym",
+   "Den som handlades i flest aktier hade den mest ovanliga dagen",
+   "Jämför båda med hela marknadens volym",
+   "Volym spelar bara roll för aktier som kostar över NT 100"
+  ],
+  "explanation": "Volym betyder bara något jämfört med aktiens egen vanliga nivå. 200,000 kan vara en enorm dag för en liten aktie och en väldigt lugn dag för en jätte."
+ },
+ "d_charts_07": {
+  "q": "En aktie har studsat på NT 12 tre separata gånger. Vad är den bästa förklaringen till att nivån fortsätter att hålla?",
+  "options": [
+   "Börsen blockerar alla affärer under den prisnivån",
+   "Tillräckligt många traders bevakar NT 12 och köper när den nås",
+   "Bolaget måste köpa tillbaka sina egna aktier till det priset",
+   "Ett pris får inte falla tre dagar i rad"
+  ],
+  "explanation": "Stöd håller för att människor agerar på det, inte för att marknaden måste lyda det. Det är också därför det bryts så fort tillräckligt många av köparna ändrar sig."
+ },
+ "d_charts_08": {
+  "q": "I ettårsdiagrammet ser en aktie ut att stiga stadigt. I femminutersdiagrammet ser samma aktie ut som en röra av upp och ner. Vilket diagram har rätt?",
+  "options": [
+   "Femminutersdiagrammet, närbilden är den sanna",
+   "Ettårsdiagrammet, helhetsbilden är den enda sanna",
+   "Båda, de visar samma priser över olika tidsspann",
+   "Inget, diagram som inte stämmer överens betyder fel i datan"
+  ],
+  "explanation": "Samma priser, olika zoom. Tidsspannet du väljer avgör vad som ser ut som en trend och vad som ser ut som brus, så välj ett som passar hur länge du tänker behålla aktien."
+ },
+ "d_charts_09": {
+  "q": "En aktie stiger över sin tidigare topp, men dippen precis före uppgången gick lägre än dippen innan den. Vad är ärligt att säga om trenden?",
+  "options": [
+   "Det är en tydlig upptrend, den nya toppen avgör saken",
+   "Det är en tydlig nedtrend, den lägre dippen avgör saken",
+   "Strukturen är blandad, så ingen ren trend syns",
+   "Priset måste nu gå tillbaka till mitten av sitt spann"
+  ],
+  "explanation": "En upptrend kräver högre toppar och högre bottnar tillsammans. Ena halvan utan den andra är ett diagram som fortfarande inte bestämt sig, och att säga det är bättre än att tvinga på en etikett."
+ },
+ "d_charts_10": {
+  "q": "När du scrollar bakåt i ett gammalt diagram sitter en skolboksmässig huvud och axlar, den klassiska toppen med tre toppar, precis där priset toppade. Varför är det mindre imponerande än det ser ut?",
+  "options": [
+   "I efterhand är formen uppenbar, i realtid var den ofärdig",
+   "Det mönstret räknas bara i diagram på ett år eller mer",
+   "Ett mönster räknas först när bolaget bekräftar nyheten",
+   "Mönster som upptäcks i efterhand är de mest pålitliga"
+  ],
+  "explanation": "Färdiga diagram får mönster att se oundvikliga ut. I realtid är samma halvritade form en av flera möjligheter, och många av dem blir aldrig färdiga."
+ },
+ "d_risk_01": {
+  "q": "Jaden lägger alla 1,000 NT i en gruvaktie. Kea lägger 200 NT i var och en av fem aktier, en av dem samma gruvaktie. Gruvaktien faller 60% och hennes fyra andra står still. Vad händer?",
+  "options": [
+   "Båda förlorar 600 NT, eftersom de hade samma aktie när den föll",
+   "Ingen förlorar något, eftersom ett fall räknas först när du säljer",
+   "Jaden förlorar 600 NT och Kea förlorar 120 NT, en femtedel så mycket",
+   "Kea förlorar mer, eftersom fem innehav kostar mer i avgifter"
+  ],
+  "explanation": "Samma fall på 60% kostar Jaden 600 NT och Kea 120 NT, eftersom positionens storlek avgör skadans storlek. Att sprida pengarna hindrar inte en aktie från att falla, det hindrar ett fall från att avgöra allt."
+ },
+ "d_risk_02": {
+  "q": "Thandi har åtta aktier inom bank, gruvor, detaljhandel, tech och hälsovård, plus en bred index-ETF. En global panik får nästan alla marknader att falla samtidigt och hennes portfölj faller 22%. Vad visar det?",
+  "options": [
+   "Den dämpar ett bolags dåliga nyheter, men kan inte stoppa en hel marknad som faller",
+   "Hennes spridning var inte äkta, eftersom riktig diversifiering förhindrar alla förluster",
+   "Diversifiering skyddar bara en portfölj när marknader faller långsamt",
+   "Hon behövde dubbelt så många innehav, då hade portföljen legat still"
+  ],
+  "explanation": "Diversifiering hanterar bolagsrisk, de dåliga nyheterna som drabbar ett enskilt företag. Den kan inte hantera marknadsrisk, dagarna när nästan allt faller samtidigt, så en bred krasch gör ändå ont."
+ },
+ "d_risk_03": {
+  "q": "En aktie svänger mellan 40 NT och 60 NT flera gånger på en månad och slutar på 50 NT, precis vad du betalade. En kompis kallar den en väldigt volatil aktie. Vad beskriver det ordet?",
+  "options": [
+   "Att alla som ägt den under månaden nu ligger back",
+   "Att det är ett svagt bolag, eftersom starka bolag bara rör sig långsamt",
+   "Att ett fall är på väg, eftersom stora svängningar kommer före en krasch",
+   "Att dess svängningar är stora, vilket inte säger något om riktningen"
+  ],
+  "explanation": "Volatilitet beskriver hur långt ett pris svänger, uppåt likaväl som nedåt. En aktie kan svänga kraftigt hela månaden och ändå sluta exakt där den började, så en stor svängning är inte samma sak som en förlust."
+ },
+ "d_risk_04": {
+  "q": "Sipho äger fem olika bankaktier och kallar sin portfölj diversifierad. Nya regler minskar sedan utlåningsvinsterna i hela bankbranschen. Vad händer med hans portfölj?",
+  "options": [
+   "Bara en av de fem faller, eftersom varje bank har olika kunder",
+   "Alla fem drabbas av samma händelse, så spridningen hjälpte lite",
+   "De fem tar ut varandra, så portföljens värde är oförändrat",
+   "Han är skyddad, eftersom fem olika aktier är diversifiering"
+  ],
+  "explanation": "Fem innehav som alla beror på en bransch tenderar att stiga och falla tillsammans. Riktig diversifiering betyder att äga saker som sannolikt inte skadas av samma nyhet."
+ },
+ "d_risk_05": {
+  "q": "Ayanda och Rui har tio olika aktier var. Ayanda har 10% av sina pengar i var och en. Rui har 70% i sin favorit och delar resten på de andra nio. Vem är mest utsatt för ett bolags dåliga nyheter?",
+  "options": [
+   "Ayanda, eftersom ett fall i någon av hennes tio slår fullt på portföljen",
+   "Ingen, eftersom båda äger exakt tio olika bolag",
+   "Rui, eftersom de flesta av hans pengar ligger i ett bolag oavsett antalet",
+   "Båda lika, eftersom dåliga nyheter för ett bolag rör alla aktier lika"
+  ],
+  "explanation": "Diversifiering handlar om hur pengarna är fördelade, inte hur många namn som står på listan. Sjuttio procent i ett bolag är en koncentrerad portfölj oavsett om listan har tio namn eller hundra."
+ },
+ "d_risk_06": {
+  "q": "Lerato köper en bred index-ETF och lägger sedan ytterligare 40% av sina pengar i tre av de största bolagen i samma index. Har hon diversifierat mer?",
+  "options": [
+   "Nej, hon äger nu de tre dubbelt, så pengarna är mer koncentrerade",
+   "Ja, att köpa aktier direkt ger alltid extra skydd utöver en ETF",
+   "Ja, eftersom tre innehav till är tre bolag fler än tidigare",
+   "Nej, eftersom en ETF och enskilda aktier inte kan finnas i samma portfölj"
+  ],
+  "explanation": "En index-ETF äger redan de bolagen, så att köpa dem igen vid sidan om dubblar samma namn. Det ökar hur mycket som hänger på några få bolag i stället för att minska det."
+ },
+ "d_risk_07": {
+  "q": "Ett enskilt innehav är 8% av din portfölj på 5,000 NT. Bolaget bakom den kollapsar och aktien blir värdelös. Hur mycket av portföljen är borta?",
+  "options": [
+   "Nästan allt, eftersom en kollaps drar ner de andra innehaven",
+   "Ungefär 1,250 NT, eftersom ett misslyckat innehav kostar ungefär en fjärdedel",
+   "Ingenting, eftersom pengarna bara flyttar till dina andra innehav",
+   "Ungefär 400 NT, vilket är de 8% som låg i det bolaget"
+  ],
+  "explanation": "Ett innehav kan bara kosta dig det du lagt i det, så 8% av 5,000 NT är 400 NT i värsta fall. Positionens storlek, inte hur säker du känner dig, avgör hur illa din värsta dag kan bli."
+ },
+ "d_risk_08": {
+  "q": "Du vill äga ett litet, extremt volatilt bolag som kan fördubblas eller gå under helt. Vad gör det till ett försvarbart beslut och inte ett vårdslöst?",
+  "options": [
+   "Att köpa först efter en stor uppgång, som visar att bolaget fungerar",
+   "Att hålla positionen liten, så att förlora allt påverkar portföljen väldigt lite",
+   "Att läsa om bolaget tills du är säker på att priset fördubblas",
+   "Att vänta tills priset varit lugnt några veckor och sedan köpa"
+  ],
+  "explanation": "Riskabelt är inte samma sak som dåligt. Ett innehav som kan gå under helt är försvarbart när det är så litet att förlusten går att överleva, och vårdslöst när det är så stort att det kan ta hela portföljen med sig."
+ },
+ "d_risk_09": {
+  "q": "Att gå från ett innehav till tio minskar effekten av ett enskilt bolag kraftigt. Att gå från femtio innehav till femhundra ändrar knappt något. Varför planar fördelen ut?",
+  "options": [
+   "Avgifterna på varje nytt innehav stiger och tar ut den extra spridningen",
+   "Ingen portfölj får äga mer än ungefär femtio bolag",
+   "Det som återstår är marknadsrisk, som alla innehav bär lika",
+   "De första innehaven som valdes var redan de säkraste på marknaden"
+  ],
+  "explanation": "Fler innehav tar snabbt bort risken som hör till enskilda bolag, sedan planar vinsten ut. Det som återstår är marknadsrisk, som delas av allt på en gång, och inget antal innehav tar bort den."
+ },
+ "d_risk_10": {
+  "q": "En kompis säger att varje aktie vars pris rör sig mer än några procent på en dag är en dålig aktie. Vad är fel med det resonemanget?",
+  "options": [
+   "Rörelse mäter hur stora svängningarna är, inte hur bra bolaget är",
+   "Inget är fel, eftersom välskötta bolag har priser som knappt rör sig",
+   "Det är fel, eftersom aktier som svänger kraftigt alltid ger större utdelningar",
+   "Det är fel, eftersom en akties pris sätts en gång om dagen av bolaget"
+  ],
+  "explanation": "Storleken på en prisrörelse säger hur mycket priset rör sig och inget annat. Starka bolag kan röra sig kraftigt och svaga kan glida stilla, så rörelse och kvalitet är två olika mått."
+ },
+ "d_crypto_01": {
+  "q": "Du skickar krypto värt 50 NT till fel wallet-adress av misstag, och nätverket bekräftar överföringen. Vad händer sedan?",
+  "options": [
+   "Nätverket backar den när ingen gör anspråk på mynten",
+   "Din wallet-app kan avbryta den inom den första timmen",
+   "Inget kan ångra den, eftersom en bekräftad överföring är slutgiltig",
+   "Börsen betalar tillbaka när du rapporterar misstaget"
+  ],
+  "explanation": "En bekräftad blockkedjeöverföring har ingen ångra-knapp, och det finns ingen kundtjänst ovanför nätverket. Att kontrollera adressen innan du skickar är det enda skydd du får."
+ },
+ "d_crypto_02": {
+  "q": "En stor nyhet kommer en lördagseftermiddag och påverkar både ett mynt du äger och ett bolag vars aktier du har. Vilket pris reagerar först?",
+  "options": [
+   "Myntet rör sig direkt, medan aktien väntar till måndag",
+   "Båda rör sig samtidigt, eftersom marknaderna läser samma nyhetsflöde",
+   "Aktien rör sig först, eftersom bolagsnyheter prisas snabbare",
+   "Ingen rör sig, eftersom marknader ignorerar helgnyheter"
+  ],
+  "explanation": "Krypto handlas alla dagar i veckan, så nyheten prisas in direkt. Aktiebörser har öppettider, så reaktionen får vänta och syns ofta som ett gap vid nästa öppning."
+ },
+ "d_crypto_03": {
+  "q": "Ett mynts gruvbelöning halveras vid en tidpunkt som bestämts i koden flera år i förväg. Vad ändras egentligen när det händer?",
+  "options": [
+   "Varje ägares saldo halveras enligt nätverkets regler",
+   "Nya mynt kommer i halva den gamla takten, och saldon påverkas inte",
+   "Taket för totalt utbud sänks till hälften av den tidigare siffran",
+   "Priset fördubblas automatiskt så att utbudet behåller sitt värde"
+  ],
+  "explanation": "En halvering ändrar bara hur snabbt nya mynt skapas. Mynt som redan ägs förblir precis som de var, och inget i koden lovar en prisrörelse."
+ },
+ "d_crypto_04": {
+  "q": "Du har en token som getts ut på en annan blockkedjas nätverk, men inget av det nätverkets egna mynt. Vad händer när du försöker skicka din token?",
+  "options": [
+   "Den skickas som vanligt, eftersom tokens aldrig har en nätverksavgift",
+   "Den skickas, och avgiften tas alltid från token-beloppet",
+   "Den skickas den här gången, sedan börjar senare överföringar kosta",
+   "Det misslyckas, eftersom avgiften betalas i nätverkets eget mynt"
+  ],
+  "explanation": "Ett mynt är de egna pengarna på sin blockkedja, medan en token ges ut ovanpå någon annans. Att flytta en token kostar ändå en nätverksavgift, och den avgiften tas i värdnätverkets mynt."
+ },
+ "d_crypto_05": {
+  "q": "Ett stablecoin som ska vara värt 1 NT handlas för 0.93 NT. Vad är den rimliga tolkningen?",
+  "options": [
+   "Det är på rea, så att köpa är gratis pengar när det återhämtar sig",
+   "Marknaden tvivlar på att det verkligen kan växlas tillbaka mot 1 NT",
+   "Stablecoins svänger ungefär så mycket en helt vanlig dag",
+   "Börsen har en visningsbugg, eftersom priset är fast"
+  ],
+  "explanation": "En koppling håller bara så länge folk tror att myntet kan växlas mot det som ska backa det. Ett pris under kopplingen är det tvivlet som prisas in, och vissa mynt har tappat sin koppling och aldrig fått tillbaka den."
+ },
+ "d_crypto_06": {
+  "q": "En kompis vill skicka krypto till dig och ber om en uppgift från din wallet. Vilken är säker att ge?",
+  "options": [
+   "Din publika wallet-adress, dit pengarna kommer",
+   "Dina tolv hemliga återställningsord, så att överföringen går igenom",
+   "Din privata nyckel, för att bevisa att walleten verkligen är din",
+   "Din inloggning och ditt lösenord till börsen, så att de kan sätta in"
+  ],
+  "explanation": "Mottagaradressen är gjord för att delas, även om vem som helst då kan se den walletens saldo. Den privata nyckeln och återställningsorden styr själva walleten, så den som har dem kan tömma den."
+ },
+ "d_crypto_07": {
+  "q": "Varför kan ett mynt svänga mycket kraftigare på en dag än aktierna i ett stort, lönsamt bolag?",
+  "options": [
+   "Mynt köps alltid med lånade pengar, men aktier gör det aldrig",
+   "Kryptoplattformar använder större prissteg, så varje rörelse väger mer",
+   "En aktie är en andel i ett företag, med vinster att värdera den mot",
+   "Aktiepriser hålls uppe av lagen när ett fall når en viss storlek"
+  ],
+  "explanation": "Vinster, tillgångar och utdelningar ger aktieköpare ett ungefärligt ankare för vad ett bolag är värt. Ett mynt har inga vinster att peka på, så dess pris vilar nästan helt på vad nästa köpare vill betala."
+ },
+ "d_crypto_08": {
+  "q": "Någon hävdar att ett mynt måste stiga över tid eftersom dess utbud har ett tak för alltid. Vad är felet i det resonemanget?",
+  "options": [
+   "Det finns inget fel, eftersom ett fast utbud tvingar upp priset",
+   "Taken höjs alltid senare, när mynten börjar ta slut",
+   "Ett tak räknas bara när mynt bryts i stället för att ges ut",
+   "Ett tak låser utbudet, men priset kräver efterfrågan, som kan falla"
+  ],
+  "explanation": "Knapphet spelar bara roll om folk faktiskt vill ha saken. Ett tak tar bort en källa till utspädning, men det skapar inga köpare, så ett mynt med fallande efterfrågan faller i pris oavsett vad taket säger."
+ },
+ "d_crypto_09": {
+  "q": "Tusentals separata datorer har var sin identisk kopia av en blockkedjas register. Vad ger all den kopieringen egentligen?",
+  "options": [
+   "Den delar upp arbetet, så att varje dator sparar en egen del",
+   "Det finns ingen enskild kopia att stänga av eller i smyg skriva om",
+   "Den säkerhetskopierar varje användares lösenord på flera ställen",
+   "Den låter en ägare rätta misstag i hela nätverket"
+  ],
+  "explanation": "Många likadana kopior betyder att ingen enskild maskin eller ett enskilt företag har den enda sanningen. Att skriva om registret skulle kräva att större delen av nätverket godkänner ändringen, vilket gör det svårt att attackera."
+ },
+ "d_crypto_10": {
+  "q": "En ny tokens webbplats säger att det bara någonsin kommer att finnas en miljon av dem, så den måste vara sällsynt. Vad ska du kontrollera först?",
+  "options": [
+   "Om koden stoppar nya tokens, och vem som kan ändra den koden",
+   "Om tokens logga stämmer med den som visas på börsen",
+   "Om grundarna skriftligt lovat att inte sälja några",
+   "Om token handlas över eller under 1 NT just nu"
+  ],
+  "explanation": "Vem som helst kan skapa en token och skriva vilken utbudssiffra som helst på en webbplats. Många token-kontrakt låter den som styr dem skapa fler senare, så ett påstående om utbud är bara värt det som koden faktiskt upprätthåller."
+ },
+ "d_costs_01": {
+  "q": "Du köper en global aktie för 1,000 NT, där appen tar 0.50% per affär, och säljer allt en vecka senare. Priset har inte rört sig. Vad har avgifterna kostat dig totalt?",
+  "options": [
+   "5 NT, avgiften tas på köpet och inte på försäljningen",
+   "50 NT, eftersom avgiften blir 5% per affär",
+   "10 NT, en avgift in och en till ut",
+   "Ingenting, en avgift gäller bara när du gör vinst"
+  ],
+  "explanation": "Avgiften tas på varje affär, så en tur och retur betalar den två gånger. Med oförändrat pris ligger du ändå 10 NT back efter att ha gått in och direkt ut igen."
+ },
+ "d_costs_02": {
+  "q": "Du har 1,000 NT att investera och väljer mellan en ETF, med avgift på 0.30% per affär, och ett mynt, med avgift på 0.60%. Vad kostar köpet i varje fall?",
+  "options": [
+   "5 NT för båda, eftersom en avgift gäller alla marknader här",
+   "Ingenting för någon, avgiften tas bara när du säljer",
+   "6 NT för ETF:en och 3 NT för myntet, korgar kostar mer",
+   "3 NT för ETF:en och 6 NT för myntet, dubbla avgiften"
+  ],
+  "explanation": "Avgiften är en procentandel av det du handlar för, och den är inte densamma på alla marknader: med dubbla avgiften kostar myntet dubbelt så mycket att köpa som ETF:en. Kolla avgiften för en marknad innan du bestämmer dig."
+ },
+ "d_costs_03": {
+  "q": "En aktie visas för 49.90 NT om du säljer och 50.10 NT om du köper. Du köper 100 aktier och säljer dem igen en minut senare, helt utan avgift. Var står du?",
+  "options": [
+   "Jämnt, eftersom själva priset inte rörde sig alls",
+   "Back 20 NT, vilket är skillnaden mellan de två priserna",
+   "Plus 20 NT, eftersom du sålde till det visade säljpriset",
+   "Back 2 NT, eftersom skillnaden blir två cent per aktie"
+  ],
+  "explanation": "Du köper till det högre av de två priserna och säljer till det lägre, så en tur och retur betalar skillnaden på 0.20 NT på alla 100 aktier. Den skillnaden är spreaden, och den kostar dig trots att den aldrig syns som en avgift."
+ },
+ "d_costs_04": {
+  "q": "En app gör reklam med 'noll courtage, handla gratis'. Vad är den troligaste sanningen bakom det?",
+  "options": [
+   "Den tjänar på skillnaden mellan sina köp- och säljpriser",
+   "Att hantera en affär kostar den ingenting, så den tar inget",
+   "Affärer är verkligen gratis, myndigheterna tog bort avgiften",
+   "Avgifterna betalas tillbaka till ditt konto varje kvartal"
+  ],
+  "explanation": "Ett företag som hanterar dina pengar måste ändå få betalt på något sätt. När courtaget är noll flyttar kostnaden oftast någonstans där den syns mindre: spreaden, valutaväxlingen eller räntan på kontanter som ligger på kontot."
+ },
+ "d_costs_05": {
+  "q": "Du har globala aktier för 10,000 NT, med avgift på 0.50% per affär, och två gånger i månaden säljer du allt och köper direkt tillbaka. Om innehavet ligger kvar runt 10,000 NT, vad blir avgifterna på ett år?",
+  "options": [
+   "Ungefär 1,200 NT, en tur och retur debiterad varje månad",
+   "Ungefär 100 NT, eftersom avgiften tas en gång per år",
+   "Ungefär 50 NT, vilket är 0.50% av innehavet en gång",
+   "Ungefär 2,400 NT, nära en fjärdedel av innehavet"
+  ],
+  "explanation": "Varje tur och retur debiteras två gånger, ungefär 100 NT på ett innehav på 10,000 NT, och 24 sådana på ett år blir ungefär 2,400 NT. Aktierna måste stiga ungefär en fjärdedel bara för att du ska gå jämnt ut."
+ },
+ "d_costs_06": {
+  "q": "Plattform A tar 0.60% på varje affär och visar ett pris för köpare och säljare. Plattform B tar ingen avgift, men dess köppris ligger 2% över dess säljpris. Vilken är billigast för att köpa och senare sälja?",
+  "options": [
+   "Plattform B, eftersom ingen avgift betyder att inget dras",
+   "De kostar lika mycket, den ena redovisar bara kostnaden öppet",
+   "Plattform A, vars 1.2% tur och retur slår B:s skillnad på 2%",
+   "Plattform B, eftersom en skillnad betalas en gång och en avgift två"
+  ],
+  "explanation": "A tar 0.60% in och 0.60% ut, vilket blir 1.2% för tur och retur, medan B:s skillnad kostar nästan hela 2%. Räkna på kostnaden i stället för etiketten, för plattformen som visar sin kostnad är den billigare här."
+ },
+ "d_costs_07": {
+  "q": "Du vill minska vad handeln kostar dig nästa år, med allt annat oförändrat. Vilket val gör det faktiskt?",
+  "options": [
+   "Kolla priserna oftare så att du fångar de bättre lägena",
+   "Fatta färre beslut och behåll dem du fattar längre",
+   "Handla samma pengar in och ut oftare än förut",
+   "Dela upp varje köp i tio mindre i stället för ett"
+  ],
+  "explanation": "En procentavgift tas på varje affär, så det du betalar följer hur ofta du handlar, inte hur noga du bevakar. Att dela upp ett köp i tio ändrar inte heller något, eftersom samma avgift gäller samma totalsumma."
+ },
+ "d_costs_08": {
+  "q": "Du köper krypto för 500 NT i appen, med avgift på 0.60% åt varje håll. Om du bortser från spread, hur mycket måste priset stiga innan en försäljning ger tillbaka dina pengar?",
+  "options": [
+   "Ungefär 1.2%, vilket täcker avgiften åt båda hållen",
+   "Ungefär 0.6%, eftersom bara köpet har debiterats hittills",
+   "Ingen uppgång alls, avgiften tas från eventuell vinst",
+   "Ungefär 6%, vilket är tio gånger avgiften per affär"
+  ],
+  "explanation": "De 0.60% tas in och igen ut, så tur och retur kostar ungefär 1.2% innan priset gjort något alls. Säljer du under det ligger du fortfarande back, hur bra idén än såg ut."
+ },
+ "d_costs_09": {
+  "q": "Två appar gör båda reklam för noll courtage på affärer. Vad ska du jämföra för att ta reda på vilken som egentligen kostar dig minst?",
+  "options": [
+   "Ingenting, eftersom noll courtage betyder att kostnaderna är lika",
+   "Skillnaden mellan deras köp- och säljpriser, plus andra avgifter",
+   "Antalet marknader och mynt som var och en låter dig handla",
+   "Storleken på välkomstbonusen som var och en ger nya användare"
+  ],
+  "explanation": "Rubriken noll courtage säger ingenting om skillnaden mellan de två priserna, och den skillnaden betalas på varje affär oavsett om den nämns eller inte. Kostnaden du inte ser är den som är värd att leta efter."
+ },
+ "d_income_01": {
+  "q": "Två personer äger aktier i samma bolag. Den ena har 30 aktier, den andra 90. Bolaget beslutar om en utdelning på 0.50 NT per aktie. Vad hamnar på deras konton?",
+  "options": [
+   "15 NT var, eftersom utbetalningen delas lika",
+   "45 NT var, eftersom utdelningar betalas per ägare",
+   "15 NT och 45 NT, eftersom den betalas per ägd aktie",
+   "Inget än, utdelningar betalas bara ut när du säljer"
+  ],
+  "explanation": "En utdelning är ett fast belopp per aktie, så 30 aktier ger 15 NT och 90 aktier ger 45 NT. Pengarna kommer utan att någon av dem säljer något."
+ },
+ "d_income_02": {
+  "q": "Ett snabbväxande mjukvarubolag har gått med vinst tre år i rad och har aldrig gett någon utdelning. Vad är den troligaste orsaken?",
+  "options": [
+   "Det återinvesterar vinsten i verksamheten för att växa snabbare",
+   "Börsens regler förbjuder teknikbolag att ge utdelning",
+   "Ett bolag måste betala av alla skulder innan det ger utdelning",
+   "Vinster räknas som riktiga först när en utdelning har betalats"
+  ],
+  "explanation": "Samma vinst kan delas ut eller plöjas tillbaka, inte båda. Yngre, snabbväxande bolag bedömer ofta att det skapar mer värde att satsa på verksamheten än att göra en utbetalning."
+ },
+ "d_income_03": {
+  "q": "Ett bolag har betalat samma utdelning varje kvartal i elva år. Affärerna går dåligt och pengarna börjar ta slut. Vad kan det göra med nästa utbetalning?",
+  "options": [
+   "Ingenting, elva år i rad låser utbetalningen enligt lag",
+   "Bara en domstol kan godkänna en sänkning, och bara en gång per år",
+   "Det måste betala den och sedan låna de pengar det behöver",
+   "Det kan sänka utbetalningen eller sluta betala helt"
+  ],
+  "explanation": "En utdelning beslutas på nytt av styrelsen varje gång, så en lång historik är en vana och aldrig ett löfte. Sänkningar kommer ofta precis när ett bolag har minst råd med pengarna."
+ },
+ "d_income_04": {
+  "q": "Du har återinvesterat varje utdelning från ett innehav i fem år och inte satt in några nya pengar. Vad har egentligen ändrats i din position?",
+  "options": [
+   "Antalet aktier är oförändrat, varje aktie är värd mer",
+   "Du har fler aktier nu, utan att ha satt in nya pengar",
+   "Din utdelning per aktie höjdes av mäklaren",
+   "Dina aktier är nu garanterade att ge utdelning varje år"
+  ],
+  "explanation": "Att återinvestera innebär att inkomsten går till fler aktier, så antalet aktier växer utan att nya pengar sätts in. De extra aktierna ger sedan egna utdelningar."
+ },
+ "d_income_05": {
+  "q": "Två konton ger båda 10% om året på 1,000 NT. Det ena betalar ut räntan till dig varje år, det andra låter den ligga kvar på saldot. Efter tio år, vilket har mest pengar totalt?",
+  "options": [
+   "Det som betalar ut, eftersom kontanter i handen undviker risk",
+   "Inget av dem, båda ger 10% på samma start på 1,000 NT",
+   "Det som betalar ut, eftersom saldot ligger stabilt",
+   "Det som låter den ligga kvar, eftersom räntan då ger ränta"
+  ],
+  "explanation": "Med utbetalning slutar du med saldot på 1,000 NT plus tio gånger 100 NT, alltså 2,000 NT. Om den ligger kvar läggs varje års ränta till saldot och ger själv ränta, och du når ungefär 2,594 NT."
+ },
+ "d_income_06": {
+  "q": "Två kompisar sätter in totalt 12,000 NT var i samma fond, som i snitt ger 8% om året med all avkastning kvar i fonden. Den ena sätter in 1,000 NT om året år 1 till 12 och slutar sedan. Den andra sätter in 1,000 NT om året år 13 till 24. Båda låter allt ligga till år 40. Vem får mest?",
+  "options": [
+   "Den som började tidigt, ungefär två och en halv gånger mer",
+   "Den som började senare, eftersom nya pengar växer snabbast",
+   "De slutar lika, båda satte in totalt 12,000 NT",
+   "Den som började tidigt, men bara med några hundra NT"
+  ],
+  "explanation": "Båda satte in 12,000 NT, men varje insättning från den tidiga spararen låg i fonden tolv år längre, och tolv år med 8% gör det som finns där ungefär två och en halv gånger större. När pengarna sätts in kan spela större roll än hur mycket."
+ },
+ "d_income_07": {
+  "q": "En aktie handlas för 50 NT och ska snart ge en utdelning på 1 NT. Den första dagen aktien handlas utan rätt till den utbetalningen, vad brukar hända med priset?",
+  "options": [
+   "Det stiger med ungefär 1 NT, eftersom utbetalningen bevisar vinster",
+   "Det faller med ungefär 1 NT, eftersom de pengarna nu har lämnat",
+   "Det fryses under dagen medan utbetalningen görs",
+   "Det svänger dubbelt så mycket som vanligt åt båda håll"
+  ],
+  "explanation": "Den första dagen kallas att aktien handlas exklusive utdelning, och den som köper från och med då får inte utbetalningen. Pengarna är på väg ut ur bolaget, så aktien är värd ungefär utdelningen mindre än dagen innan."
+ },
+ "d_income_08": {
+  "q": "En aktie kostade 40 NT och gav 2 NT om året, en direktavkastning på 5%. Dåliga nyheter halverar priset till 20 NT och utdelningen är oförändrad. Vad är direktavkastningen nu?",
+  "options": [
+   "2.5%, eftersom direktavkastningen faller med aktiepriset",
+   "5%, eftersom direktavkastningen låses när du köper",
+   "10%, eftersom samma utbetalning nu kostar hälften så mycket",
+   "0%, eftersom ett prisfall stryker nästa utbetalning"
+  ],
+  "explanation": "Direktavkastning är årets utdelning delad med dagens pris, så 2 NT på en aktie för 20 NT är 10%. En direktavkastning som hoppar upp bara för att priset rasat är ofta en varning om att själva utbetalningen är i fara."
+ },
+ "d_income_09": {
+  "q": "En kompis säger att det är meningslöst att sätta in 20 NT på ett konto som ger ränta nu, eftersom 20 NT är för lite för att spela roll, och att de börjar på riktigt om tio år. Varför är det ett svagt resonemang?",
+  "options": [
+   "Små belopp får högre ränta än stora",
+   "En summa under 1,000 NT påverkas inte av marknadsfall",
+   "Att börja senare betyder skatt på hela slutsaldot",
+   "De tio årens tillväxt går inte att köpa tillbaka senare"
+  ],
+  "explanation": "En större insättning går att hitta senare, men de missade åren går inte att få tillbaka. Ränta-på-ränta belönar tiden pengarna är investerade, och därför är en liten tidig start värd mer än den ser ut."
+ },
+ "d_orders_01": {
+  "q": "Du trycker på Köp för en aktie som visar 42.10 NT och appen bekräftar att du fick 42.16 NT. Vad är den troligaste förklaringen?",
+  "options": [
+   "En marknadsorder kan bara gå igenom över priset på skärmen.",
+   "Din order byttes till en limitorder utan att du fick veta det.",
+   "En marknadsorder går igenom till det pris marknaden erbjuder.",
+   "Appens priser visas alltid lite under det verkliga marknadspriset."
+  ],
+  "explanation": "En marknadsorder köper säkerhet om att den går igenom, inte säkerhet om priset. Siffran på skärmen är det senaste handlade priset, och när din order når marknaden får du det som faktiskt erbjuds."
+ },
+ "d_orders_02": {
+  "q": "Du lägger en köplimit på 30 NT på måndagen. Hela veckan handlas aktien som lägst för 31.20 NT. Vad har ordern köpt åt dig på fredagen?",
+  "options": [
+   "Ingenting, eftersom ordern fortfarande väntar på 30 NT.",
+   "Aktierna, för 31.20 NT som det närmaste tillgängliga priset.",
+   "Hälften av aktierna, eftersom priset kom inom ett par NT.",
+   "Aktierna, eftersom limitordrar som inte gått igenom fylls vid stängning."
+  ],
+  "explanation": "En limitorder anger det sämsta pris du accepterar och väntar sedan. Du betalar för den kontrollen med en verklig risk att affären aldrig blir av."
+ },
+ "d_orders_03": {
+  "q": "Du äger en aktie som handlas för 60 NT och försöker sätta en stop-loss på 75 NT. Appen nekar ordern. Varför är det rätt beslut?",
+  "options": [
+   "Stop-loss-ordrar är bara tillåtna för aktier över 100 NT.",
+   "En börs accepterar aldrig en order med pris över marknaden.",
+   "En stop-loss kan bara sättas samma dag som du köpte aktien.",
+   "Villkoret är redan uppfyllt, så den skulle sälja till dagens pris."
+  ],
+  "explanation": "En stop-loss utlöses när priset faller till din nivå, så nivån måste ligga under dagens pris. Placerad ovanför är villkoret uppfyllt i samma stund du sätter den, vilket är en vanlig försäljning och inget skyddsnät."
+ },
+ "d_orders_04": {
+  "q": "Du lägger en säljlimit, stänger appen och rör inte telefonen på hela dagen. Vad händer med ordern?",
+  "options": [
+   "Den pausas tills du öppnar appen igen och bekräftar den.",
+   "Den väntar på marknaden och kan gå igenom medan du är borta.",
+   "Den raderas så fort telefonen tappar uppkopplingen.",
+   "Den kontrolleras bara en gång, i början av handelsdagen."
+  ],
+  "explanation": "En stående order är en instruktion som ligger hos din mäklare, inte något som telefonen bevakar åt dig. När den har accepterats fortsätter den att jobba under handelsdagen, oavsett om du tittar eller inte."
+ },
+ "d_orders_05": {
+  "q": "Börsen har stängt för dagen och du lägger en marknadsorder för köp kl. 21:00. Vad händer sedan?",
+  "options": [
+   "Den går igenom direkt till priset som visades när marknaden stängde.",
+   "Den går igenom till snittet av priserna som handlades den dagen.",
+   "Den väntar och hanteras när börsen öppnar nästa gång.",
+   "Den går igenom under natten, eftersom matchningsdatorerna aldrig stannar."
+  ],
+  "explanation": "Varje affär kräver någon på andra sidan, och när börsen är stängd finns ingen där. Ordrar som läggs utanför öppettiderna köar till nästa handelsdag, och öppningspriset kan ligga långt från det senaste du såg."
+ },
+ "d_orders_06": {
+  "q": "Din kompis i Kapstaden vill köpa en aktie noterad i New York så fort börsen öppnar. Varför kommer öppningen i New York på deras eftermiddag?",
+  "options": [
+   "Börser öppnar efter sin egen lokala tid, och Sydafrika ligger före.",
+   "Börserna turas om, så bara en av dem är öppen åt gången.",
+   "New York öppnar sent så att europeiska traders hinner bli klara först.",
+   "Öppettider bestäms av det land som äger flest aktier."
+  ],
+  "explanation": "En börs har vanliga kontorstider i sin egen stad. Sydafrikas klocka ligger flera timmar före New Yorks, så en förmiddag i New York infaller under en eftermiddag i Sydafrika."
+ },
+ "d_orders_07": {
+  "q": "Varför har en börs fasta öppnings- och stängningstider i stället för att vara öppen dygnet runt?",
+  "options": [
+   "Så att aktiepriserna hinner återhämta sig från dåliga nyheter under natten.",
+   "Eftersom handel med aktier enligt lag inte är tillåten efter mörkrets inbrott.",
+   "Så att bolag kan justera sitt eget aktiepris när ingen tittar.",
+   "Fasta tider samlar köpare och säljare vid samma tidpunkt."
+  ],
+  "explanation": "När allas ordrar samlas i samma tidsfönster finns fler köpare och säljare på plats samtidigt, så ordrar matchas lättare och priset blir mer pålitligt. De stängda timmarna ger också börser och mäklare tid att hantera dagens affärer."
+ },
+ "d_orders_08": {
+  "q": "Ett chockbesked får en aktie du äger att rasa snabbt. Din stop-loss på 40 NT utlöses och försäljningen blir klar på 37.30 NT. Vad har hänt?",
+  "options": [
+   "Mäklaren gjorde fel och är skyldig dig skillnaden på 2.70 NT.",
+   "Stoppen utlöste ordern, och försäljningen gick där köparna fanns.",
+   "Stop-lossen fungerade inte, så den bör sättas igen längre ner.",
+   "Stop-loss-ordrar går alltid igenom några NT under din nivå."
+  ],
+  "explanation": "En stop-loss säger gå ut, den säger inte gå ut på exakt den här siffran. När ett pris faller snabbt kanske det inte finns några köpare kvar på din nivå, så försäljningen sker till det bästa pris som faktiskt finns."
+ },
+ "d_orders_09": {
+  "q": "En aktie stänger på fredagen på 52 NT och din stop-loss ligger på 48 NT. Dåliga nyheter kommer på lördagen. Vad kan stop-lossen göra under helgen?",
+  "options": [
+   "Ingenting, eftersom ingen handel sker när börsen är stängd.",
+   "Sälja på exakt 48 NT så fort nyheten blir offentlig.",
+   "Avbryta sig själv när nyheten bedöms vara tillräckligt dålig.",
+   "Sälja till fredagens stängningskurs på 52 NT för att skydda dig."
+  ],
+  "explanation": "En order kan bara genomföras när marknaden den hör till är öppen för handel. Nyheter som kommer när den är stängd syns i de första priserna nästa handelsdag, som redan kan ligga långt under din nivå."
+ },
+ "d_orders_10": {
+  "q": "Du låter en köplimit på 50 NT ligga över natten. Aktien öppnar nästa morgon på 47 NT. Vilket pris kan du räkna med att betala?",
+  "options": [
+   "Exakt 50 NT, eftersom det är siffran du skrev in.",
+   "Mittpunkten 48.50 NT, halvvägs mellan de två priserna.",
+   "Ungefär 47 NT, eftersom en limit går igenom till ditt pris eller bättre.",
+   "Ingenting alls, eftersom ett gap avbryter ordern över natten."
+  ],
+  "explanation": "En limitorder anger det sämsta pris du accepterar, inte ett fast pris. Om marknaden öppnar under din köplimit kan ordern gå igenom till det bättre pris som marknaden faktiskt erbjuder."
+ },
+ "d_mindset_01": {
+  "q": "På måndagen ökar din portfölj med 200 NT. På tisdagen minskar den med 200 NT, så du är tillbaka där du började. Tisdagens nedgång störde dig mycket mer än måndagens uppgång gladde dig. Vad säger det dig?",
+  "options": [
+   "En förlust känns oftast större än en lika stor vinst",
+   "Din portfölj är värd mindre än den var på måndagsmorgonen",
+   "Tisdagens pris var mer korrekt än måndagens",
+   "En lika stor vinst och förlust tar ut varandra känslomässigt"
+  ],
+  "explanation": "De flesta känner en förlust starkare än en lika stor vinst, även när matten är identisk. Att se den skillnaden hjälper dig märka när en känsla, och inte en siffra, driver dig att agera."
+ },
+ "d_mindset_02": {
+  "q": "Du har två aktier. Den ena är upp 40 NT, den andra ner 40 NT, och du behöver pengar så en måste säljas. De flesta i det läget säljer vinnaren. Varför?",
+  "options": [
+   "En aktie som stigit kan inte falla tillbaka till där den började",
+   "Att sälja förloraren skulle få förlusten att kännas slutgiltig",
+   "En fallande aktie återhämtar sig alltid om du väntar",
+   "Mäklare tar en straffavgift för att sälja med förlust"
+  ],
+  "explanation": "Så länge en fallande aktie behålls är förlusten bara på papperet och känns oavgjord, så folk undviker att stänga den. Vad du behåller bör bero på vad varje aktie är värd härifrån, inte på vilken försäljning som skulle svida mest."
+ },
+ "d_mindset_03": {
+  "q": "En aktie hoppar 25% på en förmiddag efter en stark rapport, och du köper direkt eftersom den flyger. Vad har du egentligen gjort?",
+  "options": [
+   "Du har säkrat uppgången på 25% åt dig själv",
+   "Du har garanterat att priset fortsätter att stiga",
+   "Du betalade ett pris som redan innehåller de goda nyheterna",
+   "Du köpte innan marknaden hann reagera på nyheten"
+  ],
+  "explanation": "Uppgången skedde före din order, så du äger aktien till det nya, högre priset, inte det gamla. Rörelsen du jagade tillhör dem som redan ägde aktien."
+ },
+ "d_mindset_04": {
+  "q": "Ett konto med enormt många följare skriver att ett pyttelitet bolag är på väg att explodera, med en skärmbild av sin egen vinst. Vad är viktigast att lägga märke till?",
+  "options": [
+   "Skärmbilden på vinsten bevisar att tipset stämmer",
+   "Många följare betyder att rådet har granskats",
+   "Ett gratis inlägg betyder att den som postar inte vill ha något av dig",
+   "Den som postar tjänar om du köper, och förluster postas inte"
+  ],
+  "explanation": "Den som redan äger en aktie tjänar på att andra rusar in, och ingen postar skärmbilder av affärerna som gick fel. Se ett tips som en reklam tills du själv har kollat upp bolaget."
+ },
+ "d_mindset_05": {
+  "q": "Innan du köpte skrev du ner priset där du skulle sälja om den föll. Den når det priset och du känner dig säker på att den kommer att studsa. Varför skrevs siffran ner i förväg?",
+  "options": [
+   "Du valde den lugnt, innan rädsla och hopp kunde dra i dig",
+   "Att skriva ett pris i dina anteckningar binder din mäklare till det",
+   "Att skriva ner en nivå hindrar priset från att falla förbi den",
+   "Nedskrivna nivåer är sådana som marknaden brukar respektera"
+  ],
+  "explanation": "Poängen med att bestämma tidigt är att den lugna versionen av dig sätter regeln och den oroliga versionen bara behöver följa den. Att flytta nivån medan priset faller är precis det beslut planen fanns till för att förhindra."
+ },
+ "d_mindset_06": {
+  "q": "Efter att ha köpt en aktie söker du nyheter om den, läser tre inlägg som säger att den ska stiga och hoppar över en lång rapport som säger motsatsen. Vad är problemet med den researchen?",
+  "options": [
+   "Att läsa fler åsikter förbättrar alltid ett beslut",
+   "Du samlade medhåll i stället för att testa idén",
+   "Tre källor är det minsta ett beslut behöver",
+   "Långa rapporter är mindre pålitliga än korta inlägg"
+  ],
+  "explanation": "Att bara samla åsikter som matchar dina egna känns som research men kan inte ändra din uppfattning, och det är vad research är till för. Det smarta är att leta upp det starkaste argumentet mot dig och se om din idé klarar det."
+ },
+ "d_mindset_07": {
+  "q": "Din portfölj har fallit och du bestämmer dig för att vänta och se i stället för att köpa eller sälja något. Vilket påstående om det valet stämmer?",
+  "options": [
+   "Att vänta betyder att du inte har tagit ställning åt något håll",
+   "Att vänta tar bort din risk tills du väljer att agera igen",
+   "Att behålla är ett val att vara investerad till dagens pris",
+   "Att vänta pausar både fler vinster och fler förluster"
+  ],
+  "explanation": "Att välja att behålla är samma sak som att välja att köpa positionen igen till dagens pris. Inget pausas: dina pengar är fortfarande helt utsatta för det som händer härnäst, så att inte göra något är ett beslut som alla andra."
+ },
+ "d_mindset_08": {
+  "q": "Du har bevakat marknaden i en timme och inget matchar din plan, men du känner att du borde handla eftersom du ändå öppnade appen. Vad är det starkaste skälet att sitta still?",
+  "options": [
+   "Marknaden slutar ta emot ordrar efter den första timmen",
+   "Affärer som görs senare på dagen kostar alltid mer",
+   "Priserna rör sig bara när handelsdagen nästan är slut",
+   "En affär som görs för att stilla suget finns inte i din plan"
+  ],
+  "explanation": "Ingen affär är ett helt giltigt resultat, och det rätta när inget uppfyller dina regler. Att handla för att du känner att du borde är hur en plan i smyg byts ut mot ett humör."
+ },
+ "d_mindset_09": {
+  "q": "Ett innehav som köptes för 100 NT är nu värt 50 NT. En kompis säger att det bara behöver stiga 50% för att gå jämnt ut. Vilken uppgång behövs egentligen?",
+  "options": [
+   "50%",
+   "75%",
+   "100%",
+   "200%"
+  ],
+  "explanation": "Att falla från 100 NT till 50 NT är en nedgång på 50%, men att klättra från 50 NT tillbaka till 100 NT är en uppgång på 100%. En förlust kräver alltid en större procent att ta igen än den tog att skapa, och därför är det viktigare att undvika den stora förlusten än att vinna tillbaka den."
+ },
+ "d_scams_01": {
+  "q": "Ett inlägg i en gruppchatt säger: gör 500 NT till 5,000 NT till fredag, garanterat, noll risk. Vad är det enskilt största problemet med erbjudandet?",
+  "options": [
+   "Tiden är kort, så avgifter skulle äta upp vinsten",
+   "Fredag är en lugn handelsdag, så vinsterna brukar bli mindre",
+   "Ingen kan garantera avkastning, och högre vinster betyder risk",
+   "Startbeloppet är för litet för att växa så mycket"
+  ],
+  "explanation": "Avkastning och risk följs åt, så en stor vinst helt utan risk är inget någon ärligt kan sälja. Ordet garanterat är varningen, inte tryggheten."
+ },
+ "d_scams_02": {
+  "q": "En chattkanal säger åt sina 2,000 medlemmar att alla köpa samma pyttelilla mynt exakt kl. 9 på kvällen så att priset hoppar. Vem får troligen pengarna?",
+  "options": [
+   "Arrangörerna, som säljer in i köpen de själva skapade",
+   "Alla lika, eftersom priset stiger för alla ägare",
+   "De sista köparna, eftersom farten håller priserna höga",
+   "Ingen, eftersom samordnade köp inte kan flytta ett pris"
+  ],
+  "explanation": "Det är en pump and dump. De som ordnade köpen äger redan myntet och säljer in i rusningen, så den som köpte under toppen sitter kvar med det på vägen ner."
+ },
+ "d_scams_03": {
+  "q": "En kreatör med många följare har postat om samma helt nya mynt varje dag i en vecka och säger att det är på väg att lyfta. Vad är viktigast innan du tar det på allvar?",
+  "options": [
+   "Hur många följare kreatören har fått den här månaden",
+   "Om myntet redan har stigit fem dagar i rad",
+   "Hur säker och detaljerad kreatören låter på video",
+   "Om de fick betalt för att posta, eller köpte in sig tidigt"
+  ],
+  "explanation": "Någon som får betalt för att marknadsföra ett mynt, eller som redan äger en hög av det, tjänar pengar i samma stund som du köper. Det gör inlägget till en reklam, och en reklam är inget råd."
+ },
+ "d_scams_04": {
+  "q": "Ett konto som kopierar en känd persons namn svarar under hens inlägg: skicka 100 NT till den här adressen så skickar vi 200 NT direkt tillbaka, bara de första 500 personerna. Varför kan det aldrig fungera?",
+  "options": [
+   "Eftersom nätverksavgiften skulle äta upp vinsten",
+   "Eftersom betalningen går åt ett håll, och inget kommer tillbaka",
+   "Eftersom giveaways måste registreras hos en börs",
+   "Eftersom du skulle få betala skatt på det som skickas tillbaka"
+  ],
+  "explanation": "Kontot är en kopia av ett känt namn, och pengar som skickas till en främling som lovat att dubbla dem stannar helt enkelt hos den. En äkta giveaway ber dig aldrig betala in först."
+ },
+ "d_scams_05": {
+  "q": "Ett mejl som påstår sig komma från en apps säkerhetsteam säger att ditt konto har blivit måltavla och ber dig svara med ditt lösenord så att de kan låsa det. Vad ska du göra?",
+  "options": [
+   "Svara med lösenordet och byt det direkt efteråt",
+   "Svara med bara halva, så att det inte kan användas ensamt",
+   "Skicka det aldrig, riktig personal kan låsa konton utan det",
+   "Skicka det bara om avsändarens adress ser ungefär rätt ut"
+  ],
+  "explanation": "Ett riktigt säkerhetsteam kan låsa eller återställa ett konto från sitt eget håll, så en begäran om ditt lösenord är attacken, inte lösningen. Avsändarnamn och adresser är lätta att fejka, så öppna appen själv och byt lösenordet där."
+ },
+ "d_scams_06": {
+  "q": "En främling skickar dig ett erbjudande och lägger till att det stänger om tio minuter och att du inte ska berätta för någon än. Varför lägger bedragare till en sådan deadline?",
+  "options": [
+   "För att hindra dig från att kolla upp det, eller fråga någon, innan du agerar",
+   "Eftersom bra möjligheter verkligen går ut inom några minuter",
+   "Eftersom handelssystem stänger vid fasta tider varje kväll",
+   "För att se till att alla inbjudna får en rättvis och lika chans"
+  ],
+  "explanation": "En deadline finns för att ta bort din betänketid, och hemlighetsmakeriet finns för att ta bort din second opinion. Pressen att agera snabbt är i sig varningssignalen."
+ },
+ "d_scams_07": {
+  "q": "Ett mynt handlas normalt för några hundra NT om dagen. En kväll rusar en chattgrupp in samtidigt, priset stiger 400% på en timme och tappar sedan allt igen till midnatt. Vad förklarar bäst den formen?",
+  "options": [
+   "Projektet lanserade en produkt och drog sedan tillbaka den",
+   "En stor börs listade myntet och tog sedan bort det igen",
+   "Avgifterna för myntet steg kraftigt och föll sedan tillbaka",
+   "Marknaden är tunn, så en våg av köp flyttade den långt"
+  ],
+  "explanation": "Där väldigt få handlar med något flyttar en kort våg av köp priset långt, eftersom det knappt finns några säljare som kan ta emot den. När vågen tar slut och de tidiga ägarna säljer in i den finns inget som håller uppe priset, och det faller tillbaka."
+ },
+ "d_scams_08": {
+  "q": "Du ser två reklamer för investeringar. Vilken detalj pekar på en ren bluff och inte på en vanlig riskfylld investering?",
+  "options": [
+   "Reklamen varnar för att värdet kan sjunka såväl som stiga",
+   "Reklamen lovar en fast vinst på 3% varje vecka",
+   "Bolaget har inte gett någon utdelning de senaste fem åren",
+   "Aktiepriset har rört sig kraftigt den senaste månaden"
+  ],
+  "explanation": "Riskfyllt och oärligt är inte samma sak, och en ärlig reklam erkänner att värdet kan sjunka. Inget på riktigt ger en fast vinst varje vecka oavsett vad marknaden gör, så pengarna som delas ut kommer från andras insättningar och inte från vinster."
+ },
+ "d_scams_09": {
+  "q": "En kompis skickar vidare en länk som erbjuder gratis mynt, och sidan ser exakt ut som en app du använder och ber dig logga in för att hämta dem. Vad är det?",
+  "options": [
+   "En värvningssida, som behöver en inloggning för att kunna ge dig belöningen",
+   "En sparad kopia av appen, så det är säkert att logga in som vanligt",
+   "En tidig testversion av appen, värd att kolla in före andra",
+   "En kopia byggd för att fånga inloggningsuppgifterna du skriver in"
+  ],
+  "explanation": "En sida som härmar en app och ber dig logga in är nätfiske, och en enda fel bokstav i webbadressen är lätt att missa. Öppna appen du redan har i stället för att följa en länk som någon skickat."
+ },
+ "d_basics_11": {
+  "q": "Ett bolag du äger aktier i köper tillbaka några av sina egna aktier och makulerar dem. Du säljer inga av dina. Vad händer med din del av bolaget?",
+  "options": [
+   "Den växer, eftersom färre aktier nu delar på samma bolag",
+   "Den krymper, eftersom bolaget har använt sina egna pengar",
+   "Den förblir exakt densamma, eftersom du inte sålde något",
+   "Den makuleras också, tillsammans med de återköpta aktierna"
+  ],
+  "explanation": "När aktier makuleras delas samma verksamhet på färre aktier, så varje kvarvarande aktie är en större bit. Du har lika många aktier, men en större procent av bolaget."
+ },
+ "d_basics_12": {
+  "q": "Vad är ett index, som JSE Top 40?",
+  "options": [
+   "Ett bolag som äger de fyrtio största företagen på börsen",
+   "En fond som staten driver för att skydda folks sparpengar",
+   "Ett mått som följer priserna på en bestämd grupp aktier",
+   "En lista över de fyrtio säkraste aktierna att köpa i år"
+  ],
+  "explanation": "Ett index är en resultattavla: det slår ihop priserna på en bestämd grupp aktier, här de 40 största på JSE, till en siffra. Du kan inte köpa själva indexet, men det finns fonder som kopierar det."
+ },
+ "d_basics_13": {
+  "q": "En ETF äger 100 bolag av liknande storlek. Ett av dem har ett fruktansvärt år och halveras i värde medan resten knappt rör sig. Ungefär vad händer med ETF:en?",
+  "options": [
+   "Den faller lite, eftersom det bolaget är en liten del",
+   "Den halveras också, eftersom ett av innehaven halverades",
+   "Den läggs ner och betalar tillbaka alla pengar",
+   "Den ligger still, eftersom ETF:er är skyddade mot alla förluster"
+  ],
+  "explanation": "En ETF sprider dina pengar på allt den äger. Om ett av hundra lika stora innehav halveras faller fonden med ungefär en halv procent, inte med hälften."
+ },
+ "d_basics_14": {
+  "q": "Ett bolags vinst stiger kraftigt i år, men ändå faller aktiepriset när rapporten kommer. Vilken förklaring är troligast?",
+  "options": [
+   "Högre vinster trycker generellt ner aktiepriser",
+   "Börsen sänker priserna efter ovanligt bra rapporter",
+   "Starka vinster tvingar bolaget att sluta ge utdelning",
+   "Investerarna hade hoppats på en ännu större ökning"
+  ],
+  "explanation": "Priser rör sig på överraskningar, inte bara på nyheter. Om köparna redan räknat in en större ökning i priset kan en bra rapport som inte når upp till förhoppningarna ändå få priset att falla."
+ },
+ "d_basics_15": {
+  "q": "Vad betyder det när ett bolag beskrivs som noterat?",
+  "options": [
+   "Det har godkänts som en säker investering av staten",
+   "Det finns på en lista över bolag som ger utdelning",
+   "Dess aktier kan köpas och säljas på en börs",
+   "Det har fler än tusen anställda"
+  ],
+  "explanation": "Ett noterat bolag har sina aktier upptagna till handel på en börs, så vem som helst med ett handelskonto kan köpa eller sälja dem. Att vara noterat säger inget om huruvida det är en bra investering."
+ },
+ "d_basics_16": {
+  "q": "Dina aktier handlas för 18 NT. En större konkurrent går med på att köpa hela bolaget för 25 NT per aktie kontant. Vad brukar hända med ditt innehav?",
+  "options": [
+   "Du får 25 NT för varje aktie när affären är klar",
+   "Du får aktier i konkurrenten till det gamla priset 18 NT",
+   "Dina aktier makuleras och du får ingenting tillbaka",
+   "Du måste sälja före affären, annars förlorar du de extra 7 NT"
+  ],
+  "explanation": "Vid ett kontant uppköp betalar köparen varje aktieägare det överenskomna priset per aktie när affären är klar. Det är därför en aktie ofta hoppar mot budpriset så fort ett bud offentliggörs."
+ },
+ "d_basics_17": {
+  "q": "Två aktier steg båda 10% i år. Det ena bolaget säljer varor för 1 miljard NT om året, det andra har ingen försäljning än. Vad säger samma 10% dig?",
+  "options": [
+   "De är lika bra företag med lika framtid",
+   "Det utan försäljning tog mindre risk för att komma dit",
+   "Det större bolaget kommer att stiga ytterligare 10% nästa år",
+   "Hur deras priser rörde sig, inte hur företagen gick"
+  ],
+  "explanation": "En prisförändring visar vad köparna betalade, inte ett omdöme om verksamheten. Två väldigt olika bolag kan ge samma avkastning av helt olika skäl."
+ },
+ "d_basics_18": {
+  "q": "Ett bolag har 10 miljoner utgivna aktier, som var och en handlas för 15 NT. Vad är bolagets totala marknadsvärde?",
+  "options": [
+   "15 miljoner NT",
+   "25 miljoner NT",
+   "150 miljoner NT",
+   "1.5 miljarder NT"
+  ],
+  "explanation": "Marknadsvärde, eller börsvärde, är aktiepriset gånger antalet aktier: 15 NT gånger 10 miljoner aktier är 150 miljoner NT."
+ },
+ "d_basics_19": {
+  "q": "Vad menar folk med en tjurmarknad?",
+  "options": [
+   "En marknad där jordbruksbolag köps och säljs",
+   "En enda dag då priserna faller mer än 10%",
+   "En marknad som några stora investerare får kontrollera",
+   "En lång period då priserna i stort sett stiger"
+  ],
+  "explanation": "En tjurmarknad är en lång period med stigande priser, och en björnmarknad är ett långt fall, ofta räknat som 20% eller mer från en nyligen nådd topp. Ingen av etiketterna säger vad som händer härnäst."
+ },
+ "d_basics_20": {
+  "q": "En kompis säger att en aktie som fallit från 90 NT till 30 NT måste vara billig nu. Vad saknas i det resonemanget?",
+  "options": [
+   "Om företaget är värt mer eller mindre än 30 NT per aktie",
+   "Om aktien någon gång tidigare har handlats över 90 NT",
+   "Om fallet skedde en vardag eller en helg",
+   "Om aktien är noterad på mer än en börs"
+  ],
+  "explanation": "Ett lägre pris är inte samma sak som ett bra värde. Om bolagets framtidsutsikter föll ännu mer än priset kan 30 NT fortfarande vara dyrt; det som räknas är vad verksamheten är värd."
+ },
+ "d_charts_11": {
+  "q": "Ett linjediagram binder ihop ett pris för varje dag. Vilket pris används oftast?",
+  "options": [
+   "Det högsta priset som nåddes den dagen",
+   "Stängningskursen för varje dag",
+   "Öppningskursen för varje dag",
+   "Snittpriset under veckan"
+  ],
+  "explanation": "De flesta linjediagram ritar varje dags stängningskurs och binder ihop punkterna. Det döljer hur långt priset rörde sig under dagen, vilket är det ljusen visar."
+ },
+ "d_charts_12": {
+  "q": "Ett diagrams prisaxel går från 98 NT till 102 NT, så en liten rörelse fyller hela skärmen. Varför ska du kolla axeln innan du reagerar?",
+  "options": [
+   "En snäv axel får en svängning på 2% att se ut som en krasch",
+   "Axeln visar priset som bolaget räknar med nästa år",
+   "En smal axel betyder att aktien har stoppats från handel",
+   "Bolaget ställer in axeln så att dess egen aktie ser bättre ut"
+  ],
+  "explanation": "Diagramappar zoomar axeln så att datan får plats, så samma lilla rörelse kan se dramatisk eller platt ut. Läs siffrorna på axeln, inte lutningen på skärmen."
+ },
+ "d_charts_13": {
+  "q": "En aktie stiger från 10 NT till 20 NT och sedan från 20 NT till 30 NT. Vilken uppgång var störst i procent?",
+  "options": [
+   "Den andra, eftersom den slutade på ett högre pris",
+   "De är lika, eftersom båda steg med exakt 10 NT",
+   "Den första, som var 100% mot 50%",
+   "Uppgångar vid olika tidpunkter går inte att jämföra"
+  ],
+  "explanation": "Den första rörelsen fördubblade priset, en vinst på 100%, medan den andra lade samma 10 NT till en större startpunkt, en vinst på 50%. Lika stora steg i NT är inte lika stora steg i procent."
+ },
+ "d_charts_14": {
+  "q": "En linje för 50 dagars glidande medelvärde är ritad i ett diagram. Vad visar varje punkt på linjen?",
+  "options": [
+   "Priset som aktien väntas nå om 50 dagar",
+   "Det högsta priset under de senaste 50 dagarna",
+   "Den genomsnittliga stängningskursen under de senaste 50 dagarna",
+   "Antalet aktier som handlats under de senaste 50 dagarna"
+  ],
+  "explanation": "Ett glidande medelvärde jämnar ut priset genom att ta snittet av de senaste 50 stängningarna vid varje punkt. Det släpar efter priset med flit, så det beskriver det senaste förflutna snarare än förutspår framtiden."
+ },
+ "d_charts_15": {
+  "q": "En akties pris korsar upp över sitt 50 dagars glidande medelvärde. Vad är det ärliga sättet att tolka det?",
+  "options": [
+   "Aktien kommer nu garanterat att fortsätta stiga",
+   "Det senaste priset ligger över sitt senaste snitt",
+   "Bolaget har just rapporterat rekordvinster",
+   "Säljarna kan inte längre trycka ner priset"
+  ],
+  "explanation": "Att korsa ett glidande medelvärde är ett faktum om de senaste priserna, inget mer. Vissa traders ser det som en signal, men det vänder ofta, och det säger inget säkert om vad som händer härnäst."
+ },
+ "d_charts_16": {
+  "q": "Vad betyder ett rött ljus i de flesta diagram?",
+  "options": [
+   "Bolaget gick med förlust under den perioden",
+   "Handeln i aktien stoppades den dagen",
+   "Aktien föll under sitt lägsta pris någonsin",
+   "Aktien stängde lägre än den öppnade"
+  ],
+  "explanation": "I de flesta diagram betyder ett rött ljus att stängningskursen låg under öppningskursen för den perioden. Vissa appar använder andra färger, så kolla diagrammets egen förklaring."
+ },
+ "d_charts_17": {
+  "q": "En aktie har vänt ner från 80 NT flera gånger när den steg mot den nivån. Vad kallar traders en sådan nivå?",
+  "options": [
+   "Stöd",
+   "Motstånd",
+   "Volym",
+   "Ett gap"
+  ],
+  "explanation": "En nivå där stigande priser upprepade gånger har stannat kallas motstånd, eftersom säljare brukar dyka upp där. Motsatsen, ett golv där köpare hela tiden kliver in, är stöd."
+ },
+ "d_charts_18": {
+  "q": "Ett prisdiagram över tio år för en aktie är nästan platt. Vilken viktig del av avkastningen kan diagrammet missa?",
+  "options": [
+   "Utbetalda utdelningar, som kan ha gett en verklig avkastning",
+   "Aktiens handelstider, som förklarar den platta linjen",
+   "Antalet anställda, som är det som driver priset",
+   "Ingenting, eftersom ett platt pris betyder noll avkastning"
+  ],
+  "explanation": "Ett prisdiagram visar bara priset. En aktie som gett en stadig utdelning i tio år kan ha gett en hel del avkastning trots ett platt pris; ett diagram över totalavkastning räknar med de utbetalningarna."
+ },
+ "d_charts_19": {
+  "q": "En aktie faller 50% och stiger sedan 50%. Var ligger den jämfört med där den började?",
+  "options": [
+   "Tillbaka där den började",
+   "25% lägre än vid starten",
+   "25% högre än vid starten",
+   "50% lägre än vid starten"
+  ],
+  "explanation": "Från 100 NT lämnar ett fall på 50% kvar 50 NT, och en uppgång på 50% från 50 NT når bara 75 NT. Vinsten räknas på den mindre summan, så den tar igen mindre än fallet tog."
+ },
+ "d_charts_20": {
+  "q": "Staplarna längst ner i ett prisdiagram visar volym. Vad mäter varje stapel?",
+  "options": [
+   "Hur långt priset steg eller föll under perioden",
+   "Hur många personer som äger aktien just då",
+   "Hur många aktier som bytte ägare under perioden",
+   "Hur starkt analytiker rekommenderar aktien"
+  ],
+  "explanation": "Volym räknar aktierna som handlats under varje period. Den visar hur livlig marknaden var, inte åt vilket håll priset gick eller varför."
+ },
+ "d_risk_11": {
+  "q": "Du investerar 1,000 NT i en aktie och den faller 30%. Hur mycket är ditt innehav värt nu?",
+  "options": [
+   "300 NT",
+   "700 NT",
+   "970 NT",
+   "1,300 NT"
+  ],
+  "explanation": "Ett fall på 30% tar bort 30% av 1,000 NT, vilket är 300 NT, och kvar blir 700 NT."
+ },
+ "d_risk_12": {
+  "q": "Varför har många en del av sitt sparande i kontanter, trots att kontanter ger lite?",
+  "options": [
+   "Eftersom kontanter växer snabbare än aktier över långa perioder",
+   "Eftersom kontanter behåller sin köpkraft när priserna stiger",
+   "Eftersom lagen säger att varje investerare måste ha lite kontanter",
+   "Så att oväntade utgifter kan betalas utan att sälja i en nedgång"
+  ],
+  "explanation": "Kontanter är en buffert: om du behöver pengar när marknaderna ligger lågt kan du använda dem i stället för att sälja aktier med förlust. Svagheten är att stigande priser sakta äter upp deras köpkraft."
+ },
+ "d_risk_13": {
+  "q": "En aktie har stigit varje månad i ett år. Vad säger det om nästa månad?",
+  "options": [
+   "Väldigt lite, eftersom tidigare uppgångar inte garanterar något",
+   "Den måste stiga igen, eftersom trenden nu är låst",
+   "Den måste falla, eftersom ett fall är långt försenat",
+   "Den rör sig exakt med sin genomsnittliga månadsvinst"
+  ],
+  "explanation": "En rad uppgångar beskriver det som varit. Priser reagerar på ny information, och ingen svit tvingar nästa månad att följa den, åt något håll."
+ },
+ "d_risk_14": {
+  "q": "Din portfölj på 2,000 NT är hälften aktier och hälften kontanter. Aktierna faller 20%. Hur mycket har hela portföljen fallit?",
+  "options": [
+   "20%",
+   "40%",
+   "10%",
+   "5%"
+  ],
+  "explanation": "Bara de 1,000 NT i aktier föll och tappade 200 NT. Det är 200 NT av 2,000 NT, så hela portföljen är ner 10%."
+ },
+ "d_risk_15": {
+  "q": "Priserna i butikerna stiger 6% om året och ditt sparande ger 2% om året. Vad händer med det dina pengar kan köpa?",
+  "options": [
+   "Det ökar med ungefär 2% om året",
+   "Det förblir exakt detsamma",
+   "Det ökar med ungefär 8% om året",
+   "Det minskar med ungefär 4% om året"
+  ],
+  "explanation": "Ditt saldo växer 2% medan priserna växer 6%, så varje år köper dina pengar ungefär 4% mindre. Ränta under takten som priserna stiger i är ändå en förlust i reala termer."
+ },
+ "d_risk_16": {
+  "q": "Hur hänger en investerings möjliga avkastning och risk ihop, generellt?",
+  "options": [
+   "Högre avkastning kommer oftast med lägre risk",
+   "Risk och avkastning har inget med varandra att göra",
+   "Högre möjlig avkastning kommer oftast med mer risk",
+   "Investeringar med låg risk ger oftast mest"
+  ],
+  "explanation": "Investerare kräver en högre möjlig belöning för att ta på sig mer osäkerhet, så chansen till en stor vinst kommer nästan alltid med risken för en stor förlust. Allt som lovar hög avkastning utan risk förtjänar misstänksamhet."
+ },
+ "d_risk_17": {
+  "q": "Du sparar till något som du måste betala om sex månader. Varför är aktier ett riskabelt ställe för de pengarna?",
+  "options": [
+   "Aktier kan inte säljas förrän de ägts i ett år",
+   "Ett fall de närmaste månaderna kanske inte hinner återhämta sig",
+   "Aktier kan bara säljas en gång i månaden, på sista dagen",
+   "Aktier tappar värde varje månad de ägts kortare än ett år"
+  ],
+  "explanation": "På några månader kan aktier falla kraftigt och det kanske inte finns tid för dem att återhämta sig innan du behöver pengarna. Aktier passar pengar som kan ligga investerade i flera år."
+ },
+ "d_risk_18": {
+  "q": "Två aktier har samma genomsnittliga årsavkastning, men den ena svänger mycket mer från år till år. Vilken är mest riskabel i vanlig mening?",
+  "options": [
+   "Den som svänger mindre",
+   "De har exakt samma risk",
+   "Ingen, eftersom bara snittet räknas",
+   "Den som svänger mer"
+  ],
+  "explanation": "Volatilitet, hur mycket avkastningen svänger kring sitt snitt, är det vanliga måttet på risk. Större svängningar betyder ett bredare spann av utfall, inklusive dåliga just när du behöver sälja."
+ },
+ "d_risk_19": {
+  "q": "Alla dina aktier är i bolag från ett land, och en lågkonjunktur drabbar bara det landet. Vad hade det gett att sprida dig över flera länder?",
+  "options": [
+   "Det skulle ta bort all risk att förlora pengar",
+   "Utländska aktier garanteras av sina regeringar",
+   "Aktier utomlands kan inte falla när hemmamarknaden faller",
+   "Förlusterna hemma kunde ha dämpats av andra marknader"
+  ],
+  "explanation": "Olika ekonomier bromsar inte in samtidigt, så att äga bolag i flera länder kan dämpa en nedgång i ett av dem. Det minskar skadan; det tar inte bort risken."
+ },
+ "d_risk_20": {
+  "q": "Du förlorar 10% ett år och vinner 10% nästa. Var står du totalt?",
+  "options": [
+   "1% back",
+   "Exakt jämnt",
+   "1% plus",
+   "10% plus"
+  ],
+  "explanation": "100 NT faller till 90 NT, sedan lägger en vinst på 10% till 9 NT och du når 99 NT. Lika stora procentuella förluster och vinster tar inte ut varandra."
+ },
+ "d_crypto_11": {
+  "q": "Vad är seed-frasen, eller den privata nyckeln, i en kryptowallet?",
+  "options": [
+   "Den publika adressen som folk använder för att skicka mynt till dig",
+   "Ett lösenord som börsen kan återställa åt dig om du glömmer det",
+   "Hemligheten som styr mynten och måste hållas privat",
+   "En kod som visar hur många mynt som finns totalt"
+  ],
+  "explanation": "Den som har seed-frasen styr mynten, och det finns ingen kundtjänst som kan ångra en stöld. Skriv aldrig in den på en webbplats och dela den aldrig med någon, hur officiella de än ser ut."
+ },
+ "d_crypto_12": {
+  "q": "Du har dina mynt på en börs i stället för i en wallet som du själv styr. Vilken extra risk tar du?",
+  "options": [
+   "Om börsen går under eller hackas kan du förlora åtkomsten",
+   "Mynten slutar räknas in i det totala utbudet",
+   "Mynten kan inte stiga i pris när de ligger på en börs",
+   "Börsen kan skapa nya mynt i ditt namn"
+  ],
+  "explanation": "Mynt som ligger kvar på en börs förvaras av börsen åt dig. Om den kollapsar, fryser uttag eller hackas kan det gå långsamt eller vara omöjligt att få tillbaka dem."
+ },
+ "d_crypto_13": {
+  "q": "Ett mynts pris faller 30% på en dag. En kompis säger att själva blockkedjan måste vara trasig. Vad är troligare?",
+  "options": [
+   "Nätverket har slutat registrera alla sina transaktioner",
+   "Myntets kod har raderat 30% av alla mynt",
+   "Börsen har tagit 30% av allas mynt",
+   "Köpare och säljare ändrade uppfattning om dess värde"
+  ],
+  "explanation": "En blockkedja kan fortsätta fungera perfekt medan priset svänger. Priset bestäms av vad folk är villiga att betala, och kryptopriser kan röra sig långt på en dag."
+ },
+ "d_crypto_14": {
+  "q": "Vad betalar en avgift för en kryptotransaktion oftast för?",
+  "options": [
+   "Arbetet med att behandla och registrera transaktionen",
+   "En försäkring mot att myntet faller i pris",
+   "En skatt som går direkt till staten",
+   "En garanti för att överföringen kan backas när som helst"
+  ],
+  "explanation": "Avgifter belönar datorerna som behandlar och registrerar transaktioner i nätverket. De försäkrar dig inte, och en bekräftad överföring kan fortfarande inte backas."
+ },
+ "d_crypto_15": {
+  "q": "Ett mynt du äger listas på en stor ny börs och priset hoppar. Vad har ändrats med själva myntet?",
+  "options": [
+   "Dess kod skapar nu nya mynt snabbare",
+   "Dess totala utbud har halverats",
+   "Ingenting, fler kan nu handla det",
+   "Det har blivit en officiell valuta"
+  ],
+  "explanation": "En listning gör ett mynt lättare att köpa, vilket kan öka efterfrågan och priset ett tag. Myntets design och utbud är exakt som förut."
+ },
+ "d_crypto_16": {
+  "q": "Kryptomarknader handlas varje timme varje dag, helger inräknade. Vad betyder det för någon som äger mynt?",
+  "options": [
+   "Stora rörelser kan ske medan du sover eller på helger",
+   "Priserna rör sig långsamt eftersom handeln är utspridd",
+   "Förluster pausas över natten tills handeln börjar igen",
+   "Helgens affärer backas varje måndagsmorgon"
+  ],
+  "explanation": "Det finns ingen stängning i krypto, så en stor rörelse kan ske kl. 3 på natten en söndag. Ägare behöver en plan som inte hänger på att de sitter och tittar på skärmen."
+ },
+ "d_crypto_17": {
+  "q": "Vad är huvudsyftet med ett stablecoin som backas av kontantreserver?",
+  "options": [
+   "Att växa snabbare än vanliga mynt över tid",
+   "Att ge alla som äger det en garanterad hög ränta",
+   "Att låta ägaren bryta nya mynt gratis",
+   "Att hålla ett stabilt värde, oftast kopplat till en valuta"
+  ],
+  "explanation": "Ett stablecoin försöker ligga i nivå med en valuta så att folk kan flytta värde på en blockkedja utan prissvängningarna. Det är bara så stabilt som reserverna och företaget bakom det."
+ },
+ "d_crypto_18": {
+  "q": "Vad betyder ett mynts börsvärde?",
+  "options": [
+   "Det högsta pris myntet någonsin har nått",
+   "Antalet personer som äger myntet",
+   "Priset per mynt gånger antalet mynt i omlopp",
+   "Den totala summa som skaparna samlade in vid lanseringen"
+  ],
+  "explanation": "Börsvärdet är priset på ett mynt gånger antalet i omlopp. Ett mynt som kostar en bråkdel av 1 NT kan ändå ha ett enormt marknadsvärde om det finns miljarder av dem."
+ },
+ "d_crypto_19": {
+  "q": "Varför har samma mynt ibland lite olika pris på två börser?",
+  "options": [
+   "Varje börs har sina egna köpare och säljare",
+   "En av de två börserna måste vara en bluff",
+   "Mynt på olika börser är olika mynt",
+   "Varje börs ägare sätter priset för hand"
+  ],
+  "explanation": "Varje börs har sin egen marknad, så dess pris beror på dess egna ordrar. Traders som köper på den ena och säljer på den andra brukar hålla skillnaden liten."
+ },
+ "d_crypto_20": {
+  "q": "Ett mynts skapare äger hälften av alla dess mynt och kan sälja dem när de vill. Varför spelar det roll för en köpare?",
+  "options": [
+   "Det garanterar att skaparna kommer att stötta priset",
+   "Det betyder att myntets utbud aldrig kan ändras",
+   "Deras stora försäljningar kan trycka ner priset kraftigt",
+   "Det gör myntet säkrare än ett med många ägare"
+  ],
+  "explanation": "När några få ägare har en stor del av ett mynt kan deras försäljningar dränka marknaden. Att kolla vem som äger utbudet är en av de första sakerna att göra innan du köper ett nytt mynt."
+ },
+ "d_costs_10": {
+  "q": "En app tar 0.25% på varje affär. Du köper aktier för 2,000 NT. Vad är avgiften?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "25 NT",
+   "50 NT"
+  ],
+  "explanation": "0.25% är en fjärdedels procent. En procent av 2,000 NT är 20 NT, och en fjärdedel av det är 5 NT."
+ },
+ "d_costs_11": {
+  "q": "En fond tar 1% om året för att förvalta dina pengar. På 10,000 NT, ungefär hur mycket tar den på ett år?",
+  "options": [
+   "1 NT",
+   "10 NT",
+   "100 NT",
+   "1,000 NT"
+  ],
+  "explanation": "En procent av 10,000 NT är 100 NT, som tas varje år oavsett om fonden stiger eller faller."
+ },
+ "d_costs_12": {
+  "q": "Fond A tar 0.2% om året och Fond B tar 2% om året. Båda följer samma index. Vad brukar hända över många år?",
+  "options": [
+   "Fond B ligger före, eftersom att betala mer köper bättre resultat",
+   "Båda slutar lika, eftersom årsavgifter är för små för att spela roll",
+   "Fond B ligger före, eftersom den handlar indexet oftare",
+   "Fond A ligger före, eftersom lägre avgifter lämnar mer investerat"
+  ],
+  "explanation": "När två fonder äger samma aktier behåller den billigare mer av varje års avkastning, och den skillnaden växer med ränta-på-ränta. Under årtionden blir en skillnad på 1.8% om året en stor summa."
+ },
+ "d_costs_13": {
+  "q": "En app tar fast 5 NT för varje affär. Varför är det hårt på en affär på 50 NT?",
+  "options": [
+   "Det kostar 10% av affären innan priset har rört sig",
+   "Det kostar 0.1% av affären, vilket är väldigt lite",
+   "Fasta avgifter betalas tillbaka på små affärer",
+   "Det får aktiepriset att falla med 5 NT"
+  ],
+  "explanation": "5 NT av 50 NT är 10%, så priset måste stiga 10% bara för att täcka köpavgiften. Fasta avgifter slår mycket hårdare mot små affärer än mot stora."
+ },
+ "d_costs_14": {
+  "q": "Du gör 20 affärer i månaden och varje affär kostar 2 NT. Hur mycket kostar avgifterna dig på ett år?",
+  "options": [
+   "24 NT",
+   "40 NT",
+   "480 NT",
+   "240 NT"
+  ],
+  "explanation": "20 affärer à 2 NT är 40 NT i månaden, och 12 månader av det blir 480 NT."
+ },
+ "d_costs_15": {
+  "q": "Varför kan det skada ett litet konto att handla många gånger om dagen, även när hälften av affärerna vinner?",
+  "options": [
+   "Avgifter och spreadar betalas på varje affär, vinst eller förlust",
+   "Vinnande affärer beskattas hårdare än förluster",
+   "Appen blockerar vinster på konton som handlar ofta",
+   "Varje affär sänker aktiepriset för alla andra"
+  ],
+  "explanation": "Varje affär kostar en avgift och korsar skillnaden mellan köp- och säljpris. Om vinster och förluster ungefär tar ut varandra är det de kostnaderna som blir kvar, och de växer med varje affär."
+ },
+ "d_costs_16": {
+  "q": "Att köpa en aktie som prissätts i en annan valuta kostar en växlingsavgift på 1%. Du köper för 500 NT. Vad kostar växlingen?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "50 NT",
+   "1 NT"
+  ],
+  "explanation": "En procent av 500 NT är 5 NT. Växlingsavgifter är lätta att missa eftersom de ligger inbakade i växelkursen och inte syns på affären."
+ },
+ "d_costs_17": {
+  "q": "Två fonder gav båda 8% före avgifter. Den ena tar 0.5% om året och den andra 1.5%. Ungefär vad fick varje investerare behålla?",
+  "options": [
+   "8% och 8%",
+   "8.5% och 9.5%",
+   "7.5% och 6.5%",
+   "0.5% och 1.5%"
+  ],
+  "explanation": "Avgifter tas från avkastningen, så 8% minus 0.5% lämnar 7.5%, och 8% minus 1.5% lämnar 6.5%."
+ },
+ "d_costs_18": {
+  "q": "Varför spelar avgifter större roll över 30 år än över ett år?",
+  "options": [
+   "Avgifterna höjs enligt lag varje år du är investerad",
+   "Pengar som går till avgifter förlorar också all framtida tillväxt",
+   "Avgifter tas först när du har ägt i tio år",
+   "Kostnaderna betalas en gång, klumpvis i slutet"
+  ],
+  "explanation": "Varje NT som betalas i avgifter är en NT som inte längre kan växa. Under årtionden kan den förlorade tillväxten på de avgifterna bli mycket större än avgifterna själva."
+ },
+ "d_costs_19": {
+  "q": "En aktie kostar 100 NT. Du lägger 1,000 NT och får 9.95 aktier. Vad säger det dig?",
+  "options": [
+   "Aktiepriset steg 5% medan du köpte",
+   "Appen avrundade din order nedåt för att spara pengar",
+   "Du betalade 50 NT i avgifter på affären",
+   "En avgift på ungefär 5 NT drogs från dina pengar"
+  ],
+  "explanation": "1,000 NT skulle köpa 10 aktier à 100 NT. Att få 9.95 betyder att ungefär 995 NT köpte aktier, så runt 5 NT, eller 0.5%, gick till avgiften."
+ },
+ "d_income_10": {
+  "q": "Ett sparkonto ger 6% om året. Du sätter in 1,000 NT och låter räntan ligga kvar. Hur mycket finns det efter exakt två år?",
+  "options": [
+   "1,060.00 NT",
+   "1,120.00 NT",
+   "1,123.60 NT",
+   "1,200.00 NT"
+  ],
+  "explanation": "År ett lägger till 6% av 1,000 NT och du når 1,060 NT. År två lägger till 6% av 1,060 NT, vilket är 63.60 NT, så saldot blir 1,123.60 NT."
+ },
+ "d_income_11": {
+  "q": "Vad är en akties direktavkastning?",
+  "options": [
+   "Den totala vinst bolaget gjorde förra året",
+   "Årets utdelning som en procent av priset",
+   "Antalet nya aktier du får varje år",
+   "Den prisuppgång du kan räkna med nästa år"
+  ],
+  "explanation": "Direktavkastning delar ett års utdelningar med aktiepriset. En utdelning på 2 NT på en aktie för 40 NT är en direktavkastning på 5%, och den ändras så fort priset gör det."
+ },
+ "d_income_12": {
+  "q": "En tumregel säger att pengar fördubblas på ungefär 72 delat med den årliga tillväxttakten. Med 8% om året, ungefär hur lång tid tar en fördubbling?",
+  "options": [
+   "Ungefär 9 år",
+   "Ungefär 6 år",
+   "Ungefär 12 år",
+   "Ungefär 72 år"
+  ],
+  "explanation": "72 delat med 8 är 9, så med 8% om året fördubblas pengar på ungefär nio år. Det är en genväg, inte ett exakt svar."
+ },
+ "d_income_13": {
+  "q": "Ett bolag delar ut mer än det tjänar, år efter år. Vad är risken?",
+  "options": [
+   "Aktiepriset kommer garanterat att fortsätta stiga",
+   "Aktieägarna kommer att få betala tillbaka utdelningarna",
+   "Utdelningen kan sänkas, eftersom vinsten inte täcker den",
+   "Bolaget måste fördubbla sin utdelning nästa år"
+  ],
+  "explanation": "Ett bolag kan bara dela ut mer än det tjänar en viss tid, genom att använda sparade pengar eller låna. Förr eller senare måste utdelningen oftast ner till det verksamheten har råd med."
+ },
+ "d_income_14": {
+  "q": "Ur en spararens perspektiv, vad är ränta?",
+  "options": [
+   "En avgift du betalar en bank för att hålla dina pengar säkra",
+   "Skatten som tas på pengar som ligger på en bank",
+   "Pengar som en bank lånar ut till dig gratis",
+   "Det en bank betalar dig för att få använda dina pengar"
+  ],
+  "explanation": "När du sätter in pengar lånar banken ut dem vidare till andra. Ränta är bankens betalning till dig för att få använda pengarna, oftast som en procent per år."
+ },
+ "d_income_15": {
+  "q": "Vad betalar en obligation normalt den som äger den?",
+  "options": [
+   "Regelbunden ränta, sedan den ursprungliga summan tillbaka i slutet",
+   "En del av bolagets vinst plus en röst på stämmor",
+   "En fast prisuppgång för varje år den ägs",
+   "Ingenting alls om inte utgivaren går i konkurs"
+  ],
+  "explanation": "En obligation är ett lån till ett bolag eller en stat. Låntagaren betalar ränta på bestämda datum och betalar tillbaka det ursprungliga beloppet när obligationen löper ut, om den inte kan betala."
+ },
+ "d_income_16": {
+  "q": "Ett bolag gav ingen utdelning i år, men du tjänade ändå pengar på dess aktier. Hur?",
+  "options": [
+   "Aktiepriset steg, så dina aktier är värda mer",
+   "Det betalade dig ränta på aktierna du ägde",
+   "Det gav tillbaka pengarna du investerat vid årets slut",
+   "Det skickade en kontant bonus till varje ägare tillsammans med rapporten"
+  ],
+  "explanation": "Aktier kan ge dig pengar på två sätt: utdelningar och ett stigande pris. Ett bolag som behåller sin vinst för att växa kan ändå belöna ägarna genom aktiepriset."
+ },
+ "d_income_17": {
+  "q": "Enkel ränta betalas bara på den ursprungliga summan, ränta-på-ränta även på räntan. På 1,000 NT med 10% i 3 år, hur mycket mer ger ränta-på-ränta?",
+  "options": [
+   "0 NT",
+   "10 NT",
+   "31 NT",
+   "100 NT"
+  ],
+  "explanation": "Enkel ränta ger 100 NT om året, 300 NT totalt. Ränta-på-ränta ger 100 NT, sedan 110 NT, sedan 121 NT, vilket blir 331 NT, alltså 31 NT mer."
+ },
+ "d_income_18": {
+  "q": "Vad är den största faran med att köpa den aktie som har högst direktavkastning?",
+  "options": [
+   "Aktier med hög direktavkastning är skyddade mot prisfall",
+   "Utdelningar över 5% är förbjudna i de flesta länder",
+   "Hög direktavkastning betalas i mynt i stället för kontanter",
+   "En väldigt hög direktavkastning kan vara ett tecken på att utdelningen sänks"
+  ],
+  "explanation": "En direktavkastning ser ofta hög ut för att aktiepriset fallit på dåliga nyheter. Om bolaget sedan sänker utdelningen förlorar ägaren inkomst och ofta mer av priset också."
+ },
+ "d_income_19": {
+  "q": "Att återinvestera utdelningar betyder att varje utbetalning används till att köpa fler av samma aktier. Varför kan det snabba på tillväxten?",
+  "options": [
+   "Återinvesterade utdelningar är helt skattefria, nu och för alltid",
+   "De nya aktierna ger egna utdelningar nästa gång",
+   "Bolaget betalar dubbelt till ägare som återinvesterar",
+   "Det låser aktiepriset så att det inte kan falla"
+  ],
+  "explanation": "Varje återinvesterad utbetalning köper extra aktier, och de aktierna ger egna utdelningar. Med tiden bygger tillväxten på sig själv, på samma sätt som ränta-på-ränta."
+ },
+ "d_orders_11": {
+  "q": "Vad är en marknadsorder?",
+  "options": [
+   "Köp eller sälj till ett pris du väljer i förväg",
+   "Köp eller sälj när marknaden har stängt",
+   "Köp eller sälj nu till bästa tillgängliga pris",
+   "Köp eller sälj ett helt marknadsindex på en gång"
+  ],
+  "explanation": "En marknadsorder går igenom direkt till bästa tillgängliga pris i just det ögonblicket. Den är snabb, men du väljer inte det exakta priset."
+ },
+ "d_orders_12": {
+  "q": "Du vill köpa en aktie, men bara om den sjunker till 25 NT. Vilken order passar?",
+  "options": [
+   "En marknadsorder för köp",
+   "En köplimit på 25 NT",
+   "En stop-loss på 25 NT",
+   "En marknadsorder för sälj"
+  ],
+  "explanation": "En köplimit väntar tills priset når 25 NT eller lägre och köper då. En marknadsorder för köp skulle gå igenom direkt till dagens pris."
+ },
+ "d_orders_13": {
+  "q": "Du äger en aktie som köptes för 60 NT och vill sälja automatiskt om den når 80 NT. Vilken order passar?",
+  "options": [
+   "En stop-loss på 80 NT",
+   "En marknadsorder för köp på 80 NT",
+   "En köplimit på 80 NT",
+   "En säljlimit på 80 NT"
+  ],
+  "explanation": "En säljlimit ligger över dagens pris och säljer när den nås, så att vinsten säkras. En stop-loss ligger under priset och skyddar mot ett fall."
+ },
+ "d_orders_14": {
+  "q": "Varför kan en limitorder aldrig gå igenom alls?",
+  "options": [
+   "Priset nådde aldrig din limit",
+   "Appen glömmer ordrar efter en minut",
+   "Limitordrar fungerar en gång om året",
+   "Börsen nekar alla limitordrar"
+  ],
+  "explanation": "En limitorder handlas bara till ditt pris eller bättre. Om marknaden aldrig kommer dit händer ingenting, och det är just det skydd du bad om."
+ },
+ "d_orders_15": {
+  "q": "Vad betyder det när en order har gått igenom?",
+  "options": [
+   "Affären har genomförts till ett pris",
+   "Ordern väntar i en kö",
+   "Appen har avbrutit ordern",
+   "Aktien nådde sitt högsta pris"
+  ],
+  "explanation": "Att den gått igenom betyder att affären har skett: du äger nu aktierna, eller har sålt dem, till priset som visas i din historik."
+ },
+ "d_orders_16": {
+  "q": "Du försöker köpa 10 aktier men har bara pengar till 8. Vad bör en välbyggd app göra?",
+  "options": [
+   "Köpa 10 och låta ditt saldo gå under noll",
+   "Låna resten från andra användare",
+   "Neka ordern eller låta dig ändra den",
+   "Köpa 10 och debitera dig nästa månad"
+  ],
+  "explanation": "En tradingapp ska aldrig låta ett saldo bli negativt. Den nekar ordern, eller låter dig minska den till det du har råd med."
+ },
+ "d_orders_17": {
+  "q": "Varför rör sig priserna ofta kraftigt de första minuterna efter att en marknad öppnat?",
+  "options": [
+   "Priserna nollställs varje morgon",
+   "Börsen lägger till ett fast hopp varje dag",
+   "Proffs får handla först",
+   "Ordrar som samlats under natten möts på en gång"
+  ],
+  "explanation": "Nyheter som kom under natten syns i en våg av ordrar vid öppningen. Många traders väntar några minuter tills priserna har lugnat sig."
+ },
+ "d_orders_18": {
+  "q": "Du sätter en vanlig stop-loss 10% under ditt köppris, och sedan stiger aktien mycket. Vad gör stop-lossen?",
+  "options": [
+   "Stiger med aktiepriset av sig själv",
+   "Ligger kvar där du satte den om du inte flyttar den",
+   "Avbryter sig själv när du ligger på vinst",
+   "Gör om sig själv till en köporder"
+  ],
+  "explanation": "En vanlig stop-loss ligger kvar på nivån du valde. Vill du att den ska följa priset uppåt och skydda dina vinster måste du flytta den själv."
+ },
+ "d_orders_19": {
+  "q": "Du vill sälja 5,000 aktier i ett bolag där bara några hundra handlas varje dag. Vad är risken med en marknadsorder för sälj?",
+  "options": [
+   "Appen vägrar sälja fler än 100 aktier",
+   "Säljet kan pressa ner priset medan det går igenom",
+   "Priset hålls fast tills alla 5,000 har sålts",
+   "Du får betalt dagens högsta pris"
+  ],
+  "explanation": "I en aktie med lite handel kanske det inte finns tillräckligt många köpare till dagens pris. En stor marknadsorder för sälj äter sig igenom de väntande buden, vart och ett till ett lägre pris."
+ },
+ "d_orders_20": {
+  "q": "Vad är en order som gäller tills den avbryts?",
+  "options": [
+   "En som avbryter sig själv i slutet av dagen",
+   "En som säkert går igenom till exakt det pris du satt",
+   "En som ligger kvar tills den går igenom eller du avbryter den",
+   "En som läggs på helgen till måndagens öppning"
+  ],
+  "explanation": "En order som gäller tills den avbryts ligger kvar dag efter dag tills den handlas eller du avbryter den. En dagsorder, däremot, upphör när marknaden stänger."
+ },
+ "d_mindset_10": {
+  "q": "Dina tre första affärer gick alla med vinst, och nu känner du att du inte kan förlora. Vad är faran?",
+  "options": [
+   "Tre vinster i rad bevisar att en strategi verkligen fungerar",
+   "Överdrivet självförtroende kan leda till större, mer riskabla satsningar",
+   "En vinstsvit kommer garanterat att fortsätta",
+   "Att känna sig säker sänker avgifterna du betalar"
+  ],
+  "explanation": "Tre affärer är alldeles för få för att visa skicklighet snarare än tur. Att känna sig oslagbar lockar folk till större, mer riskabla satsningar just när de vet minst."
+ },
+ "d_mindset_11": {
+  "q": "Halva klassen köper samma aktie. Vad bör spela störst roll för ditt eget beslut?",
+  "options": [
+   "Hur många kompisar som redan har köpt den",
+   "Om den steg mer än 10% den här veckan",
+   "Vilken av dina kompisar som köpte den först",
+   "Om den passar din egen plan och research"
+  ],
+  "explanation": "Popularitet är inget skäl att köpa: när många rusar in kan priset tryckas över vad företaget är värt. Bestäm utifrån dina egna skäl och din egen plan."
+ },
+ "d_mindset_12": {
+  "q": "Varför skriver många erfarna investerare ner en plan innan de handlar?",
+  "options": [
+   "Så att de agerar på skäl i stället för på känslor i stunden",
+   "Att skriva ner den garanterar att affären fungerar",
+   "Börsen kräver en skriftlig plan för varje affär",
+   "Det betyder att de inte längre behöver betala några avgifter alls"
+  ],
+  "explanation": "I stunden är rädsla och spänning högljudda. En plan som skrivits i lugn och ro i förväg, med skäl och exitpunkter, ger dig något bättre att följa."
+ },
+ "d_mindset_13": {
+  "q": "Du kollar din portfölj med några minuters mellanrum, hela dagen. Vad är en trolig effekt?",
+  "options": [
+   "Din avkastning ökar ju oftare du tittar",
+   "Att kolla ofta minskar risken för en förlust",
+   "Små svängningar känns större och driver dig att handla mer",
+   "Priserna brukar röra sig åt ditt håll medan du tittar på dem"
+  ],
+  "explanation": "På kort sikt hoppar priserna hela tiden. Att följa varje liten rörelse får vanligt brus att kännas som en kris och lockar dig till affärer du inte planerat."
+ },
+ "d_mindset_14": {
+  "q": "Efter en stor förlust vill du vinna tillbaka allt snabbt med en riskabel satsning. Vad kallas den impulsen ofta?",
+  "options": [
+   "Hämndtrading",
+   "Diversifiering",
+   "Ombalansering",
+   "Att köpa in sig gradvis"
+  ],
+  "explanation": "Hämndtrading är att jaga en förlust med större, förhastade satsningar. Det gör oftast en förlust till en ännu större; att ta ett steg tillbaka och utvärdera är det bättre draget."
+ },
+ "d_mindset_15": {
+  "q": "En aktie fördubblades förra året, och du tycker att du visste att den skulle göra det. Varför är den känslan missvisande?",
+  "options": [
+   "Den bevisar att du ska lita på magkänslan i varenda affär",
+   "Den betyder att aktien ska fördubblas igen i år",
+   "Den visar att marknaden alltid belönar självförtroende",
+   "I efterhand verkar utfall mer självklara än de var"
+  ],
+  "explanation": "Efterklokhet får det förflutna att se förutsägbart ut eftersom vi minns utfallet. Då fanns det många möjliga framtider, och de flesta sådana magkänslor har fel."
+ },
+ "d_mindset_16": {
+  "q": "Varför är det riskabelt att kopiera en känd investerares affärer en vecka efter att de gjordes?",
+  "options": [
+   "Kända investerare får inte dela sina affärer",
+   "Att kopiera någon annans affärer är olagligt på de flesta ställen",
+   "Priset kan redan ha rört sig när du köper",
+   "Deras affärer brukar förlora pengar efter första veckan"
+  ],
+  "explanation": "När en affär blivit offentlig har andra ofta också köpt och priset har rört sig. Du vet inte heller hela deras plan, deras timing eller när de tänker sälja."
+ },
+ "d_mindset_17": {
+  "q": "Vad är fällan med sänkta kostnader när man investerar?",
+  "options": [
+   "Att behålla en förlustaktie på grund av vad du redan betalat",
+   "Att sälja en aktie så fort den ger minsta lilla vinst",
+   "Att lägga mer på avgifter än själva affären tjänar",
+   "Att köpa aktier i bolag som inte ger någon utdelning"
+  ],
+  "explanation": "Priset du betalade kan inte ändras, så det ska inte styra vad du gör härnäst. Den nyttiga frågan är om du skulle köpa aktien i dag till dagens pris."
+ },
+ "d_mindset_18": {
+  "q": "En aktie du sålde fortsätter att stiga. Vad är den mest användbara reaktionen?",
+  "options": [
+   "Gå igenom om ditt skäl att sälja var bra",
+   "Köp tillbaka den direkt för att rätta till misstaget",
+   "Sluta sälja aktier helt från och med nu",
+   "Skyll på appen för tidpunkten för din försäljning"
+  ],
+  "explanation": "Ett bra beslut kan ändå följas av ett dåligt utfall. Kolla ditt resonemang: om det var bra är uppgången inget misstag att jaga; om det inte var det har du lärt dig något."
+ },
+ "d_mindset_19": {
+  "q": "Du förlorade 50 NT i virtuella pengar på en affär och mår dåligt över det. Vad är ett sunt sätt att se på det?",
+  "options": [
+   "Ett bevis på att investering helt enkelt inte är något för dig",
+   "Ett tecken på att marknaden är riggad mot dig",
+   "En kostnad för att lära dig, om du listar ut vad som gick fel",
+   "Ett skäl att sluta lära dig om pengar"
+  ],
+  "explanation": "Förluster drabbar alla investerare. Värdet ligger i att förstå varför det hände, och att öva med virtuella pengar gör lärdomen billig."
+ },
+ "d_scams_10": {
+  "q": "Någon på nätet erbjuder sig att få tillbaka krypto du förlorat i en bluff, mot en avgift i förväg. Vad är det troligen?",
+  "options": [
+   "En statlig tjänst som skapats för att hjälpa bluffoffer",
+   "En andra bluff riktad mot folk som redan blivit lurade",
+   "En vanlig avgift som alla börser tar",
+   "En återbetalning som börsen är skyldig att göra"
+  ],
+  "explanation": "Återvinningsbluffar riktar sig mot folk som just förlorat pengar, eftersom de är desperata. Riktig hjälp, som polisen eller din bank, ber inte om en avgift i förväg."
+ },
+ "d_scams_11": {
+  "q": "Ett meddelande säger att du har vunnit ett pris men måste betala en liten avgift för att få ut det. Vad ska du utgå från?",
+  "options": [
+   "Det är äkta om avgiften är under 50 NT",
+   "Det är äkta eftersom det använde ditt namn",
+   "Det är säkert om meddelandet har en logga",
+   "Det är en bluff, äkta priser kräver ingen avgift"
+  ],
+  "explanation": "Ett äkta pris kräver aldrig att du betalar för att få det. Den lilla avgiften är själva bluffen, och att betala den leder oftast till fler krav."
+ },
+ "d_scams_12": {
+  "q": "Vilket av detta är ett varningstecken på att en app eller webbplats kan vara falsk?",
+  "options": [
+   "Den har en sida med integritetspolicy",
+   "Den ber dig välja ett starkt lösenord",
+   "Dess webbadress är lite felstavad",
+   "Dess priser ändras under dagen"
+  ],
+  "explanation": "Falska sajter kopierar riktiga och använder adresser där en bokstav ändrats eller lagts till. Kolla adressen noga, eller öppna den riktiga appen själv i stället för att följa en länk."
+ },
+ "d_scams_13": {
+  "q": "Varför ska du slå på tvåstegsverifiering för dina konton?",
+  "options": [
+   "Ett stulet lösenord räcker då inte ensamt för att komma in",
+   "Det gör att ditt konto laddar snabbare vid varje besök",
+   "Det hindrar priser från att röra sig mot dina innehav",
+   "Det låter kompisar logga in utan lösenord"
+  ],
+  "explanation": "Tvåstegsverifiering kräver ett andra bevis, som en kod på din telefon. Även om någon stjäl ditt lösenord kan de inte komma in utan det."
+ },
+ "d_scams_14": {
+  "q": "En kompis skriver från ett nytt nummer och ber dig skicka pengar snabbt. Vad ska du göra först?",
+  "options": [
+   "Kolla med hen på ett annat sätt, till exempel genom att ringa",
+   "Skicka snabbt, eftersom hen säger att det är bråttom",
+   "Skicka hälften nu och andra hälften senare",
+   "Svara med dina bankuppgifter så att hen kan betala tillbaka"
+  ],
+  "explanation": "Bedragare utger sig för att vara vänner och familj från nya nummer. Ett snabbt samtal eller en fråga som bara den riktiga personen kan svara på avslöjar de flesta sådana meddelanden."
+ },
+ "d_scams_15": {
+  "q": "En tradingkurs lovar att du blir rik på 30 dagar om du betalar 2,000 NT för att gå med. Vad är det tydligaste varningstecknet?",
+  "options": [
+   "Att den tar en avgift för att gå med",
+   "Att den erbjuds på nätet",
+   "Ett löfte om snabb och säker rikedom",
+   "Att den handlar om aktier"
+  ],
+  "explanation": "Många ärliga kurser tar avgifter och finns på nätet. Det som avslöjar den här är löftet: ingen kan garantera snabb rikedom från trading."
+ },
+ "d_scams_16": {
+  "q": "Vad är nätfiske?",
+  "options": [
+   "Att köpa en aktie precis innan den stiger",
+   "Ett lagligt sätt att sänka dina avgifter",
+   "En metod för att bryta nya kryptomynt",
+   "Att lura dig att lämna ut dina inloggningsuppgifter"
+  ],
+  "explanation": "Nätfiske använder falska meddelanden, sajter eller samtal som ser officiella ut för att få tag på dina lösenord eller koder. Den säkraste vanan är att aldrig logga in via en länk som någon skickat."
+ },
+ "d_scams_17": {
+  "q": "Någon du träffat på nätet erbjuder sig att lära dig trading och ber dig sätta in pengar på en sajt hen rekommenderar. Vad händer ofta sedan?",
+  "options": [
+   "Sajten är falsk och pengarna går inte att ta ut",
+   "Sajten visar sig vara en bank, så pengarna är säkra",
+   "Sajter som rekommenderas av vänner ger högre avkastning",
+   "Den nya vännen måste betala tillbaka alla förluster du gör"
+  ],
+  "explanation": "I den här vanliga bluffen visar sajten stora påhittade vinster för att locka fram större insättningar, och blockerar sedan uttag. Den vänliga främlingen är en del av upplägget."
+ },
+ "d_scams_18": {
+  "q": "Varför är det riskabelt att posta en skärmbild av din wallet eller ditt tradingkonto?",
+  "options": [
+   "Skärmbilder sänker värdet på mynten som visas",
+   "Bedragare kan använda detaljer i den mot dig",
+   "Appen raderar ditt konto om du gör det",
+   "Att posta den räknas som en affär på ditt konto"
+  ],
+  "explanation": "Saldon, adresser och kontouppgifter berättar för bedragare vem de ska rikta in sig på och hur. Håll dem privata, och sudda ut allt du ändå delar."
+ },
+ "d_scams_19": {
+  "q": "Ett inlägg säger att en berömd kändis står bakom ett nytt mynt och visar ett foto på personen. Vad ska du göra?",
+  "options": [
+   "Köpa snabbt innan priset börjar stiga",
+   "Dela det så att dina kompisar också kan köpa",
+   "Se det som obekräftat och kolla officiella källor",
+   "Lita på det, eftersom fotot ser äkta ut"
+  ],
+  "explanation": "Kändisfoton och falska rekommendationer är lätta att göra. Kolla personens egna officiella kanaler, och kom ihåg att inte ens en äkta rekommendation gör en investering säker."
+ },
+ "d_basics_21": {
+  "q": "Vad äger du när du köper en aktie?",
+  "options": [
+   "Ett lån som du har gett till en bank",
+   "En biljett till bolagets evenemang",
+   "En liten del av ett bolag",
+   "Ett löfte om en fast utbetalning varje vecka"
+  ],
+  "explanation": "En aktie är en del av ägandet i ett bolag. Om bolaget går bra kan din del bli värd mer."
+ },
+ "d_basics_22": {
+  "q": "Vad är en börs?",
+  "options": [
+   "En bank som lånar ut pengar till helt nya bolag så att de kan växa",
+   "En butik som säljer bolags produkter",
+   "En marknadsplats där aktier köps och säljs",
+   "Ett kontor som bestämmer alla bolags vinster"
+  ],
+  "explanation": "En börs, som JSE, är där köpare och säljare av aktier matchas ihop."
+ },
+ "d_basics_23": {
+  "q": "Vad står JSE för?",
+  "options": [
+   "Joint Savings Enterprise",
+   "Junior Share Exchange",
+   "Johannesburg Savings Estate",
+   "Johannesburg Stock Exchange"
+  ],
+  "explanation": "JSE är Johannesburg Stock Exchange, Johannesburgs börs, den största börsen i Afrika."
+ },
+ "d_basics_24": {
+  "q": "En akties pris stiger från 10 NT till 12 NT. Hur mycket steg den i NT?",
+  "options": [
+   "12 NT",
+   "20 NT",
+   "2 NT",
+   "1.2 NT"
+  ],
+  "explanation": "12 NT minus 10 NT är en uppgång på 2 NT, vilket är en vinst på 20% räknat på startpriset 10 NT."
+ },
+ "d_basics_25": {
+  "q": "Vad är en aktieägare?",
+  "options": [
+   "Någon som jobbar på börsen",
+   "Någon som lånar ut pengar till en bank",
+   "Någon som sätter ett bolags priser",
+   "Någon som äger aktier i ett bolag"
+  ],
+  "explanation": "Alla som äger minst en aktie i ett bolag är aktieägare, delägare i det bolaget."
+ },
+ "d_basics_26": {
+  "q": "Vad är en ETF?",
+  "options": [
+   "En typ av bankkonto som ger fast ränta",
+   "En fond som äger många aktier och handlas som en enda aktie",
+   "En typ av bankkonto som ger en fast räntesats varje år",
+   "En skatt som tas varje gång du säljer en aktie"
+  ],
+  "explanation": "En börshandlad fond samlar många aktier i ett paket, så ett enda köp sprider dina pengar över alla."
+ },
+ "d_basics_27": {
+  "q": "Varför säljer bolag aktier till allmänheten?",
+  "options": [
+   "För att betala sina anställdas månadslöner",
+   "För att sänka priset på sina produkter",
+   "För att slippa gå med vinst",
+   "För att skaffa pengar så att verksamheten kan växa"
+  ],
+  "explanation": "Att sälja aktier ger pengar som bolaget kan använda för att bygga, anställa och expandera, i utbyte mot att köparna får en del av ägandet."
+ },
+ "d_basics_28": {
+  "q": "Du köper 4 aktier för 25 NT styck. Hur mycket lägger du, före eventuell avgift?",
+  "options": [
+   "29 NT",
+   "25 NT",
+   "125 NT",
+   "100 NT"
+  ],
+  "explanation": "4 aktier gånger 25 NT styck är 100 NT."
+ },
+ "d_basics_29": {
+  "q": "Vad är en björnmarknad?",
+  "options": [
+   "En lång period med fallande priser",
+   "En marknad för djurparks- och djurbolag",
+   "En dag då priserna knappt rör sig",
+   "En marknad som bara är öppen på natten"
+  ],
+  "explanation": "En björnmarknad är ett långt prisfall, ofta 20% eller mer från en nyligen nådd topp. En tjurmarknad är motsatsen."
+ },
+ "d_basics_30": {
+  "q": "Vad är en portfölj?",
+  "options": [
+   "En enda aktie som köptes förra veckan",
+   "Alla investeringar en person äger",
+   "Avgifterna som en app tar varje månad",
+   "En rapport som ett bolag skriver varje år"
+  ],
+  "explanation": "Din portfölj är hela samlingen av det du äger, som aktier, fonder, mynt och kontanter."
+ },
+ "d_basics_31": {
+  "q": "En aktie kostade 50 NT och kostar nu 40 NT. Har den gått upp eller ner, och hur mycket?",
+  "options": [
+   "Upp med 10 NT",
+   "Ner med 40 NT",
+   "Ner med 10 NT",
+   "Upp med 90 NT"
+  ],
+  "explanation": "Den föll från 50 NT till 40 NT, en nedgång på 10 NT, vilket är 20% av startpriset."
+ },
+ "d_charts_21": {
+  "q": "Vad visar oftast en linje som går uppåt från vänster till höger i ett prisdiagram?",
+  "options": [
+   "Priset har fallit över tid",
+   "Bolaget har anställt fler",
+   "Aktien har slutat handlas",
+   "Priset har stigit över tid"
+  ],
+  "explanation": "Diagram går från äldre till vänster till nyare till höger, så en linje som stiger åt höger betyder att priset gick upp."
+ },
+ "d_charts_22": {
+  "q": "Vad visar den nedre axeln i de flesta prisdiagram?",
+  "options": [
+   "Tid, som dagar eller månader",
+   "Bolagets antal anställda",
+   "Priset på andra aktier",
+   "Antalet personer som tittar"
+  ],
+  "explanation": "Den vågräta axeln är tid och den lodräta axeln är pris, så varje punkt visar ett pris vid ett visst ögonblick."
+ },
+ "d_charts_23": {
+  "q": "Vad betyder ett grönt ljus i de flesta diagram?",
+  "options": [
+   "Priset stängde högre än det öppnade",
+   "Bolaget är väldigt miljövänligt",
+   "Handeln stoppades den dagen",
+   "Priset föll mer än 10%"
+  ],
+  "explanation": "Ett grönt ljus visar att stängningskursen låg över öppningskursen för den perioden. Rött betyder att det stängde lägre."
+ },
+ "d_charts_24": {
+  "q": "Vad visar toppen av ett ljus tunna veke?",
+  "options": [
+   "Öppningskursen för den perioden",
+   "Årets genomsnittspris",
+   "Priset som väntas i morgon",
+   "Det högsta priset under den perioden"
+  ],
+  "explanation": "Den tunna linjen ovanför kroppen visar hur högt priset nådde, även om det inte stannade kvar där."
+ },
+ "d_charts_25": {
+  "q": "Ett diagram visar ett års priser. Vilken del visar det senaste priset?",
+  "options": [
+   "Längst till vänster",
+   "Precis i mitten",
+   "Längst till höger",
+   "Diagrammets nedre kant"
+  ],
+  "explanation": "Tiden går från vänster till höger, så det nyaste priset finns i linjens högra ände."
+ },
+ "d_charts_26": {
+  "q": "En akties diagram har gått sidledes i månader, utan att stiga eller falla särskilt mycket. Vad säger det dig?",
+  "options": [
+   "Priset har legat ganska stadigt",
+   "Den kommer garanterat att hoppa kraftigt nästa vecka",
+   "Bolaget har lagts ner",
+   "Diagrammet har slutat fungera"
+  ],
+  "explanation": "En platt linje betyder att köpare och säljare hela tiden kommit överens om liknande priser. Den säger inget säkert om vad som händer härnäst."
+ },
+ "d_charts_27": {
+  "q": "Vad visar ett 1D-diagram, eller ett diagram för 1 dag?",
+  "options": [
+   "Hur priset rörde sig under ett år",
+   "Priset den första handelsdagen",
+   "En dags nyheter om bolaget",
+   "Hur priset rörde sig under en dag"
+  ],
+  "explanation": "Diagramknappar som 1D, 1M och 1Y väljer vilken tidsperiod som visas, från en dag upp till ett år eller mer."
+ },
+ "d_charts_28": {
+  "q": "En akties diagram har en stor spik uppåt och direkt ner igen på en dag. Vad är ett vettigt första steg?",
+  "options": [
+   "Leta efter nyheter som kan förklara det",
+   "Köpa så mycket du någonsin kan direkt",
+   "Anta att diagrammet är trasigt",
+   "Sälja allt du äger på en gång"
+  ],
+  "explanation": "En plötslig spik har oftast en orsak, som en nyhet eller en våg av handel. Ta reda på varför innan du bestämmer något."
+ },
+ "d_charts_29": {
+  "q": "Kan ett prisdiagram säga säkert vart en aktie går härnäst?",
+  "options": [
+   "Ja, om linjen går uppåt",
+   "Nej, det visar bara var priset har varit",
+   "Ja, om du tittar bakåt över en tillräckligt lång period",
+   "Ja, om diagrammet är grönt"
+  ],
+  "explanation": "Diagram visar det förflutna. Mönster kan hjälpa dig tänka, men inget diagram kan lova något om framtiden."
+ },
+ "d_charts_30": {
+  "q": "En aktie gick från 20 NT till 30 NT. Hur många procent vinst är det?",
+  "options": [
+   "10%",
+   "50%",
+   "30%",
+   "150%"
+  ],
+  "explanation": "Uppgången är 10 NT, och 10 NT är hälften av startpriset 20 NT, så det är en vinst på 50%."
+ },
+ "d_charts_31": {
+  "q": "Varför jämför folk ett diagram för 1 vecka med ett diagram för 1 år för samma aktie?",
+  "options": [
+   "Eftersom diagrammet för 1 vecka alltid är fel",
+   "För att se kortsiktiga rörelser mot den större bilden",
+   "För att ta reda på bolagets vinst",
+   "Eftersom ettårsdiagrammet uppdateras oftare än andra"
+  ],
+  "explanation": "Ett kort diagram visar de senaste svängningarna, ett långt diagram visar den övergripande riktningen. Att titta på båda gör att en dålig vecka inte ser ut som en katastrof."
+ },
+ "d_risk_21": {
+  "q": "Vad betyder det att diversifiera sina investeringar?",
+  "options": [
+   "Lägga alla pengar i sin favoritaktie",
+   "Bara investera i bolag från ett land",
+   "Sprida sina pengar på olika investeringar",
+   "Köpa och sälja samma aktie varenda dag"
+  ],
+  "explanation": "Att diversifiera betyder att inte lägga alla ägg i samma korg, så att en dålig investering inte kan sänka allt."
+ },
+ "d_risk_22": {
+  "q": "Kan priset på en aktie gå ner lika väl som upp?",
+  "options": [
+   "Nej, aktier går bara upp över tid",
+   "Nej, börsen griper in för att hindra priser från att falla",
+   "Ja, aktiepriser kan falla lika väl som stiga",
+   "Bara på helger när marknaderna är stängda"
+  ],
+  "explanation": "Aktiepriser rör sig åt båda hållen. Alla som investerar bör vara beredda på fall lika väl som uppgångar."
+ },
+ "d_risk_23": {
+  "q": "Du lägger 100 NT i en aktie och den går till noll. Hur mycket förlorar du?",
+  "options": [
+   "50 NT",
+   "0 NT",
+   "200 NT",
+   "100 NT"
+  ],
+  "explanation": "Om en aktie blir värdelös förlorar du det du satte in, här 100 NT, men inte mer än så."
+ },
+ "d_risk_24": {
+  "q": "Vad är oftast mest riskabelt att äga: ett enda litet bolag eller en fond med 100 stora bolag?",
+  "options": [
+   "Fonden med 100 stora bolag",
+   "De är alltid exakt lika riskabla",
+   "Det enda lilla bolaget",
+   "Ingen av dem har någon risk alls"
+  ],
+  "explanation": "Ett litet bolag kan gå under helt. En fond sprider dina pengar på många bolag, så ett misslyckande gör mycket mindre ont."
+ },
+ "d_risk_25": {
+  "q": "Vad är en vettig regel för pengar som du investerar i aktier?",
+  "options": [
+   "Investera allt ditt sparande varje gång",
+   "Låna pengar så att du kan investera mer",
+   "Investera pengarna som lagts undan för att betala räkningarna",
+   "Investera bara pengar som du inte kommer att behöva snart"
+  ],
+  "explanation": "Aktier kan falla ett tag, så använd pengar som kan ligga investerade och som du inte behöver till vardagliga utgifter."
+ },
+ "d_risk_26": {
+  "q": "Vad hjälper en stop-loss-order dig att göra?",
+  "options": [
+   "Se till att en aktie du äger alltid stiger i pris",
+   "Slippa betala några handelsavgifter",
+   "Köpa aktier före alla andra",
+   "Begränsa din förlust om ett pris faller"
+  ],
+  "explanation": "En stop-loss säljer automatiskt om priset sjunker till en nivå du valt, vilket hjälper till att sätta ett tak för en förlust."
+ },
+ "d_risk_27": {
+  "q": "Din portfölj faller 5% på en dag. Vad är det lugnaste första steget?",
+  "options": [
+   "Sälja allt på en gång för säkerhets skull",
+   "Låna pengar direkt så att du kan köpa mycket mer",
+   "Radera appen och aldrig titta igen",
+   "Kolla om din plan verkligen har ändrats"
+  ],
+  "explanation": "Dagliga nedgångar är normala. Fråga dig om något viktigt har ändrats innan du agerar på känslan."
+ },
+ "d_risk_28": {
+  "q": "En kompis säger att en investering inte kan förlora pengar. Vad ska du tänka?",
+  "options": [
+   "Det måste vara sant om en kompis säger det",
+   "Bara dyra investeringar kan förlora",
+   "Alla investeringar har en viss risk",
+   "Förluster drabbar bara nybörjare"
+  ],
+  "explanation": "Ingen riktig investering är riskfri. Ett påstående om att du inte kan förlora är ett skäl att vara mer försiktig, inte mindre."
+ },
+ "d_risk_29": {
+  "q": "Varför kan någon vilja äga både aktier och kontanter?",
+  "options": [
+   "Så att ett fall i aktier inte drabbar allt",
+   "Eftersom kontanter alltid ger mer än aktier",
+   "Eftersom aktier inte kan säljas mot kontanter",
+   "Eftersom lagen kräver båda"
+  ],
+  "explanation": "Att blanda aktier med kontanter betyder att ett fall på aktiemarknaden bara påverkar en del av dina pengar."
+ },
+ "d_risk_30": {
+  "q": "Du har 5 aktier värda 100 NT styck. En faller till 50 NT. Vad är din totalsumma nu?",
+  "options": [
+   "500 NT",
+   "250 NT",
+   "400 NT",
+   "450 NT"
+  ],
+  "explanation": "Fyra aktier är fortfarande värda 100 NT styck, 400 NT, plus 50 NT för den som föll, vilket blir 450 NT."
+ },
+ "d_risk_31": {
+  "q": "Vad betyder volatil när folk pratar om en aktie?",
+  "options": [
+   "Dess pris ändras aldrig",
+   "Dess pris rör sig mycket upp och ner",
+   "Den kommer garanterat att stiga",
+   "Den ger en stor utdelning"
+  ],
+  "explanation": "En volatil aktie svänger mycket i pris. Det kan ge större vinster men också större förluster."
+ },
+ "d_crypto_21": {
+  "q": "Vad är Bitcoin?",
+  "options": [
+   "Ett guldmynt som förvaras i ett bankvalv",
+   "En aktie i ett av de stora amerikanska teknikbolagen",
+   "En digital valuta som körs på en blockkedja",
+   "En typ av kreditkort från en bank"
+  ],
+  "explanation": "Bitcoin är den första och mest kända kryptovalutan, registrerad på en offentlig blockkedja i stället för av en bank."
+ },
+ "d_crypto_22": {
+  "q": "Vad används en kryptowallet till?",
+  "options": [
+   "Att förvara nycklarna som styr dina mynt",
+   "Att förvara sedlar säkert hemma",
+   "Att betala för aktier på JSE",
+   "Att hålla dina kortuppgifter säkra när du handlar på nätet"
+  ],
+  "explanation": "En wallet förvarar nycklarna som låter dig skicka och ta emot mynt. Den som har nycklarna styr mynten."
+ },
+ "d_crypto_23": {
+  "q": "Vem styr priset på Bitcoin?",
+  "options": [
+   "Regeringen i ett land",
+   "Ett enda bolag som äger den",
+   "Köpare och säljare som handlar den",
+   "Banken som skapade den"
+  ],
+  "explanation": "Precis som för en aktie bestäms ett mynts pris av vad köpare vill betala och säljare vill acceptera."
+ },
+ "d_crypto_24": {
+  "q": "Hur rör sig kryptopriser oftast jämfört med aktier i stora bolag?",
+  "options": [
+   "De svänger mycket mer upp och ner",
+   "De rör sig nästan aldrig",
+   "De rör sig exakt likadant",
+   "De rör sig bara en gång i månaden"
+  ],
+  "explanation": "Kryptopriser kan stiga eller falla långt på en enda dag, vilket gör dem mer riskabla."
+ },
+ "d_crypto_25": {
+  "q": "Kan en bekräftad kryptoöverföring normalt avbrytas?",
+  "options": [
+   "Ja, genom att ringa nätverkets kundtjänst",
+   "Ja, om du kontaktar nätverket inom 30 dagar efter att du skickat",
+   "Ja, om du ber personen snällt",
+   "Nej, när den är bekräftad kan den inte backas"
+  ],
+  "explanation": "Krypto har ingen centralbank som kan ångra en betalning, så dubbelkolla alltid adressen innan du skickar."
+ },
+ "d_crypto_26": {
+  "q": "Vad är en blockkedja?",
+  "options": [
+   "En kedja som låser en banks kassaskåp",
+   "En lista över förbjudna kryptomynt",
+   "Ett delat register över transaktioner som förs av många datorer",
+   "En typ av maskin som används för att bryta nya kryptomynt"
+  ],
+  "explanation": "En blockkedja är ett register som kopieras över många datorer, vilket gör det väldigt svårt för någon att ändra tidigare poster."
+ },
+ "d_crypto_27": {
+  "q": "Någon ber om din wallets hemliga seed-fras för att hjälpa dig. Vad ska du göra?",
+  "options": [
+   "Skicka den, om personen verkar vänlig",
+   "Skicka halva för säkerhets skull",
+   "Säga nej, och aldrig dela den",
+   "Posta den offentligt så att andra kan kolla"
+  ],
+  "explanation": "Vem som helst med din seed-fras kan ta dina mynt. Ingen äkta hjälpare behöver den någonsin."
+ },
+ "d_crypto_28": {
+  "q": "Bitcoin stiger från 100,000 NT till 110,000 NT. Hur många procent är den uppgången?",
+  "options": [
+   "1%",
+   "11%",
+   "10%",
+   "110%"
+  ],
+  "explanation": "Uppgången är 10,000 NT, vilket är en tiondel av 100,000 NT, alltså 10%."
+ },
+ "d_crypto_29": {
+  "q": "Vad är Ethereum?",
+  "options": [
+   "Ett blockkedjenätverk med ett eget mynt, Ether",
+   "En bank som bara förvarar Bitcoin",
+   "En aktie noterad på JSE",
+   "En regel som begränsar kryptopriser"
+  ],
+  "explanation": "Ethereum är en blockkedja där program kan köras, och Ether är myntet som används på den."
+ },
+ "d_crypto_30": {
+  "q": "Backas kryptomynt av en stat som en vanlig valuta?",
+  "options": [
+   "Ja, varje mynt backas av guld som förvaras i ett valv",
+   "De flesta backas inte av någon stat",
+   "Ja, FN backar dem",
+   "Ja, varje land backar sitt eget mynt"
+  ],
+  "explanation": "De flesta kryptovalutor ges inte ut eller skyddas av en stat, vilket är en del av varför deras priser svänger så mycket."
+ },
+ "d_crypto_31": {
+  "q": "Vad kan du handla med dina virtuella NT i appen?",
+  "options": [
+   "Riktiga mynt som du kan ta ut",
+   "Presentkort från kryptobutiker",
+   "Övningsaffärer i mynt och aktier, utan riktiga pengar",
+   "Aktier i själva NoobTrader-appen"
+  ],
+  "explanation": "NT är virtuella pengar för att lära sig. Affärer här tränar riktiga beslut utan att riskera riktiga pengar."
+ },
+ "d_costs_20": {
+  "q": "Vad är en handelsavgift?",
+  "options": [
+   "Pengar som bolaget betalar dig varje år",
+   "En avgift du betalar varje gång du köper eller säljer",
+   "Ränta som ditt sparande ger varje månad",
+   "En belöning appen ger dig för att äga aktier länge"
+  ],
+  "explanation": "De flesta plattformar tar en avgift på varje affär. Det är en kostnad utöver priset på aktierna."
+ },
+ "d_costs_21": {
+  "q": "En affär kostar 1 NT i avgift och du gör 10 affärer. Hur mycket betalar du i avgifter?",
+  "options": [
+   "1 NT",
+   "10 NT",
+   "11 NT",
+   "100 NT"
+  ],
+  "explanation": "10 affärer à 1 NT styck blir 10 NT i avgifter."
+ },
+ "d_costs_22": {
+  "q": "Varför kan många små affärer bli dyra?",
+  "options": [
+   "Små affärer beskattas dubbelt så hårt",
+   "Appen blockerar vinster på små affärer",
+   "Priserna stiger varje gång du handlar",
+   "Avgifterna läggs ihop på varenda affär"
+  ],
+  "explanation": "Varje affär kostar något, så att handla ofta kan äta upp dina pengar även om priserna inte rör sig."
+ },
+ "d_costs_23": {
+  "q": "En avgift är 1% av affären. Du köper aktier för 300 NT. Vad är avgiften?",
+  "options": [
+   "1 NT",
+   "3 NT",
+   "30 NT",
+   "0.30 NT"
+  ],
+  "explanation": "En procent av 300 NT är 3 NT."
+ },
+ "d_costs_24": {
+  "q": "Du köper en aktie och säljer den direkt till samma pris. Varför får du mindre pengar?",
+  "options": [
+   "Du betalade avgifter både på köpet och försäljningen",
+   "Aktiepriset sjunker alltid efter att du köpt",
+   "Appen behåller hälften av varje försäljning",
+   "Aktier tappar värde medan du äger dem"
+  ],
+  "explanation": "Både köp och försäljning kostar en avgift, så en tur och retur till samma pris gör dig lite fattigare."
+ },
+ "d_costs_25": {
+  "q": "Vad betyder spread inom trading?",
+  "options": [
+   "Det totala antalet aktier ett bolag har gett ut till allmänheten",
+   "En avgift som tas en gång per år på sparande",
+   "Skillnaden mellan köppriset och säljpriset",
+   "Hur långt ett pris rörde sig på en månad"
+  ],
+  "explanation": "Du köper oftast lite över och säljer lite under mittpriset. Den skillnaden, spreaden, är en dold kostnad."
+ },
+ "d_costs_26": {
+  "q": "Två appar erbjuder samma aktier. Den ena tar 0.1% per affär och den andra 1%. Vilken är billigast?",
+  "options": [
+   "Den som tar 0.1%",
+   "Den som tar 1%",
+   "De kostar exakt lika mycket",
+   "Det går inte att avgöra från avgifterna"
+  ],
+  "explanation": "0.1% är en tiondel av 1%, så för samma affär tar den första appen mycket mindre."
+ },
+ "d_costs_27": {
+  "q": "Du betalar 2 NT för att köpa en aktie och 2 NT för att sälja den. Hur mycket måste priset stiga bara för att gå jämnt ut?",
+  "options": [
+   "Ingenting, avgifter spelar ingen roll",
+   "Tillräckligt för att täcka de 4 NT i avgifter",
+   "Exakt 2 NT",
+   "Tillräckligt för att fördubbla dina pengar"
+  ],
+  "explanation": "Tillsammans kostar de två avgifterna 4 NT, så aktien måste öka minst 4 NT i värde innan du tjänar något."
+ },
+ "d_costs_28": {
+  "q": "Varför är det värt att kolla avgifterna innan du väljer var du ska handla?",
+  "options": [
+   "Högre avgifter betyder alltid bättre aktier",
+   "Lägre avgifter lämnar mer av dina pengar investerade",
+   "Avgifter spelar bara roll för väldigt rika",
+   "Avgifterna är exakt desamma i alla tradingappar du kan använda"
+  ],
+  "explanation": "Avgifter tas direkt från dina pengar. Över många affärer och år gör lägre kostnader verklig skillnad."
+ },
+ "d_costs_29": {
+  "q": "En fond tar 0.5% om året. Du har 1,000 NT i den. Ungefär hur mycket blir det om året?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "50 NT",
+   "500 NT"
+  ],
+  "explanation": "En halv procent av 1,000 NT är 5 NT om året."
+ },
+ "d_costs_30": {
+  "q": "Kostar det oftast mer i avgifter att äga en aktie länge än att handla den varje dag?",
+  "options": [
+   "Nej, att handla varje dag kostar mycket mer i avgifter",
+   "Ja, att äga är alltid dyrare",
+   "Ja, avgifterna växer ju längre du äger",
+   "De kostar exakt lika mycket"
+  ],
+  "explanation": "Du betalar avgifter när du köper och säljer. Att handla varje dag betyder att betala dem om och om igen."
+ },
+ "d_income_20": {
+  "q": "Vad är en utdelning?",
+  "options": [
+   "En avgift du betalar för att köpa en aktie",
+   "En del av vinsten som ett bolag betalar till sina aktieägare",
+   "Ett lån som en bank ger ett bolag för att hjälpa det att växa",
+   "En uppgång i en akties pris"
+  ],
+  "explanation": "När ett bolag gör vinst kan det betala en del av den till aktieägarna som utdelning."
+ },
+ "d_income_21": {
+  "q": "Ett bolag ger en utdelning på 2 NT per aktie. Du äger 10 aktier. Hur mycket får du?",
+  "options": [
+   "20 NT",
+   "2 NT",
+   "12 NT",
+   "200 NT"
+  ],
+  "explanation": "2 NT för var och en av dina 10 aktier blir 20 NT."
+ },
+ "d_income_22": {
+  "q": "Vad är ränta-på-ränta?",
+  "options": [
+   "Att få ränta även på din ränta",
+   "Ränta som betalas bara en gång i livet",
+   "En avgift för att ta ut pengar tidigt",
+   "Ränta som blir mindre varje år"
+  ],
+  "explanation": "Med ränta-på-ränta läggs räntan du får till ditt saldo och ger sedan också ränta."
+ },
+ "d_income_23": {
+  "q": "Du sparar 100 NT med 10% ränta om året. Hur mycket ränta får du det första året?",
+  "options": [
+   "10 NT",
+   "1 NT",
+   "100 NT",
+   "110 NT"
+  ],
+  "explanation": "10% av 100 NT är 10 NT, så efter ett år skulle du ha 110 NT."
+ },
+ "d_income_24": {
+  "q": "Varför hjälper det så mycket att börja spara tidigt?",
+  "options": [
+   "Banker betalar mer till yngre personer",
+   "Dina pengar får fler år på sig att växa",
+   "Priserna är lägre för unga sparare",
+   "Sparande slutar växa efter 30 års ålder"
+  ],
+  "explanation": "Ränta-på-ränta behöver tid. Ju tidigare du börjar, desto fler år får dina pengar på sig att bygga vidare på sig själva."
+ },
+ "d_income_25": {
+  "q": "Ger alla bolag utdelning?",
+  "options": [
+   "Nej, många behåller sin vinst för att växa",
+   "Ja, lagen tvingar alla att betala",
+   "Ja, varje månad utan undantag",
+   "Bara bolag som går med förlust"
+  ],
+  "explanation": "Vissa bolag ger utdelning, andra återinvesterar sin vinst för att växa. Inget av valen är alltid bättre."
+ },
+ "d_income_26": {
+  "q": "Vad är ett sparkonto?",
+  "options": [
+   "Ett konto för att köpa aktier på JSE",
+   "Ett lån som du betalar tillbaka varje månad",
+   "En wallet som används för att förvara kryptomynt säkert",
+   "Ett bankkonto som ger dig ränta på dina pengar"
+  ],
+  "explanation": "Ett sparkonto förvarar dina pengar på en bank och ger ränta, oftast med väldigt låg risk."
+ },
+ "d_income_27": {
+  "q": "Du sparar 50 NT varje månad i ett år. Hur mycket har du sparat, före ränta?",
+  "options": [
+   "50 NT",
+   "500 NT",
+   "600 NT",
+   "650 NT"
+  ],
+  "explanation": "50 NT gånger 12 månader är 600 NT."
+ },
+ "d_income_28": {
+  "q": "Vad brukar hända med en akties pris den dag den inte längre ger rätt till en utdelning?",
+  "options": [
+   "Det fördubblas direkt",
+   "Det förblir exakt detsamma",
+   "Det sjunker ofta med ungefär utdelningen",
+   "Handeln i den stoppas"
+  ],
+  "explanation": "En ny köpare får inte längre den utbetalningen, så priset brukar falla med ungefär utdelningens storlek."
+ },
+ "d_income_29": {
+  "q": "Vad får pengar att växa snabbast över många år, om allt annat är lika: 5% om året eller 8% om året?",
+  "options": [
+   "5% om året",
+   "De växer lika mycket",
+   "Det beror på vilken dag du börjar",
+   "8% om året"
+  ],
+  "explanation": "En högre årlig tillväxttakt växer snabbare med ränta-på-ränta, och skillnaden blir större för varje år."
+ },
+ "d_income_30": {
+  "q": "Vad betyder det att återinvestera en utdelning?",
+  "options": [
+   "Lägga den på något du har velat ha ett tag",
+   "Ge tillbaka den till bolaget",
+   "Låta bli att sätta in den på ditt konto",
+   "Använda den till att köpa fler av samma aktier"
+  ],
+  "explanation": "Att återinvestera gör varje utdelning till fler aktier, som sedan kan ge egna utdelningar."
+ },
+ "d_orders_21": {
+  "q": "Vad betyder det att köpa en aktie?",
+  "options": [
+   "Låna ut pengar till börsen",
+   "Betala pengar för att äga en del av ett bolag",
+   "Sälja en del av ett bolag du äger",
+   "Betala ett bolag för att sluta handlas"
+  ],
+  "explanation": "Att köpa en aktie byter dina pengar mot en del av ägandet i det bolaget."
+ },
+ "d_orders_22": {
+  "q": "Vad betyder det att sälja en aktie?",
+  "options": [
+   "Köpa fler aktier i samma bolag",
+   "Låna ut aktien till en bank",
+   "Ge tillbaka aktien gratis",
+   "Byta aktien du äger mot pengar"
+  ],
+  "explanation": "Att sälja lämnar över din aktie till en köpare i utbyte mot pengar, till det överenskomna priset."
+ },
+ "d_orders_23": {
+  "q": "När är JSE normalt öppen för handel?",
+  "options": [
+   "På vardagar under dagtid",
+   "Varje dag året runt, hela natten",
+   "Bara på helger",
+   "Bara på allmänna helgdagar"
+  ],
+  "explanation": "JSE handlas måndag till fredag under sydafrikansk kontorstid och är stängd på helger och helgdagar."
+ },
+ "d_orders_24": {
+  "q": "Du lägger en order när marknaden är stängd. När kan den gå igenom?",
+  "options": [
+   "Direkt, under natten",
+   "Aldrig, den raderas",
+   "Först nästa helg",
+   "När marknaden öppnar igen"
+  ],
+  "explanation": "Ordrar som läggs utanför öppettiderna väntar tills marknaden öppnar igen innan de kan handlas."
+ },
+ "d_orders_25": {
+  "q": "Vad är en limitorder?",
+  "options": [
+   "En order som begränsar hur många aktier som finns",
+   "En order att bara handla till ditt valda pris eller bättre",
+   "En order som måste gå igenom direkt till vilket pris som helst",
+   "En order som du kan lägga en gång om året"
+  ],
+  "explanation": "En limitorder anger det sämsta pris du accepterar. Den handlas bara om marknaden når det priset."
+ },
+ "d_orders_26": {
+  "q": "Vilken ordertyp går igenom snabbast?",
+  "options": [
+   "En limitorder långt från priset",
+   "En marknadsorder",
+   "En stop-loss som inte har utlösts",
+   "En order som lagts på helgen"
+  ],
+  "explanation": "En marknadsorder handlas direkt till bästa tillgängliga pris, så den går snabbast igenom."
+ },
+ "d_orders_27": {
+  "q": "Du äger 10 aktier och vill sälja 4. Hur många har du kvar?",
+  "options": [
+   "4 aktier",
+   "6 aktier",
+   "14 aktier",
+   "10 aktier"
+  ],
+  "explanation": "10 aktier minus de 4 du säljer lämnar 6."
+ },
+ "d_orders_28": {
+  "q": "Kan du sälja en aktie som du inte äger i appens vanliga handel?",
+  "options": [
+   "Ja, hur många du vill",
+   "Nej, du kan bara sälja aktier du äger",
+   "Ja, men bara på fredagar",
+   "Ja, men bara om aktiepriset faller just då"
+  ],
+  "explanation": "I vanlig handel kan du bara sälja det du äger. Appen nekar en försäljning som är större än ditt innehav."
+ },
+ "d_orders_29": {
+  "q": "Vad är din orderhistorik?",
+  "options": [
+   "Hela prishistoriken för varje aktie som är noterad på JSE",
+   "En lista över bolag på JSE",
+   "En lista över de affärer och ordrar du har gjort",
+   "Nyheterna om en aktie du äger"
+  ],
+  "explanation": "Din historik visar varje köp och försäljning, med pris och avgift, så att du kan kolla vad du gjort."
+ },
+ "d_orders_30": {
+  "q": "Du vill köpa en aktie nu, oavsett exakt pris. Vilken order passar?",
+  "options": [
+   "En limitorder",
+   "En marknadsorder",
+   "En stop-loss-order",
+   "Ingen order behövs"
+  ],
+  "explanation": "En marknadsorder köper direkt till dagens bästa pris, vilket passar dig om snabbhet är viktigare än det exakta priset."
+ },
+ "d_orders_31": {
+  "q": "Varför ska du kolla priset och antalet aktier innan du bekräftar en affär?",
+  "options": [
+   "Eftersom affärer kan ångras när som helst",
+   "Eftersom appen ändrar det senare",
+   "För att se till att du handlar det du menade",
+   "Eftersom priser aldrig ändras"
+  ],
+  "explanation": "En snabb koll fångar misstag som en extra nolla innan de kostar dig något."
+ },
+ "d_mindset_20": {
+  "q": "Vad är ett bra skäl att köpa en aktie?",
+  "options": [
+   "Någon du följer på nätet sa att den snart ska gå upp",
+   "Du förstår bolaget och det passar din plan",
+   "Den har den coolaste loggan",
+   "Din kompis köpte den i går"
+  ],
+  "explanation": "Bra beslut kommer från dina egna skäl och din plan, inte från hype eller vad andra gör."
+ },
+ "d_mindset_21": {
+  "q": "Varför är tålamod nyttigt när man investerar?",
+  "options": [
+   "Bra investeringar kan ta flera år att växa",
+   "Priser rör sig bara en gång om året",
+   "Tålmodiga personer betalar inga avgifter",
+   "Appen belönar väntan med gratis aktier"
+  ],
+  "explanation": "Aktiepriser studsar runt på kort sikt. Investerare som kan vänta ger ofta sina investeringar tid att växa."
+ },
+ "d_mindset_22": {
+  "q": "Du känner dig väldigt taggad och vill lägga alla dina NT i en aktie just nu. Vad ska du göra?",
+  "options": [
+   "Agera snabbt innan känslan försvinner",
+   "Låna fler NT att lägga till",
+   "Pausa och tänka innan du agerar",
+   "Säga åt alla att göra likadant"
+  ],
+  "explanation": "Stark spänning är en signal att sakta ner, inte att stressa. Beslut som fattas i lugn och ro brukar bli bättre."
+ },
+ "d_mindset_23": {
+  "q": "Vad är FOMO när man investerar?",
+  "options": [
+   "Rädsla att missa något, att rusa in för att andra gör det",
+   "En typ av order som säljer direkt",
+   "En avgift som tas på snabba affärer",
+   "Ett sätt att mäta ett bolags vinst"
+  ],
+  "explanation": "FOMO får folk att köpa bara för att ett pris stiger och andra hoppar på, ofta nära toppen."
+ },
+ "d_mindset_24": {
+  "q": "Är det normalt att ha några förlustaffärer?",
+  "options": [
+   "Nej, bra investerare förlorar aldrig",
+   "Nej, förluster betyder att något i appen måste vara trasigt",
+   "Bara nybörjare förlorar någonsin pengar",
+   "Ja, alla investerare har förlustaffärer"
+  ],
+  "explanation": "Även de bästa investerarna förlorar på vissa affärer. Det viktiga är hur du hanterar förlusterna och lär dig av dem."
+ },
+ "d_mindset_25": {
+  "q": "Varför är det bra att skriva en kort anteckning om varför du gjorde varje affär?",
+  "options": [
+   "Eftersom appen raderar affärer utan en",
+   "Eftersom anteckningar får aktier att stiga",
+   "Eftersom lagen kräver det",
+   "Så att du kan lära dig av vad som fungerade och inte"
+  ],
+  "explanation": "Att skriva ner dina skäl låter dig se tillbaka och se vilka idéer som fungerade, så att du blir bättre med tiden."
+ },
+ "d_mindset_26": {
+  "q": "En aktie du äger faller 3% i dag. Vad är oftast den vettigaste reaktionen?",
+  "options": [
+   "Få panik och sälja allt du äger",
+   "Köpa så mycket du kan med lånade pengar",
+   "Hålla dig lugn, små dagliga nedgångar är normala",
+   "Sluta investera för alltid"
+  ],
+  "explanation": "Priser rör sig varje dag. En liten nedgång är sällan ett skäl att ändra en vettig plan."
+ },
+ "d_mindset_27": {
+  "q": "Varför är det nyttigt att öva med virtuella pengar?",
+  "options": [
+   "Virtuella vinster kan tas ut från appen som riktiga pengar",
+   "Du kan lära dig av misstag utan att förlora riktiga pengar",
+   "Virtuella affärer går alltid med vinst",
+   "Det låter dig hoppa över att lära dig grunderna"
+  ],
+  "explanation": "Övning låter dig testa idéer och göra misstag säkert, så att du är bättre förberedd om du någon gång investerar på riktigt."
+ },
+ "d_mindset_28": {
+  "q": "Din kompis gjorde en stor vinst på ett mynt. Betyder det att du också gör det om du köper nu?",
+  "options": [
+   "Ja, det kommer att fortsätta stiga för alla",
+   "Ja, om du köper mer än hen gjorde",
+   "Nej, tidigare vinster lovar inget om framtida",
+   "Ja, eftersom kompisar delar tur"
+  ],
+  "explanation": "När du hör om en stor vinst kan priset redan vara högt. Det som hänt tidigare är inget löfte om vad som händer härnäst."
+ },
+ "d_mindset_29": {
+  "q": "Vad betyder det att ha ett långsiktigt perspektiv?",
+  "options": [
+   "Att kolla priserna med några minuters mellanrum",
+   "Att sälja så fort det finns någon vinst",
+   "Att bara köpa de aktier som stigit mest i dag",
+   "Att tänka på hur en investering går över flera år"
+  ],
+  "explanation": "Ett långsiktigt perspektiv ser förbi det dagliga bruset, till hur en investering kan växa under många år."
+ },
+ "d_mindset_30": {
+  "q": "Du förstår inte hur ett bolag tjänar pengar. Vad är ett vettigt val?",
+  "options": [
+   "Köpa ändå eftersom det är populärt",
+   "Lära dig mer innan du investerar i det",
+   "Lägga alla dina pengar i det på en gång",
+   "Lita på den första kommentaren du läser"
+  ],
+  "explanation": "Om du inte kan förklara hur ett företag tjänar pengar är det svårt att bedöma om dess pris är rimligt."
+ },
+ "d_scams_20": {
+  "q": "Vad ska du göra om någon ber om ditt lösenord, även om de säger att de är från appen?",
+  "options": [
+   "Dela det om de låter officiella",
+   "Dela det bara via mejl",
+   "Dela det om de vet ditt namn",
+   "Aldrig dela det med någon"
+  ],
+  "explanation": "Riktig personal behöver aldrig ditt lösenord. Den som frågar efter det försöker ta sig in på ditt konto."
+ },
+ "d_scams_21": {
+  "q": "Vad gör ett lösenord starkt?",
+  "options": [
+   "Ditt namn och din födelsedag",
+   "Ordet lösenord med en 1:a i slutet",
+   "En lång blandning av ord, siffror och symboler",
+   "Samma lösenord som du redan använder på alla dina andra konton"
+  ],
+  "explanation": "Långa, ovanliga lösenord är svåra att gissa. Använd ett eget för varje konto."
+ },
+ "d_scams_22": {
+  "q": "Ett erbjudande lovar att fördubbla dina pengar på en vecka utan risk. Vad är det troligen?",
+  "options": [
+   "Ett superbra sparerbjudande från en bank",
+   "En vanlig avkastning på aktiemarknaden",
+   "Ett statligt sparprogram",
+   "En bluff"
+  ],
+  "explanation": "Ingen ärlig investering kan lova att fördubbla dina pengar snabbt utan risk. Det löftet är varningssignalen."
+ },
+ "d_scams_23": {
+  "q": "En främling på nätet vill bli din tradingcoach och ber dig skicka pengar först. Vad ska du göra?",
+  "options": [
+   "Skicka en liten summa för att testa personen",
+   "Säga nej och sluta chatta med personen",
+   "Skicka pengar om personen verkar snäll",
+   "Ge personen din kontoinloggning i stället"
+  ],
+  "explanation": "Att en främling ber om pengar i förväg är en klassisk bluff. Riktigt lärande börjar inte med att betala någon du just träffat."
+ },
+ "d_scams_24": {
+  "q": "Du får en länk i ett sms som säger att ditt konto är låst. Vad är det säkraste draget?",
+  "options": [
+   "Öppna appen själv i stället för länken",
+   "Tryck på länken direkt",
+   "Svara med ditt lösenord",
+   "Skicka vidare länken till kompisar"
+  ],
+  "explanation": "Bluff-sms kopierar riktiga företag. Att gå direkt till appen undviker falska inloggningssidor."
+ },
+ "d_scams_25": {
+  "q": "Varför är det oklokt att använda samma lösenord på alla sajter?",
+  "options": [
+   "En läcka skulle låsa upp alla dina konton",
+   "Webbplatser nekar lösenord du använt på andra sajter",
+   "Det gör att dina lösenord går ut snabbare",
+   "Det gör din telefon långsammare"
+  ],
+  "explanation": "Om en sajt hackas testar brottslingar samma lösenord överallt. Olika lösenord begränsar skadan till ett konto."
+ },
+ "d_scams_26": {
+  "q": "Någon delar ett 'hemligt tips' om att en aktie ska raketa och säger åt dig att köpa nu. Vad ska du tänka?",
+  "options": [
+   "Var misstänksam, det kan vara ett trick för att pumpa priset",
+   "Köp snabbt innan andra hör om det",
+   "Låna pengar för att köpa ännu mer",
+   "Dela tipset med alla du känner"
+  ],
+  "explanation": "Hemliga tips används ofta för att trycka upp ett pris så att de som ligger bakom kan sälja. Var försiktig med dem."
+ },
+ "d_scams_27": {
+  "q": "Ett meddelande säger att du måste betala en avgift för att låsa upp dina vinster. Vad är det?",
+  "options": [
+   "En bluff, riktiga vinster kräver ingen avgift",
+   "En vanlig skatt som du måste betala först",
+   "En banks standardavgift",
+   "Ett tecken på att du verkligen har vunnit"
+  ],
+  "explanation": "Att behöva betala för att få ett pris är en vanlig bluff. Äkta priser kräver ingen betalning i förväg."
+ },
+ "d_scams_28": {
+  "q": "Vem ska du prata med om du tror att du har blivit lurad?",
+  "options": [
+   "En vuxen du litar på, och anmäla det",
+   "Ingen, håll det hemligt",
+   "Bedragaren, för att be om att få tillbaka det",
+   "Bara personer på nätet som du inte känner"
+  ],
+  "explanation": "Att berätta för en vuxen du litar på och anmäla det snabbt ger bäst chans att begränsa skadan."
+ },
+ "d_scams_29": {
+  "q": "Vad är en falsk app?",
+  "options": [
+   "En kopia av en riktig app som stjäl dina uppgifter",
+   "En app som helt saknar reklam",
+   "En app som fortfarande testas innan den släpps helt",
+   "En app som bara fungerar offline"
+  ],
+  "explanation": "Falska appar ser ut som riktiga men är byggda för att fånga inloggningar eller pengar. Ladda bara ner appar från officiella butiker."
+ },
+ "d_scams_30": {
+  "q": "Varför ska du vara försiktig med att dela personliga uppgifter som din skola eller adress på nätet?",
+  "options": [
+   "Det får telefonens batteri att ta slut",
+   "Appar slutar fungera om du delar dem",
+   "Bedragare kan använda dem mot dig",
+   "Det sänker dina avgifter för affärer"
+  ],
+  "explanation": "Ju mer en främling vet om dig, desto mer övertygande kan hens trick bli. Håll personliga uppgifter privata."
+ },
+ "d_scams_31": {
+  "q": "En webbplats ser ut som din bank men adressen har ett stavfel. Vad ska du göra?",
+  "options": [
+   "Logga in snabbt för att kolla dina pengar",
+   "Skriv in dina uppgifter för att rätta felet",
+   "Dela länken för att varna din bank",
+   "Lämna den och gå själv till den riktiga sajten"
+  ],
+  "explanation": "En felstavad adress är ett tecken på en falsk sajt. Stäng den och skriv in den riktiga adressen eller använd den officiella appen."
+ },
+ "d_basics_32": {
+  "q": "Vad är ett bolags årsredovisning?",
+  "options": [
+   "En årlig redogörelse för hur verksamheten gick",
+   "En lista över alla affärer som aktieägarna gjorde det året",
+   "En prognos för nästa års aktiepris som börsen tar fram",
+   "En skatteräkning som bolaget skickar till varje aktieägare"
+  ],
+  "explanation": "Noterade bolag publicerar en årsredovisning varje år. Den visar försäljning, kostnader, vinst och skulder, och ledningen förklarar hur året gick, så att ägarna kan bedöma verksamheten."
+ },
+ "d_basics_33": {
+  "q": "Vad är en IPO?",
+  "options": [
+   "En avgift som tas när du säljer aktier med förlust",
+   "En regel som stoppar handeln i en aktie efter ett stort fall",
+   "Den första försäljningen av ett bolags aktier till allmänheten",
+   "Ett årligt möte där alla aktieägare röstar"
+  ],
+  "explanation": "IPO står för initial public offering, börsintroduktion på svenska. Det är när ett privat bolag för första gången erbjuder sina aktier till utomstående investerare och blir noterat på en börs."
+ },
+ "d_basics_34": {
+  "q": "Naspers handlas på JSE under koden NPN. Vad kallas en sådan kod?",
+  "options": [
+   "Ett aktiebrev",
+   "En ticker-symbol",
+   "Ett utdelningsnummer",
+   "Ett marknadsindex"
+  ],
+  "explanation": "En ticker-symbol är en kort kod som identifierar en aktie på en börs, så att du snabbt hittar den. Den säger inget om priset eller hur bra bolaget är."
+ },
+ "d_basics_35": {
+  "q": "En aktie börjar veckan på 50 NT. Den stiger 10 NT på måndagen och faller 4 NT på tisdagen. Vad är den värd nu?",
+  "options": [
+   "54 NT",
+   "60 NT",
+   "46 NT",
+   "56 NT"
+  ],
+  "explanation": "Lägg till uppgången och dra av fallet: 50 + 10 = 60, sedan 60 - 4 = 56 NT."
+ },
+ "d_basics_36": {
+  "q": "Vad menar folk med ett blue chip-bolag?",
+  "options": [
+   "Ett nytt bolag som noterades på börsen först i år",
+   "Ett stort, väletablerat bolag med en lång historik",
+   "Ett bolag vars aktier kostar mindre än 1 NT styck",
+   "Ett bolag som staten själv äger och driver"
+  ],
+  "explanation": "Blue chips är stora företag som funnits länge och har en stabil historik, som stora banker eller livsmedelsföretag. Deras pris kan ändå falla; namnet beskriver storlek och historia, inte ett löfte."
+ },
+ "d_basics_37": {
+  "q": "Aktier i samma sektor rör sig ofta tillsammans. Vad är en sektor?",
+  "options": [
+   "En grupp bolag i samma bransch",
+   "En del av börsbyggnaden där handeln sker",
+   "Den tid på dagen då en aktie handlas mest",
+   "En grupp aktier som alla kostar ungefär lika mycket"
+  ],
+  "explanation": "Bank, gruvor och detaljhandel är exempel på sektorer. Bolag i en sektor möter liknande förhållanden, så nyheter om branschen kan röra alla på en gång."
+ },
+ "d_basics_38": {
+  "q": "Aktiepriser på JSE anges oftast i cent. En aktie visar 1,250 cent. Hur mycket är det i rand?",
+  "options": [
+   "R1,250",
+   "R125",
+   "R12.50",
+   "R1.25"
+  ],
+  "explanation": "Det går 100 cent på en rand, så 1,250 cent delat med 100 är R12.50."
+ },
+ "d_basics_39": {
+  "q": "Vad är huvuduppgiften för en mäklare eller tradingapp?",
+  "options": [
+   "Att bestämma vilka aktier du borde äga i år",
+   "Att sätta priset som varje aktie handlas till",
+   "Att se till att varje affär slutar med vinst",
+   "Att skicka vidare dina köp- och säljordrar till marknaden"
+  ],
+  "explanation": "En mäklare kopplar ihop dig med marknaden och genomför dina ordrar. Besluten är dina, priserna kommer från köpare och säljare, och ingen mäklare kan lova en vinst."
+ },
+ "d_basics_40": {
+  "q": "Du äger 1% av ett bolag. Dess totala värde stiger från 200 miljoner NT till 220 miljoner NT. Vad är din andel värd nu?",
+  "options": [
+   "2 miljoner NT",
+   "2.2 miljoner NT",
+   "2.02 miljoner NT",
+   "20 miljoner NT"
+  ],
+  "explanation": "Din andel är 1% av hela bolaget. 1% av 220 miljoner NT är 2.2 miljoner NT, upp från 2 miljoner NT."
+ },
+ "d_basics_41": {
+  "q": "Vad är en akties 52-veckorshögsta?",
+  "options": [
+   "Det högsta pris börsen låter den nå",
+   "Priset den måste nå innan den kan ge utdelning",
+   "Det högsta pris den nått under det senaste året",
+   "Det högsta pris experter väntar sig nästa år"
+  ],
+  "explanation": "Det går 52 veckor på ett år, så 52-veckorshögsta är det högsta priset de senaste tolv månaderna. Det är ett faktum om det förflutna, inte en gräns eller ett mål."
+ },
+ "d_basics_42": {
+  "q": "Vad är ett bolags vinst?",
+  "options": [
+   "Alla pengar som kommer in från försäljningen",
+   "Det totala värdet av alla dess aktier på börsen",
+   "Pengarna det fick in genom att sälja nya aktier",
+   "Det som blir kvar av försäljningen när kostnaderna är betalda"
+  ],
+  "explanation": "Försäljning, även kallad omsättning, är allt som kommer in. Vinst är det som blir kvar när löner, hyra, material, räntor och skatt är betalda. Ett bolag kan ha stor försäljning och ändå gå med förlust."
+ },
+ "d_charts_32": {
+  "q": "En aktie kostade 40 NT för en vecka sedan och kostar 38 NT nu. Vad visar veckodiagrammet?",
+  "options": [
+   "Ett fall på 2 NT, vilket är 5%",
+   "En uppgång på 2 NT, vilket är 5%",
+   "Ett fall på 2 NT, vilket är 2%",
+   "Ett fall på 5 NT, vilket är 2%"
+  ],
+  "explanation": "Priset sjönk från 40 NT till 38 NT, ett fall på 2 NT. Som procent av startpriset är 2 delat med 40 lika med 5%."
+ },
+ "d_charts_33": {
+  "q": "Ett ljus i ett diagram har en kropp men inga vekar alls. Vad säger det dig?",
+  "options": [
+   "Ingen handlade aktien alls under hela den perioden",
+   "Den öppnade och stängde på periodens högsta och lägsta nivå",
+   "Priset rörde sig inte alls under den perioden",
+   "Diagrammet saknar data för den perioden"
+  ],
+  "explanation": "Vekar visar priser som nåddes utanför öppning och stängning. Utan vekar var öppning och stängning ytterpunkterna: priset gick aldrig förbi dem."
+ },
+ "d_charts_34": {
+  "q": "En app visar en aktie som +3.2% i dag. Vad mäts den förändringen oftast mot?",
+  "options": [
+   "Gårdagens stängningskurs",
+   "Priset du betalade för den",
+   "Dess högsta pris någonsin",
+   "Dess snittpris i år"
+  ],
+  "explanation": "Dagsförändringen jämför det senaste priset med föregående dags stängning. Din egen vinst eller förlust mäts mot vad du betalade, vilket är en annan siffra."
+ },
+ "d_charts_35": {
+  "q": "Ditt innehav visar -8%, men samma aktie visar +2% i dag. Hur kan båda stämma?",
+  "options": [
+   "Appen måste ha gjort fel med en av de två siffrorna",
+   "Ditt innehav tappade 8% i dag medan själva aktien steg 2%",
+   "Ett innehav ligger alltid några dagar efter aktiens riktiga pris",
+   "Den ena är mot ditt köppris, den andra mot i går"
+  ],
+  "explanation": "Ditt innehavs -8% jämför dagens pris med vad du betalade. +2% jämför dagens pris med gårdagens stängning. En aktie kan vara upp för dagen och ändå ligga under ditt köppris."
+ },
+ "d_charts_36": {
+  "q": "Vad kallar traders ett diagram som hela tiden gör lägre toppar och lägre bottnar?",
+  "options": [
+   "En upptrend",
+   "Ett utbrott",
+   "En nedtrend",
+   "Ett sidledes spann"
+  ],
+  "explanation": "I en nedtrend stannar varje studs lägre än den förra och varje dipp går också lägre. Det beskriver det förflutna och lovar inget om nästa rörelse."
+ },
+ "d_charts_37": {
+  "q": "En aktie har legat fast under 50 NT i månader. Till slut stänger den på 53 NT med hög volym. Vad kallar traders den rörelsen?",
+  "options": [
+   "En aktiesplit",
+   "En utdelning",
+   "Ett gap nedåt",
+   "Ett utbrott"
+  ],
+  "explanation": "Ett utbrott är en rörelse genom en nivå som priset hela tiden misslyckats med att passera. Hög volym visar att många handlade, men utbrott kan ändå misslyckas och falla tillbaka."
+ },
+ "d_charts_38": {
+  "q": "I ett diagram med logaritmisk skala ser en uppgång från 10 NT till 20 NT lika hög ut som en uppgång från 100 NT till 200 NT. Varför?",
+  "options": [
+   "Diagrammet är fel ritat",
+   "Båda är en uppgång på 10 NT",
+   "Båda är en uppgång på 100%",
+   "Log-diagram ignorerar höga priser"
+  ],
+  "explanation": "En logaritmisk skala placerar priser efter procent i stället för efter NT. Var och en av rörelserna fördubblade priset, så båda får samma höjd."
+ },
+ "d_charts_39": {
+  "q": "Hur ser ett 200 dagars glidande medelvärde oftast ut bredvid ett på 20 dagar?",
+  "options": [
+   "Ryckigare, det reagerar på varje rörelse",
+   "Jämnare, det visar den längre trenden",
+   "Exakt samma linje som det på 20 dagar",
+   "Alltid över aktiens pris"
+  ],
+  "explanation": "Att ta snittet av 200 dagars priser jämnar ut korta svängningar, så linjen rör sig långsamt och visar den större trenden. Ett snitt på 20 dagar följer de senaste rörelserna närmare."
+ },
+ "d_charts_40": {
+  "q": "En aktie nådde 120 NT i januari och ligger på 90 NT nu. Hur långt under den toppen ligger den, i procent?",
+  "options": [
+   "25%",
+   "30%",
+   "33%",
+   "75%"
+  ],
+  "explanation": "Den har fallit 30 NT från 120 NT. 30 delat med 120 är 0.25, så den ligger 25% under toppen."
+ },
+ "d_charts_41": {
+  "q": "Två aktier ritas i samma diagram som procentuell förändring från samma startdatum. Varför är det användbart?",
+  "options": [
+   "Det visar vilket bolag som har störst totalt värde",
+   "Det jämför deras rörelser rättvist, oavsett deras priser",
+   "Det visar vilken aktie som kommer att stiga mest härifrån",
+   "Det lägger ihop deras priser till en enda linje"
+  ],
+  "explanation": "En aktie för 1,000 NT och en för 10 NT går inte att jämföra bra i NT. Att visa båda som procentuell förändring från samma dag ger dem lika villkor."
+ },
+ "d_charts_42": {
+  "q": "Hur ser ett doji-ljus ut?",
+  "options": [
+   "En väldigt hög kropp utan vekar i någon av ändarna",
+   "Ett gap mellan det här ljuset och det förra",
+   "En mycket tunn kropp, då öppning och stängning nästan är lika",
+   "Ett ljus som är halvt grönt och halvt rött"
+  ],
+  "explanation": "En doji bildas när en aktie stänger på ungefär samma pris som den öppnade. Kroppen är bara ett streck, ofta med vekar, och visar att köpare och säljare slutade perioden ungefär jämnt."
+ },
+ "d_costs_31": {
+  "q": "Vad är en fonds totala kostnadsandel, eller TER?",
+  "options": [
+   "Dess årliga kostnad, som en procent av dina pengar i den",
+   "Avgiften du betalar bara en gång, den dag du går med",
+   "Andelen av vinsten som den delar ut som utdelning",
+   "Andelen av sina aktier som den säljer varje år"
+  ],
+  "explanation": "TER samlar en fonds årliga avgifter i en procentsats. En TER på 0.5% tar ungefär 5 NT om året från varje 1,000 NT som är investerade, oavsett om fonden går upp eller ner."
+ },
+ "d_costs_32": {
+  "q": "En affär tjänar 2 NT på att priset rör sig åt ditt håll, men köp- och säljavgifterna blir totalt 3 NT. Vad blir resultatet?",
+  "options": [
+   "En vinst på 1 NT",
+   "En vinst på 5 NT",
+   "En vinst på 2 NT",
+   "En förlust på 1 NT"
+  ],
+  "explanation": "Dra kostnaderna från vinsten: 2 NT minus 3 NT lämnar -1 NT. En vinnande prisrörelse kan ändå sluta som en förlust efter avgifter."
+ },
+ "d_costs_33": {
+  "q": "Varför har mynt eller aktier som nästan ingen handlar ofta breda spreadar?",
+  "options": [
+   "Börser tar med flit extra betalt för aktier som är sällsynta",
+   "Bolaget bakom dem sätter en bred spread för att få in pengar",
+   "Spreadar är alltid bredast för de billigaste mynten och aktierna",
+   "Med få köpare och säljare ligger deras priser längre isär"
+  ],
+  "explanation": "Spreaden är skillnaden mellan de bästa köp- och säljpriserna som erbjuds. När få handlar finns mindre konkurrens som minskar skillnaden, så du förlorar mer på att korsa den."
+ },
+ "d_costs_34": {
+  "q": "En app tar 0.25% per affär, med en minimiavgift på 2 NT. Vad blir avgiften på en affär på 400 NT?",
+  "options": [
+   "1 NT",
+   "0.25 NT",
+   "2 NT",
+   "3 NT"
+  ],
+  "explanation": "0.25% av 400 NT är bara 1 NT, vilket är under minimum, så appen tar sin minimiavgift på 2 NT. Minimiavgifter slår hårdast mot små affärer."
+ },
+ "d_costs_35": {
+  "q": "Ett konto kostar 10 NT i månaden bara för att hållas öppet. Du har 200 NT på det. Varför är det ett problem?",
+  "options": [
+   "Det tar 120 NT om året, vilket är 60% av pengarna",
+   "Det spelar bara roll om du också gör många affärer",
+   "Det betalas av aktierna du äger, inte av dig",
+   "Det är litet, eftersom 10 NT bara är 5% av kontot"
+  ],
+  "explanation": "10 NT gånger 12 månader är 120 NT om året. På ett konto med 200 NT är det 60%, så avgiften skulle äta upp större delen av pengarna även om priserna aldrig rörde sig."
+ },
+ "d_costs_36": {
+  "q": "Fond A gav 7% och tar 1% om året. Fond B gav 6.5% och tar 0.2% om året. Vilken lämnade mest åt sina investerare?",
+  "options": [
+   "Fond A, med 7% mot 6.5%",
+   "Fond B, med 6.3% mot 6%",
+   "Fond A, med 6% mot 5.3%",
+   "Båda lämnade exakt lika mycket"
+  ],
+  "explanation": "Dra av varje avgift från avkastningen: 7% - 1% = 6% för A, och 6.5% - 0.2% = 6.3% för B. Fonden med lägre avkastning på pappret behöll mer åt sina investerare."
+ },
+ "d_costs_37": {
+  "q": "Vissa länder tar en liten skatt på aktieaffärer, som stämpelskatten (stamp duty) i Storbritannien. När tas den brittiska stämpelskatten ut?",
+  "options": [
+   "Bara när du säljer med vinst",
+   "Varje månad som du äger aktierna",
+   "Bara på utdelningarna du får",
+   "När du köper aktier"
+  ],
+  "explanation": "Den brittiska stämpelskatten på aktier tas ut vid köp, med 0.5% av köpt värde. Precis som en avgift är det en kostnad som aktien måste stiga för att täcka."
+ },
+ "d_costs_38": {
+  "q": "Varför kallar vissa investerare avgifter för den enda säkra förlusten inom trading?",
+  "options": [
+   "Avgifterna betalas tillbaka om affären går med vinst",
+   "Du betalar dem vad priset än gör härnäst",
+   "Avgifter gäller bara när en affär slutar med förlust",
+   "Börsen behåller dem bara på fallande aktier"
+  ],
+  "explanation": "Prisrörelser är osäkra, men avgiften tas på varje affär, vinst eller förlust. Därför är lägre kostnader ett av få säkra sätt att behålla mer av din avkastning."
+ },
+ "d_costs_39": {
+  "q": "Fond A tar 0.5% om året och Fond B tar 0.1% om året. På 2,000 NT, hur mycket mer kostar Fond A varje år?",
+  "options": [
+   "8 NT",
+   "4 NT",
+   "10 NT",
+   "0.4 NT"
+  ],
+  "explanation": "Fond A tar 0.5% av 2,000 NT, vilket är 10 NT. Fond B tar 0.1%, vilket är 2 NT. Skillnaden är 10 - 2 = 8 NT om året."
+ },
+ "d_costs_40": {
+  "q": "Vad är en inaktivitetsavgift?",
+  "options": [
+   "En avgift för att handla under de lugna timmarna innan marknaden öppnar",
+   "En avgift för varje aktie som inte rör sig i pris på hela dagen",
+   "En avgift som vissa plattformar tar om du inte handlar på ett tag",
+   "En återbetalning till personer som bara handlar en eller två gånger om året"
+  ],
+  "explanation": "Vissa mäklare tar en avgift när ett konto står oanvänt i flera månader. Det är värt att läsa avgiftslistan, för ett stilla konto kan ändå krympa."
+ },
+ "d_costs_41": {
+  "q": "Du gör 10 affärer. Var och en kostar 0.5 NT i avgift och tappar ungefär 0.3 NT på spreaden. Vad kostar de totalt?",
+  "options": [
+   "5 NT",
+   "3 NT",
+   "0.8 NT",
+   "8 NT"
+  ],
+  "explanation": "Varje affär kostar 0.5 + 0.3 = 0.8 NT. Tio affärer kostar 10 gånger 0.8, vilket är 8 NT."
+ },
+ "d_crypto_32": {
+  "q": "Vad är en kryptobörs?",
+  "options": [
+   "En bank som garanterar värdet på dina mynt",
+   "En plattform där folk köper och säljer mynt",
+   "En dator som skapar nya mynt ur ingenting",
+   "Ett statligt kontor som bestämmer priset på mynt"
+  ],
+  "explanation": "En kryptobörs matchar köpare och säljare av mynt, ungefär som en aktiebörs gör för aktier. Den garanterar inga priser, och vissa börser har gått under."
+ },
+ "d_crypto_33": {
+  "q": "Enligt koden, ungefär hur många bitcoins kommer någonsin att finnas?",
+  "options": [
+   "Ungefär 1 miljon",
+   "Ungefär 100 miljoner",
+   "Ungefär 21 miljoner",
+   "Det finns ingen gräns"
+  ],
+  "explanation": "Bitcoins regler sätter ett tak för utbudet på strax under 21 miljoner mynt, som släpps ut långsamt över tid. Ett tak avgör inte ensamt priset; det gör efterfrågan."
+ },
+ "d_crypto_34": {
+  "q": "Vad är en altcoin?",
+  "options": [
+   "Alla mynt utom Bitcoin",
+   "Ett mynt som bara fungerar offline",
+   "Ett mynt som ges ut av en centralbank",
+   "Ett mynt som aldrig kan tappa i värde"
+  ],
+  "explanation": "Altcoin är en förkortning av alternative coin, alternativt mynt. Ether och tusentals mindre mynt är altcoins; många av de mindre är väldigt riskabla."
+ },
+ "d_crypto_35": {
+  "q": "Ett mynt faller från 2 NT till 0.50 NT. Med hur många procent har det fallit?",
+  "options": [
+   "25%",
+   "50%",
+   "75%",
+   "150%"
+  ],
+  "explanation": "Det tappade 1.50 NT av sitt pris på 2 NT. 1.50 delat med 2 är 0.75, så det föll 75%."
+ },
+ "d_crypto_36": {
+  "q": "Vad är den största skillnaden mellan en hot wallet och en cold wallet?",
+  "options": [
+   "En hot wallet rymmer bara Bitcoin, en cold vilket mynt som helst",
+   "En hot wallet är gratis, en cold wallet kostar varje år",
+   "En hot wallet ger ränta, en cold wallet gör det inte",
+   "En hot wallet är online, en cold wallet förvaras offline"
+  ],
+  "explanation": "En hot wallet är uppkopplad mot internet, vilket är smidigt när du ska använda mynten men lättare att attackera. En cold wallet håller nycklarna offline, vilket är säkrare för mynt du inte använder."
+ },
+ "d_crypto_37": {
+  "q": "Vad är ett memecoin?",
+  "options": [
+   "Ett mynt byggt kring ett skämt eller en trend på nätet",
+   "Ett mynt som backas av guld i ett valv",
+   "Ett mynt som ges ut av ett lands centralbank",
+   "Ett mynt som ger sina ägare fast ränta"
+  ],
+  "explanation": "Memecoins har oftast liten eller ingen användning utöver skämtet bakom dem, så deras priser hänger på hype. De kan stiga snabbt och falla ännu snabbare."
+ },
+ "d_crypto_38": {
+  "q": "Ett mynt du äger avnoteras från en börs. Vad betyder det?",
+  "options": [
+   "Myntet raderas från alla wallets som har det",
+   "Den börsen slutar låta folk handla det",
+   "Myntets blockkedja har stängts av för gott",
+   "Dess pris låses till noll på alla börser"
+  ],
+  "explanation": "En avnotering tar bort ett mynt från en börs marknad. Myntet kan fortfarande finnas och handlas på andra ställen, men det blir ofta svårare att sälja och priset kan sjunka."
+ },
+ "d_crypto_39": {
+  "q": "Vad betyder HODL i kryptoslang?",
+  "options": [
+   "Att köpa ett mynt i samma stund som det lanseras",
+   "Att skicka ett mynt till en annan wallet",
+   "Att dela upp ett mynt i mindre delar",
+   "Att behålla ett mynt i stället för att sälja det"
+  ],
+  "explanation": "HODL började som en felstavning av hold (behålla) i ett inlägg på nätet och blev slang för att behålla mynt genom upp- och nedgångar. Att behålla är ett val, inte en garanti för vinst."
+ },
+ "d_crypto_40": {
+  "q": "Ett mynt kostar 50,000 NT. Du köper 0.01 av ett mynt. Hur mycket betalar du, före avgifter?",
+  "options": [
+   "500 NT",
+   "5,000 NT",
+   "50 NT",
+   "5 NT"
+  ],
+  "explanation": "Mynt kan köpas i delar. 0.01 gånger 50,000 NT är 500 NT."
+ },
+ "d_crypto_41": {
+  "q": "Vad heter den minsta enheten av Bitcoin?",
+  "options": [
+   "En wei",
+   "En cent",
+   "En satoshi",
+   "Ett block"
+  ],
+  "explanation": "En satoshi är en hundramiljondel av en bitcoin, uppkallad efter Bitcoins skapare, Satoshi Nakamoto. En wei är den minsta enheten av Ether, inte Bitcoin."
+ },
+ "d_crypto_42": {
+  "q": "Vad är en krypto-airdrop?",
+  "options": [
+   "En avgift som betalas för att flytta mynt från en wallet till en annan",
+   "Gratis tokens som skickas till många wallets, ofta för att marknadsföra ett mynt",
+   "Ett plötsligt ras i priset på alla mynt samtidigt",
+   "Ett sätt att förvara mynt offline på ett papperskort"
+  ],
+  "explanation": "Projekt delar ibland ut gratis tokens för att sprida ordet. Var försiktig: falska airdrops är ett vanligt trick för att få folk att koppla sin wallet till en bluffsajt."
+ },
+ "d_income_31": {
+  "q": "Vad är inflation?",
+  "options": [
+   "En allmän prisuppgång över tid",
+   "En uppgång i priset på en aktie",
+   "Räntan som en bank ger på sparande",
+   "En skatt som tas på köp i butiker"
+  ],
+  "explanation": "Inflation betyder att samma pengar köper lite mindre varje år. Om priserna stiger 5% om året kostar något som kostar 100 NT nu ungefär 105 NT ett år senare."
+ },
+ "d_income_32": {
+  "q": "Vad är fasträntesparande på en bank?",
+  "options": [
+   "Ett konto som du kan ta ut pengar från när som helst",
+   "En avgift som banken tar varje månad för att förvara dina pengar",
+   "Ett lån som banken ger dig för att köpa aktier på marknaden",
+   "Pengar som låses in under en bestämd tid till en bestämd ränta"
+  ],
+  "explanation": "Med fasträntesparande går du med på att låta pengarna ligga, till exempel ett år, och får en känd ränta i gengäld. Att ta ut dem i förtid kan kosta dig en del av räntan."
+ },
+ "d_income_33": {
+  "q": "En aktie stiger från 50 NT till 54 NT under ett år och ger också en utdelning på 1 NT. Vad är din totalavkastning?",
+  "options": [
+   "8%",
+   "2%",
+   "10%",
+   "5%"
+  ],
+  "explanation": "Totalavkastning räknar både prisuppgången och inkomsten. 4 NT i prisuppgång plus 1 NT i utdelning är 5 NT, och 5 delat med 50 är 10%."
+ },
+ "d_income_34": {
+  "q": "Vad kallas den regelbundna räntebetalningen på en obligation ofta?",
+  "options": [
+   "En utdelning",
+   "En kupong",
+   "En premie",
+   "En spread"
+  ],
+  "explanation": "Gamla pappersobligationer hade kuponger som man klippte av och lämnade in för att få varje betalning, och namnet blev kvar. Utdelningar betalas på aktier, inte obligationer."
+ },
+ "d_income_35": {
+  "q": "Vad brukar hända med priset på befintliga obligationer när räntorna stiger?",
+  "options": [
+   "Det brukar stiga",
+   "Det förblir alltid detsamma",
+   "Det fördubblas direkt",
+   "Det brukar falla"
+  ],
+  "explanation": "Nya obligationer ger nu mer, så äldre obligationer med lägre ränta blir mindre lockande. Deras priser sjunker tills deras avkastning ungefär matchar de nya räntorna."
+ },
+ "d_income_36": {
+  "q": "Ett bolag ger en utdelning på 1.50 NT per aktie två gånger om året. Du har 40 aktier. Vad får du på ett år?",
+  "options": [
+   "60 NT",
+   "120 NT",
+   "80 NT",
+   "150 NT"
+  ],
+  "explanation": "Varje utbetalning är 1.50 NT gånger 40 aktier, vilket är 60 NT. Två utbetalningar om året blir 120 NT."
+ },
+ "d_income_37": {
+  "q": "Vad menas med passiv inkomst?",
+  "options": [
+   "Pengar du tjänar på ett extrajobb efter skolan",
+   "Pengar som tappar värde för att ingen använder dem",
+   "Pengar som kommer in utan dagligt arbete, som ränta",
+   "Pengar som ett bolag är skyldigt dig men inte betalat än"
+  ],
+  "explanation": "Ränta, utdelningar och hyra är exempel på passiv inkomst. Den kräver oftast att pengar eller arbete läggs in först, och den är sällan riskfri."
+ },
+ "d_income_38": {
+  "q": "Vad är en extrautdelning?",
+  "options": [
+   "En engångsbetalning extra, utöver de vanliga",
+   "En utdelning som bara betalas till bolagets chefer",
+   "En utdelning som utlovas att växa varje år",
+   "En betalning som aktieägarna gör till bolaget"
+  ],
+  "explanation": "Ett bolag med pengar över, kanske efter att ha sålt en del av verksamheten, kan ge en extrautdelning en gång. Aktieägarna ska inte räkna med att den upprepas."
+ },
+ "d_income_39": {
+  "q": "Ett bolag har en utdelningsandel på 40%. Vad betyder det?",
+  "options": [
+   "Dess aktiepris har stigit 40% i år",
+   "Det delar ut 40% av sin vinst som utdelning",
+   "Det behåller 40% av vinsten och delar ut resten",
+   "40% av dess aktieägare får en utdelning"
+  ],
+  "explanation": "Utdelningsandelen är den del av vinsten som går till aktieägarna som utdelning. Vid 40% behåller bolaget de andra 60% för att driva och utveckla verksamheten."
+ },
+ "d_income_40": {
+  "q": "Centralbanker, som Sydafrikas centralbank med sin reporänta, sätter en styrränta. Vad används den främst till?",
+  "options": [
+   "Att sätta priset på varje aktie på börsen",
+   "Att bestämma hur mycket varje bolag ger i utdelning",
+   "Att styra kostnaden för att låna och hålla inflationen i schack",
+   "Att låsa värdet på varje mynt på kryptobörser"
+  ],
+  "explanation": "En höjd ränta gör det dyrare att låna, vilket brukar dämpa konsumtionen och bromsa prisuppgångar. En sänkning gör tvärtom. Den påverkar lån, sparande och marknader, men sätter inget aktiepris."
+ },
+ "d_income_41": {
+  "q": "Du lånar 1,000 NT med 20% ränta om året och betalar inget tillbaka. Hur mycket ränta är du skyldig efter ett år?",
+  "options": [
+   "200 NT",
+   "20 NT",
+   "120 NT",
+   "1,200 NT"
+  ],
+  "explanation": "20% av 1,000 NT är 200 NT. Ränta jobbar emot dig när du lånar, och därför kan dyra skulder växa snabbt."
+ },
+ "d_mindset_31": {
+  "q": "Vad är förankring när man investerar?",
+  "options": [
+   "Att köpa mer av en aktie varenda gång priset faller",
+   "Att behålla samma aktier i många år",
+   "Att kopiera affärerna hos en känd investerare",
+   "Att låsa sig vid en siffra, som priset du betalade"
+  ],
+  "explanation": "Förankring är när en siffra, som ditt köppris eller en gammal topp, fastnar i huvudet och styr ditt val. Marknaden vet inte och bryr sig inte om vad du betalade."
+ },
+ "d_mindset_32": {
+  "q": "Varför sätta ett mål innan du investerar, som att spara 2,000 NT till en laptop till nästa år?",
+  "options": [
+   "Det garanterar att marknaden stiger i tid",
+   "Det betyder att du aldrig behöver kolla dina innehav",
+   "Det låter dig slippa betala avgifter på dina affärer",
+   "Det hjälper dig välja hur mycket risk och tid som passar"
+  ],
+  "explanation": "Pengar som behövs snart ska inte ligga i något som kan falla vid fel tillfälle. Ett tydligt mål och datum hjälper dig välja vettiga investeringar för de pengarna."
+ },
+ "d_mindset_33": {
+  "q": "En rubrik skriker att marknaderna har kraschat. Du kollar, och indexet är ner 1.5% i dag. Vad är en lugn tolkning?",
+  "options": [
+   "Ett fall på 1.5% betyder att en lång nedgång definitivt har börjat",
+   "Ett fall på 1.5% är en ganska normal daglig rörelse",
+   "Du borde sälja allt innan det faller mer",
+   "Rubriker har alltid exakt rätt om storleken"
+  ],
+  "explanation": "Marknader rör sig ofta 1% eller 2% på en dag. Dramatiska rubriker fångar uppmärksamhet; att kolla de faktiska siffrorna hjälper dig reagera på fakta i stället för på bruset."
+ },
+ "d_mindset_34": {
+  "q": "Varför jämföra dina resultat med ett index i stället för med en kompis bästa affär?",
+  "options": [
+   "Ett index slår alltid varenda investerare",
+   "En kompis affärer är aldrig äkta eller ärliga",
+   "Ett index visar vad en enkel spridning av aktier gjorde",
+   "Index går alltid upp under varje enskilt handelsår"
+  ],
+  "explanation": "Ett index är en rättvis måttstock: det visar vad du kunde ha tjänat genom att bara äga en bred spridning under samma tid. En tursam affär är ingen rättvis jämförelse."
+ },
+ "d_mindset_35": {
+  "q": "Vad betyder uttrycket 'tid på marknaden slår att tajma marknaden'?",
+  "options": [
+   "Att vara investerad i flera år betyder mer än den perfekta dagen",
+   "Du ska bara handla vid en exakt tid varje dag",
+   "Marknader är öppna längre än de flesta tror",
+   "Att sälja snabbt är alltid bättre än att behålla aktier år efter år"
+  ],
+  "explanation": "Ingen kan pålitligt välja de bästa dagarna att köpa och sälja. Investerare som stannar kvar genom upp- och nedgångar brukar klara sig bättre än de som hoppar in och ut."
+ },
+ "d_mindset_36": {
+  "q": "Du gick med vinst på en affär som du inte riktigt förstod. Vad är den bästa lärdomen?",
+  "options": [
+   "Du har uppenbarligen en talang för att välja vinnare",
+   "Ett bra resultat bevisar inte att beslutet var bra",
+   "Du borde göra samma sak igen, fast större",
+   "Att förstå en affär behövs aldrig egentligen"
+  ],
+  "explanation": "Tur kan få ett dåligt val att sluta bra, och otur kan förstöra ett bra. Bedöm beslut efter skälen bakom dem, inte bara efter hur de slutade."
+ },
+ "d_mindset_37": {
+  "q": "Varför kan det vara riskabelt att jaga aktierna högst upp på dagens lista över största rörelser?",
+  "options": [
+   "Aktier på den listan förbjuds från att handlas i morgon",
+   "Listor över rörelser visar bara aktier som gått ner",
+   "Stora hopp kan komma med stora risker och kan vända",
+   "Appen väljer de aktierna för att få dig att förlora pengar"
+  ],
+  "explanation": "En aktie som hoppade 20% i dag har redan rört sig, ofta på nyheter eller hype. Priser som stiger väldigt snabbt kan falla lika snabbt, så en stor rörelse är ett skäl att titta närmare, inte att stressa."
+ },
+ "d_mindset_38": {
+  "q": "Du sätter ett mål att lära dig en ny idé i veckan i stället för att försöka vinna varje affär. Varför är det ett bra mål?",
+  "options": [
+   "Lärandemål gör varje affär till en vinnare",
+   "Vinnande affärer är inte viktiga alls",
+   "Marknaden belönar folk som läser mer",
+   "Du styr ditt lärande, inte marknaden"
+  ],
+  "explanation": "Ingen styr vad priserna gör härnäst. Mål om dina egna vanor och ditt lärande är sådana du faktiskt kan nå, och de gör dig till en bättre investerare med tiden."
+ },
+ "d_mindset_39": {
+  "q": "Varför kolla mer än en källa innan du tror på en historia om en aktie?",
+  "options": [
+   "En källa kan ha fel, vara partisk eller inaktuell",
+   "Nyheter om aktier är alltid falska",
+   "Den första källan du ser är alltid betald",
+   "Fler källor betyder att priserna stiger"
+  ],
+  "explanation": "Även ärliga källor gör misstag, och vissa inlägg skrivs för att flytta ett pris. Att kolla en andra eller tredje pålitlig källa hjälper dig upptäcka fel och vinklingar."
+ },
+ "d_mindset_40": {
+  "q": "Vad är övertrading?",
+  "options": [
+   "Att köpa en aktie till ett högre pris än du ville",
+   "Att behålla en aktie längre än ett år",
+   "Att handla mer än en sorts investering",
+   "Att handla mycket oftare än din plan kräver"
+  ],
+  "explanation": "Övertrading kommer ofta från tristess eller spänning snarare än från ett skäl. Varje affär lägger till kostnader och risker för misstag, så fler affärer betyder sällan bättre resultat."
+ },
+ "d_mindset_41": {
+  "q": "Någon säger 'den här gången är det annorlunda' om en marknad som har rusat. Varför är erfarna investerare på sin vakt mot det uttrycket?",
+  "options": [
+   "Det är en juridisk varning om att priserna kommer att falla",
+   "Det hörs ofta nära toppen av en bubbla",
+   "Det betyder att marknaden snart stänger",
+   "Det sägs bara av tillsynsmyndigheterna"
+  ],
+  "explanation": "När priser stiger långt över vad företagen tjänar hävdar folk ofta att de gamla reglerna inte längre gäller. Historien visar att den tron har kommit före många kraftiga fall."
+ },
+ "d_orders_32": {
+  "q": "Vad är en akties köpkurs (bid)?",
+  "options": [
+   "Det högsta pris en köpare erbjuder just nu",
+   "Priset bolaget betalade när det först noterades",
+   "Det lägsta pris en säljare accepterar just nu",
+   "Priset som aktien stängde på i går"
+  ],
+  "explanation": "Köpkursen är vad köpare vill betala, och säljkursen (ask) är vad säljare vill ha. Om du säljer direkt med en marknadsorder får du oftast ungefär köpkursen."
+ },
+ "d_orders_33": {
+  "q": "Du lägger en säljlimit på 30 NT medan aktien handlas för 33 NT. Vad brukar hända?",
+  "options": [
+   "Den väntar tills priset faller till 30 NT",
+   "Appen nekar den som ett misstag",
+   "Den säljer direkt, till ungefär 33 NT",
+   "Den säljer till exakt 30 NT direkt"
+  ],
+  "explanation": "En säljlimit betyder sälj på 30 NT eller bättre. Köparna betalar redan ungefär 33 NT, vilket är bättre än din limit, så ordern går igenom direkt nära det priset."
+ },
+ "d_orders_34": {
+  "q": "Vad är en släpande stop (trailing stop)?",
+  "options": [
+   "En stop som faller varje gång aktiens pris faller",
+   "En order som köper fler aktier varje gång priset sjunker",
+   "En stop som bara fungerar efter att marknaden stängt",
+   "En stop som stiger när priset stiger, med ett fast avstånd"
+  ],
+  "explanation": "En släpande stop följer priset uppåt men flyttas aldrig nedåt. Den försöker säkra en del av en vinst: om priset faller tillbaka med det bestämda avståndet säljer stoppen."
+ },
+ "d_orders_35": {
+  "q": "Din släpande stop ligger 10% under det högsta priset som nåtts. Aktien klättrar från 50 NT till 70 NT. Var ligger stoppen nu?",
+  "options": [
+   "63 NT",
+   "45 NT",
+   "60 NT",
+   "70 NT"
+  ],
+  "explanation": "Det högsta priset är nu 70 NT. 10% av 70 NT är 7 NT, så stoppen ligger på 70 - 7 = 63 NT."
+ },
+ "d_orders_36": {
+  "q": "Vad betyder det när en order har gått igenom delvis?",
+  "options": [
+   "Ordern avbröts halvvägs",
+   "Bara en del av aktierna har handlats hittills",
+   "Du betalade bara en del av avgiften för ordern",
+   "Appen skickade ordern till två börser"
+  ],
+  "explanation": "Om du vill ha 100 aktier och bara 60 finns till ditt pris handlas 60 och de andra 40 väntar. Stora ordrar i lugna aktier går ofta igenom i omgångar."
+ },
+ "d_orders_37": {
+  "q": "Du köper 20 aktier för 15 NT och senare 20 till för 25 NT. Vad är ditt snittpris per aktie?",
+  "options": [
+   "15 NT",
+   "25 NT",
+   "20 NT",
+   "40 NT"
+  ],
+  "explanation": "Du betalade 300 NT plus 500 NT, vilket är 800 NT för 40 aktier. 800 delat med 40 är 20 NT per aktie."
+ },
+ "d_orders_38": {
+  "q": "Du avbryter en limitorder som inte gått igenom än. Vad händer?",
+  "options": [
+   "Den går igenom direkt till marknadspris",
+   "Den görs om till en stop-loss-order",
+   "Den ligger kvar till nästa dag",
+   "Den tas bort innan några aktier handlas"
+  ],
+  "explanation": "En öppen order kan avbrytas när som helst innan den handlas. Aktier som redan handlats i en delvis genomförd order ångras inte."
+ },
+ "d_orders_39": {
+  "q": "En akties köpkurs (bid) är 9.95 NT och säljkurs (ask) 10.05 NT. Du lägger en marknadsorder för köp. Runt vilket pris går den igenom?",
+  "options": [
+   "9.95 NT",
+   "10.05 NT",
+   "10.00 NT",
+   "9.90 NT"
+  ],
+  "explanation": "En marknadsorder för köp tar det bästa pris säljarna begär, vilket är säljkursen 10.05 NT. Att sälja till marknadspris skulle i stället ge köpkursen 9.95 NT."
+ },
+ "d_orders_40": {
+  "q": "Du säljer 30 aktier för 12 NT styck. Hur mycket får du, före avgifter?",
+  "options": [
+   "360 NT",
+   "42 NT",
+   "300 NT",
+   "400 NT"
+  ],
+  "explanation": "Multiplicera aktierna med priset: 30 gånger 12 NT är 360 NT. En eventuell avgift dras sedan från det beloppet."
+ },
+ "d_orders_41": {
+  "q": "En dagsorder har inte gått igenom när marknaden stänger. Vad händer med den?",
+  "options": [
+   "Den går igenom till stängningskursen ändå",
+   "Den blir en marknadsorder nästa dag",
+   "Den avbryts i slutet av dagen",
+   "Den ligger kvar tills du avbryter den"
+  ],
+  "explanation": "En dagsorder lever bara den handelsdagen. En order som ska ligga kvar längre behöver i stället vara en order som gäller tills den avbryts."
+ },
+ "d_orders_42": {
+  "q": "Du sätter en stop-loss på 45 NT för en aktie du köpte för 50 NT. Om priserna rör sig jämnt, hur mycket planerar du som mest att förlora per aktie?",
+  "options": [
+   "Ungefär 45 NT",
+   "Ungefär 50 NT",
+   "Ungefär 10 NT",
+   "Ungefär 5 NT"
+  ],
+  "explanation": "Avståndet mellan ditt köppris och stoppen är 50 - 45 = 5 NT. Om priset hoppar förbi stoppen kan försäljningen gå igenom lägre, så det här är en plan, inte ett löfte."
+ },
+ "d_risk_32": {
+  "q": "Du har fyra aktier, var och en 25% av din portfölj. En fördubblas och de andra tre rör sig inte. Hur mycket stiger hela portföljen?",
+  "options": [
+   "100%",
+   "50%",
+   "25%",
+   "4%"
+  ],
+  "explanation": "Aktien som fördubblades steg 100% på en fjärdedel av dina pengar. 100% av 25% är 25% av hela portföljen."
+ },
+ "d_risk_33": {
+  "q": "Vad är en drawdown?",
+  "options": [
+   "Fallet från en topp till en senare botten",
+   "Pengar du tar ut från ditt konto",
+   "Avgiften som tas när du säljer",
+   "Den första dagen en aktie är noterad"
+  ],
+  "explanation": "Om en portfölj klättrar till 1,000 NT och sedan sjunker till 800 NT är drawdownen 20%. Den mäter hur djupa fallen på vägen har varit."
+ },
+ "d_risk_34": {
+  "q": "Två portföljer startade med 1,000 NT var. Den ena föll 10%, den andra föll 100 NT. Vilken förlorade mest?",
+  "options": [
+   "Den som föll 10%",
+   "Ingen, båda förlorade 100 NT",
+   "Den som föll 100 NT",
+   "Det går inte att avgöra av det här"
+  ],
+  "explanation": "10% av 1,000 NT är 100 NT, så båda förlorade lika mycket. Procent och NT är två sätt att beskriva samma rörelse."
+ },
+ "d_risk_35": {
+  "q": "Varför kan ett bolag med väldigt stora skulder vara mer riskabelt att äga?",
+  "options": [
+   "Dess skuldbetalningar måste göras även när försäljningen faller",
+   "Skulder trycker alltid upp dess aktiepris",
+   "Långivare får betalt först efter aktieägarna",
+   "Stora skulder är förbjudna för noterade bolag"
+  ],
+  "explanation": "Räntor och amorteringar måste betalas både bra och dåliga år. Om försäljningen sjunker kan pengarna som blir kvar till aktieägarna krympa snabbt, och i värsta fall kan bolaget gå under."
+ },
+ "d_risk_36": {
+  "q": "Du köper aktier som är noterade i ett annat land. Vad är valutarisk?",
+  "options": [
+   "Det andra landet kan förbjuda dig att sälja aktierna",
+   "Utländska aktier har alltid högre avgifter än inhemska",
+   "Din bank kan vägra hålla en utländsk valuta åt dig",
+   "Växelkursrörelser kan ändra vad de är värda för dig"
+  ],
+  "explanation": "Även om aktiepriset står still ändrar en förändrad växelkurs dess värde i din egen valuta. Det kan hjälpa eller stjälpa."
+ },
+ "d_risk_37": {
+  "q": "Vad betyder det att ombalansera en portfölj?",
+  "options": [
+   "Att sälja alla aktier och ha kontanter",
+   "Att handla tillbaka till den mix du planerade",
+   "Att flytta alla pengar till en aktie",
+   "Att kolla dina priser en gång varje dag"
+  ],
+  "explanation": "När priserna rör sig glider din mix bort från din plan. Att ombalansera betyder att sälja lite av det som växt och köpa lite av det som krympt för att komma tillbaka till den mix du valt."
+ },
+ "d_risk_38": {
+  "q": "Din plan är hälften aktier och hälften kontanter, 500 NT var. Aktierna stiger till 700 NT. Vad skulle det innebära att ombalansera till hälften var?",
+  "options": [
+   "Sälja aktier för 200 NT, så att det blir 500 NT i varje",
+   "Köpa aktier för 200 NT till med en del av kontanterna",
+   "Sälja aktier för 100 NT, så att det blir 600 NT i varje",
+   "Sälja alla aktier och behålla alla 1,200 NT som kontanter"
+  ],
+  "explanation": "Totalen är nu 700 + 500 = 1,200 NT, så hälften är 600 NT. Att sälja aktier för 100 NT lämnar 600 NT i aktier och 600 NT i kontanter."
+ },
+ "d_risk_39": {
+  "q": "Vad är positionsstorlek?",
+  "options": [
+   "Att bestämma hur mycket pengar du lägger i varje affär",
+   "Att bestämma hur många bolag som finns på börsen",
+   "Att mäta hur högt ett ljus är i ett diagram",
+   "Att räkna ut hur länge du ska behålla en aktie"
+  ],
+  "explanation": "Positionsstorlek handlar om att inte satsa för mycket på en idé. Att hålla varje innehav i en rimlig storlek betyder att en dålig affär inte kan förstöra hela portföljen."
+ },
+ "d_risk_40": {
+  "q": "En regel säger att du aldrig ska riskera mer än 2% av ditt konto på en affär. Med 5,000 NT, vad är det mesta du skulle riskera?",
+  "options": [
+   "250 NT",
+   "100 NT",
+   "50 NT",
+   "1,000 NT"
+  ],
+  "explanation": "2% av 5,000 NT är 100 NT. Regler som den här håller varje enskild förlust så liten att du kan återhämta dig."
+ },
+ "d_risk_41": {
+  "q": "Vilken låntagare är oftast säkrast att låna ut pengar till?",
+  "options": [
+   "Ett helt nytt litet bolag",
+   "Ett bolag med enorma skulder",
+   "En stor, stabil stat",
+   "Ett mynt som lanserades förra veckan"
+  ],
+  "explanation": "Stora, stabila stater kan höja skatter och har lång historik av att betala tillbaka till långivare, så deras obligationer har oftast lägre risk. Lägre risk betyder oftast också lägre ränta."
+ },
+ "d_risk_42": {
+  "q": "Aktie A rör sig normalt 1% om dagen och Aktie B normalt 5%. Du har 100 NT i varje. En vanlig dag, vilken rör dina pengar mest?",
+  "options": [
+   "Aktie A, eftersom den är den stabilare aktien",
+   "Båda rör dina pengar lika mycket",
+   "Ingen, eftersom dagliga rörelser i snitt blir noll",
+   "Aktie B, ungefär 5 NT mot 1 NT"
+  ],
+  "explanation": "1% av 100 NT är 1 NT, och 5% av 100 NT är 5 NT. Ju mer en aktie svänger, desto större blir de dagliga upp- och nedgångarna i dina pengar."
+ },
+ "d_scams_32": {
+  "q": "Vad är en rug pull?",
+  "options": [
+   "Ett plötsligt fall på alla marknader samma morgon",
+   "En avgift som tas när du flyttar mynt till en ny wallet",
+   "En regel som pausar handeln efter ett stort prishopp",
+   "Skaparna av ett mynt tar köparnas pengar och försvinner"
+  ],
+  "explanation": "Vid en rug pull hajpar personerna bakom ett nytt mynt det, samlar in köparnas pengar, säljer sedan allt eller tömmer kassan och försvinner. Nya mynt med anonyma team har den här risken."
+ },
+ "d_scams_33": {
+  "q": "Vad är ett pyramidspel (Ponzi-upplägg)?",
+  "options": [
+   "En fond som följer de 40 största aktierna på en börs",
+   "En sparplan som staten försäkrar åt dig",
+   "Tidiga investerare får betalt med senare investerares pengar",
+   "Ett sätt att köpa aktier för små belopp varje månad"
+  ],
+  "explanation": "Ett Ponzi-upplägg låtsas tjäna avkastning men betalar bara gamla investerare med nya pengar. Det kollapsar när nya pengar slutar komma in, och de flesta förlorar."
+ },
+ "d_scams_34": {
+  "q": "Vad är SIM-swapping?",
+  "options": [
+   "En bedragare flyttar ditt nummer till sitt eget SIM-kort",
+   "Att byta till ett billigare mobilabonnemang varje år",
+   "Att dela ett SIM-kort med en familjemedlem",
+   "Att byta mynt mellan två wallets som du äger"
+  ],
+  "explanation": "Om en bedragare lurar ett telebolag att flytta ditt nummer till sitt SIM-kort får hen dina sms, inklusive inloggningskoder. En PIN-kod på ditt mobilabonnemang och koder från en app hjälper till att skydda dig."
+ },
+ "d_scams_35": {
+  "q": "Varför är en autentiseringsapp oftast säkrare än sms-koder för tvåstegsverifiering?",
+  "options": [
+   "Den gör att du aldrig behöver något lösenord alls",
+   "Koderna stannar på din enhet, inte på ditt nummer",
+   "Sms-koder skickas alltid till fel nummer",
+   "Autentiseringsappar får dela koder"
+  ],
+  "explanation": "Koder som skickas via sms kan stjälas om någon tar över ditt telefonnummer. En autentiseringsapp skapar koderna på din egen enhet, så en SIM-swap avslöjar dem inte."
+ },
+ "d_scams_36": {
+  "q": "En video visar en känd miljardär som gör reklam för en tradingapp, men läpparna matchar inte riktigt orden. Vad kan det vara?",
+  "options": [
+   "En vanlig reklam med långsam internetuppkoppling",
+   "En deepfake gjord för att lura tittarna",
+   "Ett bevis på att appen är officiellt godkänd",
+   "En liveintervju som går att lita på"
+  ],
+  "explanation": "Bedragare använder AI för att fejka videor där kända personer står bakom deras upplägg. Kolla personens officiella kanaler innan du tror på en sådan rekommendation."
+ },
+ "d_scams_37": {
+  "q": "En app som bara visar aktiepriser ber om att få läsa alla dina meddelanden och kontakter. Vad ska du tänka?",
+  "options": [
+   "Alla appar behöver den åtkomsten för att fungera ordentligt",
+   "Den måste vara säker eftersom den finns i en appbutik",
+   "Det är okej så länge appen är gratis att använda",
+   "Den vill ha mycket mer än den behöver, så var försiktig"
+  ],
+  "explanation": "Appar ska bara be om den åtkomst de behöver. En prisapp har ingen anledning att läsa dina meddelanden, och de kan innehålla inloggningskoder."
+ },
+ "d_scams_38": {
+  "q": "Varför är det riskabelt att logga in på ett konto med pengar via gratis offentligt wifi, som på ett kafé?",
+  "options": [
+   "Andra i det nätverket kan kanske snoka",
+   "Offentligt wifi tar en avgift för varje inloggning",
+   "Pengaappar är blockerade på alla offentliga wifi",
+   "Det gör att ditt kontosaldo visas fel"
+  ],
+  "explanation": "I ett öppet nätverk kan en bedragare sätta upp en falsk hotspot eller övervaka trafiken. Använd mobildata eller ett nätverk du litar på för allt som har med pengar eller lösenord att göra."
+ },
+ "d_scams_39": {
+  "q": "En webbadress börjar med https och visar ett hänglås. Vad säger det dig?",
+  "options": [
+   "Sajten har granskats och godkänts av staten",
+   "Sajten kan inte vara en bluff, eftersom bluffar saknar hänglåset",
+   "Anslutningen är krypterad, inte att sajten är ärlig",
+   "Sajten ägs av en bank eller en annan officiell aktör"
+  ],
+  "explanation": "Hänglåset betyder att data som skickas mellan dig och sajten är krypterad. Bluffsajter kan också få ett hänglås, så kolla ändå att adressen är exakt rätt."
+ },
+ "d_scams_40": {
+  "q": "En främling skickar en QR-kod och säger att du kan ta emot en betalning genom att skanna den. Vad bör du veta?",
+  "options": [
+   "Att skanna vilken QR-kod som helst är säkert på en ny telefon",
+   "Att skanna den kan öppna en falsk sida eller få dig att betala",
+   "Det är det vanliga sättet att ta emot betalningar",
+   "QR-koder kan bara öppna riktiga bankwebbplatser"
+  ],
+  "explanation": "En QR-kod är bara en dold länk. Bedragare använder dem för att skicka folk till falska inloggningssidor eller betalskärmar som tar pengar i stället för att ge."
+ },
+ "d_scams_41": {
+  "q": "Varför ska du hålla din telefon och dina appar uppdaterade?",
+  "options": [
+   "Uppdateringar täpper till säkerhetshål som angripare använder",
+   "Uppdateringar får dina aktier att stiga i värde",
+   "Gamla appar kan inte visa några priser alls",
+   "Uppdateringar raderar alla bluffmeddelanden åt dig"
+  ],
+  "explanation": "Många uppdateringar lagar svagheter som brottslingar har hittat. En telefon eller app som inte är uppdaterad är lättare att ta sig in i."
+ },
+ "d_scams_42": {
+  "q": "Vad är identitetsstöld?",
+  "options": [
+   "Att tappa telefonen på vägen hem från skolan",
+   "Att glömma lösenordet till ett av dina konton",
+   "Att välja ett smeknamn i stället för ditt riktiga namn på nätet",
+   "Att någon använder dina personuppgifter för att låtsas vara du"
+  ],
+  "explanation": "Med ditt namn, ID-nummer och andra uppgifter kan en brottsling öppna konton eller ta lån i ditt namn. Håll personuppgifter privata och strimla eller radera gamla dokument."
+ },
+ "d_scams_43": {
+  "q": "Du får ett oväntat mejl med en bilaga som heter invoice.exe. Vad ska du göra?",
+  "options": [
+   "Öppna den för att se vad du är skyldig",
+   "Skicka vidare den till dina kompisar så att de kan kolla",
+   "Inte öppna den, och radera den",
+   "Svara och fråga vem som skickade den"
+  ],
+  "explanation": "En fil som slutar på .exe är ett program, inte en faktura, och att öppna den kan installera skadlig kod. Oväntade bilagor är ett klassiskt sätt att ta sig in i enheter."
+ },
+ "d_basics_43": {
+  "q": "Vad är en CFD?",
+  "options": [
+   "En aktie som också ger utdelning varje månad",
+   "Ett lån från börsen för att köpa fler aktier",
+   "Ett kontrakt som betalar dig förändringen i ett pris",
+   "Ett mynt som följer guldpriset"
+  ],
+  "explanation": "CFD står för contract for difference, differenskontrakt. Du äger aldrig aktien: du och leverantören gör upp skillnaden mellan priset när du öppnar och priset när du stänger. I CFD-hubben är allt virtuella NT."
+ },
+ "d_basics_44": {
+  "q": "I CFD-hubben väljer du Faller. När tjänar du pengar?",
+  "options": [
+   "När priset går ner efter att du öppnat",
+   "När priset går upp efter att du öppnat",
+   "Bara om priset förblir exakt detsamma",
+   "När bolaget ger en utdelning"
+  ],
+  "explanation": "Faller är en kort affär: du vinner om priset sjunker efter att du öppnat, och förlorar om det stiger. Stiger är motsatsen."
+ },
+ "d_basics_45": {
+  "q": "Med en vanlig aktie vinner du bara när priset stiger. Vad lägger en CFD till?",
+  "options": [
+   "Ett löfte om att du inte kan förlora",
+   "Delägarskap i bolaget",
+   "En röst på bolagets årsstämma",
+   "Ett sätt att vinna när ett pris faller"
+  ],
+  "explanation": "En CFD låter dig välja vilken sida av ett pris som helst, Stiger eller Faller. Den ger dig ingen del av bolaget, ingen röst och inget skydd: en CFD kan förlora lika lätt som den kan vinna."
+ },
+ "d_risk_43": {
+  "q": "Vad gör hävstång med en affär?",
+  "options": [
+   "Gör bara vinsterna större, aldrig förlusterna",
+   "Gör både vinster och förluster större",
+   "Tar bort risken för en förlust",
+   "Sänker priset på aktien"
+  ],
+  "explanation": "Hävstång låter en liten insättning styra en större affär. Varje rörelse multipliceras, de dåliga lika mycket som de bra."
+ },
+ "d_risk_44": {
+  "q": "Du använder 4x hävstång och priset rör sig 5% mot dig. Ungefär vad händer med din insättning?",
+  "options": [
+   "Den sjunker ungefär 5%",
+   "Den sjunker ungefär 1%",
+   "Den växer ungefär 20%",
+   "Den sjunker ungefär 20%"
+  ],
+  "explanation": "Med 4x hävstång är din affär fyra gånger din insättning, så en rörelse på 5% mot dig kostar ungefär 4 x 5% = 20% av insättningen."
+ },
+ "d_risk_45": {
+  "q": "Med 10x hävstång, hur stor rörelse mot dig utplånar hela insättningen (före kostnader)?",
+  "options": [
+   "10%",
+   "1%",
+   "50%",
+   "100%"
+  ],
+  "explanation": "Vid 10x är affären tio gånger insättningen, så en rörelse på 10% mot dig förlorar 10 x 10% = 100% av den. I praktiken stängs affären innan det går så långt."
+ },
+ "d_risk_46": {
+  "q": "Vad är marginal på en CFD?",
+  "options": [
+   "Avgiften för att öppna ett aktiekonto",
+   "Avståndet mellan två ljus i ett diagram",
+   "Insättningen som håller en hävstångsaffär öppen",
+   "Det högsta pris en aktie nådde i dag"
+  ],
+  "explanation": "Marginal är pengarna du sätter in för att hålla en hävstångsaffär. Om förluster krymper den för mycket kan affären inte hållas öppen."
+ },
+ "d_risk_47": {
+  "q": "Förluster på din CFD har ätit upp större delen av din insättning. Vad kan hända sedan?",
+  "options": [
+   "Förlusten stryks",
+   "Affären stängs åt dig",
+   "Din hävstång höjs för att vinna tillbaka den",
+   "Affären väntar tills priset kommer tillbaka"
+  ],
+  "explanation": "När marginalen som är kvar blir för liten stängs affären automatiskt till dagens pris. Förlusten låses in, även om priset senare vänder."
+ },
+ "d_risk_48": {
+  "q": "Varför väljer många traders lägre hävstång än den högsta som erbjuds?",
+  "options": [
+   "Så att en vanlig dipp inte stänger deras affär",
+   "Eftersom låg hävstång ger en bonus",
+   "Eftersom låg hävstång inte har några kostnader alls",
+   "Eftersom hög hävstång bara fungerar på krypto"
+  ],
+  "explanation": "Priser svänger varje dag. Med hög hävstång kan även en vanlig dipp äta upp marginalen och stänga affären. Lägre hävstång ger priset utrymme att röra sig."
+ },
+ "d_orders_43": {
+  "q": "Vad är en take-profit-order?",
+  "options": [
+   "En order som köper mer varje månad",
+   "En order som stänger när priset faller till en linje",
+   "En order som avbryter en affär efter en dag",
+   "En order som stänger vid ett vinstmål du valt"
+  ],
+  "explanation": "En take-profit stänger din affär automatiskt när priset når målet du satt, så vinsten hamnar på kontot även om du inte tittar. Att stänga vid en linje under är en stop-loss."
+ },
+ "d_orders_44": {
+  "q": "Du öppnar Stiger på 50 och sätter en take-profit på 55. När stänger den?",
+  "options": [
+   "När priset faller till 45",
+   "När priset stiger till 55",
+   "När priset faller tillbaka till 50",
+   "I slutet av dagen, oavsett pris"
+  ],
+  "explanation": "En Stiger-affär vinner när priset klättrar, så dess take-profit ligger över öppningspriset. När priset når 55 stängs affären med vinsten."
+ },
+ "d_orders_45": {
+  "q": "Du öppnar Faller på 200. Var ska en take-profit ligga?",
+  "options": [
+   "Över 200",
+   "Exakt på 200",
+   "Under 200",
+   "Var som helst, riktningen spelar ingen roll"
+  ],
+  "explanation": "En Faller-affär vinner när priset sjunker, så dess vinstmål ligger under öppningspriset, till exempel på 180."
+ },
+ "d_orders_46": {
+  "q": "Du öppnar Faller på 200. Var ska din stop-loss ligga?",
+  "options": [
+   "Över 200",
+   "Under 200",
+   "Exakt på 200",
+   "Du kan inte sätta en på en Faller-affär"
+  ],
+  "explanation": "På en Faller-affär är ett stigande pris förlusten, så stop-lossen ligger över öppningspriset, till exempel på 210. Det är spegelbilden av en Stiger-affär."
+ },
+ "d_orders_47": {
+  "q": "En affär har en stop-loss på 90 och en take-profit på 120. Priset når 120 först. Vad händer?",
+  "options": [
+   "Den stänger på 90 med förlust",
+   "Båda utlöses och tar ut varandra",
+   "Den stänger på 120 med vinst",
+   "Inget förrän den också når 90"
+  ],
+  "explanation": "Den linje som priset når först stänger affären. När den har stängt på 120 har stop-lossen på 90 inget kvar att skydda."
+ },
+ "d_orders_48": {
+  "q": "Varför sätta en stop-loss på en hävstångsaffär?",
+  "options": [
+   "För att göra hävstången större på nästa affär",
+   "För att begränsa förlusten innan insättningen tar slut",
+   "För att hindra priset från att röra sig",
+   "För att få ut en utdelning"
+  ],
+  "explanation": "Hävstång får förluster att växa snabbt. En stop-loss stänger affären på en nivå du valt, så en enda dålig rörelse kan inte ta hela insättningen."
+ }
+}

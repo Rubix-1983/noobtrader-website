@@ -1,0 +1,3912 @@
+{
+ "d_basics_01": {
+  "q": "O ní ìpín 3 nínú ilé-iṣẹ́ kọfí kan tó ní ọ̀pọ̀ ṣọ́ọ̀bù. O wọ ọ̀kan nínú ṣọ́ọ̀bù rẹ̀, o sì ní kí wọ́n jẹ́ kí o gbé ẹ̀rọ kọfí kan lọ sílé, nítorí pé o jẹ́ ọ̀kan lára àwọn tó ni ín. Kí ló burú nínú ìyẹn?",
+  "options": [
+   "Kò sí ohun tó burú, àwọn olóhun lè kó ohun-ìní ilé-iṣẹ́",
+   "Ìpín di ti ẹ nìkan lẹ́yìn tí o bá ti ní in fún ọdún kan",
+   "O ni apá kan nínú ilé-iṣẹ́ náà, kì í ṣe ẹ̀rọ rẹ̀ tààrà",
+   "O nílò ó kéré tán ìpín 100 kí o tó lè ṣe bẹ́ẹ̀"
+  ],
+  "explanation": "Ilé-iṣẹ́ náà ló ni ẹ̀rọ rẹ̀, ṣọ́ọ̀bù rẹ̀ àti ọjà rẹ̀, ìpín sì ń fún ọ ní ẹ̀tọ́ lórí ilé-iṣẹ́ náà lódindi: ìbò kan, àti èrè èyíkéyìí tí ó bá yàn láti pín. Kò fún ọ ní ẹ̀tọ́ láti kó ẹrù rẹ̀ lọ."
+ },
+ "d_basics_02": {
+  "q": "Ilé-iṣẹ́ búrẹ́dì kan nílò mílíọ̀nù 40 NT láti ṣí ẹ̀ka tuntun. Ó rí owó náà nípa títa ìpín tuntun fún àwọn olùdókòwò dípò yíyá owó ní báńkì. Kí ni ilé-iṣẹ́ búrẹ́dì náà fi ṣe pàṣípààrọ̀?",
+  "options": [
+   "Kò ní san owó náà padà láé, ṣùgbọ́n ó ń pín ìní rẹ̀",
+   "Ó gbọ́dọ̀ san owó náà padà lóṣooṣù pẹ̀lú èlé lórí rẹ̀",
+   "Ó ṣì ni gbogbo rẹ̀, kò sì ní san nǹkankan padà rárá",
+   "Ó gbọ́dọ̀ ra àwọn ìpín náà padà láàárín oṣù méjìlá"
+  ],
+  "explanation": "Títa ìpín ń mú owó wọlé tí ilé-iṣẹ́ kò ní láti san padà láé, kò dà bí gbèsè. Iye tí ó ná a ni ìpín-ìní tí ó dín kù (dilution): àwọn olóhun àkọ́kọ́ ní apá tí ó kéré sí i nínú iṣẹ́ kan náà báyìí."
+ },
+ "d_basics_03": {
+  "q": "O ra ìpín 200 NT nínú ilé-iṣẹ́ tó ń ṣe mọ́tò, tí ó ti wà lórí ọjà ìpín fún ọ̀pọ̀ ọdún. Ta ló gba 200 NT rẹ gan-an?",
+  "options": [
+   "Ilé-iṣẹ́ mọ́tò náà, tí yóò fi owó náà ṣe mọ́tò sí i",
+   "Olùdókòwò mìíràn tí ó ń ta àwọn ìpín kan náà yẹn",
+   "Ọjà ìpín (exchange), tí ó gbà á bí owó iṣẹ́ tirẹ̀",
+   "Ìjọba, tí ó máa dì í mú títí o fi tún tà á"
+  ],
+  "explanation": "Ilé-iṣẹ́ kan máa ń gba owó kìkì nígbà tí òun fúnra rẹ̀ bá ta ìpín tuntun, èyí tí ó ti ṣẹlẹ̀ ní ọ̀pọ̀ ọdún sẹ́yìn fún ilé-iṣẹ́ tó ti pẹ́ lórí ọjà. Lẹ́yìn ìyẹn, àwọn ìpín kan náà ń yí ọwọ́ padà láàárín àwọn olùdókòwò, nítorí náà owó rẹ ń lọ sọ́dọ̀ ẹni tí ó tà wọ́n fún ọ."
+ },
+ "d_basics_04": {
+  "q": "Ẹnìkan sọ fún ọ pé ọjà ìpín (exchange) ló ń pinnu ní òwúrọ̀ kọ̀ọ̀kan iye tí ìpín kọ̀ọ̀kan máa jẹ́ lọ́jọ́ náà. Kí ló dé tí ìyẹn kò fi tọ̀nà?",
+  "options": [
+   "Exchange ń dá iye owó lẹ́ẹ̀kan lọ́sẹ̀, kì í ṣe ní òwúrọ̀",
+   "Àwọn ọ̀gá ilé-iṣẹ́ kọ̀ọ̀kan ló ń dá iye ìpín tiwọn",
+   "Ìjọba ló ń dá iye owó gbogbo ilé-iṣẹ́ lórí ọjà",
+   "Iye owó ń wá láti àdéhùn àwọn olùrà àti olùtà"
+  ],
+  "explanation": "Exchange jẹ́ ibi tí wọ́n ti ń so àṣẹ rírà àti títà pọ̀, kì í ṣe ìgbìmọ̀ tí ó ń dá iye owó. Iye tí o rí jẹ́ ohun tí olùrà àti olùtà tó kẹ́yìn fohùn ṣọ̀kan lé lórí, kò ju bẹ́ẹ̀ lọ."
+ },
+ "d_basics_05": {
+  "q": "Ìpín Ilé-iṣẹ́ A jẹ́ 800 NT, ìpín Ilé-iṣẹ́ B sì jẹ́ 20 NT. Ilé-iṣẹ́ wo ló níye lórí jù lápapọ̀?",
+  "options": [
+   "Ilé-iṣẹ́ A, nítorí pé iye ìpín rẹ̀ ga jù lọ",
+   "Ilé-iṣẹ́ B, nítorí pé ìpín olówó-pọ́ọ́kú ń tà jù",
+   "O kò lè mọ̀ títí o fi mọ iye ìpín tí ọ̀kọ̀ọ̀kan ní",
+   "Wọ́n gbọ́dọ̀ níye kan náà bí méjèèjì bá wà lórí ọjà"
+  ],
+  "explanation": "Iye gbogbo ilé-iṣẹ́ kan jẹ́ iye ìpín rẹ̀ tí a fi iye gbogbo ìpín tí ó wà sọ di púpọ̀, nítorí náà iye ìpín nìkan kò yanjú nǹkankan. Iye ìpín tí ó ga lè kàn túmọ̀ sí pé wọ́n gé ilé-iṣẹ́ náà sí apá díẹ̀ tí ó tóbi."
+ },
+ "d_basics_06": {
+  "q": "Ìpín ilé-iṣẹ́ kan jẹ́ 60 NT. Ó ṣe split méjì-fún-ọ̀kan, nítorí náà gbogbo ẹni tó ní ìpín ní ìlọ́po méjì ìpín, ọ̀kọ̀ọ̀kan sì jẹ́ 30 NT. Kí ló ṣẹlẹ̀ sí iye ohun tí o ní?",
+  "options": [
+   "Ó ti di ìlọ́po méjì, nítorí pé ìpín rẹ ti pọ̀ sí i",
+   "Kò yí padà, iye kan náà ni wọ́n gé sí apá púpọ̀ sí i",
+   "Ó ti dín kù sí ìdajì, nítorí ìpín kọ̀ọ̀kan kò níye tó",
+   "Ó máa yí padà kìkì bí ilé-iṣẹ́ bá jèrè sí i lọ́dún tó ń bọ̀"
+  ],
+  "explanation": "Split ń yí iye apá tí wọ́n gé àkàrà sí padà, kì í ṣe ìtóbi àkàrà náà. Ìlọ́po méjì ìpín ní ìdajì iye owó jẹ́ ìpín-ìní kan náà nínú ilé-iṣẹ́ kan náà."
+ },
+ "d_basics_07": {
+  "q": "O ní ìpín lásán 50 nínú ẹgbẹ́ ilé-ìtajà ńlá (supermarket) kan. Èwo nínú ìwọ̀nyí ni níní wọn ń fún ọ ní tòótọ́?",
+  "options": [
+   "Ìbò lórí àwọn ọ̀ràn tí wọ́n gbé síwájú àwọn olóhun ní ìpàdé",
+   "Owó tí a ṣèlérí láti inú èrè ní gbogbo oṣù mẹ́ta",
+   "Ẹ̀tọ́ lábẹ́ òfin sí ẹ̀dínwó níbi ìsanwó ilé-ìtajà náà",
+   "Ohùn lórí ohun tí ẹ̀ka tó súnmọ́ ọ ń kó sórí pẹpẹ rẹ̀"
+  ],
+  "explanation": "Ìpín lásán sábà máa ń ní ìbò ní ìpàdé ilé-iṣẹ́, lórí ọ̀ràn bíi ta ló máa wà nínú ìgbìmọ̀ olùdarí. Wọn kò ṣèlérí ìsanwó kankan, wọn kò sì fún ọ ní agbára lórí bí wọ́n ṣe ń ṣe iṣẹ́ ojoojúmọ́."
+ },
+ "d_basics_08": {
+  "q": "O ní ìpín 100 NT nínú ilé-iṣẹ́ kan tí ó wó, tí ó sì jẹ àwọn olùpèsè rẹ̀ ní gbèsè ńlá. Kí ni èyí tó pọ̀ jù tí o lè pàdánù?",
+  "options": [
+   "Apá kan nínú gbèsè náà, tí a pín láàárín gbogbo olóhun ìpín",
+   "100 NT náà, pẹ̀lú dividend tí wọ́n ti san fún ọ tẹ́lẹ̀",
+   "Kò sí nǹkan, nítorí wọ́n ń san fún olóhun ìpín ṣáájú onígbèsè",
+   "100 NT tí o fi sínú rẹ̀, kò sì ju ìyẹn lọ"
+  ],
+  "explanation": "Àwọn olóhun ìpín ní ojúṣe tó ní ààlà (limited liability), nítorí náà ìpín lè já sí òdo ṣùgbọ́n gbèsè ilé-iṣẹ́ kì í di ti wọn fúnra wọn. Ìhà kejì àdéhùn yẹn ni pé àwọn olóhun ìpín ló kẹ́yìn nínú ìlà, lẹ́yìn àwọn ayánilówó àti olùpèsè."
+ },
+ "d_basics_09": {
+  "q": "Ilé-iṣẹ́ kan lórí ọjà kò kéde nǹkankan lónìí, kò sì yí nǹkankan padà nínú iṣẹ́ rẹ̀, síbẹ̀ iye ìpín rẹ̀ parí ní 3% nísàlẹ̀. Báwo ni ìyẹn ṣe ṣeé ṣe?",
+  "options": [
+   "Exchange dín iye owó kù láti fa àwọn olùrà tuntun mọ́ra",
+   "Ọ̀pọ̀ ènìyàn fẹ́ tà ju àwọn tó fẹ́ rà ní iye àtijọ́ lọ",
+   "Ìpín máa ń pàdánù díẹ̀ nínú iye rẹ̀ fúnra rẹ̀ lójoojúmọ́",
+   "Iye owó máa ń dín kù ní iye kan pàtó nígbà ìtìpa"
+  ],
+  "explanation": "Iye owó ń gbéra nítorí ohun tí àwọn olùrà àti olùtà ń ṣe gan-an, kì í ṣe ìròyìn ilé-iṣẹ́ nìkan. Bí kò bá sí ẹni tó ṣetán láti san iye àtijọ́, olùtà tí ó fẹ́ jáde ní láti gba iye tí ó kéré sí i."
+ },
+ "d_basics_10": {
+  "q": "Gbogbo ìṣòwò ní olùrà àti olùtà. Ìpín kan yí ọwọ́ padà ní 45 NT. Kí ni iye yẹn sọ fún ọ nípa àwọn méjèèjì?",
+  "options": [
+   "Àwọn méjèèjì retí pé iye náà máa gòkè láti ibí",
+   "Àwọn méjèèjì gbà pé ìpín kọ̀ọ̀kan níye tó bẹ́ẹ̀ gan-an",
+   "Kìkì pé ọ̀kọ̀ọ̀kan ṣetán láti ṣòwò ní iye yẹn",
+   "Òfin exchange ló fipá mú olùtà láti tà á"
+  ],
+  "explanation": "Ìṣòwò nílò àdéhùn lórí iye owó nìkan: ẹnìkan lè máa rà nítorí èrò ọkàn, nígbà tí ẹnìkejì kàn ń wá owó. Ìdí nìyẹn tí iye tí a rí fi jẹ́ ibi ìpàdé láàárín ènìyàn méjì, kì í ṣe ìdájọ́ lórí iye tí ilé-iṣẹ́ kan níye."
+ },
+ "d_charts_01": {
+  "q": "Àbẹ́là ọjọ́ kan ṣí ní NT 40, ó tì ní NT 43, èyí tó ga jù jẹ́ NT 45, èyí tó kéré jù sì jẹ́ NT 39. Iye wo ni ara (body) tí ó nípọn bò?",
+  "options": [
+   "NT 39 sí NT 45, gbogbo ààlà ọjọ́ náà",
+   "NT 40 sí NT 43, ìṣísílẹ̀ àti ìtìpa",
+   "NT 43 sí NT 45, apá òkè ọjọ́ náà",
+   "NT 39 sí NT 40, apá ìsàlẹ̀ ọjọ́ náà"
+  ],
+  "explanation": "Ara àbẹ́là ń bẹ̀rẹ̀ láti ìṣísílẹ̀ dé ìtìpa, nítorí náà ó bò NT 40 sí NT 43. Àwọn wick tínínrín ń fi ìyókù hàn, sókè dé NT 45 tó ga jù àti sísàlẹ̀ dé NT 39 tó kéré jù."
+ },
+ "d_charts_02": {
+  "q": "Ọ̀pá iye ìṣòwò (volume) lábẹ́ àbẹ́là òní ni ó ga jù lórí àtẹ gbogbo oṣù náà. Ní òun nìkan, kí ni ọ̀pá gíga yẹn sọ fún ọ?",
+  "options": [
+   "Iye ìpín náà gòkè dájúdájú lónìí",
+   "Iye ìpín náà lọ sílẹ̀ dájúdájú lónìí",
+   "Àwọn olùrà pọ̀ ju àwọn olùtà lọ gidigidi",
+   "Ọ̀pọ̀ ìpín ló yí ọwọ́ padà ní ọjọ́ náà"
+  ],
+  "explanation": "Volume ń ka àwọn ìpín tó yí ọwọ́ padà, kì í ṣe ọ̀nà tí wọ́n gbà lọ. Gbogbo ìṣòwò ní olùrà àti olùtà, nítorí náà ọ̀pá gíga túmọ̀ sí ọjọ́ tí ọwọ́ dí, kì í ṣe ọjọ́ ìṣẹ́gun."
+ },
+ "d_charts_03": {
+  "q": "Ìpín méjì parí ní 1% lókè. Ìpín A ní ara kékeré pẹ̀lú wick òkè gígùn, Ìpín B ní ara tó nípọn tí kò fẹ́rẹ̀ẹ́ ní wick. Kí ni ìyàtọ̀ yẹn fi hàn?",
+  "options": [
+   "Ìpín A lọ sókè gan-an lọ́jọ́ náà, lẹ́yìn náà wọ́n tì í padà",
+   "Ìpín A san dividend ní àárín ọjọ́ náà",
+   "Ìpín A yí ọwọ́ padà lọ́pọ̀ ìgbà ju Ìpín B lọ",
+   "Wọ́n ti gbọ́dọ̀ kọ iye ìtìpa Ìpín A sílẹ̀ ní àṣìṣe"
+  ],
+  "explanation": "Wick òkè gígùn ń sàmì sí ibi gíga tí iye owó dé tí kò lè dúró sí. Èrè ìtìpa kan náà, ọjọ́ ìṣòwò tí ó yàtọ̀ gidigidi, ohun tí wick wà fún láti fi hàn gan-an nìyẹn."
+ },
+ "d_charts_04": {
+  "q": "Ìpín kan ti gòkè láti NT 20 dé NT 30 láàárín oṣù mẹ́fà, ó ń mì síwá sẹ́yìn ní ọ̀pọ̀ ọ̀sẹ̀. Lónìí ó yọ̀ sílẹ̀ ní NT 0.40. Kí ni ìtumọ̀ tó tọ́?",
+  "options": [
+   "Ìgòkè náà ti parí, ọ̀nà rẹ̀ ti yí padà",
+   "Ọjọ́ ìsàlẹ̀ kékeré kan wà nínú mímì tó wọ́pọ̀",
+   "Ìpín náà ti ń sọ̀kalẹ̀ láti ìbẹ̀rẹ̀ pàá",
+   "Ìròyìn búburú ní ilé-iṣẹ́ ló fa ìsàlẹ̀ òní"
+  ],
+  "explanation": "Trend jẹ́ ìrísí lórí ọ̀pọ̀ ọjọ́ ìṣòwò, ariwo (noise) ni mímì kékeré nínú rẹ̀. Ìsàlẹ̀ NT 0.40 lórí ìpín tí ó ti jèrè NT 10 jẹ́ ariwo, kì í ṣe ìyípadà."
+ },
+ "d_charts_05": {
+  "q": "Ìpín kan ṣí ní 12% lókè ìtìpa àná, ó sì fi àlàfo ńlá sílẹ̀ lórí àtẹ. Kí ni àtẹ fúnra rẹ̀ sọ fún ọ nípa ìdí rẹ̀?",
+  "options": [
+   "Ilé-iṣẹ́ náà ti gbọ́dọ̀ kéde èrè tó lágbára gan-an",
+   "Olùdókòwò ńlá kan ti gbọ́dọ̀ ra ìpín púpọ̀",
+   "Àlàfo tó tóbi bẹ́ẹ̀ máa ń túmọ̀ sí ìfilọ̀ ìgbàlé",
+   "Kò sí nǹkan, àtẹ ń fi ohun tó ṣẹlẹ̀ hàn, kì í ṣe ìdí"
+  ],
+  "explanation": "Àtẹ jẹ́ àkọsílẹ̀ iye owó àti volume, nítorí náà ó ń fi ìgbésẹ̀ hàn ṣùgbọ́n kì í fi ìdí rẹ̀ hàn láé. Fún ìdí, o ní láti lọ wo ìròyìn, àbájáde ilé-iṣẹ́ tàbí ìkéde."
+ },
+ "d_charts_06": {
+  "q": "Ìpín ilé-iṣẹ́ ìwakùsà kékeré kan ṣòwò ìpín 200,000 lónìí, báńkì ńlá kan sì ṣòwò mílíọ̀nù 3. Báwo ló ṣe yẹ kí o pinnu bóyá volume ọ̀kankan nínú wọn ṣàjèjì?",
+  "options": [
+   "Fi ọ̀kọ̀ọ̀kan wé volume ojoojúmọ́ tó wọ́pọ̀ fún òun fúnra rẹ̀",
+   "Èyí tó ṣòwò ìpín púpọ̀ jù ló ní ọjọ́ tó ṣàjèjì jù",
+   "Fi àwọn méjèèjì wé volume gbogbo ọjà lápapọ̀",
+   "Volume ṣe pàtàkì kìkì fún ìpín tó ju NT 100 lọ"
+  ],
+  "explanation": "Volume ní ìtumọ̀ kìkì nígbà tí a bá fi wé ìpele tó wọ́pọ̀ fún ìpín náà fúnra rẹ̀. 200,000 lè jẹ́ ọjọ́ ńlá fún ìpín kékeré, ó sì lè jẹ́ ọjọ́ tó dákẹ́ rọ́rọ́ fún òmìrán."
+ },
+ "d_charts_07": {
+  "q": "Ìpín kan ti fò padà kúrò ní NT 12 ní ìgbà mẹ́ta ọ̀tọ̀ọ̀tọ̀. Kí ni àlàyé tó dára jù fún ìdí tí ìpele yẹn fi ń dúró?",
+  "options": [
+   "Exchange ń dí ìṣòwò èyíkéyìí lábẹ́ ìpele iye yẹn",
+   "Àwọn oníṣòwò tó pọ̀ tó ń wo NT 12 láti rà nígbà tó bá dé ibẹ̀",
+   "Ilé-iṣẹ́ náà gbọ́dọ̀ ra ìpín tirẹ̀ padà ní iye yẹn",
+   "A kò gbà kí iye owó lọ sílẹ̀ ní ọjọ́ mẹ́ta léraléra"
+  ],
+  "explanation": "Ìtìlẹ́yìn (support) ń dúró nítorí pé àwọn ènìyàn ń ṣiṣẹ́ lé e lórí, kì í ṣe nítorí pé ọjà gbọ́dọ̀ gbọ́ràn sí i. Ìdí nìyẹn tí ó fi ń já ní ìṣẹ́jú tí ọ̀pọ̀ nínú àwọn olùrà yẹn bá yí èrò wọn padà."
+ },
+ "d_charts_08": {
+  "q": "Lórí àtẹ ọdún kan, ìpín kan dà bí ìgòkè tí ó dúró ṣinṣin. Lórí àtẹ ìṣẹ́jú márùn-ún, ìpín kan náà dà bí rúdurùdu ìgòkè àti ìsọ̀kalẹ̀. Àtẹ wo ló tọ̀nà?",
+  "options": [
+   "Ti ìṣẹ́jú márùn-ún, ìwòran tímọ́tímọ́ ni òótọ́",
+   "Ti ọdún kan, ìwòran gbòòrò nìkan ni òótọ́",
+   "Méjèèjì, wọ́n ń fi iye kan náà hàn lórí àkókò tó yàtọ̀",
+   "Kò sí ọ̀kan, àtẹ tí kò bá ara mu ní dátà tó bàjẹ́"
+  ],
+  "explanation": "Iye owó kan náà, ìsúnmọ́ tó yàtọ̀. Àkókò tí o yàn ló ń pinnu ohun tó dà bí trend àti ohun tó dà bí ariwo, nítorí náà yan èyí tó bá bí o ṣe fẹ́ pẹ́ tó mu."
+ },
+ "d_charts_09": {
+  "q": "Ìpín kan gòkè kọjá ibi gíga rẹ̀ àtẹ̀yìnwá, ṣùgbọ́n ìsàlẹ̀ tó ṣáájú ìgòkè yẹn lọ sílẹ̀ ju ìsàlẹ̀ tó ṣáájú rẹ̀ lọ. Kí ni òtítọ́ láti sọ nípa trend náà?",
+  "options": [
+   "Ìgòkè tó ṣe kedere ni, ibi gíga tuntun yanjú rẹ̀",
+   "Ìsọ̀kalẹ̀ tó ṣe kedere ni, ìsàlẹ̀ tó kéré yanjú rẹ̀",
+   "Ìrísí náà dàpọ̀, nítorí náà kò sí trend tó mọ́ kedere",
+   "Iye owó gbọ́dọ̀ padà sí àárín ààlà rẹ̀ báyìí"
+  ],
+  "explanation": "Ìgòkè (uptrend) nílò òkè tó ga sí i àti ìsàlẹ̀ tó ga sí i papọ̀. Ìdajì kan láìsí èkejì jẹ́ àtẹ tí kò tíì pinnu, sísọ bẹ́ẹ̀ sì dára ju fífi orúkọ kan lé e lórí ní túlààsì."
+ },
+ "d_charts_10": {
+  "q": "Bí o ṣe ń wo àtẹ àtijọ́ kan padà, àpẹẹrẹ head and shoulders pípé, òkè mẹ́ta olókìkí, wà gan-an níbi tí iye owó ti dé òkè. Kí ló dé tí èyí kò fi wúni lórí tó bí ó ṣe dà?",
+  "options": [
+   "Lẹ́yìn tí ó ti ṣẹlẹ̀ ìrísí náà hàn, nígbà náà kò tíì parí",
+   "Àpẹẹrẹ yẹn wúlò kìkì lórí àtẹ ọdún kan tàbí jù bẹ́ẹ̀ lọ",
+   "Àpẹẹrẹ wúlò kìkì lẹ́yìn tí ilé-iṣẹ́ bá fìdí ìròyìn múlẹ̀",
+   "Àwọn àpẹẹrẹ tí a rí lẹ́yìn ìṣẹ̀lẹ̀ ló ṣeé gbẹ́kẹ̀lé jù"
+  ],
+  "explanation": "Àtẹ tí ó ti parí ń mú kí àpẹẹrẹ dà bí ohun tí kò ṣeé yẹ̀. Nígbà tí ó ń ṣẹlẹ̀, ìrísí ìdajì kan náà jẹ́ ọ̀kan nínú ọ̀pọ̀ ohun tó lè ṣẹlẹ̀, ọ̀pọ̀ nínú wọn kò sì parí láé."
+ },
+ "d_risk_01": {
+  "q": "Jaden fi gbogbo 1,000 NT rẹ̀ sínú ìpín ìwakùsà kan. Kea fi 200 NT sínú ìpín márùn-ún ọ̀kọ̀ọ̀kan, ọ̀kan nínú wọn ni ìpín ìwakùsà kan náà. Ìpín ìwakùsà náà lọ sílẹ̀ ní 60%, àwọn mẹ́rin yòókù rẹ̀ sì dúró. Kí ló ṣẹlẹ̀?",
+  "options": [
+   "Àwọn méjèèjì pàdánù 600 NT, nítorí wọ́n ní ìpín kan náà nígbà tó lọ sílẹ̀",
+   "Kò sí ẹni tó pàdánù nǹkan, nítorí ìsàlẹ̀ kò kà títí o fi tà",
+   "Jaden pàdánù 600 NT, Kea sì pàdánù 120 NT, ìdá márùn-ún rẹ̀",
+   "Kea pàdánù jù, nítorí ìpín márùn-ún ń ná owó iṣẹ́ ìṣòwò púpọ̀ sí i"
+  ],
+  "explanation": "Ìsàlẹ̀ 60% kan náà ná Jaden ní 600 NT, ó sì ná Kea ní 120 NT, nítorí ìtóbi ipò kan ló ń pinnu ìtóbi ìbàjẹ́. Pínpín owó ká kò ní dá ìpín dúró láti lọ sílẹ̀, ó ń dá ìsàlẹ̀ kan dúró láti pinnu gbogbo nǹkan."
+ },
+ "d_risk_02": {
+  "q": "Thandi ní ìpín mẹ́jọ nínú báńkì, ìwakùsà, ìtajà, ìmọ̀-ẹ̀rọ àti ìlera, pẹ̀lú index ETF gbòòrò kan. Ìbẹ̀rù kárí ayé mú kí fẹ́rẹ̀ẹ́ gbogbo ọjà lọ sílẹ̀ lẹ́ẹ̀kan náà, portfolio rẹ̀ sì lọ sílẹ̀ ní 22%. Kí ni ìyẹn fi hàn?",
+  "options": [
+   "Ó ń rọ ìròyìn búburú ilé-iṣẹ́ kan, ṣùgbọ́n kò lè dá ìsàlẹ̀ gbogbo ọjà dúró",
+   "Pínpín rẹ̀ kì í ṣe gidi, nítorí pínpín owó ká tòótọ́ ń dí gbogbo àdánù",
+   "Pínpín owó ká ń dáàbò bo portfolio kìkì nígbà tí ọjà bá lọ sílẹ̀ díẹ̀díẹ̀",
+   "Ó nílò ìlọ́po méjì ìpín, èyí tí ìbá ti mú portfolio rẹ̀ dúró pẹrẹsẹ"
+  ],
+  "explanation": "Pínpín owó ká (diversification) ń kojú ewu ilé-iṣẹ́, ìròyìn búburú tó dé bá iṣẹ́ kan. Kò lè kojú ewu ọjà, àwọn ọjọ́ tí fẹ́rẹ̀ẹ́ gbogbo nǹkan bá lọ sílẹ̀ papọ̀, nítorí náà ìwólulẹ̀ gbòòrò ṣì ń dunni."
+ },
+ "d_risk_03": {
+  "q": "Ìpín kan ń yí láàárín 40 NT àti 60 NT ní ọ̀pọ̀ ìgbà nínú oṣù kan, ó sì parí ní 50 NT, gan-an iye tí o san. Ọ̀rẹ́ kan pè é ní ìpín tí ó ń mì gidigidi (volatile). Kí ni ọ̀rọ̀ yẹn ń ṣàpèjúwe?",
+  "options": [
+   "Pé gbogbo ẹni tó ní in jálẹ̀ oṣù náà ti pàdánù lórí rẹ̀ báyìí",
+   "Pé ilé-iṣẹ́ aláìlágbára ni, nítorí àwọn alágbára ń gbéra díẹ̀díẹ̀",
+   "Pé ìsàlẹ̀ ń bọ̀, nítorí mímì ńlá ń dé ṣáájú ìwólulẹ̀",
+   "Pé mímì rẹ̀ tóbi, èyí tí kò sọ nǹkankan nípa ọ̀nà rẹ̀"
+  ],
+  "explanation": "Volatility ń ṣàpèjúwe bí iye owó ṣe ń yí jìnnà tó, sókè àti sísàlẹ̀. Ìpín kan lè mì gidigidi ní gbogbo oṣù kí ó sì parí gan-an níbi tí ó ti bẹ̀rẹ̀, nítorí náà mímì ńlá kì í ṣe ohun kan náà pẹ̀lú àdánù."
+ },
+ "d_risk_04": {
+  "q": "Sipho ní ìpín báńkì márùn-ún ọ̀tọ̀ọ̀tọ̀, ó sì sọ pé portfolio òun ti pín ká. Lẹ́yìn náà, òfin tuntun gé èrè yíyá-owó kù jákèjádò gbogbo báńkì. Kí ló ṣẹlẹ̀ sí portfolio rẹ̀?",
+  "options": [
+   "Ọ̀kan péré nínú márùn-ún ló lọ sílẹ̀, nítorí oníbàárà báńkì kọ̀ọ̀kan yàtọ̀",
+   "Gbogbo márùn-ún wà lójú ọ̀nà ìṣẹ̀lẹ̀ kan náà, pínpín náà kò ràn án lọ́wọ́ púpọ̀",
+   "Àwọn márùn-ún pa ara wọn rẹ́, iye portfolio rẹ̀ kò sì yí padà",
+   "Ó wà láìléwu, nítorí ìpín márùn-ún ọ̀tọ̀ọ̀tọ̀ jẹ́ pínpín owó ká"
+  ],
+  "explanation": "Ìpín márùn-ún tí gbogbo wọn gbára lé iṣẹ́ kan ṣoṣo sábà máa ń gòkè àti sọ̀kalẹ̀ papọ̀. Pínpín owó ká gidi túmọ̀ sí níní àwọn nǹkan tí ìròyìn kan náà kò ṣeé ṣe kí ó pa lára."
+ },
+ "d_risk_05": {
+  "q": "Ayanda àti Rui ní ìpín mẹ́wàá ọ̀tọ̀ọ̀tọ̀ ọ̀kọ̀ọ̀kan. Ayanda fi 10% owó rẹ̀ sínú ọ̀kọ̀ọ̀kan. Rui fi 70% sínú èyí tí ó fẹ́ràn jù, ó sì pín ìyókù sí mẹ́sàn-án yòókù. Ta ló wà nínú ewu jù fún ìròyìn búburú ilé-iṣẹ́ kan?",
+  "options": [
+   "Ayanda, nítorí ìsàlẹ̀ èyíkéyìí nínú mẹ́wàá rẹ̀ ń kọlu portfolio rẹ̀ lódindi",
+   "Kò sí ọ̀kan, nítorí ọ̀kọ̀ọ̀kan wọn ní ilé-iṣẹ́ mẹ́wàá ọ̀tọ̀ọ̀tọ̀ gan-an",
+   "Rui, nítorí èyí tó pọ̀ jù nínú owó rẹ̀ wà nínú ilé-iṣẹ́ kan, láìka iye sí",
+   "Bákan náà ni, nítorí ìròyìn búburú ilé-iṣẹ́ kan ń gbé gbogbo ìpín bákan náà"
+  ],
+  "explanation": "Pínpín owó ká jẹ mọ́ bí a ṣe pín owó, kì í ṣe iye orúkọ tó wà lórí àkọsílẹ̀. Ìdá àádọ́rin nínú ọgọ́rùn-ún nínú ilé-iṣẹ́ kan jẹ́ portfolio tí ó kórajọ síbì kan, bóyá àkọsílẹ̀ náà ní orúkọ mẹ́wàá tàbí ọgọ́rùn-ún."
+ },
+ "d_risk_06": {
+  "q": "Lerato ra index ETF gbòòrò kan, lẹ́yìn náà ó fi 40% mìíràn nínú owó rẹ̀ sínú mẹ́ta nínú àwọn ilé-iṣẹ́ tó tóbi jù nínú index kan náà yẹn. Ṣé ó ti pín owó ká sí i?",
+  "options": [
+   "Rárá, ó ní àwọn mẹ́ta yẹn lẹ́ẹ̀mejì báyìí, nítorí náà owó náà kórajọ jù",
+   "Bẹ́ẹ̀ ni, rírà ìpín tààrà máa ń fi ààbò kún ETF nígbà gbogbo",
+   "Bẹ́ẹ̀ ni, nítorí ìpín mẹ́ta sí i jẹ́ ilé-iṣẹ́ mẹ́ta ju ti tẹ́lẹ̀ lọ",
+   "Rárá, nítorí ETF àti ìpín kan ṣoṣo kò lè wà nínú portfolio kan"
+  ],
+  "explanation": "Index ETF ti ní àwọn ilé-iṣẹ́ yẹn tẹ́lẹ̀, nítorí náà rírà wọn lẹ́ẹ̀kan sí i ní ẹ̀gbẹ́ ń ṣe ìlọ́po méjì lórí orúkọ kan náà. Ìyẹn ń mú kí ohun tí ó gbára lé ilé-iṣẹ́ díẹ̀ pọ̀ sí i dípò kí ó dín kù."
+ },
+ "d_risk_07": {
+  "q": "Ìpín kan jẹ́ 8% portfolio 5,000 NT rẹ. Ilé-iṣẹ́ tó wà lẹ́yìn rẹ̀ wó, ìpín náà sì di aláìníye. Èló nínú portfolio náà ló ti lọ?",
+  "options": [
+   "Fẹ́rẹ̀ẹ́ gbogbo rẹ̀, nítorí ìwólulẹ̀ kan ń fa àwọn ìpín yòókù sísàlẹ̀",
+   "Nǹkan bí 1,250 NT, nítorí ìpín tó kùnà ń ná ọ ní nǹkan bí ìdá mẹ́rin",
+   "Kò sí nǹkan, nítorí owó náà kàn ń ṣí lọ sínú àwọn ìpín rẹ yòókù",
+   "Nǹkan bí 400 NT, èyí tó jẹ́ 8% tí o fi sínú ilé-iṣẹ́ yẹn"
+  ],
+  "explanation": "Ìpín kan lè ná ọ ní ohun tí o fi sínú rẹ̀ nìkan, nítorí náà 8% nínú 5,000 NT jẹ́ 400 NT ní èyí tó burú jù. Ìtóbi ipò, kì í ṣe ìgbẹ́kẹ̀lé, ló ń pinnu bí ọjọ́ rẹ tó burú jù ṣe lè burú tó."
+ },
+ "d_risk_08": {
+  "q": "O fẹ́ ní ilé-iṣẹ́ kékeré kan tí ó ń mì gidigidi, tí ó lè di ìlọ́po méjì tàbí kí ó kùnà pátápátá. Kí ló mú kí èyí jẹ́ ìpinnu tí a lè gbèjà dípò ìwà àìbìkítà?",
+  "options": [
+   "Rírà á kìkì lẹ́yìn ìgòkè ńlá, èyí tí ó fi hàn pé ilé-iṣẹ́ náà ń ṣiṣẹ́",
+   "Mímú un kéré, kí pípàdánù gbogbo rẹ̀ má yí portfolio padà púpọ̀",
+   "Kíkà nípa rẹ̀ títí ó fi dá ọ lójú pé iye náà máa di ìlọ́po méjì",
+   "Dídúró títí iye rẹ̀ fi rọlẹ̀ fún ọ̀sẹ̀ díẹ̀, lẹ́yìn náà kí o rà á"
+  ],
+  "explanation": "Ewu kì í ṣe ohun kan náà pẹ̀lú búburú. Ìpín tí ó lè kùnà pátápátá ṣeé gbèjà nígbà tí ó kéré tó tí a lè la ìkùnà náà já, ó sì jẹ́ àìbìkítà nígbà tí ó tóbi tó láti gbé gbogbo portfolio lọ pẹ̀lú rẹ̀."
+ },
+ "d_risk_09": {
+  "q": "Lílọ láti ìpín kan sí mẹ́wàá ń dín ipa ilé-iṣẹ́ kan ṣoṣo kù gidigidi. Lílọ láti àádọ́ta ìpín sí ẹ̀ẹ́dẹ́gbẹ̀ta kò fi bẹ́ẹ̀ yí nǹkankan padà. Kí ló dé tí àǹfààní náà fi dúró pẹrẹsẹ?",
+  "options": [
+   "Owó iṣẹ́ lórí ìpín tuntun kọ̀ọ̀kan ń pọ̀ sí i, ó sì ń pa pínpín àfikún rẹ́",
+   "A kò gbà kí portfolio kankan ní ju nǹkan bí àádọ́ta ilé-iṣẹ́ lọ",
+   "Ohun tó kù ni ewu ọjà, tí gbogbo ìpín ń gbé bákan náà",
+   "Àwọn ìpín àkọ́kọ́ tí a yàn ti jẹ́ èyí tó láìléwu jù lórí ọjà"
+  ],
+  "explanation": "Fífi ìpín kún un ń yọ ewu tí ó so mọ́ ilé-iṣẹ́ kan ṣoṣo kúrò kíákíá, lẹ́yìn náà èrè náà ń dúró pẹrẹsẹ. Ohun tó kù ni ewu ọjà, tí gbogbo nǹkan ń pín lẹ́ẹ̀kan náà, kò sì sí iye ìpín tí ó lè yọ ọ́ kúrò."
+ },
+ "d_risk_10": {
+  "q": "Ọ̀rẹ́ kan sọ pé ìpín èyíkéyìí tí iye rẹ̀ bá yí ju ìdá díẹ̀ lọ lọ́jọ́ kan jẹ́ ìpín búburú. Kí ló burú nínú èrò yẹn?",
+  "options": [
+   "Ìgbésẹ̀ ń wọn ìtóbi mímì, kì í ṣe dídára ilé-iṣẹ́ náà",
+   "Kò sí ohun tó burú, nítorí iye ilé-iṣẹ́ tí a ń darí dáadáa kì í fi bẹ́ẹ̀ gbéra",
+   "Kò tọ̀nà, nítorí ìpín tí ó ń mì gidigidi máa ń san dividend tó pọ̀ jù",
+   "Kò tọ̀nà, nítorí ilé-iṣẹ́ ló ń dá iye ìpín rẹ̀ lẹ́ẹ̀kan lójúmọ́"
+  ],
+  "explanation": "Ìtóbi ìgbésẹ̀ iye owó ń sọ fún ọ bí iye owó ṣe ń gbéra tó, kò sì ju bẹ́ẹ̀ lọ. Ilé-iṣẹ́ alágbára lè gbéra gidigidi, àwọn aláìlágbára sì lè máa rìn jẹ́ẹ́jẹ́, nítorí náà ìgbésẹ̀ àti dídára jẹ́ ìwọ̀n ọ̀tọ̀ọ̀tọ̀."
+ },
+ "d_crypto_01": {
+  "q": "O fi crypto tó jẹ́ 50 NT ránṣẹ́ sí àdírẹ́sì wallet tí kò tọ́ ní àṣìṣe, network náà sì fìdí ìfiránṣẹ́ náà múlẹ̀. Kí ló ṣẹlẹ̀ lẹ́yìn náà?",
+  "options": [
+   "Network náà máa dá a padà bí kò bá sí ẹni tó gba àwọn coin náà",
+   "App wallet rẹ lè fagilé e láàárín wákàtí àkọ́kọ́",
+   "Kò sí ohun tó lè dá a padà, nítorí ìfiránṣẹ́ tí a fìdí rẹ̀ múlẹ̀ ti parí",
+   "Exchange máa dá owó padà fún ọ bí o bá ti ròyìn àṣìṣe náà"
+  ],
+  "explanation": "Ìfiránṣẹ́ blockchain tí a ti fìdí rẹ̀ múlẹ̀ kò ní bọ́tìnì ìdápadà, kò sì sí ọ́fíìsì ìrànlọ́wọ́ kankan lókè network náà. Ṣíṣàyẹ̀wò àdírẹ́sì kí o tó fi ránṣẹ́ nìkan ni ààbò tí o ní."
+ },
+ "d_crypto_02": {
+  "q": "Ìròyìn ńlá kan jáde ní ọ̀sán ọjọ́ Sátidé, ó kan coin kan tí o ní àti ilé-iṣẹ́ kan tí o ní ìpín rẹ̀. Iye wo ló kọ́kọ́ fèsì?",
+  "options": [
+   "Coin náà gbéra lẹ́sẹ̀kẹsẹ̀, nígbà tí ìpín ń dúró de ọjọ́ Ajé",
+   "Méjèèjì gbéra papọ̀, nítorí ọjà ń ka ìròyìn kan náà",
+   "Ìpín ló kọ́kọ́ gbéra, nítorí ìròyìn ilé-iṣẹ́ ń wọ iye yá",
+   "Kò sí èyí tó gbéra, nítorí ọjà kì í ka ìròyìn òpin ọ̀sẹ̀ sí"
+  ],
+  "explanation": "Crypto ń ṣòwò ní gbogbo ọjọ́ ọ̀sẹ̀, nítorí náà ìròyìn ń wọ inú iye lẹ́sẹ̀kẹsẹ̀. Àwọn exchange ìpín ní wákàtí ìṣísílẹ̀, nítorí náà ìfèsì ń dúró, ó sì sábà máa ń hàn bí àlàfo ní ìṣísílẹ̀ tó tẹ̀lé e."
+ },
+ "d_crypto_03": {
+  "q": "Èrè ìwakùsà coin kan ń dín kù sí ìdajì ní àkókò tí wọ́n ti kọ sínú code rẹ̀ ní ọ̀pọ̀ ọdún ṣáájú. Kí ló yí padà gan-an nígbà tí ìyẹn bá ṣẹlẹ̀?",
+  "options": [
+   "Òfin network ń gé iye owó gbogbo ẹni tó ní in sí ìdajì",
+   "Coin tuntun ń dé ní ìdajì ìwọ̀n àtijọ́, owó àpò kò sì yí padà",
+   "Ààlà gbogbo coin tó lè wà dín kù sí ìdajì iye rẹ̀ tẹ́lẹ̀",
+   "Iye owó di ìlọ́po méjì fúnra rẹ̀ kí ìpèsè lè ní iye rẹ̀"
+  ],
+  "explanation": "Halving ń yí kìkì bí wọ́n ṣe ń ṣẹ̀dá coin tuntun kíákíá tó padà. Àwọn coin tí àwọn ènìyàn ti ní wà bí wọ́n ṣe wà gan-an, kò sì sí ohunkóhun nínú code tí ó ṣèlérí ìgbésẹ̀ iye owó."
+ },
+ "d_crypto_04": {
+  "q": "O ní token kan tí wọ́n gbé jáde lórí network blockchain mìíràn, o kò sì ní èyíkéyìí nínú coin network yẹn fúnra rẹ̀. Kí ló ṣẹlẹ̀ nígbà tí o gbìyànjú láti fi token náà ránṣẹ́?",
+  "options": [
+   "Ó lọ dáadáa, nítorí token kì í gba owó network láé",
+   "Ó lọ, wọ́n sì máa ń yọ owó iṣẹ́ náà láti inú iye token",
+   "Ó lọ lẹ́ẹ̀kan yìí, lẹ́yìn náà àwọn ìfiránṣẹ́ míì ń gba owó",
+   "Ó kùnà, nítorí wọ́n ń san owó iṣẹ́ ní coin network náà"
+  ],
+  "explanation": "Coin jẹ́ owó ìbílẹ̀ blockchain tirẹ̀, nígbà tí token jẹ́ èyí tí wọ́n gbé jáde lórí ti ẹlòmíràn. Fífi token ránṣẹ́ ṣì ń ná owó network, wọ́n sì ń gba owó yẹn ní coin network tí ó gbà á lálejò."
+ },
+ "d_crypto_05": {
+  "q": "Stablecoin kan tí ó yẹ kí ó jẹ́ 1 NT ń ṣòwò ní 0.93 NT. Kí ni ìtumọ̀ tí ó bọ́gbọ́n mu?",
+  "options": [
+   "Ó wà lórí ẹ̀dínwó, rírà á jẹ́ owó ọ̀fẹ́ nígbà tí ó bá padà bọ̀",
+   "Ọjà ń ṣiyèméjì pé a lè pààrọ̀ rẹ̀ padà fún 1 NT gan-an",
+   "Stablecoin máa ń yí tó báyìí ní ọjọ́ lásán èyíkéyìí",
+   "Exchange ní àṣìṣe ìfihàn, nítorí iye owó náà kò ń yí"
+  ],
+  "explanation": "Peg máa ń dúró kìkì nígbà tí àwọn ènìyàn bá gbàgbọ́ pé a lè pààrọ̀ coin náà fún ohun tí ó yẹ kí ó tì í lẹ́yìn. Iye owó lábẹ́ peg ni iyèméjì yẹn tí a ti fi sínú iye owó, àwọn coin kan sì ti pàdánù peg wọn tí wọn kò rí i padà láé."
+ },
+ "d_crypto_06": {
+  "q": "Ọ̀rẹ́ kan fẹ́ fi crypto díẹ̀ ránṣẹ́ sí ọ, ó sì béèrè fún àlàyé kan láti inú wallet rẹ. Èwo ló láìléwu láti fún un?",
+  "options": [
+   "Àdírẹ́sì wallet gbangba rẹ, ibi tí owó ń dé sí",
+   "Ọ̀rọ̀ ìkọ̀kọ̀ ìmúpadàbọ̀sípò méjìlá rẹ, kí ìfiránṣẹ́ lè parí",
+   "Private key rẹ, láti fi hàn pé wallet náà jẹ́ tìrẹ gan-an",
+   "Orúkọ ìwọlé àti password exchange rẹ, kí ó lè fi owó sí i"
+  ],
+  "explanation": "Àdírẹ́sì ìgbàwọlé ni a ṣe láti pín, bó tilẹ̀ jẹ́ pé ó ń jẹ́ kí ẹnikẹ́ni wo iye owó tó wà nínú wallet yẹn. Private key àti ọ̀rọ̀ ìmúpadàbọ̀sípò ló ń darí wallet fúnra rẹ̀, nítorí náà ẹnikẹ́ni tí ó bá ní wọn lè kó gbogbo rẹ̀ lọ."
+ },
+ "d_crypto_07": {
+  "q": "Kí ló dé tí coin kan fi lè mì gidigidi jù lọ́jọ́ kan ju ìpín ilé-iṣẹ́ ńlá kan tí ó ń jèrè lọ?",
+  "options": [
+   "Owó yíyá ni wọ́n fi ń ra coin nígbà gbogbo, ṣùgbọ́n kì í ṣe ìpín láé",
+   "Ibi ìṣòwò coin ń lo ìgbésẹ̀ iye tó tóbi, nítorí náà ìgbésẹ̀ kọ̀ọ̀kan pọ̀ jù",
+   "Ìpín jẹ́ ẹ̀tọ́ lórí iṣẹ́ kan, pẹ̀lú èrè láti fi wọn iye rẹ̀",
+   "Òfin ń gbé iye ìpín dúró nígbà tí ìsàlẹ̀ bá dé ìwọ̀n kan"
+  ],
+  "explanation": "Èrè, ohun-ìní àti dividend ń fún àwọn olùra ìpín ní ìdákọ̀ró díẹ̀ fún iye tí ilé-iṣẹ́ kan níye. Coin kò ní èrè kankan láti tọ́ka sí, nítorí náà iye rẹ̀ gbára lé fẹ́rẹ̀ẹ́ pátápátá lórí ohun tí olùrà tó kàn máa san."
+ },
+ "d_crypto_08": {
+  "q": "Ẹnìkan ń jiyàn pé coin kan gbọ́dọ̀ gòkè bí àkókò ti ń lọ nítorí pé ìpèsè rẹ̀ ní ààlà títí láé. Kí ni àbùkù inú àríyànjiyàn yẹn?",
+  "options": [
+   "Kò sí àbùkù, nítorí ìpèsè tí kò yí padà ń fipá gbé iye sókè",
+   "Wọ́n máa ń gbé ààlà sókè lẹ́yìn náà, nígbà tí coin bá ń tán",
+   "Ààlà wúlò kìkì nígbà tí wọ́n ń wa coin, kì í ṣe gbé e jáde",
+   "Ààlà ń dá ìpèsè dúró, ṣùgbọ́n iye nílò ìbéèrè, tí ó lè dín kù"
+  ],
+  "explanation": "Àìtó ṣe pàtàkì kìkì bí àwọn ènìyàn bá fẹ́ nǹkan náà gan-an. Ààlà ń yọ orísun dilution kan kúrò, kò ṣẹ̀dá olùrà, nítorí náà coin tí ìbéèrè rẹ̀ ń dín kù máa lọ sílẹ̀ ní iye láìka ohun tí ààlà rẹ̀ sọ sí."
+ },
+ "d_crypto_09": {
+  "q": "Ẹgbẹẹgbẹ̀rún kọ̀ǹpútà ọ̀tọ̀ọ̀tọ̀ ló ń pa ẹ̀dà kan náà mọ́ ti àkọsílẹ̀ blockchain kan. Kí ni gbogbo ẹ̀dà yẹn ń mú wá gan-an?",
+  "options": [
+   "Ó ń pín iṣẹ́ náà, kí kọ̀ǹpútà kọ̀ọ̀kan lè pa apá ọ̀tọ̀ mọ́",
+   "Kò sí ẹ̀dà kan ṣoṣo láti pa tàbí láti tún kọ ní ìkọ̀kọ̀",
+   "Ó ń pa password gbogbo olùmúlò mọ́ sí ibi púpọ̀",
+   "Ó ń jẹ́ kí olóhun kan tún àṣìṣe ṣe jákèjádò network"
+  ],
+  "explanation": "Ọ̀pọ̀ ẹ̀dà tí ó bá ara mu túmọ̀ sí pé kò sí ẹ̀rọ kan tàbí ilé-iṣẹ́ kan tí ó di òtítọ́ kan ṣoṣo mú. Títún àkọsílẹ̀ náà kọ máa nílò kí èyí tó pọ̀ jù nínú network gba ìyípadà náà, ohun tí ó mú kí ó ṣòro láti kọlù nìyẹn."
+ },
+ "d_crypto_10": {
+  "q": "Ojú-ìwé ayélujára token tuntun kan sọ pé mílíọ̀nù kan péré nínú wọn ló máa wà láé, nítorí náà ó gbọ́dọ̀ ṣọ̀wọ́n. Kí ni o kọ́kọ́ gbọ́dọ̀ ṣàyẹ̀wò?",
+  "options": [
+   "Bóyá code ń dí token tuntun, àti ta ló lè yí code yẹn padà",
+   "Bóyá àmì token náà bá èyí tí ó wà lórí exchange mu",
+   "Bóyá àwọn olùdásílẹ̀ ti ṣèlérí ní kíkọ pé àwọn kò ní tà",
+   "Bóyá token náà ń ṣòwò lókè tàbí nísàlẹ̀ 1 NT báyìí"
+  ],
+  "explanation": "Ẹnikẹ́ni lè ṣẹ̀dá token kí ó sì kọ iye ìpèsè èyíkéyìí tí ó bá fẹ́ sórí ojú-ìwé ayélujára. Ọ̀pọ̀ àdéhùn token ń jẹ́ kí ẹni tí ó bá ń darí wọn ṣẹ̀dá sí i lẹ́yìn náà, nítorí náà ìlérí ìpèsè níye kìkì ohun tí code ń mú ṣẹ."
+ },
+ "d_costs_01": {
+  "q": "O ra ìpín kárí ayé 1,000 NT, níbi tí app ti ń gba 0.50% lórí ìṣòwò kọ̀ọ̀kan, o sì ta gbogbo rẹ̀ lẹ́yìn ọ̀sẹ̀ kan. Iye owó kò yí padà. Èló ni owó iṣẹ́ ti ná ọ lápapọ̀?",
+  "options": [
+   "5 NT, owó iṣẹ́ wà lórí rírà, kì í ṣe lórí títà",
+   "50 NT, nítorí owó iṣẹ́ jẹ́ 5% lórí ìṣòwò kọ̀ọ̀kan",
+   "10 NT, owó iṣẹ́ kan nígbà wíwọlé àti òmíràn nígbà jíjáde",
+   "Kò sí nǹkan, owó iṣẹ́ wà kìkì nígbà tí o bá jèrè"
+  ],
+  "explanation": "Owó iṣẹ́ wà lórí ìṣòwò kọ̀ọ̀kan, nítorí náà ìrìnàjò lọ-àti-bọ̀ ń san án lẹ́ẹ̀mejì. Pẹ̀lú iye owó tí kò yí, wíwọlé àti jíjáde lẹ́sẹ̀kẹsẹ̀ ṣì fi ọ́ sílẹ̀ ní 10 NT sẹ́yìn."
+ },
+ "d_costs_02": {
+  "q": "O ní 1,000 NT láti dókòwò, o sì ń yàn láàárín ETF kan, tí owó iṣẹ́ rẹ̀ jẹ́ 0.30% lórí ìṣòwò kan, àti coin kan, tí ó jẹ́ 0.60%. Èló ni rírà ń ná ní ọ̀kọ̀ọ̀kan?",
+  "options": [
+   "5 NT fún méjèèjì, nítorí ìwọ̀n kan ló bo gbogbo ọjà níbí",
+   "Kò sí nǹkan fún èyíkéyìí, owó iṣẹ́ wà kìkì nígbà títà",
+   "6 NT fún ETF àti 3 NT fún coin, àpò ń ná jù",
+   "3 NT fún ETF àti 6 NT fún coin, ìlọ́po méjì ìwọ̀n"
+  ],
+  "explanation": "Owó iṣẹ́ jẹ́ ìdá kan nínú ohun tí o ṣòwò, ìwọ̀n rẹ̀ kò sì jọra ní gbogbo ọjà: ní ìlọ́po méjì ìwọ̀n, rírà coin ń ná ìlọ́po méjì ti ETF. Ṣàyẹ̀wò ìwọ̀n ọjà kan kí o tó fi owó sínú rẹ̀."
+ },
+ "d_costs_03": {
+  "q": "Iye ìpín kan jẹ́ 49.90 NT bí o bá ń tà, 50.10 NT bí o bá ń rà. O ra ìpín 100, o sì tà wọ́n padà ní ìṣẹ́jú kan lẹ́yìn náà, láìsí owó iṣẹ́ kankan rárá. Níbo lo wà?",
+  "options": [
+   "Dọ́gba, nítorí iye tí a fi hàn kò yí rárá",
+   "Ìsàlẹ̀ 20 NT, èyí tó jẹ́ àlàfo láàárín iye méjèèjì",
+   "Òkè 20 NT, nítorí o tà á ní iye títà tí a fi hàn",
+   "Ìsàlẹ̀ 2 NT, nítorí àlàfo náà jẹ́ sẹ́ǹtì méjì lórí ìpín"
+  ],
+  "explanation": "O ń rà ní èyí tó ga nínú iye méjèèjì, o sì ń tà ní èyí tó kéré, nítorí náà ìrìnàjò lọ-àti-bọ̀ ń san àlàfo 0.20 NT lórí gbogbo ìpín 100. Àlàfo yẹn ni spread, ó sì ń ná ọ bó tilẹ̀ jẹ́ pé kò hàn bí owó iṣẹ́ láé."
+ },
+ "d_costs_04": {
+  "q": "App kan ń polówó 'kò sí owó kọmíṣọ̀n, ṣòwò lọ́fẹ̀ẹ́'. Kí ni òtítọ́ tó ṣeé ṣe jù lẹ́yìn ìlérí yẹn?",
+  "options": [
+   "Ó ń jèrè látinú àlàfo láàárín iye rírà àti títà rẹ̀",
+   "Ṣíṣe ìṣòwò kò ná an ní nǹkan, nítorí náà kò gba nǹkan",
+   "Ìṣòwò jẹ́ ọ̀fẹ́ gan-an, àwọn aláṣẹ ti yọ owó iṣẹ́ kúrò",
+   "Wọ́n ń dá owó iṣẹ́ padà sí àkáǹtì rẹ ní oṣù mẹ́ta mẹ́ta"
+  ],
+  "explanation": "Iṣẹ́ tí ó ń bójú tó owó rẹ ṣì ní láti rí owó bákan. Nígbà tí kọmíṣọ̀n bá jẹ́ òdo, iye owó náà sábà máa ń ṣí lọ síbi tí kò hàn tó: spread, pàṣípààrọ̀ owó ilẹ̀ òkèèrè, tàbí èlé lórí owó tí ó jókòó sínú àkáǹtì."
+ },
+ "d_costs_05": {
+  "q": "O ní ìpín kárí ayé 10,000 NT, tí owó iṣẹ́ jẹ́ 0.50% lórí ìṣòwò kan, ní ẹ̀ẹ̀mejì lóṣù o sì ń ta gbogbo rẹ̀, o sì ń rà á padà lẹ́sẹ̀kẹsẹ̀. Bí iye náà bá dúró ní nǹkan bí 10,000 NT, èló ni owó iṣẹ́ máa jẹ́ lápapọ̀ lọ́dún?",
+  "options": [
+   "Nǹkan bí 1,200 NT, ìrìnàjò lọ-àti-bọ̀ kan lóṣù kọ̀ọ̀kan",
+   "Nǹkan bí 100 NT, nítorí owó iṣẹ́ wà lẹ́ẹ̀kan lọ́dún",
+   "Nǹkan bí 50 NT, èyí tó jẹ́ 0.50% ìpín náà lẹ́ẹ̀kan",
+   "Nǹkan bí 2,400 NT, súnmọ́ ìdá mẹ́rin ìpín náà"
+  ],
+  "explanation": "Ìrìnàjò lọ-àti-bọ̀ kọ̀ọ̀kan ń gba owó iṣẹ́ lẹ́ẹ̀mejì, nǹkan bí 100 NT lórí 10,000 NT, 24 irú rẹ̀ lọ́dún sì jẹ́ nǹkan bí 2,400 NT. Àwọn ìpín ní láti jèrè nǹkan bí ìdá mẹ́rin kí o kàn lè dọ́gba."
+ },
+ "d_costs_06": {
+  "q": "Pèpéle A ń gba 0.60% lórí gbogbo ìṣòwò, ó sì ń fún olùrà àti olùtà ní iye kan náà. Pèpéle B kò gba owó iṣẹ́, ṣùgbọ́n iye rírà rẹ̀ jẹ́ 2% lókè iye títà rẹ̀. Èwo ló dín owó jù fún rírà àti títà lẹ́yìn náà?",
+  "options": [
+   "Pèpéle B, nítorí kò sí owó iṣẹ́ túmọ̀ sí pé wọn kò yọ nǹkan",
+   "Wọ́n jọ ń ná bákan náà, ọ̀kan kàn ń pe owó rẹ̀ ní gbangba",
+   "Pèpéle A, tí 1.2% lọ-àti-bọ̀ rẹ̀ dín ju àlàfo 2% ti B",
+   "Pèpéle B, nítorí àlàfo ni a ń san lẹ́ẹ̀kan, owó iṣẹ́ lẹ́ẹ̀mejì"
+  ],
+  "explanation": "A ń gba 0.60% nígbà wíwọlé àti 0.60% nígbà jíjáde, èyí tí ó jẹ́ 1.2% fún lọ-àti-bọ̀, nígbà tí lílà àlàfo B kọjá ń ná ọ ní fẹ́rẹ̀ẹ́ gbogbo 2%. Ṣírò owó náà dípò orúkọ rẹ̀, nítorí pèpéle tí ó dárúkọ owó rẹ̀ ló dín owó jù níbí."
+ },
+ "d_costs_07": {
+  "q": "O fẹ́ dín ohun tí ìṣòwò ń ná ọ kù lọ́dún tó ń bọ̀, kí gbogbo nǹkan yòókù sì wà bí ó ṣe wà. Ìpinnu wo ló ṣe é gan-an?",
+  "options": [
+   "Ṣàyẹ̀wò iye owó léraléra kí o lè mú àkókò tó dára jù",
+   "Ṣe ìpinnu díẹ̀, kí o sì pẹ́ pẹ̀lú àwọn tí o bá ṣe",
+   "Fi owó kan náà wọlé àti jáde lọ́pọ̀ ìgbà ju ti tẹ́lẹ̀",
+   "Pín rírà kọ̀ọ̀kan sí mẹ́wàá kékeré dípò ẹyọ kan"
+  ],
+  "explanation": "Owó iṣẹ́ ìdá-ọgọ́rùn-ún wà lórí gbogbo ìṣòwò, nítorí náà ohun tí o ń san tẹ̀lé bí o ṣe ń ṣòwò léraléra tó, kì í ṣe bí o ṣe ń wò ó tímọ́tímọ́ tó. Pípín rírà kan sí mẹ́wàá kò yí nǹkankan padà, nítorí ìwọ̀n kan náà wà lórí iye àpapọ̀ kan náà."
+ },
+ "d_costs_08": {
+  "q": "O ra crypto 500 NT nínú app, owó iṣẹ́ jẹ́ 0.60% ní ọ̀nà kọ̀ọ̀kan. Láìka spread sí, báwo ni iye owó ṣe gbọ́dọ̀ gòkè tó kí títà tó dá owó rẹ padà?",
+  "options": [
+   "Nǹkan bí 1.2%, tí ó bo owó iṣẹ́ ní ọ̀nà méjèèjì",
+   "Nǹkan bí 0.6%, nítorí rírà nìkan ló ti gba owó iṣẹ́",
+   "Kò nílò ìgòkè, owó iṣẹ́ ń wá láti inú èrè èyíkéyìí",
+   "Nǹkan bí 6%, èyí tó jẹ́ ìlọ́po mẹ́wàá ìwọ̀n ìṣòwò kan"
+  ],
+  "explanation": "Wọ́n ń gba 0.60% nígbà wíwọlé àti lẹ́ẹ̀kan sí i nígbà jíjáde, nítorí náà lọ-àti-bọ̀ ń ná nǹkan bí 1.2% kí iye owó tó ṣe ohunkóhun. Tà á lábẹ́ ìyẹn, o ṣì wà lẹ́yìn, bí èrò náà ti wù kí ó dára tó."
+ },
+ "d_costs_09": {
+  "q": "App méjì jọ ń polówó pé kò sí kọmíṣọ̀n lórí ìṣòwò. Kí ni o yẹ kí o fi wéra láti mọ èyí tó ń ná ọ ní owó tó kéré jù gan-an?",
+  "options": [
+   "Kò sí nǹkan, nítorí kọmíṣọ̀n òdo túmọ̀ sí pé owó wọn dọ́gba",
+   "Àlàfo láàárín iye rírà àti títà wọn, pẹ̀lú owó iṣẹ́ mìíràn",
+   "Iye ọjà àti coin tí ọ̀kọ̀ọ̀kan ń jẹ́ kí o ṣòwò",
+   "Ìtóbi ẹ̀bùn ìforúkọsílẹ̀ tí ọ̀kọ̀ọ̀kan ń fún olùmúlò tuntun"
+  ],
+  "explanation": "Àkọlé kọmíṣọ̀n òdo kò sọ nǹkankan nípa àlàfo láàárín iye méjèèjì, a sì ń san àlàfo yẹn lórí gbogbo ìṣòwò, bóyá a dárúkọ rẹ̀ tàbí a kò dárúkọ rẹ̀. Owó tí o kò rí ni èyí tó yẹ láti wá kiri."
+ },
+ "d_income_01": {
+  "q": "Ènìyàn méjì ní ìpín nínú ilé-iṣẹ́ kan náà. Ọ̀kan ní ìpín 30, èkejì ní 90. Ilé-iṣẹ́ náà kéde dividend 0.50 NT lórí ìpín kọ̀ọ̀kan. Kí ló wọ àkáǹtì wọn?",
+  "options": [
+   "15 NT ọ̀kọ̀ọ̀kan, nítorí wọ́n pín ìsanwó náà dọ́gba",
+   "45 NT ọ̀kọ̀ọ̀kan, nítorí wọ́n ń san dividend fún olóhun",
+   "15 NT àti 45 NT, nítorí wọ́n ń sàn án lórí ìpín kọ̀ọ̀kan",
+   "Kò sí nǹkan síbẹ̀, dividend ń sanwó kìkì nígbà tí o bá tà"
+  ],
+  "explanation": "Dividend jẹ́ iye kan pàtó lórí ìpín kọ̀ọ̀kan, nítorí náà ìpín 30 ń san 15 NT, ìpín 90 sì ń san 45 NT. Owó náà ń dé láìsí pé ẹnikẹ́ni nínú wọn tà nǹkankan."
+ },
+ "d_income_02": {
+  "q": "Ilé-iṣẹ́ software kan tí ó ń dàgbà kíákíá ti jèrè fún ọdún mẹ́ta léraléra, kò sì tíì san dividend rí. Kí ni ìdí tó ṣeé ṣe jù?",
+  "options": [
+   "Ó ń dá èrè náà padà sínú iṣẹ́ náà láti dàgbà kíákíá sí i",
+   "Òfin ọjà ìpín kò gbà kí ilé-iṣẹ́ ìmọ̀-ẹ̀rọ san dividend",
+   "Ilé-iṣẹ́ gbọ́dọ̀ san gbogbo gbèsè rẹ̀ tán kí ó tó san án",
+   "Èrè di gidi kìkì lẹ́yìn tí wọ́n bá ti san dividend kan"
+  ],
+  "explanation": "Èrè kan náà ni a lè pín jáde tàbí dá padà sínú iṣẹ́, kì í ṣe méjèèjì. Àwọn ilé-iṣẹ́ tó kéré lọ́jọ́ orí, tí ó ń dàgbà kíákíá, sábà máa ń rí i pé níná owó sórí iṣẹ́ náà ń kọ́ iye púpọ̀ ju ìsanwó lọ."
+ },
+ "d_income_03": {
+  "q": "Ilé-iṣẹ́ kan ti san dividend kan náà ní gbogbo oṣù mẹ́ta fún ọdún mọ́kànlá. Okòwò bàjẹ́, owó sì ń tán. Kí ló lè ṣe nípa ìsanwó tó kàn?",
+  "options": [
+   "Kò sí nǹkan, àkọsílẹ̀ ọdún mọ́kànlá ti so ìsanwó náà mọ́ lábẹ́ òfin",
+   "Ilé-ẹjọ́ nìkan ló lè fọwọ́ sí gígé e, lẹ́ẹ̀kan péré lọ́dún",
+   "Ó gbọ́dọ̀ sàn án, lẹ́yìn náà kí ó yá owó tí ó bá nílò",
+   "Ó lè dín ìsanwó náà kù, tàbí kí ó dá a dúró pátápátá"
+  ],
+  "explanation": "Ìgbìmọ̀ olùdarí ló ń pinnu dividend lọ́tun ní ìgbà kọ̀ọ̀kan, nítorí náà àkọsílẹ̀ gígùn jẹ́ àṣà, kì í ṣe ìlérí láé. Gígé e sábà máa ń dé gan-an nígbà tí ilé-iṣẹ́ kan kò lè ní owó náà."
+ },
+ "d_income_04": {
+  "q": "O ti dá gbogbo dividend láti ìpín kan padà sínú rẹ̀ fún ọdún márùn-ún, o kò sì fi owó tuntun kankan sí i. Kí ló ti yí padà gan-an nínú ipò rẹ?",
+  "options": [
+   "Iye ìpín kò yí padà, ọ̀kọ̀ọ̀kan ló níye jù báyìí",
+   "O ní ìpín púpọ̀ sí i báyìí, láìfi owó tuntun sí i",
+   "Alágbàtà gbé ìwọ̀n dividend rẹ lórí ìpín kọ̀ọ̀kan sókè",
+   "Ó dájú báyìí pé ìpín rẹ máa sanwó lọ́dọọdún"
+  ],
+  "explanation": "Dídá a padà ń ná owó tí ó wọlé sórí ìpín àfikún, nítorí náà iye ìpín ń pọ̀ sí i láìsí owó tuntun kankan. Àwọn ìpín àfikún yẹn sì ń jèrè dividend tiwọn."
+ },
+ "d_income_05": {
+  "q": "Àkáǹtì méjì ń san 10% lọ́dún lórí 1,000 NT ọ̀kọ̀ọ̀kan. Ọ̀kan ń san èlé náà fún ọ lọ́dọọdún, èkejì ń fi í sílẹ̀ nínú àkáǹtì. Lẹ́yìn ọdún mẹ́wàá, èwo ló ní owó púpọ̀ jù lápapọ̀?",
+  "options": [
+   "Èyí tó ń sanwó jáde, nítorí owó lọ́wọ́ ń yẹra fún ewu",
+   "Kò sí ọ̀kan, méjèèjì ń lo 10% lórí 1,000 NT ìbẹ̀rẹ̀ kan náà",
+   "Èyí tó ń sanwó jáde, nítorí iye inú àkáǹtì dúró ṣinṣin",
+   "Èyí tó ń fi í sílẹ̀, nítorí èlé ń jèrè èlé nígbà náà"
+  ],
+  "explanation": "Bí wọ́n bá ń san án jáde, o máa parí pẹ̀lú 1,000 NT inú àkáǹtì pẹ̀lú ìgbà mẹ́wàá 100 NT, ìyẹn 2,000 NT. Bí o bá fi í sílẹ̀, èlé ọdún kọ̀ọ̀kan ń darapọ̀ mọ́ iye inú àkáǹtì, ó sì ń jèrè èlé fúnra rẹ̀, ó sì dé nǹkan bí 2,594 NT."
+ },
+ "d_income_06": {
+  "q": "Ọ̀rẹ́ méjì san 12,000 NT lápapọ̀ ọ̀kọ̀ọ̀kan sínú owó-àkójọ (fund) kan náà, tí ó ń mú 8% wá lọ́dún ní ìpíndọ́gba, tí gbogbo èrè sì wà nínú rẹ̀ láti pọ̀ sí i. Ọ̀kan ń san 1,000 NT lọ́dún láti ọdún 1 dé 12, lẹ́yìn náà ó dúró. Èkejì ń san 1,000 NT lọ́dún láti ọdún 13 dé 24. Àwọn méjèèjì fi gbogbo rẹ̀ sílẹ̀ títí di ọdún 40. Ta ló ní púpọ̀ jù níparí?",
+  "options": [
+   "Ẹni tó kọ́kọ́ san, ní nǹkan bí ìlọ́po méjì àti ààbọ̀",
+   "Ẹni tó san lẹ́yìn, nítorí owó tuntun ló ń dàgbà yá jù",
+   "Wọ́n dọ́gba, àwọn méjèèjì san 12,000 NT lápapọ̀",
+   "Ẹni tó kọ́kọ́ san, ṣùgbọ́n ní ọgọ́rùn-ún díẹ̀ NT péré"
+  ],
+  "explanation": "Àwọn méjèèjì san 12,000 NT, ṣùgbọ́n gbogbo ìsanwó ẹni tó kọ́kọ́ san wà nínú owó-àkójọ náà fún ọdún méjìlá àfikún, ọdún méjìlá ní 8% sì ń sọ ohunkóhun tó wà níbẹ̀ di ìlọ́po méjì àti ààbọ̀. Ìgbà tí owó wọlé lè ṣe pàtàkì ju iye tí ó wọlé lọ."
+ },
+ "d_income_07": {
+  "q": "Ìpín kan jẹ́ 50 NT, ó sì fẹ́ san dividend 1 NT. Ní ọjọ́ àkọ́kọ́ tí ìpín náà ń ṣòwò láìní ẹ̀tọ́ sí ìsanwó yẹn, kí ló sábà máa ń ṣẹlẹ̀ sí iye rẹ̀?",
+  "options": [
+   "Ó gòkè ní nǹkan bí 1 NT, nítorí ìsanwó fi èrè hàn",
+   "Ó lọ sílẹ̀ ní nǹkan bí 1 NT, nítorí owó yẹn ti jáde",
+   "Wọ́n dì í mú fún ọjọ́ náà nígbà tí wọ́n ń sanwó",
+   "Ó ń mì ní ìlọ́po méjì bí ó ṣe máa ń mì sí ọ̀nà kọ̀ọ̀kan"
+  ],
+  "explanation": "Ọjọ́ àkọ́kọ́ yẹn ni a ń pè ní ex-dividend, olùrà láti ìgbà náà lọ kò sì ní gba ìsanwó náà. Owó náà ń jáde kúrò nínú ilé-iṣẹ́, nítorí náà ìpín náà níye ní nǹkan bí iye dividend náà dín sí ti ọjọ́ tó ṣáájú."
+ },
+ "d_income_08": {
+  "q": "Ìpín kan jẹ́ 40 NT, ó sì ń san 2 NT lọ́dún, yield 5%. Ìròyìn búburú gé iye náà sí ìdajì, sí 20 NT, dividend kò sì yí padà. Kí ni yield báyìí?",
+  "options": [
+   "2.5%, nítorí yield ń lọ sílẹ̀ pẹ̀lú iye ìpín",
+   "5%, nítorí yield ti dúró ṣinṣin láti ìgbà tí o rà á",
+   "10%, nítorí ìsanwó kan náà ń ná ìdajì iye báyìí",
+   "0%, nítorí ìsàlẹ̀ iye ń fagilé ìsanwó tó kàn"
+  ],
+  "explanation": "Yield jẹ́ dividend ọdún kan tí a pín sí iye ìpín ti ìsinsìnyí, nítorí náà 2 NT lórí ìpín 20 NT jẹ́ 10%. Yield tí ó fò sókè kìkì nítorí pé iye ìpín wó sábà máa ń jẹ́ ìkìlọ̀ pé ìsanwó fúnra rẹ̀ wà nínú ewu."
+ },
+ "d_income_09": {
+  "q": "Ọ̀rẹ́ kan sọ pé kò sí ìdí láti fi 20 NT sínú àkáǹtì tí ó ń san èlé báyìí, nítorí 20 NT kéré jù láti ṣe pàtàkì, àti pé òun máa bẹ̀rẹ̀ dáadáa ní ọdún mẹ́wàá sí i. Kí ló dé tí èrò yẹn fi jẹ́ aláìlágbára?",
+  "options": [
+   "Iye kékeré ń gba ìwọ̀n èlé tó ga ju iye ńlá lọ",
+   "Àpò tí kò tó 1,000 NT kò ní ipa láti ìsàlẹ̀ ọjà",
+   "Bíbẹ̀rẹ̀ lẹ́yìn túmọ̀ sí owó-orí lórí gbogbo iye ìkẹyìn",
+   "Ìdàgbàsókè ọdún mẹ́wàá náà kò ṣeé rà padà lẹ́yìn náà"
+  ],
+  "explanation": "A lè rí owó tó pọ̀ sí i láti san lẹ́yìn náà, ṣùgbọ́n a kò lè rí àwọn ọdún tó sọnù. Èlé àgbo (compounding) ń sanwó fún àkókò tí owó lò nínú ìdókòwò, ìdí nìyẹn tí ìbẹ̀rẹ̀ kékeré ní kùtùkùtù fi níye ju bí ó ṣe dà lọ."
+ },
+ "d_orders_01": {
+  "q": "O tẹ Ra lórí ìpín tí ó ń fi 42.10 NT hàn, app náà sì fìdí rẹ̀ múlẹ̀ pé o rà á ní 42.16 NT. Kí ni àlàyé tó ṣeé ṣe jù?",
+  "options": [
+   "Àṣẹ ọjà (market order) lè ṣẹlẹ̀ kìkì ní òkè iye tó wà lójú ìbòjú.",
+   "Wọ́n yí àṣẹ rẹ padà sí àṣẹ ìdíwọ̀n (limit) láìsọ fún ọ.",
+   "Àṣẹ ọjà (market order) ń ṣẹlẹ̀ ní iye yòówù tí ọjà ń fúnni.",
+   "App máa ń fi iye owó hàn ní ìsàlẹ̀ díẹ̀ sí iye ọjà gidi."
+  ],
+  "explanation": "Àṣẹ ọjà ń ra ìdánilójú pé ó máa ṣẹlẹ̀, kì í ṣe ìdánilójú iye owó. Nọ́mbà tó wà lójú ìbòjú ni iye tí wọ́n ṣòwò kẹ́yìn, nígbà tí àṣẹ rẹ bá sì fi máa dé ọjà, o máa gba ohun tí wọ́n ń fúnni gan-an."
+ },
+ "d_orders_02": {
+  "q": "O dá àṣẹ ìdíwọ̀n rírà (limit buy) sí 30 NT ní ọjọ́ Ajé. Ní gbogbo ọ̀sẹ̀, èyí tó kéré jù tí ìpín náà ṣòwò ni 31.20 NT. Kí ni àṣẹ yẹn ti rà fún ọ nígbà tí ó fi máa di ọjọ́ Ẹtì?",
+  "options": [
+   "Kò sí nǹkan, nítorí àṣẹ náà ṣì ń dúró de 30 NT.",
+   "Àwọn ìpín náà, ní 31.20 NT bí iye tó súnmọ́ jù.",
+   "Ìdajì àwọn ìpín, nítorí iye náà súnmọ́ ọ ní NT díẹ̀.",
+   "Àwọn ìpín náà, nítorí àṣẹ ìdíwọ̀n tí kò ṣẹlẹ̀ ń ṣẹlẹ̀ nígbà ìtìpa."
+  ],
+  "explanation": "Àṣẹ ìdíwọ̀n ń dárúkọ iye tó burú jù tí o máa gbà, lẹ́yìn náà ó ń dúró. Ohun tí o fi san fún ìṣàkóso yẹn ni àǹfààní gidi pé ìṣòwò náà lè má ṣẹlẹ̀ rárá."
+ },
+ "d_orders_03": {
+  "q": "O ní ìpín kan tí ó ń ṣòwò ní 60 NT, o sì gbìyànjú láti dá stop-loss sí 75 NT. App náà kọ àṣẹ náà. Kí ló dé tí ìyẹn fi jẹ́ ìpinnu tó tọ́?",
+  "options": [
+   "Stop-loss wà kìkì fún ìpín tí iye rẹ̀ ju 100 NT lọ.",
+   "Exchange kì í gba àṣẹ tí iye rẹ̀ ga ju ti ọjà lọ láé.",
+   "A lè dá stop-loss sí kìkì ní ọjọ́ tí o ra ìpín náà.",
+   "Ìpele ìfàsí ti ṣẹ tẹ́lẹ̀, nítorí náà ó máa tà ní iye òní."
+  ],
+  "explanation": "Stop-loss ń ṣiṣẹ́ nígbà tí iye owó bá lọ sílẹ̀ dé ìpele rẹ, nítorí náà ìpele náà gbọ́dọ̀ wà nísàlẹ̀ iye ti ìsinsìnyí. Bí o bá fi í sókè, ipò náà ti ṣẹ ní ìṣẹ́jú tí o dá a sí, èyí tí ó jẹ́ títà lásán dípò àwọ̀n ààbò."
+ },
+ "d_orders_04": {
+  "q": "O dá àṣẹ ìdíwọ̀n títà (limit sell) sí, lẹ́yìn náà o pa app náà, o sì fi fóònù rẹ sílẹ̀ ní gbogbo ọjọ́. Kí ló ń ṣẹlẹ̀ sí àṣẹ yẹn?",
+  "options": [
+   "Ó dúró títí o fi ṣí app náà lẹ́ẹ̀kan sí i tí o sì fìdí rẹ̀ múlẹ̀.",
+   "Ó ń dúró nínú ọjà, ó sì lè ṣẹlẹ̀ nígbà tí o kò sí níbẹ̀.",
+   "Wọ́n pa á rẹ́ ní kété tí fóònù rẹ bá pàdánù ìsopọ̀ rẹ̀.",
+   "Wọ́n ń ṣàyẹ̀wò rẹ̀ lẹ́ẹ̀kan péré, ní ìbẹ̀rẹ̀ ọjọ́ ìṣòwò."
+  ],
+  "explanation": "Àṣẹ tí ó dúró jẹ́ ìtọ́ni tí o fi sílẹ̀ lọ́dọ̀ alágbàtà rẹ, kì í ṣe ohun tí fóònù rẹ ń ṣọ́ fún ọ. Ní kété tí wọ́n bá ti gbà á, ó ń ṣiṣẹ́ jálẹ̀ ọjọ́ ìṣòwò bóyá o ń wò ó tàbí o kò wò ó."
+ },
+ "d_orders_05": {
+  "q": "Exchange ti tì fún ọjọ́ náà, o sì dá àṣẹ ọjà rírà (market buy) sí ní 21:00. Kí ló ṣẹlẹ̀ lẹ́yìn náà?",
+  "options": [
+   "Ó ṣẹlẹ̀ lẹ́sẹ̀kẹsẹ̀ ní iye tó hàn nígbà tí ọjà tì.",
+   "Ó ṣẹlẹ̀ ní ìpíndọ́gba àwọn iye tí wọ́n ṣòwò lọ́jọ́ náà.",
+   "Ó ń dúró, wọ́n sì máa ṣe é nígbà tí exchange bá tún ṣí.",
+   "Ó ṣẹlẹ̀ ní òru, nítorí kọ̀ǹpútà ìsopọ̀ kì í dúró láé."
+  ],
+  "explanation": "Gbogbo ìṣòwò nílò ẹnìkan ní ìhà kejì, nígbà tí exchange bá sì tì, kò sí ẹnikẹ́ni níbẹ̀. Àwọn àṣẹ tí a fi sílẹ̀ lẹ́yìn wákàtí iṣẹ́ ń tò lẹ́sẹẹsẹ fún ọjọ́ ìṣòwò tó kàn, iye ìṣísílẹ̀ sì lè jìnnà gan-an sí èyí tí o rí kẹ́yìn."
+ },
+ "d_orders_06": {
+  "q": "Ọ̀rẹ́ rẹ ní Cape Town fẹ́ ra ìpín tí ó wà lórí ọjà New York ní ìṣẹ́jú tí ó bá ṣí. Kí ló dé tí agogo ìṣísílẹ̀ New York fi ń dún ní ọ̀sán tiwọn?",
+  "options": [
+   "Exchange ń ṣí ní aago agbègbè tiwọn, South Africa sì wà níwájú.",
+   "Àwọn exchange ń ṣe é ní àyípo, ọ̀kan péré ló ń ṣí lẹ́ẹ̀kan.",
+   "New York ń ṣí pẹ́ kí àwọn oníṣòwò Europe lè kọ́kọ́ parí.",
+   "Orílẹ̀-èdè tí ó ní ìpín púpọ̀ jù ló ń dá àkókò ìṣísílẹ̀."
+  ],
+  "explanation": "Exchange kan ń tẹ̀lé wákàtí iṣẹ́ lásán ní ìlú tirẹ̀. Aago South Africa wà ní wákàtí mélòó kan níwájú ti New York, nítorí náà òwúrọ̀ New York ń dé ní ọ̀sán South Africa."
+ },
+ "d_orders_07": {
+  "q": "Kí ló dé tí exchange fi ní àkókò ìṣísílẹ̀ àti ìtìpa pàtó dípò kí ó máa ṣiṣẹ́ láìdúró?",
+  "options": [
+   "Kí iye ìpín lè ní àkókò láti bọ̀ sípò lẹ́yìn ìròyìn búburú ní òru.",
+   "Nítorí òfin kò gbà kí wọ́n ṣòwò ìpín lẹ́yìn tí ilẹ̀ bá ṣú.",
+   "Kí ilé-iṣẹ́ lè ṣàtúnṣe iye ìpín wọn nígbà tí kò sí ẹni tó ń wò.",
+   "Wákàtí pàtó ń kó àwọn olùrà àti olùtà jọ ní àkókò kan náà."
+  ],
+  "explanation": "Kíkó àṣẹ gbogbo ènìyàn sínú àkókò kan náà túmọ̀ sí pé àwọn olùrà àti olùtà púpọ̀ wà níbẹ̀ papọ̀, nítorí náà àwọn àṣẹ ń bára mu ní ìrọ̀rùn, iye owó sì ṣeé gbẹ́kẹ̀lé jù. Àwọn wákàtí tí ó tì tún ń fún exchange àti alágbàtà ní àkókò láti ṣe ìṣòwò ọjọ́ náà."
+ },
+ "d_orders_08": {
+  "q": "Ìkéde ìyàlẹ́nu kan mú kí ìpín tí o ní máa yọ̀ sílẹ̀ kíákíá. Stop-loss rẹ ní 40 NT ṣiṣẹ́, títà náà sì parí ní 37.30 NT. Kí ló ṣẹlẹ̀?",
+  "options": [
+   "Alágbàtà ṣe àṣìṣe, ó sì jẹ ọ́ ní ìyàtọ̀ 2.70 NT náà.",
+   "Stop ló fa ìfàsí, títà sì ṣẹlẹ̀ níbi tí àwọn olùrà wà.",
+   "Stop-loss kùnà, nítorí náà ó yẹ kí o tún dá a sí nísàlẹ̀ jù.",
+   "Stop-loss máa ń parí ní NT díẹ̀ nísàlẹ̀ ìpele rẹ nígbà gbogbo."
+  ],
+  "explanation": "Stop-loss ń sọ pé jáde, kò sọ pé jáde ní nọ́mbà yìí gan-an. Nígbà tí iye owó bá ń lọ sílẹ̀ kíákíá, ó lè má sí olùrà kankan mọ́ ní ìpele rẹ, nítorí náà títà ń ṣẹlẹ̀ ní iye tó dára jù tí ó wà gan-an."
+ },
+ "d_orders_09": {
+  "q": "Ìpín kan tì ní ọjọ́ Ẹtì ní 52 NT, stop-loss rẹ sì wà ní 48 NT. Ìròyìn búburú jáde ní ọjọ́ Sátidé. Kí ni stop-loss yẹn lè ṣe ní òpin ọ̀sẹ̀?",
+  "options": [
+   "Kò sí nǹkan, nítorí kò sí ìṣòwò nígbà tí exchange bá tì.",
+   "Tà á ní 48 NT gan-an ní kété tí ìròyìn bá di gbangba.",
+   "Fagilé ara rẹ̀ nígbà tí wọ́n bá rí i pé ìròyìn náà burú tó.",
+   "Tà á ní iye ìtìpa ọjọ́ Ẹtì, 52 NT, láti dáàbò bò ọ́."
+  ],
+  "explanation": "A lè ṣe àṣẹ kan kìkì nígbà tí ọjà tí ó jẹ́ tirẹ̀ bá ń ṣòwò. Ìròyìn tí ó dé nígbà tí ọjà tì ń hàn nínú iye àkọ́kọ́ ọjọ́ ìṣòwò tó kàn, èyí tí ó lè ti wà nísàlẹ̀ ìpele rẹ gan-an."
+ },
+ "d_orders_10": {
+  "q": "O fi àṣẹ ìdíwọ̀n rírà (limit buy) 50 NT sílẹ̀ ní òru. Ìpín náà ṣí ní òwúrọ̀ ọjọ́ kejì ní 47 NT. Iye wo ló yẹ kí o retí láti san?",
+  "options": [
+   "50 NT gan-an, nítorí ìyẹn ni nọ́mbà tí o tẹ̀.",
+   "Àárín 48.50 NT, ní ààbọ̀ ọ̀nà láàárín iye méjèèjì.",
+   "Nǹkan bí 47 NT, nítorí limit ń ṣẹlẹ̀ ní iye rẹ tàbí èyí tó dára jù.",
+   "Kò sí nǹkan, nítorí àlàfo ń fagilé àṣẹ náà ní òru."
+  ],
+  "explanation": "Àṣẹ ìdíwọ̀n ń dá iye tó burú jù tí o máa gbà sí, kì í ṣe iye tí kò ṣeé yí. Bí ọjà bá ṣí nísàlẹ̀ ìdíwọ̀n rírà rẹ, àṣẹ náà lè ṣẹlẹ̀ ní iye tó dára jù tí ọjà ń fúnni gan-an."
+ },
+ "d_mindset_01": {
+  "q": "Ní ọjọ́ Ajé, portfolio rẹ jèrè 200 NT. Ní ọjọ́ Ìṣẹ́gun, ó pàdánù 200 NT, nítorí náà o ti padà sí ibi tí o ti bẹ̀rẹ̀. Ìsàlẹ̀ ọjọ́ Ìṣẹ́gun dà ọ́ láàmú ju bí ìgòkè ọjọ́ Ajé ṣe mú inú rẹ dùn lọ. Kí ni ìyẹn sọ fún ọ?",
+  "options": [
+   "Àdánù sábà máa ń dà bí ẹni pé ó tóbi ju èrè tó dọ́gba lọ",
+   "Portfolio rẹ kò níye tó bí ó ṣe wà ní òwúrọ̀ ọjọ́ Ajé",
+   "Iye ọjọ́ Ìṣẹ́gun péye ju iye ọjọ́ Ajé lọ",
+   "Èrè àti àdánù tí wọ́n dọ́gba ń pa ara wọn rẹ́ lọ́kàn"
+  ],
+  "explanation": "Ọ̀pọ̀ ènìyàn ń ní ìmọ̀lára àdánù ju èrè tí ó dọ́gba lọ, kódà nígbà tí ìṣirò bá jọra. Ríri ìyàtọ̀ yẹn ń ràn ọ́ lọ́wọ́ láti mọ ìgbà tí ìmọ̀lára, dípò nọ́mbà, ń tì ọ́ láti ṣe nǹkan."
+ },
+ "d_mindset_02": {
+  "q": "O ní ìpín méjì. Ọ̀kan wà ní 40 NT lókè, èkejì wà ní 40 NT nísàlẹ̀, o sì nílò owó, nítorí náà ọ̀kan gbọ́dọ̀ lọ. Ọ̀pọ̀ ènìyàn ní ipò yìí ń ta èyí tó ń jèrè. Kí nìdí?",
+  "options": [
+   "Ìpín tí ó ti gòkè kò lè padà sí ibi tí ó ti bẹ̀rẹ̀",
+   "Títa èyí tó ń pàdánù máa mú kí àdánù náà dà bí òpin",
+   "Ìpín tí ó ń lọ sílẹ̀ máa ń padà bọ̀ bí o bá dúró dè é",
+   "Àwọn alágbàtà ń gba owó ìtanràn fún títà ní àdánù"
+  ],
+  "explanation": "Nígbà tí o ṣì ní ìpín tí ó ń lọ sílẹ̀, àdánù náà wà lórí ìwé, kò sì tíì dà bí ẹni pé ó ti parí, nítorí náà àwọn ènìyàn ń yẹra fún títì í. Ohun tí o pa mọ́ yẹ kí ó gbára lé iye tí ìpín kọ̀ọ̀kan níye láti ibí lọ, kì í ṣe títà wo ló máa ta ọ́ lára jù."
+ },
+ "d_mindset_03": {
+  "q": "Ìpín kan fò sókè ní 25% ní òwúrọ̀ kan lẹ́yìn àbájáde tó lágbára, o sì rà á lẹ́sẹ̀kẹsẹ̀ nítorí pé ó ń fò. Kí lo ṣe gan-an?",
+  "options": [
+   "O ti so ìgòkè 25% náà mọ́ fún ara rẹ",
+   "O ti mú un dájú pé iye náà máa máa gòkè",
+   "O san iye tí ó ti ní ìròyìn rere náà nínú tẹ́lẹ̀",
+   "O rà á kí ọjà tó lè fèsì sí ìròyìn náà"
+  ],
+  "explanation": "Ìgòkè náà ṣẹlẹ̀ ṣáájú àṣẹ rẹ, nítorí náà o ni ìpín náà ní iye gíga tuntun, kì í ṣe ti àtijọ́. Ìgbésẹ̀ tí o ń lé jẹ́ ti ẹnikẹ́ni tí ó ti ní in tẹ́lẹ̀."
+ },
+ "d_mindset_04": {
+  "q": "Àkáǹtì kan tí ó ní ọmọlẹ́yìn púpọ̀ gan-an kọ̀wé pé ilé-iṣẹ́ kékeré kan fẹ́ bú gbàù, pẹ̀lú àwòrán ìbòjú èrè tirẹ̀. Kí ni ohun tó ṣe pàtàkì jù láti kíyèsí?",
+  "options": [
+   "Àwòrán ìbòjú èrè fi hàn pé ìmọ̀ràn náà péye",
+   "Ọmọlẹ́yìn púpọ̀ túmọ̀ sí pé wọ́n ti ṣàyẹ̀wò ìmọ̀ràn náà",
+   "Ìfiránṣẹ́ ọ̀fẹ́ túmọ̀ sí pé kò fẹ́ nǹkankan lọ́wọ́ rẹ",
+   "Ó ń jèrè bí o bá rà, a kì í sì rí àdánù rẹ̀ lórí ayélujára"
+  ],
+  "explanation": "Ẹnikẹ́ni tí ó ti ní ìpín kan tẹ́lẹ̀ ń jèrè nígbà tí àwọn ènìyàn mìíràn bá rọ́ wọlé, kò sì sí ẹni tí ó ń fi àwòrán ìbòjú àwọn ìṣòwò tí ó bàjẹ́ hàn. Ka ìmọ̀ràn sí ìpolówó títí o fi ṣàyẹ̀wò ilé-iṣẹ́ náà fúnra rẹ."
+ },
+ "d_mindset_05": {
+  "q": "Kí o tó rà, o kọ iye tí o máa tà á sílẹ̀ bí ó bá lọ sílẹ̀. Ó dé iye yẹn, ó sì dá ọ lójú pé ó máa fò padà sókè. Kí ló dé tí a fi kọ nọ́mbà náà sílẹ̀ ṣáájú?",
+  "options": [
+   "O yàn án pẹ̀lú ọkàn tútù, kí ẹ̀rù àti ìrètí tó fà ọ́",
+   "Kíkọ iye sínú àkọsílẹ̀ rẹ ń so alágbàtà rẹ mọ́ ọn",
+   "Kíkọ ìpele sílẹ̀ ń dá iye owó dúró láti kọjá rẹ̀",
+   "Ọjà sábà máa ń bọ̀wọ̀ fún àwọn ìpele tí a kọ sílẹ̀"
+  ],
+  "explanation": "Ìdí tí a fi ń pinnu ní kùtùkùtù ni pé ìwọ tí ọkàn rẹ balẹ̀ ló ń ṣe òfin, ìwọ tí ọkàn rẹ ò balẹ̀ kàn ní láti tẹ̀lé e. Yíyí ìpele padà nígbà tí iye owó ń lọ sílẹ̀ ni ìpinnu gan-an tí ètò náà wà láti dènà."
+ },
+ "d_mindset_06": {
+  "q": "Lẹ́yìn tí o ra ìpín kan, o wá ìròyìn nípa rẹ̀, o ka ìfiránṣẹ́ mẹ́ta tí ó sọ pé ó máa gòkè, o sì fo ìròyìn gígùn kan tí ó jiyàn òdìkejì. Kí ni ìṣòro ìwádìí yẹn?",
+  "options": [
+   "Kíka èrò púpọ̀ sí i máa ń mú ìpinnu dára sí i nígbà gbogbo",
+   "O kó àwọn tí ó gbà pẹ̀lú rẹ jọ dípò kí o dán èrò náà wò",
+   "Orísun mẹ́ta ni ó kéré jù tí ìpinnu èyíkéyìí nílò",
+   "Ìròyìn gígùn kò ṣeé gbẹ́kẹ̀lé tó ìfiránṣẹ́ kúkúrú"
+  ],
+  "explanation": "Kíkó kìkì àwọn èrò tí ó bá tìrẹ mu jọ dà bí ìwádìí ṣùgbọ́n kò lè yí èrò rẹ padà, èyí tí ìwádìí wà fún. Ìgbésẹ̀ tó wúlò ni láti wá àríyànjiyàn tó lágbára jù tí ó tako ọ́, kí o sì wò ó bóyá èrò rẹ la á já."
+ },
+ "d_mindset_07": {
+  "q": "Portfolio rẹ ti lọ sílẹ̀, o sì pinnu láti dúró wò dípò kí o rà tàbí tà nǹkankan. Gbólóhùn wo nípa ìpinnu yẹn ló jẹ́ òótọ́?",
+  "options": [
+   "Dídúró túmọ̀ sí pé o kò tíì gba ipò kankan rárá",
+   "Dídúró ń yọ ewu rẹ kúrò títí o fi pinnu láti ṣe nǹkan",
+   "Dídì í mú jẹ́ ìpinnu láti wà nínú rẹ̀ ní iye òní",
+   "Dídúró ń dá èrè àti àdánù síwájú sí i dúró"
+  ],
+  "explanation": "Yíyàn láti dì í mú jẹ́ ohun kan náà pẹ̀lú yíyàn láti ra ipò náà lẹ́ẹ̀kan sí i ní iye òní. Kò sí ohun tí ó dúró: owó rẹ ṣì wà ní kíkún nínú ohunkóhun tí ó bá ṣẹlẹ̀ tẹ̀lé e, nítorí náà àìṣe nǹkankan jẹ́ ìpinnu bí èyíkéyìí mìíràn."
+ },
+ "d_mindset_08": {
+  "q": "O ti ń wo ọjà fún wákàtí kan, kò sì sí ohun tí ó bá ètò rẹ mu, ṣùgbọ́n o rò pé ó yẹ kí o ṣòwò nítorí pé o ṣí app náà. Kí ni ìdí tó lágbára jù láti jókòó jẹ́ẹ́?",
+  "options": [
+   "Ọjà dẹ́kun gbígba àṣẹ lẹ́yìn wákàtí àkọ́kọ́",
+   "Ìṣòwò tí a ṣe lẹ́yìn ọjọ́ máa ń ná owó jù nígbà gbogbo",
+   "Iye owó ń gbéra kìkì nígbà tí ọjọ́ ìṣòwò bá fẹ́ parí",
+   "Ìṣòwò tí a ṣe láti tẹ́ ìfẹ́ ọkàn lọ́rùn kò sí nínú ètò rẹ"
+  ],
+  "explanation": "Àìṣòwò jẹ́ àbájáde tó tọ̀nà pátápátá, òun sì ni èyí tó tọ́ nígbà tí kò sí ohun tí ó bá òfin rẹ mu. Ṣíṣòwò nítorí pé o rò pé ó yẹ kí o ṣe bẹ́ẹ̀ ni bí ìmọ̀lára ṣe ń rọ́pò ètò kan ní jẹ́ẹ́jẹ́."
+ },
+ "d_mindset_09": {
+  "q": "Ìpín kan tí a rà ní 100 NT ti di 50 NT báyìí. Ọ̀rẹ́ kan sọ pé ó kàn nílò láti jèrè 50% láti padà dọ́gba. Ìgòkè wo ló nílò gan-an?",
+  "options": [
+   "50%",
+   "75%",
+   "100%",
+   "200%"
+  ],
+  "explanation": "Lílọ sílẹ̀ láti 100 NT dé 50 NT jẹ́ ìsàlẹ̀ 50%, ṣùgbọ́n gígòkè láti 50 NT padà sí 100 NT jẹ́ ìgòkè 100%. Àdánù máa ń nílò ìdá-ọgọ́rùn-ún tó tóbi jù láti tún un ṣe ju èyí tí ó gbà láti ṣẹ̀dá rẹ̀, ìdí nìyẹn tí yíyẹra fún àdánù ńlá fi ṣe pàtàkì ju jíjèrè rẹ̀ padà lọ."
+ },
+ "d_scams_01": {
+  "q": "Ìfiránṣẹ́ kan nínú group chat sọ pé: sọ 500 NT di 5,000 NT kí ọjọ́ Ẹtì tó dé, ó dájú, kò sí ewu rárá. Kí ni ìṣòro tó tóbi jù nínú ìfilọ̀ yẹn?",
+  "options": [
+   "Àkókò rẹ̀ kúrú, nítorí náà owó iṣẹ́ máa jẹ èrè náà",
+   "Ọjọ́ Ẹtì jẹ́ ọjọ́ ìṣòwò tí ó dákẹ́, èrè sì máa ń kéré",
+   "Kò sí ẹni tí ó lè ṣe ìdánilójú èrè, èrè gíga sì ní ewu",
+   "Iye ìbẹ̀rẹ̀ kéré jù láti dàgbà tó bẹ́ẹ̀"
+  ],
+  "explanation": "Èrè àti ewu ń rìn papọ̀, nítorí náà èrè ńlá láìsí ewu rárá kì í ṣe ohun tí ẹnikẹ́ni lè tà pẹ̀lú òtítọ́. Ọ̀rọ̀ náà 'ó dájú' ni ìkìlọ̀, kì í ṣe ìfọkànbalẹ̀."
+ },
+ "d_scams_02": {
+  "q": "Ikanni chat kan sọ fún àwọn ọmọ ẹgbẹ́ rẹ̀ 2,000 pé kí gbogbo wọn ra coin kékeré kan náà ní agogo 9 alẹ́ gan-an kí iye rẹ̀ lè fò sókè. Ta ló ṣeé ṣe jù kí ó gbé owó náà lọ?",
+  "options": [
+   "Àwọn olùṣètò, tí ó ń tà sínú rírà tí wọ́n dá sílẹ̀",
+   "Gbogbo ènìyàn bákan náà, nítorí iye ń gòkè fún gbogbo olóhun",
+   "Àwọn olùrà tó kẹ́yìn, nítorí ìgbéra ń mú iye ga",
+   "Kò sí ẹnikẹ́ni, nítorí rírà papọ̀ kò lè gbé iye owó"
+  ],
+  "explanation": "Ìyẹn ni pump and dump. Àwọn tí ó ṣètò rírà náà ti ní coin náà tẹ́lẹ̀, wọ́n sì ń tà sínú ìrọ́wọlé náà, nítorí náà ẹnikẹ́ni tí ó rà nígbà ìfòsókè ló kù tí ó dì í mú bí ó ṣe ń sọ̀kalẹ̀."
+ },
+ "d_scams_03": {
+  "q": "Olùṣẹ̀dá àkóónú kan tí ó ní ọmọlẹ́yìn púpọ̀ ti ń kọ̀wé nípa coin tuntun kan náà lójoojúmọ́ fún ọ̀sẹ̀ kan, ó sì sọ pé ó fẹ́ fò. Kí ló ṣe pàtàkì jù kí o tó mú ìyẹn ní ọ̀kúnkúndùn?",
+  "options": [
+   "Iye ọmọlẹ́yìn tí olùṣẹ̀dá náà ti rí ní oṣù yìí",
+   "Bóyá coin náà ti gòkè ní ọjọ́ márùn-ún léraléra",
+   "Bí olùṣẹ̀dá náà ṣe dá ara rẹ̀ lójú tó lórí fídíò",
+   "Bóyá wọ́n sanwó fún un láti kọ ọ́, tàbí ó rà á ní kùtùkùtù"
+  ],
+  "explanation": "Ẹni tí wọ́n sanwó fún láti polówó coin kan, tàbí tí ó ti ní púpọ̀ rẹ̀ tẹ́lẹ̀, ń jèrè ní ìṣẹ́jú tí o bá rà. Ìyẹn sọ ìfiránṣẹ́ náà di ìpolówó, ìpolówó kì í sì í ṣe ìmọ̀ràn."
+ },
+ "d_scams_04": {
+  "q": "Àkáǹtì kan tí ó ń ṣe àfarawé orúkọ gbajúmọ̀ kan fèsì lábẹ́ ìfiránṣẹ́ rẹ̀: fi 100 NT ránṣẹ́ sí àdírẹ́sì yìí, a ó sì dá 200 NT padà lẹ́sẹ̀kẹsẹ̀, fún àwọn ènìyàn 500 àkọ́kọ́ nìkan. Kí ló dé tí èyí kò fi lè ṣiṣẹ́ láé?",
+  "options": [
+   "Nítorí owó network máa pa èrè náà rẹ́",
+   "Nítorí ìsanwó ń lọ ní ọ̀nà kan, kò sì sí ohun tí ó ń padà",
+   "Nítorí ẹ̀bùn ọ̀fẹ́ gbọ́dọ̀ forúkọ sílẹ̀ lọ́dọ̀ exchange",
+   "Nítorí o máa jẹ owó-orí lórí ohunkóhun tí wọ́n dá padà"
+  ],
+  "explanation": "Àkáǹtì náà jẹ́ àfarawé orúkọ gbajúmọ̀ kan, owó tí a fi ránṣẹ́ sí àjèjì tí ó ṣèlérí láti ṣe é ní ìlọ́po méjì kàn ń wà lọ́dọ̀ rẹ̀. Ẹ̀bùn ọ̀fẹ́ gidi kì í ní kí o kọ́kọ́ sanwó."
+ },
+ "d_scams_05": {
+  "q": "Ímeèlì kan tí ó sọ pé òun wá láti ẹgbẹ́ ààbò app kan sọ pé wọ́n ti dojú kọ àkáǹtì rẹ, ó sì ní kí o fèsì pẹ̀lú password rẹ kí wọ́n lè tì í. Kí ló yẹ kí o ṣe?",
+  "options": [
+   "Fèsì pẹ̀lú password, lẹ́yìn náà yí i padà lẹ́sẹ̀kẹsẹ̀",
+   "Fèsì pẹ̀lú ìdajì rẹ̀ nìkan, kí wọ́n má lè lò ó nìkan",
+   "Má ṣe fi ránṣẹ́ láé, òṣìṣẹ́ gidi lè ti àkáǹtì láìsí rẹ̀",
+   "Fi ránṣẹ́ kìkì bí àdírẹ́sì olùfiránṣẹ́ bá dà bí èyí tó tọ́"
+  ],
+  "explanation": "Ẹgbẹ́ ààbò gidi lè ti àkáǹtì tàbí tún un ṣe láti ìhà tirẹ̀, nítorí náà bíbéèrè fún password rẹ ni ìkọlù náà, kì í ṣe àtúnṣe. Orúkọ àti àdírẹ́sì olùfiránṣẹ́ rọrùn láti ṣe ayédèrú, nítorí náà ṣí app náà fúnra rẹ kí o sì yí password padà níbẹ̀."
+ },
+ "d_scams_06": {
+  "q": "Àjèjì kan fi ìfilọ̀ kan ránṣẹ́ sí ọ, ó sì fi kún un pé àǹfààní náà máa tì ní ìṣẹ́jú mẹ́wàá, àti pé o kò gbọ́dọ̀ sọ fún ẹnikẹ́ni síbẹ̀. Kí ló dé tí àwọn oníjìbìtì fi ń fi irú àkókò ìparí bẹ́ẹ̀ kún un?",
+  "options": [
+   "Láti dá ọ dúró láti ṣàyẹ̀wò rẹ̀, tàbí bi ẹnìkan, kí o tó ṣe nǹkan",
+   "Nítorí àǹfààní rere máa ń parí láàárín ìṣẹ́jú díẹ̀ lóòótọ́",
+   "Nítorí ẹ̀rọ ìṣòwò máa ń tì ní àkókò pàtó ní alẹ́ kọ̀ọ̀kan",
+   "Láti rí i pé gbogbo ẹni tí a pè ní àǹfààní tó dọ́gba"
+  ],
+  "explanation": "Àkókò ìparí wà láti mú àkókò ìrònú rẹ kúrò, àṣírí sì wà láti mú èrò ẹlòmíràn kúrò. Ìfúnpá láti ṣe nǹkan kíákíá fúnra rẹ̀ ni àmì ìkìlọ̀."
+ },
+ "d_scams_07": {
+  "q": "Coin kan sábà máa ń ṣòwò ní ọgọ́rùn-ún díẹ̀ NT lójúmọ́. Ní ìrọ̀lẹ́ kan, group chat kan rọ́ wọlé papọ̀, iye náà gòkè ní 400% láàárín wákàtí kan, lẹ́yìn náà ó dá gbogbo rẹ̀ padà kí ó tó di ọ̀gànjọ́ òru. Kí ló ṣàlàyé ìrísí yẹn jù?",
+  "options": [
+   "Iṣẹ́ àkànṣe náà ṣe ọjà kan jáde, lẹ́yìn náà ó tún yọ ọ́ kúrò",
+   "Exchange ńlá kan fi coin náà sí orí ọjà, lẹ́yìn náà ó yọ ọ́",
+   "Owó iṣẹ́ ìṣòwò lórí coin náà gòkè gidigidi, lẹ́yìn náà ó padà",
+   "Ọjà náà tínínrín, nítorí náà ìrọ́ rírà kan gbé e lọ jìnnà"
+  ],
+  "explanation": "Níbi tí ènìyàn díẹ̀ gan-an ti ń ṣòwò nǹkan kan, ìrọ́ rírà kúkúrú kan ń gbé iye owó lọ jìnnà, nítorí kò fi bẹ́ẹ̀ sí olùtà láti gbà á. Ní kété tí ìrọ́ náà bá dúró, tí àwọn tí ó kọ́kọ́ ní in sì tà sínú rẹ̀, kò sí ohun tí ó di iye owó mú mọ́, ó sì padà sílẹ̀."
+ },
+ "d_scams_08": {
+  "q": "O rí ìpolówó méjì fún ìdókòwò. Àlàyé wo ló tọ́ka sí jìbìtì gbangba dípò ìdókòwò ewu lásán?",
+  "options": [
+   "Ìpolówó náà kìlọ̀ pé iye lè lọ sílẹ̀ bí ó ṣe lè gòkè",
+   "Ìpolówó náà ṣèlérí èrè 3% pàtó ní gbogbo ọ̀sẹ̀ kan ṣoṣo",
+   "Ilé-iṣẹ́ náà kò tíì san dividend fún ọdún márùn-ún sẹ́yìn",
+   "Iye ìpín náà ti gbéra gidigidi ní oṣù tó kọjá"
+  ],
+  "explanation": "Ewu àti àìṣòótọ́ kì í ṣe ohun kan náà, ìpolówó olóòótọ́ sì ń gbà pé iye lè lọ sílẹ̀. Kò sí ohun gidi tí ó ń san èrè pàtó lọ́sẹ̀ láìka ohun tí ọjà ṣe sí, nítorí náà owó èyíkéyìí tí wọ́n bá ń pín ń wá láti owó tí àwọn ẹlòmíràn fi sí i, kì í ṣe láti inú èrè."
+ },
+ "d_scams_09": {
+  "q": "Ọ̀rẹ́ kan fi link kan ránṣẹ́ tí ó ń fúnni ní coin ọ̀fẹ́, ojú-ìwé náà sì dà bí app tí o ń lò gan-an, ó sì ní kí o wọlé láti gbà wọ́n. Kí ni?",
+  "options": [
+   "Ojú-ìwé ìtọ́kasí, tí ó nílò ìwọlé kí ó lè fún ọ ní ẹ̀bùn",
+   "Ẹ̀dà app tí a pa mọ́, nítorí náà ó láìléwu láti wọlé",
+   "Ẹ̀dà ìdánwò app ní kùtùkùtù, tó yẹ láti wò ṣáájú àwọn míì",
+   "Ẹ̀dà tí a ṣe láti kó àlàyé ìwọlé tí o bá tẹ̀ jọ"
+  ],
+  "explanation": "Ojú-ìwé tí ó ń ṣe àfarawé app tí ó sì ní kí o wọlé jẹ́ phishing, lẹ́tà kan tí kò tọ́ nínú àdírẹ́sì ayélujára sì rọrùn láti fojú fò. Ṣí app tí o ti ní dípò títẹ̀lé link tí ẹnìkan fi ránṣẹ́ sí ọ."
+ },
+ "d_basics_11": {
+  "q": "Ilé-iṣẹ́ kan tí o ní ìpín rẹ̀ ra díẹ̀ nínú ìpín tirẹ̀ padà, ó sì fagilé wọn. O kò ta èyíkéyìí nínú tìrẹ. Kí ló ṣẹlẹ̀ sí apá tìrẹ nínú ilé-iṣẹ́ náà?",
+  "options": [
+   "Ó pọ̀ sí i, nítorí ìpín díẹ̀ ló ń pín ilé-iṣẹ́ kan náà báyìí",
+   "Ó dín kù, nítorí ilé-iṣẹ́ náà ti ná owó tirẹ̀",
+   "Ó wà bí ó ṣe wà gan-an, nítorí o kò tà nǹkankan",
+   "Wọ́n fagilé òun náà, pẹ̀lú àwọn ìpín tí wọ́n rà padà"
+  ],
+  "explanation": "Fífagilé ìpín ń pín iṣẹ́ kan náà sí ìpín díẹ̀, nítorí náà ìpín kọ̀ọ̀kan tí ó kù jẹ́ apá tó tóbi jù. Iye ìpín kan náà ni o ní, ṣùgbọ́n ìdá-ọgọ́rùn-ún tó tóbi jù nínú ilé-iṣẹ́ náà."
+ },
+ "d_basics_12": {
+  "q": "Kí ni atọ́ka (index), bíi JSE Top 40?",
+  "options": [
+   "Ilé-iṣẹ́ kan tí ó ni ogójì ilé-iṣẹ́ tó tóbi jù lórí exchange",
+   "Owó-àkójọ tí ìjọba ń darí láti dáàbò bo owó ìfipamọ́",
+   "Ìwọ̀n tí ó ń tẹ̀lé iye owó àwùjọ ìpín kan pàtó",
+   "Àkọsílẹ̀ ogójì ìpín tó láìléwu jù láti rà lọ́dún yìí"
+  ],
+  "explanation": "Atọ́ka jẹ́ pátákó àmì-ayò: ó ń da iye owó àwùjọ ìpín kan pàtó pọ̀, níbí àwọn 40 tó tóbi jù lórí JSE, sí nọ́mbà kan. O kò lè ra atọ́ka fúnra rẹ̀, bó tilẹ̀ jẹ́ pé àwọn owó-àkójọ tí ó ń ṣe àdàkọ rẹ̀ wà."
+ },
+ "d_basics_13": {
+  "q": "ETF kan ní ilé-iṣẹ́ 100 tí ìtóbi wọn jọra. Ọ̀kan nínú wọn ní ọdún búburú gan-an, iye rẹ̀ sì dín kù sí ìdajì, nígbà tí àwọn yòókù kò fi bẹ́ẹ̀ gbéra. Ní nǹkan bí, kí ló ṣẹlẹ̀ sí ETF náà?",
+  "options": [
+   "Ó lọ sílẹ̀ díẹ̀, nítorí ilé-iṣẹ́ yẹn jẹ́ apá kékeré",
+   "Òun náà dín kù sí ìdajì, nítorí ọ̀kan nínú ìpín rẹ̀ dín sí ìdajì",
+   "Ó tì, ó sì dá owó gbogbo ènìyàn padà fún wọn",
+   "Ó dúró pẹrẹsẹ, nítorí a dáàbò bo ETF lọ́wọ́ àdánù gbogbo"
+  ],
+  "explanation": "ETF ń pín owó rẹ ká sórí gbogbo ohun tí ó ní. Bí ọ̀kan nínú ọgọ́rùn-ún ìpín tí ìtóbi wọn jọra bá dín sí ìdajì, owó-àkójọ náà ń lọ sílẹ̀ ní nǹkan bí ìdajì ìdá kan nínú ọgọ́rùn-ún, kì í ṣe ìdajì."
+ },
+ "d_basics_14": {
+  "q": "Èrè ilé-iṣẹ́ kan gòkè gidigidi lọ́dún yìí, síbẹ̀ iye ìpín rẹ̀ lọ sílẹ̀ nígbà tí àbájáde jáde. Àlàyé wo ló ṣeé ṣe jù?",
+  "options": [
+   "Èrè gíga máa ń ti iye ìpín sísàlẹ̀ gẹ́gẹ́ bí òfin gbogbogbò",
+   "Exchange ń dín iye kù lẹ́yìn àbájáde tó dára lọ́nà àrà",
+   "Èrè tó lágbára ń fipá mú ilé-iṣẹ́ láti dẹ́kun dividend",
+   "Àwọn olùdókòwò ti retí ìgòkè tó tóbi ju èyí tí ó ṣe lọ"
+  ],
+  "explanation": "Iye owó ń gbéra nítorí ìyàlẹ́nu, kì í ṣe nítorí ìròyìn nìkan. Bí àwọn olùrà bá ti fi ìgòkè tó tóbi jù sínú iye tẹ́lẹ̀, àbájáde tí ó dára ṣùgbọ́n tí kò dé ìrètí ṣì lè mú iye owó lọ sílẹ̀."
+ },
+ "d_basics_15": {
+  "q": "Kí ló túmọ̀ sí nígbà tí a bá sọ pé ilé-iṣẹ́ kan wà lórí ọjà (listed)?",
+  "options": [
+   "Ìjọba ti fọwọ́ sí i gẹ́gẹ́ bí ìdókòwò tí ó láìléwu",
+   "Ó wà nínú àkọsílẹ̀ àwọn ilé-iṣẹ́ tí ó ń san dividend",
+   "A lè ra àti ta ìpín rẹ̀ lórí ọjà ìpín (exchange)",
+   "Ó ní òṣìṣẹ́ tí ó ju ẹgbẹ̀rún kan lọ"
+  ],
+  "explanation": "Ilé-iṣẹ́ tí ó wà lórí ọjà ti gba àṣẹ fún ìṣòwò ìpín rẹ̀ lórí exchange, nítorí náà ẹnikẹ́ni tí ó ní àkáǹtì ìṣòwò lè rà tàbí tà wọ́n. Wíwà lórí ọjà kò sọ nǹkankan nípa bóyá ó jẹ́ ìdókòwò rere."
+ },
+ "d_basics_16": {
+  "q": "Ìpín rẹ ń ṣòwò ní 18 NT. Orogún tí ó tóbi jù gbà láti ra gbogbo ilé-iṣẹ́ náà ní 25 NT lórí ìpín kan ní owó. Kí ló sábà máa ń ṣẹlẹ̀ sí ìpín rẹ?",
+  "options": [
+   "O máa gba 25 NT fún ìpín kọ̀ọ̀kan nígbà tí àdéhùn bá parí",
+   "Wọ́n máa fún ọ ní ìpín orogún náà ní iye àtijọ́ 18 NT",
+   "Wọ́n fagilé ìpín rẹ, o kò sì gba nǹkankan padà",
+   "O gbọ́dọ̀ tà ṣáájú àdéhùn tàbí kí o pàdánù 7 NT àfikún"
+  ],
+  "explanation": "Nínú ìgbàlé pẹ̀lú owó, olùrà ń san iye tí wọ́n fohùn ṣọ̀kan lé lórí fún ìpín kọ̀ọ̀kan fún gbogbo olóhun ìpín nígbà tí àdéhùn bá parí. Ìdí nìyẹn tí ìpín sábà máa ń fò sókè sí iye ìfilọ̀ ní kété tí wọ́n bá kéde ìfilọ̀."
+ },
+ "d_basics_17": {
+  "q": "Ìpín méjì gòkè ní 10% lọ́dún yìí. Ilé-iṣẹ́ kan ń ta ọjà bílíọ̀nù 1 NT lọ́dún, èkejì kò tíì ta nǹkankan. Kí ni 10% tí ó jọra náà sọ fún ọ?",
+  "options": [
+   "Wọ́n jẹ́ iṣẹ́ rere bákan náà pẹ̀lú ọjọ́ iwájú tó dọ́gba",
+   "Èyí tí kò ta nǹkankan gba ewu díẹ̀ láti dé ibẹ̀",
+   "Ilé-iṣẹ́ tó tóbi jù máa gòkè 10% mìíràn lọ́dún tó ń bọ̀",
+   "Bí iye wọn ṣe gbéra, kì í ṣe bí iṣẹ́ wọn ṣe lọ"
+  ],
+  "explanation": "Ìyípadà iye owó ń kọ ohun tí àwọn olùrà san sílẹ̀, kì í ṣe ìdájọ́ lórí iṣẹ́ náà. Ilé-iṣẹ́ méjì tí wọ́n yàtọ̀ gidigidi lè ní èrè kan náà fún ìdí tí ó yàtọ̀ pátápátá."
+ },
+ "d_basics_18": {
+  "q": "Ilé-iṣẹ́ kan ní mílíọ̀nù 10 ìpín, ọ̀kọ̀ọ̀kan ń ṣòwò ní 15 NT. Kí ni iye gbogbo ilé-iṣẹ́ náà lórí ọjà?",
+  "options": [
+   "Mílíọ̀nù 15 NT",
+   "Mílíọ̀nù 25 NT",
+   "Mílíọ̀nù 150 NT",
+   "Bílíọ̀nù 1.5 NT"
+  ],
+  "explanation": "Iye lórí ọjà, tàbí market capitalisation, jẹ́ iye ìpín tí a fi iye ìpín sọ di púpọ̀: 15 NT lọ́nà mílíọ̀nù 10 ìpín jẹ́ mílíọ̀nù 150 NT."
+ },
+ "d_basics_19": {
+  "q": "Kí ni àwọn ènìyàn ń pè ní ọjà akọ màlúù (bull market)?",
+  "options": [
+   "Ọjà tí wọ́n ti ń ra àti ta ilé-iṣẹ́ àgbẹ̀",
+   "Ọjọ́ kan ṣoṣo tí iye owó lọ sílẹ̀ ní ju 10% lọ",
+   "Ọjà tí a gbà kí olùdókòwò ńlá díẹ̀ máa darí",
+   "Àkókò gígùn tí iye owó ń gòkè ní gbogbogbò"
+  ],
+  "explanation": "Ọjà akọ màlúù jẹ́ àkókò gígùn ti iye owó tí ń gòkè, ọjà béárì (bear market) sì jẹ́ ìsàlẹ̀ gígùn, tí a sábà máa ń kà sí 20% tàbí jù bẹ́ẹ̀ lọ láti ibi gíga tó ṣẹ̀ṣẹ̀ kọjá. Kò sí èyí tí ó sọ ohun tí ó máa ṣẹlẹ̀ tẹ̀lé e fún ọ."
+ },
+ "d_basics_20": {
+  "q": "Ọ̀rẹ́ kan sọ pé ìpín tí ó ti lọ sílẹ̀ láti 90 NT dé 30 NT gbọ́dọ̀ jẹ́ olówó-pọ́ọ́kú báyìí. Kí ló kù nínú èrò yẹn?",
+  "options": [
+   "Bóyá iṣẹ́ náà níye ju 30 NT lórí ìpín kan tàbí kò tó bẹ́ẹ̀",
+   "Bóyá ìpín náà ti ṣòwò lókè 90 NT rí ní ìgbà kankan ṣáájú",
+   "Bóyá ìsàlẹ̀ náà ṣẹlẹ̀ ní ọjọ́ iṣẹ́ tàbí ní òpin ọ̀sẹ̀",
+   "Bóyá ìpín náà wà lórí ju exchange kan lọ"
+  ],
+  "explanation": "Iye tí ó kéré kì í ṣe ohun kan náà pẹ̀lú iye rere. Bí ìrètí ilé-iṣẹ́ náà bá lọ sílẹ̀ ju iye ìpín rẹ̀ lọ, 30 NT ṣì lè wọ́n; ohun tí ó ṣe pàtàkì ni iye tí iṣẹ́ náà níye."
+ },
+ "d_charts_11": {
+  "q": "Àtẹ ìlà (line chart) ń so iye kan pọ̀ fún ọjọ́ kọ̀ọ̀kan. Iye wo ló sábà máa ń lò?",
+  "options": [
+   "Iye tó ga jù tí ó dé lọ́jọ́ náà",
+   "Iye ìtìpa ọjọ́ kọ̀ọ̀kan",
+   "Iye ìṣísílẹ̀ ọjọ́ kọ̀ọ̀kan",
+   "Ìpíndọ́gba iye jálẹ̀ ọ̀sẹ̀"
+  ],
+  "explanation": "Ọ̀pọ̀ àtẹ ìlà ń sàmì sí iye ìtìpa ọjọ́ kọ̀ọ̀kan, wọ́n sì ń so àwọn àmì pọ̀. Ìyẹn ń fi bí iye owó ṣe rìn jìnnà tó lọ́jọ́ náà pamọ́, èyí tí àbẹ́là ń fi hàn."
+ },
+ "d_charts_12": {
+  "q": "Ìlà iye owó (axis) àtẹ kan bẹ̀rẹ̀ láti 98 NT dé 102 NT, nítorí náà ìgbésẹ̀ kékeré kún gbogbo ìbòjú. Kí ló dé tí o fi gbọ́dọ̀ ṣàyẹ̀wò axis kí o tó fèsì?",
+  "options": [
+   "Axis tóóró ń mú kí mímì 2% dà bí ìwólulẹ̀",
+   "Axis ń fi iye tí ilé-iṣẹ́ retí lọ́dún tó ń bọ̀ hàn",
+   "Axis tóóró túmọ̀ sí pé wọ́n ti dá ìpín náà dúró",
+   "Ilé-iṣẹ́ ló ń dá axis láti pọ́n ìpín tirẹ̀ lé"
+  ],
+  "explanation": "Àwọn app àtẹ ń sún axis mọ́ láti bá dátà mu, nítorí náà ìgbésẹ̀ kékeré kan náà lè dà bí ohun ńlá tàbí pẹrẹsẹ. Ka àwọn nọ́mbà lórí axis, kì í ṣe ìtẹ̀sí lórí ìbòjú."
+ },
+ "d_charts_13": {
+  "q": "Ìpín kan gòkè láti 10 NT dé 20 NT, lẹ́yìn náà láti 20 NT dé 30 NT. Ìgòkè wo ló tóbi jù ní ìdá-ọgọ́rùn-ún?",
+  "options": [
+   "Èkejì, nítorí ó parí ní iye tó ga jù",
+   "Wọ́n dọ́gba, nítorí méjèèjì gòkè ní 10 NT gan-an",
+   "Àkọ́kọ́, èyí tí ó jẹ́ 100% sí 50%",
+   "O kò lè fi ìgòkè ní àkókò ọ̀tọ̀ọ̀tọ̀ wéra"
+  ],
+  "explanation": "Ìgbésẹ̀ àkọ́kọ́ sọ iye náà di ìlọ́po méjì, èrè 100%, nígbà tí èkejì fi 10 NT kan náà kún ìbẹ̀rẹ̀ tó tóbi jù, èrè 50%. Ìgbésẹ̀ NT tó dọ́gba kì í ṣe ìgbésẹ̀ ìdá-ọgọ́rùn-ún tó dọ́gba."
+ },
+ "d_charts_14": {
+  "q": "A ya ìlà moving average ọjọ́ 50 sórí àtẹ kan. Kí ni àmì kọ̀ọ̀kan lórí ìlà yẹn ń fi hàn?",
+  "options": [
+   "Iye tí a retí pé ìpín náà máa dé ní ọjọ́ 50",
+   "Iye tó ga jù nínú ọjọ́ 50 tó kọjá",
+   "Ìpíndọ́gba iye ìtìpa ọjọ́ 50 tó kọjá",
+   "Iye ìpín tí wọ́n ṣòwò ní ọjọ́ 50 tó kọjá"
+  ],
+  "explanation": "Moving average ń mú iye owó rọ̀ nípa ṣíṣe ìpíndọ́gba ìtìpa 50 tó kẹ́yìn ní àmì kọ̀ọ̀kan. Ó máa ń wà lẹ́yìn iye owó ní ìpìlẹ̀ rẹ̀, nítorí náà ó ń ṣàpèjúwe ohun tó ṣẹ̀ṣẹ̀ kọjá dípò sísọ ọjọ́ iwájú tẹ́lẹ̀."
+ },
+ "d_charts_15": {
+  "q": "Iye ìpín kan kọjá sókè moving average ọjọ́ 50 rẹ̀. Kí ni ọ̀nà òtítọ́ láti kà á?",
+  "options": [
+   "Ó dájú báyìí pé ìpín náà máa máa gòkè",
+   "Iye tuntun wà lókè ìpíndọ́gba rẹ̀ tó ṣẹ̀ṣẹ̀ kọjá",
+   "Ilé-iṣẹ́ náà ṣẹ̀ṣẹ̀ kéde èrè tí kò tíì sí irú rẹ̀",
+   "Àwọn olùtà kò lè ti iye náà sísàlẹ̀ mọ́"
+  ],
+  "explanation": "Kíkọjá moving average jẹ́ òtítọ́ kan nípa àwọn iye tó ṣẹ̀ṣẹ̀ kọjá, kò ju bẹ́ẹ̀ lọ. Àwọn oníṣòwò kan ń kà á sí àmì, ṣùgbọ́n ó sábà máa ń yí padà, kò sì sọ ohunkóhun tí ó dájú nípa ohun tí ó ń bọ̀."
+ },
+ "d_charts_16": {
+  "q": "Lórí ọ̀pọ̀ àtẹ, kí ni àbẹ́là pupa túmọ̀ sí?",
+  "options": [
+   "Ilé-iṣẹ́ náà pàdánù owó ní àkókò yẹn",
+   "Wọ́n dá ìṣòwò ìpín náà dúró lọ́jọ́ yẹn",
+   "Ìpín náà lọ sísàlẹ̀ iye tó kéré jù tí ó ti dé rí",
+   "Ìpín náà tì ní ìsàlẹ̀ ju bí ó ṣe ṣí lọ"
+  ],
+  "explanation": "Lórí ọ̀pọ̀ àtẹ, àbẹ́là pupa túmọ̀ sí pé iye ìtìpa wà nísàlẹ̀ iye ìṣísílẹ̀ fún àkókò yẹn. Àwọn app kan ń lo àwọ̀ mìíràn, nítorí náà ṣàyẹ̀wò àlàyé àwọ̀ àtẹ náà fúnra rẹ̀."
+ },
+ "d_charts_17": {
+  "q": "Ìpín kan ti yí padà sísàlẹ̀ láti 80 NT ní ọ̀pọ̀ ìgbà bí ó ti ń gòkè sí i. Kí ni àwọn oníṣòwò ń pe irú ìpele bẹ́ẹ̀?",
+  "options": [
+   "Ìtìlẹ́yìn (support)",
+   "Ìdènà (resistance)",
+   "Iye ìṣòwò (volume)",
+   "Àlàfo (gap)"
+  ],
+  "explanation": "Ìpele tí iye owó tí ń gòkè ti dúró léraléra ni a ń pè ní ìdènà (resistance), nítorí àwọn olùtà sábà máa ń fara hàn níbẹ̀. Òdìkejì rẹ̀, ilẹ̀ tí àwọn olùrà ti ń wọlé léraléra, ni ìtìlẹ́yìn (support)."
+ },
+ "d_charts_18": {
+  "q": "Àtẹ iye owó ọdún mẹ́wàá ti ìpín kan fẹ́rẹ̀ẹ́ tẹ́jú pẹrẹsẹ. Apá pàtàkì wo nínú èrè ni àtẹ náà lè fi sílẹ̀?",
+  "options": [
+   "Dividend èyíkéyìí tí wọ́n san, tí ó lè ti mú èrè gidi wá",
+   "Wákàtí ìṣòwò ìpín náà, tí ó ṣàlàyé ìlà pẹrẹsẹ náà",
+   "Iye òṣìṣẹ́, èyí tí ó ń darí iye owó",
+   "Kò sí nǹkan, nítorí iye pẹrẹsẹ túmọ̀ sí èrè òdo"
+  ],
+  "explanation": "Àtẹ iye owó ń fi iye owó nìkan hàn. Ìpín tí ó san dividend tó dúró ṣinṣin fún ọdún mẹ́wàá lè ti mú èrè tó dára wá pẹ̀lú iye pẹrẹsẹ; àtẹ èrè àpapọ̀ (total return) ń fi àwọn ìsanwó yẹn kún un."
+ },
+ "d_charts_19": {
+  "q": "Ìpín kan lọ sílẹ̀ ní 50%, lẹ́yìn náà ó gòkè ní 50%. Níbo ló wà ní ìfiwéra pẹ̀lú ibi tí ó ti bẹ̀rẹ̀?",
+  "options": [
+   "Ó ti padà sí ibi tí ó ti bẹ̀rẹ̀",
+   "25% nísàlẹ̀ ibi ìbẹ̀rẹ̀",
+   "25% lókè ibi ìbẹ̀rẹ̀",
+   "50% nísàlẹ̀ ibi ìbẹ̀rẹ̀"
+  ],
+  "explanation": "Láti 100 NT, ìsàlẹ̀ 50% fi 50 NT sílẹ̀, ìgòkè 50% láti 50 NT sì dé 75 NT péré. A ń wọn èrè lórí iye tó kéré jù, nítorí náà ó ń dá padà díẹ̀ ju ohun tí ìsàlẹ̀ mú lọ."
+ },
+ "d_charts_20": {
+  "q": "Àwọn ọ̀pá ní ìsàlẹ̀ àtẹ iye owó ń fi volume hàn. Kí ni ọ̀pá kọ̀ọ̀kan ń wọ̀n?",
+  "options": [
+   "Bí iye owó ṣe gòkè tàbí lọ sílẹ̀ tó ní àkókò yẹn",
+   "Iye ènìyàn tí ó ni ìpín náà ní ìṣẹ́jú yẹn",
+   "Iye ìpín tí ó yí ọwọ́ padà ní àkókò yẹn",
+   "Bí àwọn onímọ̀ ṣe ń dámọ̀ràn ìpín náà tó"
+  ],
+  "explanation": "Volume ń ka àwọn ìpín tí wọ́n ṣòwò ní àkókò kọ̀ọ̀kan. Ó ń fi bí ọwọ́ ọjà ṣe dí tó hàn, kì í ṣe ọ̀nà tí iye owó gbà tàbí ìdí rẹ̀."
+ },
+ "d_risk_11": {
+  "q": "O dókòwò 1,000 NT sínú ìpín kan, ó sì lọ sílẹ̀ ní 30%. Èló ni ìpín rẹ níye báyìí?",
+  "options": [
+   "300 NT",
+   "700 NT",
+   "970 NT",
+   "1,300 NT"
+  ],
+  "explanation": "Ìsàlẹ̀ 30% ń yọ 30% nínú 1,000 NT kúrò, èyí tó jẹ́ 300 NT, ó sì fi 700 NT sílẹ̀."
+ },
+ "d_risk_12": {
+  "q": "Kí ló dé tí ọ̀pọ̀ ènìyàn fi ń pa apá kan nínú owó ìfipamọ́ wọn mọ́ ní owó lọ́wọ́ (cash), bó tilẹ̀ jẹ́ pé cash kì í jèrè púpọ̀?",
+  "options": [
+   "Nítorí cash ń dàgbà yá ju ìpín lọ lórí àkókò gígùn",
+   "Nítorí cash ń pa agbára ìrajà rẹ̀ mọ́ bí iye ọjà ṣe ń gòkè",
+   "Nítorí òfin sọ pé gbogbo olùdókòwò gbọ́dọ̀ ní cash díẹ̀",
+   "Kí a lè san owó pàjáwìrì láìtà nígbà tí ọjà wó"
+  ],
+  "explanation": "Cash jẹ́ ààbò: bí o bá nílò owó nígbà tí ọjà wà nísàlẹ̀, o lè lò ó dípò títa ìpín ní àdánù. Àìlera rẹ̀ ni pé iye ọjà tí ń gòkè ń jẹ agbára ìrajà rẹ̀ díẹ̀díẹ̀."
+ },
+ "d_risk_13": {
+  "q": "Ìpín kan ti gòkè ní gbogbo oṣù fún ọdún kan. Kí ni ìyẹn sọ fún ọ nípa oṣù tó ń bọ̀?",
+  "options": [
+   "Díẹ̀ gan-an, nítorí ìgòkè àtẹ̀yìnwá kò ṣe ìdánilójú nǹkankan",
+   "Ó gbọ́dọ̀ tún gòkè, nítorí trend náà ti dúró ṣinṣin báyìí",
+   "Ó gbọ́dọ̀ lọ sílẹ̀, nítorí ìsàlẹ̀ ti pẹ́ jù láti dé",
+   "Ó máa gbéra ní èrè oṣooṣù ìpíndọ́gba rẹ̀ gan-an"
+  ],
+  "explanation": "Ìgòkè léraléra ń ṣàpèjúwe ohun tó ti kọjá. Iye owó ń fèsì sí ìròyìn tuntun, kò sì sí ìtẹ̀léra kankan tí ó fipá mú oṣù tó kàn láti tẹ̀lé e, ní ọ̀nà èyíkéyìí."
+ },
+ "d_risk_14": {
+  "q": "Portfolio 2,000 NT rẹ jẹ́ ìdajì ìpín àti ìdajì cash. Àwọn ìpín lọ sílẹ̀ ní 20%. Èló ni gbogbo portfolio náà ti lọ sílẹ̀?",
+  "options": [
+   "20%",
+   "40%",
+   "10%",
+   "5%"
+  ],
+  "explanation": "1,000 NT inú ìpín nìkan ló lọ sílẹ̀, ó pàdánù 200 NT. Ìyẹn jẹ́ 200 NT nínú 2,000 NT, nítorí náà gbogbo portfolio náà wà ní 10% nísàlẹ̀."
+ },
+ "d_risk_15": {
+  "q": "Iye ọjà nínú ṣọ́ọ̀bù ń gòkè ní 6% lọ́dún, owó ìfipamọ́ rẹ sì ń jèrè 2% lọ́dún. Kí ló ń ṣẹlẹ̀ sí ohun tí owó rẹ lè rà?",
+  "options": [
+   "Ó ń gòkè ní nǹkan bí 2% lọ́dún",
+   "Ó ń dúró bí ó ṣe wà gan-an",
+   "Ó ń gòkè ní nǹkan bí 8% lọ́dún",
+   "Ó ń lọ sílẹ̀ ní nǹkan bí 4% lọ́dún"
+  ],
+  "explanation": "Owó rẹ ń dàgbà ní 2% nígbà tí iye ọjà ń dàgbà ní 6%, nítorí náà lọ́dún kọ̀ọ̀kan owó rẹ ń ra nǹkan tí ó kéré sí i ní nǹkan bí 4%. Èlé tí ó kéré ju ìwọ̀n ìgòkè iye ọjà ṣì jẹ́ àdánù ní ti gidi."
+ },
+ "d_risk_16": {
+  "q": "Ní gbogbogbò, báwo ni èrè tí ó ṣeé ṣe àti ewu ìdókòwò kan ṣe jọ ń lọ?",
+  "options": [
+   "Èrè gíga sábà máa ń wá pẹ̀lú ewu tó kéré",
+   "Ewu àti èrè kò ní nǹkankan ṣe pẹ̀lú ara wọn",
+   "Èrè gíga tí ó ṣeé ṣe sábà máa ń wá pẹ̀lú ewu púpọ̀",
+   "Ìdókòwò tí ewu rẹ̀ kéré ló máa ń san jù"
+  ],
+  "explanation": "Àwọn olùdókòwò ń béèrè fún èrè tí ó ga jù fún gbígba àìdánilójú púpọ̀ sí i, nítorí náà àǹfààní èrè ńlá fẹ́rẹ̀ẹ́ máa ń wá pẹ̀lú àǹfààní àdánù ńlá nígbà gbogbo. Ohunkóhun tí ó ṣèlérí èrè gíga láìsí ewu yẹ fún ìfura."
+ },
+ "d_risk_17": {
+  "q": "O ń fi owó pamọ́ fún ohun kan tí o gbọ́dọ̀ sanwó fún ní oṣù mẹ́fà. Kí ló dé tí ìpín fi jẹ́ ibi tí ó léwu fún owó yẹn?",
+  "options": [
+   "A kò lè ta ìpín títí a ó fi ní in fún ọdún kan",
+   "Ìsàlẹ̀ ní oṣù díẹ̀ tó ń bọ̀ lè má padà bọ̀ lásìkò",
+   "A lè ta ìpín lẹ́ẹ̀kan péré lóṣù, ní ọjọ́ tó kẹ́yìn",
+   "Ìpín ń pàdánù iye lóṣù kọ̀ọ̀kan tí a ní in kí ó tó pé ọdún"
+  ],
+  "explanation": "Láàárín oṣù díẹ̀, ìpín lè lọ sílẹ̀ gidigidi, ó sì lè má sí àkókò fún wọn láti padà bọ̀ kí o tó nílò owó náà. Ìpín bá owó tí o lè fi sílẹ̀ nínú ìdókòwò fún ọ̀pọ̀ ọdún mu."
+ },
+ "d_risk_18": {
+  "q": "Ìpín méjì ní èrè ìpíndọ́gba ọdọọdún kan náà, ṣùgbọ́n ọ̀kan ń mì púpọ̀ sí i láti ọdún dé ọdún. Èwo ló léwu jù ní ìtumọ̀ tó wọ́pọ̀?",
+  "options": [
+   "Èyí tí ó ń mì díẹ̀",
+   "Ewu wọn jọra gan-an",
+   "Kò sí ọ̀kan, nítorí ìpíndọ́gba nìkan ló ṣe pàtàkì",
+   "Èyí tí ó ń mì púpọ̀"
+  ],
+  "explanation": "Volatility, bí èrè ṣe ń mì jìnnà tó ní àyíká ìpíndọ́gba rẹ̀, ni ìwọ̀n ewu tó wọ́pọ̀. Mímì ńlá túmọ̀ sí àbájáde tí ó gbòòrò sí i, títí kan àwọn búburú ní ìṣẹ́jú tí o nílò láti tà."
+ },
+ "d_risk_19": {
+  "q": "Gbogbo ìpín rẹ wà nínú ilé-iṣẹ́ láti orílẹ̀-èdè kan, ìpadàsẹ́yìn ọrọ̀ ajé sì kọlu orílẹ̀-èdè yẹn nìkan. Kí ni pínpín sí orílẹ̀-èdè púpọ̀ ìbá ti fi kún un?",
+  "options": [
+   "Ìbá ti yọ gbogbo àǹfààní pípàdánù owó kúrò",
+   "Ìjọba wọn ló ń ṣe ìdánilójú ìpín ilẹ̀ òkèèrè",
+   "Ìpín ilẹ̀ òkèèrè kò lè lọ sílẹ̀ nígbà tí ọjà ilé bá lọ sílẹ̀",
+   "Ọjà mìíràn ìbá ti rọ àdánù ní ilé"
+  ],
+  "explanation": "Gbogbo ọrọ̀ ajé kì í falẹ̀ lẹ́ẹ̀kan náà, nítorí náà níní ilé-iṣẹ́ ní orílẹ̀-èdè púpọ̀ lè rọ ìsàlẹ̀ ní ọ̀kan. Ó ń dín ìbàjẹ́ kù; kò yọ ewu kúrò."
+ },
+ "d_risk_20": {
+  "q": "O pàdánù 10% ní ọdún kan, o sì jèrè 10% ní ọdún tó tẹ̀lé e. Níbo lo wà lápapọ̀?",
+  "options": [
+   "1% nísàlẹ̀",
+   "Dọ́gba gan-an",
+   "1% lókè",
+   "10% lókè"
+  ],
+  "explanation": "100 NT lọ sílẹ̀ sí 90 NT, lẹ́yìn náà èrè 10% fi 9 NT kún un láti dé 99 NT. Àdánù àti èrè ìdá-ọgọ́rùn-ún tó dọ́gba kì í pa ara wọn rẹ́."
+ },
+ "d_crypto_11": {
+  "q": "Kí ni seed phrase, tàbí private key, ti wallet crypto kan?",
+  "options": [
+   "Àdírẹ́sì gbangba tí àwọn ènìyàn ń lò láti fi coin ránṣẹ́ sí ọ",
+   "Password tí exchange lè tún ṣe fún ọ bí o bá gbàgbé rẹ̀",
+   "Àṣírí tí ó ń darí àwọn coin, tí ó gbọ́dọ̀ wà ní ìkọ̀kọ̀",
+   "Code tí ó ń fi iye gbogbo coin tó wà lápapọ̀ hàn"
+  ],
+  "explanation": "Ẹnikẹ́ni tí ó bá ní seed phrase ló ń darí àwọn coin, kò sì sí ọ́fíìsì ìrànlọ́wọ́ láti dá olè padà. Má ṣe tẹ̀ ẹ́ sínú ojú-ìwé ayélujára kankan tàbí pín in pẹ̀lú ẹnikẹ́ni láé, bí wọ́n ti wù kí wọ́n dà bí aláṣẹ tó."
+ },
+ "d_crypto_12": {
+  "q": "O ń pa coin rẹ mọ́ sórí exchange dípò wallet tí ìwọ ń darí. Ewu àfikún wo lo gbà?",
+  "options": [
+   "Bí exchange bá kùnà tàbí wọ́n gige rẹ̀, o lè pàdánù ọ̀nà sí i",
+   "Àwọn coin náà kò ní kà mọ́ nínú àpapọ̀ ìpèsè",
+   "Iye àwọn coin náà kò lè gòkè nígbà tí wọ́n wà lórí exchange",
+   "Exchange lè ṣẹ̀dá coin tuntun ní orúkọ rẹ"
+  ],
+  "explanation": "Exchange ló ń di àwọn coin tí a fi sílẹ̀ sórí rẹ̀ mú fún ọ. Bí ó bá wó, tí ó dí ìyọwó, tàbí tí wọ́n gige rẹ̀, gbígbà wọ́n padà lè lọ́ra tàbí kí ó má ṣeé ṣe."
+ },
+ "d_crypto_13": {
+  "q": "Iye coin kan lọ sílẹ̀ ní 30% lọ́jọ́ kan. Ọ̀rẹ́ kan sọ pé blockchain fúnra rẹ̀ gbọ́dọ̀ ti bàjẹ́. Kí ló ṣeé ṣe jù?",
+  "options": [
+   "Network náà ti dẹ́kun kíkọ èyíkéyìí nínú ìṣòwò rẹ̀ sílẹ̀",
+   "Code coin náà ti pa 30% gbogbo coin rẹ́",
+   "Exchange ti gba 30% coin gbogbo ènìyàn",
+   "Àwọn olùrà àti olùtà yí èrò wọn padà nípa iye rẹ̀"
+  ],
+  "explanation": "Blockchain lè máa ṣiṣẹ́ dáadáa pátápátá nígbà tí iye owó ń mì. Ohun tí àwọn ènìyàn ṣetán láti san ló ń dá iye owó, iye crypto sì lè rìn jìnnà gan-an lọ́jọ́ kan."
+ },
+ "d_crypto_14": {
+  "q": "Kí ni owó iṣẹ́ ìfiránṣẹ́ crypto sábà máa ń sanwó fún?",
+  "options": [
+   "Iṣẹ́ ṣíṣe àti kíkọ ìfiránṣẹ́ náà sílẹ̀",
+   "Ìdánilójú (insurance) bí iye coin bá lọ sílẹ̀",
+   "Owó-orí tí ó ń lọ tààrà sọ́dọ̀ ìjọba",
+   "Ìdánilójú pé a lè dá ìfiránṣẹ́ náà padà nígbàkúgbà"
+  ],
+  "explanation": "Owó iṣẹ́ ń san èrè fún àwọn kọ̀ǹpútà tí ó ń ṣe ìfiránṣẹ́ tí ó sì ń kọ wọ́n sílẹ̀ lórí network. Kò dáàbò bò ọ́, a kò sì lè dá ìfiránṣẹ́ tí a ti fìdí rẹ̀ múlẹ̀ padà."
+ },
+ "d_crypto_15": {
+  "q": "Coin kan tí o ní wọ orí exchange tuntun ńlá kan, iye rẹ̀ sì fò sókè. Kí ló yí padà nínú coin náà fúnra rẹ̀?",
+  "options": [
+   "Code rẹ̀ ń ṣẹ̀dá coin tuntun yá sí i báyìí",
+   "Wọ́n ti gé àpapọ̀ ìpèsè rẹ̀ sí ìdajì",
+   "Kò sí nǹkan, ènìyàn púpọ̀ sí i lè ṣòwò rẹ̀ báyìí",
+   "Ó ti di owó ìjọba tí a fọwọ́ sí"
+  ],
+  "explanation": "Wíwọ orí exchange ń mú kí coin rọrùn láti rà, èyí tí ó lè gbé ìbéèrè àti iye owó sókè fún ìgbà díẹ̀. Ìṣètò coin náà àti ìpèsè rẹ̀ wà bí wọ́n ṣe wà gan-an."
+ },
+ "d_crypto_16": {
+  "q": "Ọjà crypto ń ṣòwò ní gbogbo wákàtí ọjọ́ kọ̀ọ̀kan, títí kan òpin ọ̀sẹ̀. Kí ni ìyẹn túmọ̀ sí fún ẹni tí ó ní coin?",
+  "options": [
+   "Ìgbésẹ̀ ńlá lè ṣẹlẹ̀ nígbà tí o ń sùn tàbí ní òpin ọ̀sẹ̀",
+   "Iye owó ń gbéra díẹ̀díẹ̀ nítorí ìṣòwò ti tàn ká",
+   "Àdánù ń dúró ní òru títí ìṣòwò yóò fi bẹ̀rẹ̀ padà",
+   "Wọ́n ń dá ìṣòwò òpin ọ̀sẹ̀ padà ní òwúrọ̀ ọjọ́ Ajé"
+  ],
+  "explanation": "Kò sí agogo ìtìpa nínú crypto, nítorí náà ìgbésẹ̀ ńlá lè ṣẹlẹ̀ ní agogo 3 òru ọjọ́ Àìkú. Àwọn tí ó ní coin nílò ètò tí kò gbára lé wíwo ìbòjú."
+ },
+ "d_crypto_17": {
+  "q": "Kí ni ète pàtàkì stablecoin tí owó ìpamọ́ (cash reserves) tì lẹ́yìn?",
+  "options": [
+   "Láti dàgbà yá ju coin lásán lọ bí àkókò ti ń lọ",
+   "Láti san èlé gíga tí ó dájú fún gbogbo ẹni tó ní in",
+   "Láti jẹ́ kí olóhun rẹ̀ wa coin tuntun lọ́fẹ̀ẹ́",
+   "Láti ní iye tó dúró ṣinṣin, tí ó sábà bá owó kan mu"
+  ],
+  "explanation": "Stablecoin ń gbìyànjú láti dúró dọ́gba pẹ̀lú owó kan kí àwọn ènìyàn lè gbé iye lórí blockchain láìsí mímì iye owó. Ó dúró ṣinṣin kìkì bí owó ìpamọ́ àti ilé-iṣẹ́ tí ó wà lẹ́yìn rẹ̀ ṣe dúró ṣinṣin tó."
+ },
+ "d_crypto_18": {
+  "q": "Kí ni market capitalisation ti coin kan túmọ̀ sí?",
+  "options": [
+   "Iye tó ga jù tí coin náà ti dé rí",
+   "Iye ènìyàn tí ó ní coin náà",
+   "Iye coin kan lọ́nà iye coin tí ó wà ní ìlò",
+   "Àpapọ̀ owó tí àwọn olùṣẹ̀dá rí nígbà ìfilọ́lẹ̀"
+  ],
+  "explanation": "Market capitalisation jẹ́ iye coin kan tí a fi iye tí ó wà ní ìlò sọ di púpọ̀. Coin tí iye rẹ̀ jẹ́ ìdá kan nínú 1 NT ṣì lè ní iye ọjà ńlá bí ọ̀pọ̀ bílíọ̀nù rẹ̀ bá wà."
+ },
+ "d_crypto_19": {
+  "q": "Kí ló dé tí coin kan náà fi máa ń ní iye tó yàtọ̀ díẹ̀ lórí exchange méjì nígbà mìíràn?",
+  "options": [
+   "Exchange kọ̀ọ̀kan ní àwọn olùrà àti olùtà tirẹ̀",
+   "Ọ̀kan nínú exchange méjèèjì gbọ́dọ̀ jẹ́ jìbìtì",
+   "Coin lórí exchange ọ̀tọ̀ọ̀tọ̀ jẹ́ coin ọ̀tọ̀ọ̀tọ̀",
+   "Olóhun exchange kọ̀ọ̀kan ló ń fọwọ́ dá iye owó"
+  ],
+  "explanation": "Gbogbo exchange ló ń ṣe ọjà tirẹ̀, nítorí náà iye rẹ̀ gbára lé àwọn àṣẹ tirẹ̀. Àwọn oníṣòwò tí ó ń rà lórí ọ̀kan tí wọ́n sì ń tà lórí èkejì sábà máa ń mú àlàfo náà kéré."
+ },
+ "d_crypto_20": {
+  "q": "Àwọn olùṣẹ̀dá coin kan ní ìdajì gbogbo coin rẹ̀, wọ́n sì lè tà wọ́n nígbàkúgbà tí wọ́n bá fẹ́. Kí ló dé tí ìyẹn fi ṣe pàtàkì fún olùrà?",
+  "options": [
+   "Ó ṣe ìdánilójú pé àwọn olùṣẹ̀dá máa gbé iye owó dúró",
+   "Ó túmọ̀ sí pé ìpèsè coin náà kò lè yí padà láé",
+   "Títà ńlá wọn lè ti iye owó sísàlẹ̀ gidigidi",
+   "Ó mú kí coin náà láìléwu ju èyí tí ọ̀pọ̀ ènìyàn ní lọ"
+  ],
+  "explanation": "Nígbà tí àwọn olóhun díẹ̀ bá ní apá ńlá nínú coin kan, títà wọn lè bo ọjà mọ́lẹ̀. Ṣíṣàyẹ̀wò ta ló ni ìpèsè jẹ́ ọ̀kan nínú àwọn ohun àkọ́kọ́ láti ṣe kí o tó ra coin tuntun."
+ },
+ "d_costs_10": {
+  "q": "App kan ń gba 0.25% lórí gbogbo ìṣòwò. O ra ìpín 2,000 NT. Kí ni owó iṣẹ́ náà?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "25 NT",
+   "50 NT"
+  ],
+  "explanation": "0.25% jẹ́ ìdá mẹ́rin ìdá kan nínú ọgọ́rùn-ún. Ìdá kan nínú ọgọ́rùn-ún 2,000 NT jẹ́ 20 NT, ìdá mẹ́rin ìyẹn sì jẹ́ 5 NT."
+ },
+ "d_costs_11": {
+  "q": "Owó-àkójọ (fund) kan ń gba 1% lọ́dún láti ṣàkóso owó rẹ. Lórí 10,000 NT, nǹkan bí èló ló ń gbà lọ́dún?",
+  "options": [
+   "1 NT",
+   "10 NT",
+   "100 NT",
+   "1,000 NT"
+  ],
+  "explanation": "Ìdá kan nínú ọgọ́rùn-ún 10,000 NT jẹ́ 100 NT, wọ́n sì ń gbà á lọ́dọọdún bóyá owó-àkójọ náà gòkè tàbí ó lọ sílẹ̀."
+ },
+ "d_costs_12": {
+  "q": "Owó-àkójọ A ń gba 0.2% lọ́dún, Owó-àkójọ B sì ń gba 2% lọ́dún. Méjèèjì ń tẹ̀lé index kan náà. Lórí ọ̀pọ̀ ọdún, kí ló sábà máa ń ṣẹlẹ̀?",
+  "options": [
+   "B ló máa wà níwájú, nítorí sísan púpọ̀ ń ra àbájáde tó dára jù",
+   "Wọ́n máa dọ́gba, nítorí owó iṣẹ́ ọdọọdún kéré jù láti ṣe pàtàkì",
+   "B ló máa wà níwájú, nítorí ó ń ṣòwò index náà léraléra",
+   "A ló máa wà níwájú, nítorí owó iṣẹ́ tó kéré ń fi púpọ̀ sílẹ̀"
+  ],
+  "explanation": "Nígbà tí owó-àkójọ méjì bá ní ìpín kan náà, èyí tó dín owó ń pa púpọ̀ mọ́ nínú èrè ọdún kọ̀ọ̀kan, ìyàtọ̀ yẹn sì ń di àgbo. Lórí ọ̀pọ̀ ẹ̀wádún, àlàfo 1.8% lọ́dún ń di owó ńlá."
+ },
+ "d_costs_13": {
+  "q": "App kan ń gba 5 NT pàtó lórí gbogbo ìṣòwò. Kí ló dé tí ìyẹn fi le lórí ìṣòwò 50 NT?",
+  "options": [
+   "Ó ń ná 10% ìṣòwò náà kí iye owó tó gbéra",
+   "Ó ń ná 0.1% ìṣòwò náà, èyí tí ó kéré gan-an",
+   "Wọ́n ń dá owó iṣẹ́ pàtó padà lórí ìṣòwò kékeré",
+   "Ó ń mú kí iye ìpín lọ sílẹ̀ ní 5 NT"
+  ],
+  "explanation": "5 NT nínú 50 NT jẹ́ 10%, nítorí náà iye owó ní láti gòkè ní 10% kí ó kàn bo owó iṣẹ́ rírà. Owó iṣẹ́ pàtó ń pa ìṣòwò kékeré lára ju àwọn ńlá lọ gidigidi."
+ },
+ "d_costs_14": {
+  "q": "O ń ṣòwò ní ìgbà 20 lóṣù, ìṣòwò kọ̀ọ̀kan sì ń ná 2 NT. Èló ni owó iṣẹ́ ń ná ọ lọ́dún?",
+  "options": [
+   "24 NT",
+   "40 NT",
+   "480 NT",
+   "240 NT"
+  ],
+  "explanation": "Ìṣòwò 20 ní 2 NT jẹ́ 40 NT lóṣù, oṣù 12 irú rẹ̀ sì jẹ́ 480 NT."
+ },
+ "d_costs_15": {
+  "q": "Kí ló dé tí ṣíṣòwò ní ọ̀pọ̀ ìgbà lójúmọ́ fi lè pa àkáǹtì kékeré lára, kódà nígbà tí ìdajì ìṣòwò bá jèrè?",
+  "options": [
+   "A ń san owó iṣẹ́ àti spread lórí gbogbo ìṣòwò, jèrè tàbí pàdánù",
+   "Wọ́n ń gba owó-orí lórí ìṣòwò tí ó jèrè ju àwọn àdánù lọ",
+   "App ń dí èrè lórí àkáǹtì tí ó ń ṣòwò léraléra",
+   "Ìṣòwò kọ̀ọ̀kan ń dín iye ìpín kù fún gbogbo ẹlòmíràn"
+  ],
+  "explanation": "Gbogbo ìṣòwò ń san owó iṣẹ́, ó sì ń la àlàfo láàárín iye rírà àti títà kọjá. Bí èrè àti àdánù bá fẹ́rẹ̀ẹ́ pa ara wọn rẹ́, àwọn owó yẹn ló kù, wọ́n sì ń pọ̀ sí i pẹ̀lú gbogbo ìṣòwò."
+ },
+ "d_costs_16": {
+  "q": "Rírà ìpín tí iye rẹ̀ wà ní owó mìíràn ń ná owó iṣẹ́ pàṣípààrọ̀ 1%. O ra èyí tó tó 500 NT. Kí ni pàṣípààrọ̀ náà ná?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "50 NT",
+   "1 NT"
+  ],
+  "explanation": "Ìdá kan nínú ọgọ́rùn-ún 500 NT jẹ́ 5 NT. Owó iṣẹ́ pàṣípààrọ̀ rọrùn láti fojú fò nítorí wọ́n wà nínú ìwọ̀n pàṣípààrọ̀ dípò lórí ìṣòwò náà."
+ },
+ "d_costs_17": {
+  "q": "Owó-àkójọ méjì jèrè 8% ṣáájú owó iṣẹ́. Ọ̀kan ń gba 0.5% lọ́dún, èkejì 1.5%. Ní nǹkan bí, kí ni olùdókòwò kọ̀ọ̀kan pa mọ́?",
+  "options": [
+   "8% àti 8%",
+   "8.5% àti 9.5%",
+   "7.5% àti 6.5%",
+   "0.5% àti 1.5%"
+  ],
+  "explanation": "Owó iṣẹ́ ń jáde láti inú èrè, nítorí náà 8% yọ 0.5% fi 7.5% sílẹ̀, 8% yọ 1.5% sì fi 6.5% sílẹ̀."
+ },
+ "d_costs_18": {
+  "q": "Kí ló dé tí owó iṣẹ́ fi ṣe pàtàkì jù lórí ọdún 30 ju lórí ọdún kan lọ?",
+  "options": [
+   "Owó iṣẹ́ ń gòkè lábẹ́ òfin lọ́dún kọ̀ọ̀kan tí o wà nínú rẹ̀",
+   "Owó tí o pàdánù sí owó iṣẹ́ tún pàdánù gbogbo ìdàgbà rẹ̀",
+   "Wọ́n ń kọ́kọ́ gba owó iṣẹ́ lẹ́yìn tí o bá ti pé ọdún mẹ́wàá",
+   "A ń san owó náà lẹ́ẹ̀kan, lápapọ̀ ní òpin pátápátá"
+  ],
+  "explanation": "Gbogbo NT tí a san ní owó iṣẹ́ jẹ́ NT tí kò lè dàgbà mọ́. Lórí ọ̀pọ̀ ẹ̀wádún, ìdàgbà tí ó sọnù lórí owó iṣẹ́ yẹn lè tóbi ju owó iṣẹ́ náà fúnra rẹ̀ lọ gidigidi."
+ },
+ "d_costs_19": {
+  "q": "Ìpín kan jẹ́ 100 NT. O ná 1,000 NT, o sì gba ìpín 9.95. Kí ni ìyẹn sọ fún ọ?",
+  "options": [
+   "Iye ìpín gòkè ní 5% nígbà tí o ń rà",
+   "App dín àṣẹ rẹ kù láti fi owó pamọ́",
+   "Wọ́n gba 50 NT owó iṣẹ́ lọ́wọ́ rẹ lórí ìṣòwò náà",
+   "Owó iṣẹ́ tó tó nǹkan bí 5 NT jáde láti inú owó rẹ"
+  ],
+  "explanation": "1,000 NT ìbá ra ìpín 10 ní 100 NT. Gbígba 9.95 túmọ̀ sí pé nǹkan bí 995 NT ló ra ìpín, nítorí náà nǹkan bí 5 NT, tàbí 0.5%, ló lọ sí owó iṣẹ́."
+ },
+ "d_income_10": {
+  "q": "Àkáǹtì ìfipamọ́ kan ń san 6% lọ́dún. O fi 1,000 NT sí i, o sì fi èlé sílẹ̀ nínú rẹ̀. Èló ló wà níbẹ̀ lẹ́yìn ọdún méjì gan-an?",
+  "options": [
+   "1,060.00 NT",
+   "1,120.00 NT",
+   "1,123.60 NT",
+   "1,200.00 NT"
+  ],
+  "explanation": "Ọdún kìíní fi 6% nínú 1,000 NT kún un, ó dé 1,060 NT. Ọdún kejì fi 6% nínú 1,060 NT kún un, èyí tó jẹ́ 63.60 NT, nítorí náà iye inú àkáǹtì jẹ́ 1,123.60 NT."
+ },
+ "d_income_11": {
+  "q": "Kí ni dividend yield ìpín kan?",
+  "options": [
+   "Àpapọ̀ èrè tí ilé-iṣẹ́ náà jẹ lọ́dún tó kọjá",
+   "Dividend ọdún kan gẹ́gẹ́ bí ìdá-ọgọ́rùn-ún iye ìpín",
+   "Iye ìpín tuntun tí o ń gbà lọ́dọọdún",
+   "Ìgòkè iye tí o lè retí lọ́dún tó ń bọ̀"
+  ],
+  "explanation": "Dividend yield ń pín dividend ọdún kan sí iye ìpín. Dividend 2 NT lórí ìpín 40 NT jẹ́ yield 5%, yield sì ń yí padà nígbàkúgbà tí iye ìpín bá yí."
+ },
+ "d_income_12": {
+  "q": "Òfin ìṣirò kan sọ pé owó ń di ìlọ́po méjì ní nǹkan bí 72 tí a pín sí ìwọ̀n ìdàgbà ọdọọdún rẹ̀. Ní 8% lọ́dún, nǹkan bí ìgbà wo ni ìlọ́po méjì ń gbà?",
+  "options": [
+   "Nǹkan bí ọdún 9",
+   "Nǹkan bí ọdún 6",
+   "Nǹkan bí ọdún 12",
+   "Nǹkan bí ọdún 72"
+  ],
+  "explanation": "72 tí a pín sí 8 jẹ́ 9, nítorí náà ní 8% lọ́dún owó ń fẹ́rẹ̀ẹ́ di ìlọ́po méjì ní ọdún mẹ́sàn-án. Ọ̀nà àbùjá ni, kì í ṣe ìdáhùn pàtó."
+ },
+ "d_income_13": {
+  "q": "Ilé-iṣẹ́ kan ń san dividend tí ó ju èrè rẹ̀ lọ, lọ́dọọdún. Kí ni ewu rẹ̀?",
+  "options": [
+   "Ó dájú pé iye ìpín máa máa gòkè",
+   "Wọ́n máa ní kí àwọn olóhun ìpín dá dividend padà",
+   "Wọ́n lè gé dividend kù, nítorí èrè kò bò ó",
+   "Ilé-iṣẹ́ náà gbọ́dọ̀ sọ dividend rẹ̀ di ìlọ́po méjì lọ́dún tó ń bọ̀"
+  ],
+  "explanation": "Ilé-iṣẹ́ kan lè san ju èrè rẹ̀ lọ fún ìgbà díẹ̀ nìkan, nípa níná owó ìfipamọ́ tàbí yíyá owó. Pẹ́ tàbí kíá, dividend sábà máa ń ní láti sọ̀kalẹ̀ sí ohun tí iṣẹ́ náà lè san."
+ },
+ "d_income_14": {
+  "q": "Láti ojú ẹni tí ń fi owó pamọ́, kí ni èlé (interest)?",
+  "options": [
+   "Owó iṣẹ́ tí o ń san fún báńkì láti pa owó rẹ mọ́",
+   "Owó-orí tí wọ́n ń gbà lórí owó tí ó wà ní báńkì",
+   "Owó tí báńkì yá ọ láìgba nǹkankan",
+   "Ohun tí báńkì ń san fún ọ fún lílo owó rẹ"
+  ],
+  "explanation": "Nígbà tí o bá fi owó sí báńkì, báńkì ń yá a fún àwọn ẹlòmíràn. Èlé ni ìsanwó rẹ̀ fún ọ fún lílo owó yẹn, tí ó sábà máa ń jẹ́ ìdá-ọgọ́rùn-ún lọ́dún."
+ },
+ "d_income_15": {
+  "q": "Kí ni bond sábà máa ń san fún ẹni tí ó ní in?",
+  "options": [
+   "Èlé déédéé, lẹ́yìn náà owó àkọ́kọ́ padà ní òpin",
+   "Apá kan nínú èrè ilé-iṣẹ́ pẹ̀lú ìbò ní ìpàdé",
+   "Ìgòkè iye pàtó fún ọdún kọ̀ọ̀kan tí a ní in",
+   "Kò sí nǹkan rárá àfi bí ẹni tó gbé e jáde bá wó"
+  ],
+  "explanation": "Bond jẹ́ gbèsè tí a yá ilé-iṣẹ́ tàbí ìjọba. Ẹni tí ó yá owó ń san èlé ní àwọn ọjọ́ pàtó, ó sì ń san iye àkọ́kọ́ padà nígbà tí bond bá parí, àfi bí kò bá lè san."
+ },
+ "d_income_16": {
+  "q": "Ilé-iṣẹ́ kan kò san dividend kankan lọ́dún yìí, ṣùgbọ́n o ṣì jèrè lórí ìpín rẹ̀. Báwo?",
+  "options": [
+   "Iye ìpín rẹ̀ gòkè, nítorí náà ìpín rẹ níye jù",
+   "Ó san èlé fún ọ lórí ìpín tí o ní",
+   "Ó dá owó tí o dókòwò padà ní òpin ọdún",
+   "Ó fi ẹ̀bùn owó ránṣẹ́ sí gbogbo olóhun pẹ̀lú àbájáde rẹ̀"
+  ],
+  "explanation": "Ìpín lè san fún ọ ní ọ̀nà méjì: dividend àti iye tí ń gòkè. Ilé-iṣẹ́ tí ó ń pa èrè rẹ̀ mọ́ láti dàgbà ṣì lè san èrè fún àwọn olóhun nípasẹ̀ iye ìpín."
+ },
+ "d_income_17": {
+  "q": "Èlé lásán (simple interest) ni a ń san lórí owó àkọ́kọ́ nìkan, èlé àgbo (compound) lórí èlé náà pẹ̀lú. Lórí 1,000 NT ní 10% fún ọdún 3, èló ni compound fi san jù?",
+  "options": [
+   "0 NT",
+   "10 NT",
+   "31 NT",
+   "100 NT"
+  ],
+  "explanation": "Èlé lásán ń san 100 NT lọ́dún, 300 NT lápapọ̀. Èlé àgbo ń fúnni ní 100 NT, lẹ́yìn náà 110 NT, lẹ́yìn náà 121 NT, èyí tó jẹ́ 331 NT, nítorí náà 31 NT jù."
+ },
+ "d_income_18": {
+  "q": "Kí ni ewu pàtàkì nínú rírà ìpín èyíkéyìí tí ó ní dividend yield tó ga jù?",
+  "options": [
+   "A dáàbò bo ìpín yield gíga lọ́wọ́ ìsàlẹ̀ iye wọn",
+   "Wọ́n ti fòfin de dividend tí ó ju 5% lọ ní ọ̀pọ̀ orílẹ̀-èdè",
+   "Wọ́n ń san yield gíga ní coin dípò owó",
+   "Yield tí ó ga jù lè jẹ́ àmì pé wọ́n máa gé ìsanwó náà"
+  ],
+  "explanation": "Yield sábà máa ń dà bí ẹni pé ó ga nítorí iye ìpín ti lọ sílẹ̀ lórí ìròyìn búburú. Bí ilé-iṣẹ́ náà bá wá gé dividend rẹ̀, ẹni tí ó ní in pàdánù owó tí ń wọlé, ó sì sábà máa ń pàdánù púpọ̀ sí i nínú iye ìpín pẹ̀lú."
+ },
+ "d_income_19": {
+  "q": "Dídá dividend padà (reinvesting) túmọ̀ sí lílo ìsanwó kọ̀ọ̀kan láti ra púpọ̀ sí i nínú ìpín kan náà. Kí ló dé tí ìyẹn fi lè mú ìdàgbà yára?",
+  "options": [
+   "Dividend tí a dá padà kò ní owó-orí kankan, báyìí àti títí láé",
+   "Àwọn ìpín tuntun náà ń jèrè dividend tiwọn nígbà tó kàn",
+   "Ilé-iṣẹ́ ń san ìlọ́po méjì fún àwọn tí ó dá a padà",
+   "Ó ń dá iye ìpín dúró kí ó má lè lọ sílẹ̀"
+  ],
+  "explanation": "Ìsanwó kọ̀ọ̀kan tí a dá padà ń ra ìpín àfikún, àwọn ìpín yẹn sì ń jèrè dividend tiwọn. Bí àkókò ti ń lọ, ìdàgbà ń kọ́ lé ara rẹ̀, bí èlé àgbo ṣe ń ṣe."
+ },
+ "d_orders_11": {
+  "q": "Kí ni àṣẹ ọjà (market order)?",
+  "options": [
+   "Ra tàbí tà ní iye tí o yàn ṣáájú",
+   "Ra tàbí tà lẹ́yìn tí ọjà bá ti tì",
+   "Ra tàbí tà báyìí ní iye tó dára jù tí ó wà",
+   "Ra tàbí ta gbogbo index ọjà kan lẹ́ẹ̀kan náà"
+  ],
+  "explanation": "Àṣẹ ọjà ń ṣẹlẹ̀ lẹ́sẹ̀kẹsẹ̀ ní iye tó dára jù tí ó wà ní ìṣẹ́jú yẹn. Ó yára, ṣùgbọ́n o kò yan iye pàtó náà."
+ },
+ "d_orders_12": {
+  "q": "O fẹ́ ra ìpín kan, ṣùgbọ́n kìkì bí ó bá lọ sílẹ̀ dé 25 NT. Àṣẹ wo ló bá a mu?",
+  "options": [
+   "Àṣẹ ọjà rírà (market buy)",
+   "Àṣẹ ìdíwọ̀n rírà (limit buy) ní 25 NT",
+   "Stop-loss ní 25 NT",
+   "Àṣẹ ọjà títà (market sell)"
+  ],
+  "explanation": "Àṣẹ ìdíwọ̀n rírà ń dúró títí iye owó yóò fi dé 25 NT tàbí ìsàlẹ̀ rẹ̀, lẹ́yìn náà ó rà á. Àṣẹ ọjà rírà ìbá ṣẹlẹ̀ ní iye òní lẹ́sẹ̀kẹsẹ̀."
+ },
+ "d_orders_13": {
+  "q": "O ní ìpín kan tí o rà ní 60 NT, o sì fẹ́ tà á láìfọwọ́kàn bí ó bá dé 80 NT. Àṣẹ wo ló bá a mu?",
+  "options": [
+   "Stop-loss ní 80 NT",
+   "Àṣẹ ọjà rírà ní 80 NT",
+   "Àṣẹ ìdíwọ̀n rírà ní 80 NT",
+   "Àṣẹ ìdíwọ̀n títà ní 80 NT"
+  ],
+  "explanation": "Àṣẹ ìdíwọ̀n títà (limit sell) wà lókè iye ti ìsinsìnyí, ó sì ń tà ní kété tí ó bá dé ibẹ̀, ó ń so èrè náà mọ́. Stop-loss wà nísàlẹ̀ iye owó, ó sì ń dáàbò bò ọ́ lọ́wọ́ ìsàlẹ̀."
+ },
+ "d_orders_14": {
+  "q": "Kí ló dé tí àṣẹ ìdíwọ̀n (limit order) fi lè má ṣẹlẹ̀ rárá?",
+  "options": [
+   "Iye owó kò dé ìdíwọ̀n rẹ rárá",
+   "App ń gbàgbé àṣẹ lẹ́yìn ìṣẹ́jú kan",
+   "Àṣẹ ìdíwọ̀n ń ṣiṣẹ́ lẹ́ẹ̀kan lọ́dún",
+   "Exchange ń kọ gbogbo àṣẹ ìdíwọ̀n"
+  ],
+  "explanation": "Àṣẹ ìdíwọ̀n ń ṣòwò kìkì ní iye rẹ tàbí èyí tó dára jù. Bí ọjà kò bá dé ibẹ̀ rárá, kò sí ohun tí ó ṣẹlẹ̀, èyí sì ni ààbò tí o béèrè fún."
+ },
+ "d_orders_15": {
+  "q": "Kí ló túmọ̀ sí nígbà tí àṣẹ kan bá ti ṣẹlẹ̀ (filled)?",
+  "options": [
+   "Ìṣòwò náà ti lọ ní iye kan",
+   "Àṣẹ náà ń dúró nínú ìlà",
+   "App ti fagilé àṣẹ náà",
+   "Ìpín náà dé iye rẹ̀ tó ga jù"
+  ],
+  "explanation": "Filled túmọ̀ sí pé ìṣòwò náà ti ṣẹlẹ̀: o ni àwọn ìpín náà báyìí, tàbí o ti tà wọ́n, ní iye tí ó hàn nínú ìtàn rẹ."
+ },
+ "d_orders_16": {
+  "q": "O gbìyànjú láti ra ìpín 10 ṣùgbọ́n owó rẹ tó fún 8 nìkan. Kí ni app tí a ṣe dáadáa yẹ kí ó ṣe?",
+  "options": [
+   "Ra 10, kí iye owó rẹ sì wà nísàlẹ̀ òdo",
+   "Yá ìyókù lọ́wọ́ àwọn olùmúlò mìíràn",
+   "Kọ àṣẹ náà tàbí jẹ́ kí o yí i padà",
+   "Ra 10, kí ó sì gba owó lọ́wọ́ rẹ lóṣù tó ń bọ̀"
+  ],
+  "explanation": "App ìṣòwò kò gbọ́dọ̀ jẹ́ kí iye owó di òdì (negative) láé. Ó ń kọ àṣẹ náà, tàbí jẹ́ kí o dín in kù sí ohun tí o lè san."
+ },
+ "d_orders_17": {
+  "q": "Kí ló dé tí iye owó fi máa ń gbéra gidigidi ní ìṣẹ́jú àkọ́kọ́ lẹ́yìn tí ọjà bá ṣí?",
+  "options": [
+   "Wọ́n ń dá iye owó padà sí òdo ní òwúrọ̀ kọ̀ọ̀kan",
+   "Exchange ń fi ìfò pàtó kún un lójoojúmọ́",
+   "A gbà kí àwọn amọṣẹ́dunjú kọ́kọ́ ṣòwò",
+   "Àwọn àṣẹ tí ó kórajọ ní òru ń pàdé lẹ́ẹ̀kan náà"
+  ],
+  "explanation": "Ìròyìn tí ó dé ní òru ń hàn nínú ìrọ́ àṣẹ ní ìṣísílẹ̀. Ọ̀pọ̀ oníṣòwò ń dúró fún ìṣẹ́jú díẹ̀ kí iye owó tó rọlẹ̀."
+ },
+ "d_orders_18": {
+  "q": "O dá stop-loss lásán sí 10% nísàlẹ̀ iye tí o fi rà, lẹ́yìn náà ìpín náà gòkè lọ jìnnà. Kí ni stop-loss náà ṣe?",
+  "options": [
+   "Ó ń gòkè pẹ̀lú iye ìpín fúnra rẹ̀",
+   "Ó dúró síbi tí o dá a sí àfi bí o bá gbé e",
+   "Ó fagilé ara rẹ̀ nígbà tí o bá wà ní èrè",
+   "Ó sọ ara rẹ̀ di àṣẹ rírà"
+  ],
+  "explanation": "Stop-loss lásán ń dúró sí ìpele tí o yàn. Bí o bá fẹ́ kí ó tẹ̀lé iye owó sókè kí ó sì dáàbò bo èrè rẹ, o ní láti gbé e fúnra rẹ."
+ },
+ "d_orders_19": {
+  "q": "O fẹ́ ta ìpín 5,000 nínú ilé-iṣẹ́ kan tí ìpín ọgọ́rùn-ún díẹ̀ péré ń ṣòwò lójúmọ́. Kí ni ewu àṣẹ ọjà títà?",
+  "options": [
+   "App kò ní tà ju ìpín 100 lọ",
+   "Títà rẹ lè ti iye owó sísàlẹ̀ bí ó ti ń ṣẹlẹ̀",
+   "Iye owó dúró títí gbogbo 5,000 yóò fi tà tán",
+   "Wọ́n máa san iye tó ga jù lọ́jọ́ náà fún ọ"
+  ],
+  "explanation": "Nínú ìpín tí wọn kì í ṣòwò púpọ̀, ó lè má sí olùrà tó pọ̀ tó ní iye ti ìsinsìnyí. Àṣẹ ọjà títà ńlá ń jẹ àwọn ìfilọ̀ rírà tí ń dúró run, ọ̀kọ̀ọ̀kan ní iye tí ó kéré sí i."
+ },
+ "d_orders_20": {
+  "q": "Kí ni àṣẹ good till cancelled?",
+  "options": [
+   "Èyí tí ó ń fagilé ara rẹ̀ ní òpin ọjọ́",
+   "Èyí tí ó dájú pé ó máa ṣẹlẹ̀ ní iye tí o dá sí gan-an",
+   "Èyí tí ó wà ní ṣíṣí títí yóò fi ṣẹlẹ̀ tàbí o fagilé e",
+   "Èyí tí a fi sílẹ̀ ní òpin ọ̀sẹ̀ fún ìṣísílẹ̀ ọjọ́ Ajé"
+  ],
+  "explanation": "Àṣẹ good till cancelled ń wà láàyè lójoojúmọ́ títí yóò fi ṣòwò tàbí o fagilé e. Àṣẹ ọjọ́ kan (day order), ní ìyàtọ̀, ń parí nígbà tí ọjà bá tì."
+ },
+ "d_mindset_10": {
+  "q": "Ìṣòwò mẹ́ta àkọ́kọ́ rẹ jèrè owó, o sì rò báyìí pé o kò lè pàdánù. Kí ni ewu rẹ̀?",
+  "options": [
+   "Ìṣẹ́gun mẹ́ta léraléra fi hàn pé ọgbọ́n kan ń ṣiṣẹ́ gan-an",
+   "Ìgbẹ́kẹ̀lé àṣejù lè yọrí sí ìtẹ́tẹ́ tó tóbi, tó léwu jù",
+   "Ìtẹ̀léra ìṣẹ́gun gbọ́dọ̀ máa bá a lọ",
+   "Ìgbẹ́kẹ̀lé ń dín owó iṣẹ́ tí o ń san kù"
+  ],
+  "explanation": "Ìṣòwò mẹ́ta kéré jù láti fi ọgbọ́n hàn dípò oríire. Rírò pé a kò lè ṣẹ́gun ẹni ń dán àwọn ènìyàn wò sí ìtẹ́tẹ́ tó tóbi, tó léwu jù, gan-an nígbà tí wọ́n mọ̀ díẹ̀ jù."
+ },
+ "d_mindset_11": {
+  "q": "Ìdajì kíláàsì rẹ ń ra ìpín kan náà. Kí ló yẹ kí ó ṣe pàtàkì jù fún ìpinnu tìrẹ?",
+  "options": [
+   "Iye ọ̀rẹ́ tí ó ti rà á",
+   "Bóyá ó gòkè ju 10% lọ ní ọ̀sẹ̀ yìí",
+   "Èwo nínú àwọn ọ̀rẹ́ rẹ ló kọ́kọ́ rà á",
+   "Bóyá ó bá ètò àti ìwádìí tìrẹ mu"
+  ],
+  "explanation": "Gbajúmọ̀ kì í ṣe ìdí láti rà: ọ̀pọ̀ ènìyàn tí ń rọ́ wọlé lè ti iye owó kọjá ohun tí iṣẹ́ kan níye. Pinnu lórí ìdí tìrẹ àti ètò tìrẹ."
+ },
+ "d_mindset_12": {
+  "q": "Kí ló dé tí ọ̀pọ̀ olùdókòwò onírìírí fi ń kọ ètò sílẹ̀ kí wọ́n tó ṣòwò?",
+  "options": [
+   "Kí wọ́n lè ṣiṣẹ́ lórí ìdí dípò ìmọ̀lára ìgbà náà",
+   "Kíkọ ọ́ sílẹ̀ ń ṣe ìdánilójú pé ìṣòwò náà máa ṣiṣẹ́",
+   "Exchange nílò ètò tí a kọ sílẹ̀ fún ìṣòwò kọ̀ọ̀kan",
+   "Ó túmọ̀ sí pé wọn kò ní san owó iṣẹ́ ìṣòwò kankan mọ́"
+  ],
+  "explanation": "Ní àkókò náà gan-an, ẹ̀rù àti ìdùnnú ń pariwo. Ètò tí a kọ pẹ̀lú ọkàn tútù ṣáájú, pẹ̀lú ìdí àti ibi ìjádelọ, ń fún ọ ní ohun tó dára jù láti tẹ̀lé."
+ },
+ "d_mindset_13": {
+  "q": "O ń ṣàyẹ̀wò portfolio rẹ ní ìṣẹ́jú díẹ̀ díẹ̀, ní gbogbo ọjọ́. Kí ni ipa tó ṣeé ṣe?",
+  "options": [
+   "Èrè rẹ ń pọ̀ sí i bí o ṣe ń wò ó léraléra tó",
+   "Ṣíṣàyẹ̀wò léraléra ń dín ewu àdánù kù",
+   "Mímì kékeré ń dà bí ńlá, ó sì ń tì ọ́ láti ṣòwò jù",
+   "Iye owó máa ń lọ sí ọ̀nà rẹ nígbà tí o bá ń wò ó"
+  ],
+  "explanation": "Iye owó àkókò kúkúrú ń fò kiri nígbà gbogbo. Wíwo gbogbo mímì kékeré ń mú kí ariwo lásán dà bí wàhálà, ó sì ń dán ọ wò sí ìṣòwò tí o kò ṣètò."
+ },
+ "d_mindset_14": {
+  "q": "Lẹ́yìn àdánù ńlá, o fẹ́ gba gbogbo rẹ̀ padà kíákíá pẹ̀lú ìtẹ́tẹ́ eléwu kan. Kí ni a sábà máa ń pe ìfẹ́ ọkàn yẹn?",
+  "options": [
+   "Ìṣòwò ẹ̀san (revenge trading)",
+   "Pínpín owó ká (diversifying)",
+   "Àtúntò (rebalancing)",
+   "Rírà díẹ̀díẹ̀ (averaging in)"
+  ],
+  "explanation": "Ìṣòwò ẹ̀san ni lílé àdánù pẹ̀lú ìtẹ́tẹ́ tó tóbi jù, tí a ṣe ní kánjúkánjú. Ó sábà máa ń sọ àdánù kan di èyí tó tóbi jù; kíkúrò níbẹ̀ àti ṣíṣe àgbéyẹ̀wò ni ìgbésẹ̀ tó dára jù."
+ },
+ "d_mindset_15": {
+  "q": "Ìpín kan di ìlọ́po méjì lọ́dún tó kọjá, o sì rò pé o ti mọ̀ pé yóò ṣẹlẹ̀. Kí ló dé tí ìmọ̀lára yẹn fi ń ṣini lọ́nà?",
+  "options": [
+   "Ó fi hàn pé o yẹ kí o gbẹ́kẹ̀lé ọkàn rẹ lórí gbogbo ìṣòwò",
+   "Ó túmọ̀ sí pé ìpín náà máa tún di ìlọ́po méjì lọ́dún yìí",
+   "Ó fi hàn pé ọjà ń san èrè fún ìgbẹ́kẹ̀lé nígbà gbogbo",
+   "Lẹ́yìn ìṣẹ̀lẹ̀, àbájáde ń dà bí ẹni pé ó hàn ju bí ó ṣe rí"
+  ],
+  "explanation": "Ìwòpadà ń mú kí ohun tó kọjá dà bí èyí tí a lè sọ tẹ́lẹ̀ nítorí a rántí àbájáde. Nígbà náà, ọ̀pọ̀ ọjọ́ iwájú ló ṣeé ṣe, ọ̀pọ̀ nínú irú àfojúsùn bẹ́ẹ̀ sì máa ń jẹ́ àṣìṣe."
+ },
+ "d_mindset_16": {
+  "q": "Kí ló dé tí ṣíṣe àdàkọ ìṣòwò olùdókòwò olókìkí kan ní ọ̀sẹ̀ kan lẹ́yìn tí ó ṣe wọ́n fi léwu?",
+  "options": [
+   "A kò gbà kí àwọn olùdókòwò olókìkí pín ìṣòwò wọn",
+   "Ṣíṣe àdàkọ ìṣòwò ẹlòmíràn lòdì sí òfin ní ọ̀pọ̀ ibi",
+   "Iye owó lè ti gbéra nígbà tí o bá fi máa rà",
+   "Ìṣòwò wọn sábà máa ń pàdánù owó lẹ́yìn ọ̀sẹ̀ àkọ́kọ́"
+  ],
+  "explanation": "Nígbà tí ìṣòwò kan bá fi máa di gbangba, àwọn ẹlòmíràn ti sábà máa ń rà pẹ̀lú, iye owó sì ti gbéra. O kò tún mọ gbogbo ètò wọn, àkókò wọn tàbí ìgbà tí wọ́n máa tà."
+ },
+ "d_mindset_17": {
+  "q": "Kí ni ìdẹkùn sunk cost nínú ìdókòwò?",
+  "options": [
+   "Dídì ìpín tí ó ń pàdánù mú nítorí ohun tí o ti san",
+   "Títa ìpín ní kété tí ó bá jèrè kódà èrè tó kéré jù",
+   "Níná owó iṣẹ́ ju ohun tí ìṣòwò náà fúnra rẹ̀ jèrè lọ",
+   "Rírà ìpín nínú ilé-iṣẹ́ tí kì í san dividend"
+  ],
+  "explanation": "Iye tí o san kò ṣeé yí padà, nítorí náà kò yẹ kí ó pinnu ohun tí o máa ṣe tẹ̀lé e. Ìbéèrè tó wúlò ni bóyá o máa ra ìpín náà lónìí ní iye òní."
+ },
+ "d_mindset_18": {
+  "q": "Ìpín kan tí o tà ń gòkè síbẹ̀. Kí ni ìfèsì tó wúlò jù?",
+  "options": [
+   "Ṣàyẹ̀wò bóyá ìdí rẹ fún títà tọ̀nà",
+   "Rà á padà lẹ́sẹ̀kẹsẹ̀ láti tún àṣìṣe náà ṣe",
+   "Dẹ́kun títa ìpín pátápátá láti ìsinsìnyí lọ",
+   "Dá app lẹ́bi fún àkókò títà rẹ"
+  ],
+  "explanation": "Ìpinnu rere ṣì lè ní àbájáde búburú lẹ́yìn rẹ̀. Ṣàyẹ̀wò èrò rẹ: bí ó bá tọ̀nà, ìgòkè náà kì í ṣe àṣìṣe láti lé; bí kò bá tọ̀nà, o ti kọ́ nǹkan kan."
+ },
+ "d_mindset_19": {
+  "q": "O pàdánù 50 NT owó àfarawé (virtual) lórí ìṣòwò kan, inú rẹ kò sì dùn. Kí ni ọ̀nà tó dára láti wò ó?",
+  "options": [
+   "Ẹ̀rí pé ìdókòwò kì í ṣe tìrẹ rárá",
+   "Àmì pé wọ́n ti ṣe ọjà láti dojú kọ ọ́",
+   "Owó ẹ̀kọ́, bí o bá rí ohun tí ó lọ ní ọ̀nà òdì",
+   "Ìdí láti dẹ́kun kíkọ́ nípa owó"
+  ],
+  "explanation": "Àdánù ń ṣẹlẹ̀ sí gbogbo olùdókòwò. Iye rẹ̀ wà nínú òye ìdí tí ó fi ṣẹlẹ̀, ṣíṣe àdánwò pẹ̀lú owó àfarawé sì túmọ̀ sí pé ẹ̀kọ́ náà kò wọ́n."
+ },
+ "d_scams_10": {
+  "q": "Ẹnìkan lórí ayélujára ń fẹ́ ràn ọ́ lọ́wọ́ láti gba crypto tí o pàdánù sí jìbìtì padà, fún owó tí o máa kọ́kọ́ san. Kí ni èyí ṣeé ṣe jù kí ó jẹ́?",
+  "options": [
+   "Iṣẹ́ ìjọba tí a dá sílẹ̀ láti ran àwọn tí jìbìtì kàn lọ́wọ́",
+   "Jìbìtì kejì tí ó dojú kọ àwọn tí jìbìtì ti kàn tẹ́lẹ̀",
+   "Owó lásán tí gbogbo exchange máa ń gbà",
+   "Owó ìdápadà tí exchange gbọ́dọ̀ san"
+  ],
+  "explanation": "Jìbìtì ìgbàpadà ń dojú kọ àwọn tí ó ṣẹ̀ṣẹ̀ pàdánù owó, nítorí ọkàn wọn kò balẹ̀. Ìrànlọ́wọ́ gidi, bíi ọlọ́pàá tàbí báńkì rẹ, kì í béèrè owó ṣáájú."
+ },
+ "d_scams_11": {
+  "q": "Ìfiránṣẹ́ kan sọ pé o ti gba ẹ̀bùn, ṣùgbọ́n o gbọ́dọ̀ san owó kékeré kí wọ́n tó tú u sílẹ̀. Kí ló yẹ kí o rò?",
+  "options": [
+   "Ó jẹ́ gidi bí owó náà kò bá tó 50 NT",
+   "Ó jẹ́ gidi nítorí ó lo orúkọ rẹ",
+   "Ó láìléwu bí ìfiránṣẹ́ náà bá ní àmì (logo)",
+   "Jìbìtì ni, nítorí ẹ̀bùn gidi kò nílò owó"
+  ],
+  "explanation": "Ẹ̀bùn gidi kì í ní kí o sanwó láti gbà á láé. Owó kékeré náà ni jìbìtì, sísan án sì sábà máa ń yọrí sí ìbéèrè púpọ̀ sí i."
+ },
+ "d_scams_12": {
+  "q": "Èwo nínú ìwọ̀nyí ló jẹ́ àmì ìkìlọ̀ pé app tàbí ojú-ìwé ayélujára kan lè jẹ́ ayédèrú?",
+  "options": [
+   "Ó ní ojú-ìwé ìlànà àṣírí (privacy policy)",
+   "Ó ní kí o ṣètò password tó lágbára",
+   "Àdírẹ́sì ayélujára rẹ̀ ní àṣìṣe sípẹ́lì díẹ̀",
+   "Iye owó rẹ̀ ń yí padà lójúmọ́"
+  ],
+  "explanation": "Ojú-ìwé ayédèrú ń ṣe àdàkọ àwọn gidi, wọ́n sì ń lo àdírẹ́sì tí a ti yí lẹ́tà kan padà tàbí fi kún un. Ṣàyẹ̀wò àdírẹ́sì náà dáadáa, tàbí ṣí app gidi fúnra rẹ dípò títẹ̀lé link."
+ },
+ "d_scams_13": {
+  "q": "Kí ló dé tí o fi yẹ kí o tan ìmúdájú ìgbésẹ̀-méjì (two step verification) fún àwọn àkáǹtì rẹ?",
+  "options": [
+   "Password tí wọ́n jí nìkan kò ní tó láti wọlé mọ́",
+   "Ó ń mú kí àkáǹtì rẹ ṣí kíákíá ní gbogbo ìgbà tí o bá wọlé",
+   "Ó ń dá iye owó dúró láti lọ lòdì sí ìpín rẹ",
+   "Ó ń jẹ́ kí àwọn ọ̀rẹ́ wọlé láìnílò password"
+  ],
+  "explanation": "Ìmúdájú ìgbésẹ̀-méjì ń béèrè fún ẹ̀rí kejì, bíi code lórí fóònù rẹ. Kódà bí ẹnìkan bá jí password rẹ, kò lè wọlé láìsí i."
+ },
+ "d_scams_14": {
+  "q": "Ọ̀rẹ́ kan fi ìfiránṣẹ́ ránṣẹ́ láti nọ́mbà tuntun, ó ní kí o fi owó ránṣẹ́ ní kíákíá. Kí ló yẹ kí o kọ́kọ́ ṣe?",
+  "options": [
+   "Ṣàyẹ̀wò pẹ̀lú wọn ní ọ̀nà mìíràn, bíi pípè",
+   "Fi ránṣẹ́ kíákíá, nítorí wọ́n sọ pé ó jẹ́ kánjúkánjú",
+   "Fi ìdajì ránṣẹ́ báyìí àti ìdajì yòókù lẹ́yìn náà",
+   "Fèsì pẹ̀lú àlàyé báńkì rẹ kí wọ́n lè san án padà"
+  ],
+  "explanation": "Àwọn oníjìbìtì ń ṣe bí ọ̀rẹ́ àti ẹbí lórí nọ́mbà tuntun. Ìpè kíákíá tàbí ìbéèrè tí ẹni gidi nìkan lè dáhùn ń tú àṣírí ọ̀pọ̀ nínú irú ìfiránṣẹ́ wọ̀nyí."
+ },
+ "d_scams_15": {
+  "q": "Ẹ̀kọ́ ìṣòwò kan ṣèlérí pé o máa lọ́rọ̀ ní ọjọ́ 30 bí o bá san 2,000 NT láti darapọ̀. Kí ni àmì ìkìlọ̀ tó ṣe kedere jù?",
+  "options": [
+   "Pé ó ń gba owó láti darapọ̀",
+   "Pé wọ́n ń fúnni ní i lórí ayélujára",
+   "Ìlérí ọrọ̀ kíákíá tí ó sì dájú",
+   "Pé ó ń sọ̀rọ̀ nípa ìpín"
+  ],
+  "explanation": "Ọ̀pọ̀ ẹ̀kọ́ olóòótọ́ ń gba owó, wọ́n sì wà lórí ayélujára. Ohun tí ó tú àṣírí èyí ni ìlérí náà: kò sí ẹni tí ó lè ṣe ìdánilójú ọrọ̀ kíákíá láti inú ìṣòwò."
+ },
+ "d_scams_16": {
+  "q": "Kí ni phishing?",
+  "options": [
+   "Rírà ìpín kan ṣáájú kí ó tó gòkè",
+   "Ọ̀nà tó bófin mu láti dín owó iṣẹ́ ìṣòwò kù",
+   "Ọ̀nà kan láti wa coin crypto tuntun",
+   "Títàn ọ́ jẹ láti fi àlàyé ìwọlé rẹ sílẹ̀"
+  ],
+  "explanation": "Phishing ń lo ìfiránṣẹ́, ojú-ìwé tàbí ìpè ayédèrú tí ó dà bí ti aláṣẹ láti gba password tàbí code rẹ. Àṣà tó láìléwu jù ni láti má wọlé láé nípasẹ̀ link tí ẹnìkan fi ránṣẹ́ sí ọ."
+ },
+ "d_scams_17": {
+  "q": "Ẹnìkan tí o pàdé lórí ayélujára fẹ́ kọ́ ọ ní ìṣòwò, ó sì ní kí o fi owó sí ojú-ìwé kan tí ó dámọ̀ràn. Kí ló sábà máa ń ṣẹlẹ̀ tẹ̀lé e?",
+  "options": [
+   "Ojú-ìwé náà jẹ́ ayédèrú, a kò sì lè yọ owó náà jáde",
+   "Ojú-ìwé náà wá jẹ́ báńkì, nítorí náà owó náà láìléwu",
+   "Ojú-ìwé tí àwọn ọ̀rẹ́ dámọ̀ràn ń san èrè tó ga jù",
+   "Ọ̀rẹ́ tuntun náà gbọ́dọ̀ san àdánù èyíkéyìí tí o ní padà"
+  ],
+  "explanation": "Nínú jìbìtì tó wọ́pọ̀ yìí, ojú-ìwé náà ń fi èrè ńlá tí a hùmọ̀ hàn láti fúnni níṣìírí láti fi owó púpọ̀ sí i, lẹ́yìn náà ó ń dí ìyọwó. Àjèjì ọlọ́yàyà náà jẹ́ apá kan nínú ètò náà."
+ },
+ "d_scams_18": {
+  "q": "Kí ló dé tí fífi àwòrán ìbòjú wallet tàbí àkáǹtì ìṣòwò rẹ sórí ayélujára fi léwu?",
+  "options": [
+   "Àwòrán ìbòjú ń dín iye àwọn coin tí ó hàn kù",
+   "Ó lè fi àlàyé hàn tí àwọn oníjìbìtì ń lò láti dojú kọ ọ́",
+   "App ń pa àkáǹtì rẹ rẹ́ bí o bá ṣe bẹ́ẹ̀",
+   "Fífi í síta ń kà sí ìṣòwò lórí àkáǹtì rẹ"
+  ],
+  "explanation": "Iye owó, àdírẹ́sì àti àlàyé àkáǹtì ń sọ fún àwọn oníjìbìtì ẹni tí wọ́n máa dojú kọ àti bí wọ́n ṣe máa ṣe é. Pa wọ́n mọ́ ní ìkọ̀kọ̀, kí o sì bo ohunkóhun tí o bá pín mọ́lẹ̀."
+ },
+ "d_scams_19": {
+  "q": "Ìfiránṣẹ́ kan sọ pé gbajúmọ̀ olókìkí kan ń ṣe àtìlẹ́yìn fún coin tuntun kan, ó sì fi fọ́tò rẹ̀ hàn. Kí ló yẹ kí o ṣe?",
+  "options": [
+   "Rà á kíákíá kí iye owó tó bẹ̀rẹ̀ sí gòkè",
+   "Pín in kí àwọn ọ̀rẹ́ rẹ lè rà pẹ̀lú",
+   "Kà á sí èyí tí a kò tíì fi hàn, kí o ṣàyẹ̀wò orísun gidi",
+   "Gbẹ́kẹ̀lé e, nítorí fọ́tò náà dà bí gidi"
+  ],
+  "explanation": "Fọ́tò gbajúmọ̀ àti àtìlẹ́yìn ayédèrú rọrùn láti ṣe. Ṣàyẹ̀wò ikanni tí ó jẹ́ ti ẹni náà fúnra rẹ̀, kí o sì rántí pé kódà àtìlẹ́yìn gidi kò sọ ìdókòwò di aláìléwu."
+ },
+ "d_basics_21": {
+  "q": "Kí lo ni nígbà tí o bá ra ìpín kan?",
+  "options": [
+   "Owó tí o yá báńkì kan",
+   "Tíkẹ́ẹ̀tì sí ayẹyẹ ilé-iṣẹ́ náà",
+   "Apá kékeré kan nínú ilé-iṣẹ́ kan",
+   "Ìlérí ìsanwó pàtó lọ́sọ̀ọ̀sẹ̀"
+  ],
+  "explanation": "Ìpín jẹ́ apá kan nínú níní ilé-iṣẹ́ kan. Bí ilé-iṣẹ́ náà bá ṣe dáadáa, apá tìrẹ lè níye jù."
+ },
+ "d_basics_22": {
+  "q": "Kí ni ọjà ìpín (stock exchange)?",
+  "options": [
+   "Báńkì tí ó ń yá ilé-iṣẹ́ tuntun ní owó láti dàgbà",
+   "Ṣọ́ọ̀bù tí ó ń ta ọjà ilé-iṣẹ́",
+   "Ibi ọjà tí a ti ń ra àti ta ìpín",
+   "Ọ́fíìsì tí ó ń dá èrè gbogbo ilé-iṣẹ́"
+  ],
+  "explanation": "Ọjà ìpín, bíi JSE, ni ibi tí a ti ń so àwọn olùrà àti olùtà ìpín pọ̀."
+ },
+ "d_basics_23": {
+  "q": "Kí ni JSE dúró fún?",
+  "options": [
+   "Joint Savings Enterprise",
+   "Junior Share Exchange",
+   "Johannesburg Savings Estate",
+   "Johannesburg Stock Exchange"
+  ],
+  "explanation": "JSE ni Johannesburg Stock Exchange, ọjà ìpín Johannesburg, ọjà ìpín tó tóbi jù ní Áfíríkà."
+ },
+ "d_basics_24": {
+  "q": "Iye ìpín kan gòkè láti 10 NT dé 12 NT. Èló ló fi gòkè ní NT?",
+  "options": [
+   "12 NT",
+   "20 NT",
+   "2 NT",
+   "1.2 NT"
+  ],
+  "explanation": "12 NT yọ 10 NT jẹ́ ìgòkè 2 NT, èyí tó jẹ́ èrè 20% lórí iye ìbẹ̀rẹ̀ 10 NT."
+ },
+ "d_basics_25": {
+  "q": "Ta ni olóhun ìpín (shareholder)?",
+  "options": [
+   "Ẹni tí ó ń ṣiṣẹ́ ní ọjà ìpín",
+   "Ẹni tí ó ń yá báńkì ní owó",
+   "Ẹni tí ó ń dá iye ọjà ilé-iṣẹ́ kan",
+   "Ẹni tí ó ni ìpín nínú ilé-iṣẹ́ kan"
+  ],
+  "explanation": "Ẹnikẹ́ni tí ó ni ó kéré tán ìpín kan nínú ilé-iṣẹ́ kan jẹ́ olóhun ìpín, ọ̀kan lára àwọn tó ni ilé-iṣẹ́ náà."
+ },
+ "d_basics_26": {
+  "q": "Kí ni ETF?",
+  "options": [
+   "Irú àkáǹtì báńkì kan tí ó ń san èlé pàtó",
+   "Owó-àkójọ tí ó ní ìpín púpọ̀, tí a ń ṣòwò bí ìpín kan",
+   "Irú àkáǹtì báńkì kan tí ó ń san ìwọ̀n èlé pàtó lọ́dọọdún",
+   "Owó-orí tí wọ́n ń gbà nígbàkúgbà tí o bá ta ìpín"
+  ],
+  "explanation": "Exchange traded fund ń kó ọ̀pọ̀ ìpín jọ pọ̀, nítorí náà rírà kan ṣoṣo ń pín owó rẹ ká sórí gbogbo wọn."
+ },
+ "d_basics_27": {
+  "q": "Kí ló dé tí àwọn ilé-iṣẹ́ fi ń ta ìpín fún gbogbo ènìyàn?",
+  "options": [
+   "Láti san owó oṣù àwọn òṣìṣẹ́ wọn",
+   "Láti dín iye ọjà wọn kù",
+   "Láti yẹra fún ṣíṣe èrè kankan",
+   "Láti rí owó láti mú iṣẹ́ náà dàgbà"
+  ],
+  "explanation": "Títa ìpín ń mú owó wọlé tí ilé-iṣẹ́ lè lò láti kọ́lé, gba òṣìṣẹ́ àti fẹ̀ sí i, ní pàṣípààrọ̀ fún fífún àwọn olùrà ní apá kan nínú níní rẹ̀."
+ },
+ "d_basics_28": {
+  "q": "O ra ìpín 4 ní 25 NT ọ̀kọ̀ọ̀kan. Èló lo ná, ṣáájú owó iṣẹ́ kankan?",
+  "options": [
+   "29 NT",
+   "25 NT",
+   "125 NT",
+   "100 NT"
+  ],
+  "explanation": "Ìpín 4 lọ́nà 25 NT ọ̀kọ̀ọ̀kan jẹ́ 100 NT."
+ },
+ "d_basics_29": {
+  "q": "Kí ni ọjà béárì (bear market)?",
+  "options": [
+   "Àkókò gígùn ti iye owó tí ń lọ sílẹ̀",
+   "Ọjà fún ọgbà ẹranko àti ilé-iṣẹ́ ẹranko",
+   "Ọjọ́ tí iye owó kò fi bẹ́ẹ̀ gbéra",
+   "Ọjà tí ó ń ṣí ní alẹ́ nìkan"
+  ],
+  "explanation": "Ọjà béárì jẹ́ ìsàlẹ̀ gígùn nínú iye owó, tí ó sábà máa ń jẹ́ 20% tàbí jù bẹ́ẹ̀ lọ láti ibi gíga tó ṣẹ̀ṣẹ̀ kọjá. Ọjà akọ màlúù (bull market) ni òdìkejì rẹ̀."
+ },
+ "d_basics_30": {
+  "q": "Kí ni portfolio?",
+  "options": [
+   "Ìpín kan ṣoṣo tí a rà lọ́sẹ̀ tó kọjá",
+   "Gbogbo ìdókòwò tí ènìyàn kan ní",
+   "Owó iṣẹ́ tí app ń gbà lóṣooṣù",
+   "Ìròyìn tí ilé-iṣẹ́ ń kọ lọ́dọọdún"
+  ],
+  "explanation": "Portfolio rẹ ni gbogbo àkójọ ohun tí o ní, bíi ìpín, owó-àkójọ, coin àti cash."
+ },
+ "d_basics_31": {
+  "q": "Ìpín kan jẹ́ 50 NT, ó sì jẹ́ 40 NT báyìí. Ṣé ó ti gòkè tàbí ó ti lọ sílẹ̀, èló sì ni?",
+  "options": [
+   "Ó gòkè ní 10 NT",
+   "Ó lọ sílẹ̀ ní 40 NT",
+   "Ó lọ sílẹ̀ ní 10 NT",
+   "Ó gòkè ní 90 NT"
+  ],
+  "explanation": "Ó lọ sílẹ̀ láti 50 NT dé 40 NT, ìsàlẹ̀ 10 NT, èyí tó jẹ́ 20% iye ìbẹ̀rẹ̀."
+ },
+ "d_charts_21": {
+  "q": "Lórí àtẹ iye owó, kí ni ìlà tí ó ń gòkè láti òsì sí ọ̀tún sábà máa ń fi hàn?",
+  "options": [
+   "Iye owó ti lọ sílẹ̀ bí àkókò ti ń lọ",
+   "Ilé-iṣẹ́ náà ti gba òṣìṣẹ́ púpọ̀ sí i",
+   "Ìpín náà ti dẹ́kun ìṣòwò",
+   "Iye owó ti gòkè bí àkókò ti ń lọ"
+  ],
+  "explanation": "Àtẹ ń lọ láti èyí tó ti pẹ́ ní òsì sí èyí tó jẹ́ tuntun ní ọ̀tún, nítorí náà ìlà tí ó ń gòkè sí ọ̀tún túmọ̀ sí pé iye owó gòkè."
+ },
+ "d_charts_22": {
+  "q": "Lórí ọ̀pọ̀ àtẹ iye owó, kí ni axis ìsàlẹ̀ ń fi hàn?",
+  "options": [
+   "Àkókò, bíi ọjọ́ tàbí oṣù",
+   "Iye òṣìṣẹ́ ilé-iṣẹ́ náà",
+   "Iye owó ìpín mìíràn",
+   "Iye ènìyàn tí ó ń wò ó"
+  ],
+  "explanation": "Axis ìbú (horizontal) jẹ́ àkókò, axis ìnàró (vertical) sì jẹ́ iye owó, nítorí náà àmì kọ̀ọ̀kan ń fi iye owó kan hàn ní àkókò kan."
+ },
+ "d_charts_23": {
+  "q": "Lórí ọ̀pọ̀ àtẹ, kí ni àbẹ́là àwọ̀ ewé túmọ̀ sí?",
+  "options": [
+   "Iye owó tì ní òkè ju bí ó ṣe ṣí lọ",
+   "Ilé-iṣẹ́ náà bìkítà gidigidi fún àyíká",
+   "Wọ́n dá ìṣòwò dúró lọ́jọ́ yẹn",
+   "Iye owó lọ sílẹ̀ ju 10% lọ"
+  ],
+  "explanation": "Àbẹ́là àwọ̀ ewé fi hàn pé iye ìtìpa wà lókè iye ìṣísílẹ̀ fún àkókò yẹn. Pupa túmọ̀ sí pé ó tì ní ìsàlẹ̀."
+ },
+ "d_charts_24": {
+  "q": "Kí ni orí wick tínínrín àbẹ́là ń fi hàn?",
+  "options": [
+   "Iye ìṣísílẹ̀ àkókò yẹn",
+   "Ìpíndọ́gba iye owó ọdún náà",
+   "Iye tí a retí lọ́la",
+   "Iye tó ga jù ní àkókò yẹn"
+  ],
+  "explanation": "Ìlà tínínrín lókè ara àbẹ́là ń fi bí iye owó ṣe dé òkè tó hàn, kódà bí kò bá dúró níbẹ̀."
+ },
+ "d_charts_25": {
+  "q": "Àtẹ kan ń fi iye owó ọdún kan hàn. Apá wo ló ń fi iye tuntun jù hàn?",
+  "options": [
+   "Òpin òsì pátápátá",
+   "Àárín gan-an",
+   "Òpin ọ̀tún pátápátá",
+   "Etí ìsàlẹ̀ àtẹ náà"
+  ],
+  "explanation": "Àkókò ń lọ láti òsì sí ọ̀tún, nítorí náà iye tuntun jù wà ní òpin ọ̀tún ìlà náà."
+ },
+ "d_charts_26": {
+  "q": "Àtẹ ìpín kan ti lọ ní ìbú fún ọ̀pọ̀ oṣù, kò gòkè, kò sì lọ sílẹ̀ púpọ̀. Kí ni ìyẹn sọ fún ọ?",
+  "options": [
+   "Iye rẹ̀ ti dúró ṣinṣin díẹ̀",
+   "Ó dájú pé ó máa fò sókè gidigidi lọ́sẹ̀ tó ń bọ̀",
+   "Ilé-iṣẹ́ náà ti tì pa",
+   "Àtẹ náà ti dẹ́kun iṣẹ́"
+  ],
+  "explanation": "Ìlà pẹrẹsẹ túmọ̀ sí pé àwọn olùrà àti olùtà ti ń fohùn ṣọ̀kan lórí iye tó jọra. Kò sọ ohunkóhun tí ó dájú nípa ohun tí ó ń bọ̀."
+ },
+ "d_charts_27": {
+  "q": "Kí ni àtẹ 1D tàbí ọjọ́ 1 ń fi hàn?",
+  "options": [
+   "Bí iye owó ṣe gbéra lórí ọdún kan",
+   "Iye owó ní ọjọ́ àkọ́kọ́ ìṣòwò",
+   "Ìròyìn ilé-iṣẹ́ fún ọjọ́ kan",
+   "Bí iye owó ṣe gbéra láàárín ọjọ́ kan"
+  ],
+  "explanation": "Bọ́tìnì àtẹ bíi 1D, 1M àti 1Y ń yan àkókò tí ó hàn, láti ọjọ́ kan dé ọdún kan tàbí jù bẹ́ẹ̀ lọ."
+ },
+ "d_charts_28": {
+  "q": "Àtẹ ìpín kan ní ìfòsókè ńlá kan tí ó padà sísàlẹ̀ lẹ́sẹ̀kẹsẹ̀ lọ́jọ́ kan. Kí ni ìgbésẹ̀ àkọ́kọ́ tó bọ́gbọ́n mu?",
+  "options": [
+   "Wá ìròyìn tí ó lè ṣàlàyé rẹ̀",
+   "Ra púpọ̀ bí o ti lè rà tó lẹ́sẹ̀kẹsẹ̀",
+   "Rò pé àtẹ náà ti bàjẹ́",
+   "Ta gbogbo ohun tí o ní lẹ́ẹ̀kan náà"
+  ],
+  "explanation": "Ìfòsókè òjijì sábà máa ń ní ìdí, bíi ìròyìn tàbí ìrọ́ ìṣòwò. Wá ìdí rẹ̀ kí o tó pinnu ohunkóhun."
+ },
+ "d_charts_29": {
+  "q": "Ṣé àtẹ iye owó lè sọ fún ọ dájúdájú ibi tí ìpín kan máa lọ tẹ̀lé e?",
+  "options": [
+   "Bẹ́ẹ̀ ni, bí ìlà náà bá ń gòkè",
+   "Rárá, ó ń fi ibi tí iye owó ti wà hàn nìkan",
+   "Bẹ́ẹ̀ ni, bí o bá wo ẹ̀yìn lórí àkókò tó gùn tó",
+   "Bẹ́ẹ̀ ni, bí àtẹ náà bá jẹ́ àwọ̀ ewé"
+  ],
+  "explanation": "Àtẹ ń kọ ohun tó ti kọjá sílẹ̀. Àwọn àpẹẹrẹ lè ràn ọ́ lọ́wọ́ láti ronú, ṣùgbọ́n kò sí àtẹ tí ó lè ṣèlérí ọjọ́ iwájú."
+ },
+ "d_charts_30": {
+  "q": "Ìpín kan lọ láti 20 NT dé 30 NT. Èrè ìdá-ọgọ́rùn-ún mélòó ni ìyẹn?",
+  "options": [
+   "10%",
+   "50%",
+   "30%",
+   "150%"
+  ],
+  "explanation": "Ìgòkè náà jẹ́ 10 NT, 10 NT sì jẹ́ ìdajì iye ìbẹ̀rẹ̀ 20 NT, nítorí náà ó jẹ́ èrè 50%."
+ },
+ "d_charts_31": {
+  "q": "Kí ló dé tí àwọn ènìyàn fi ń fi àtẹ ọ̀sẹ̀ 1 wé àtẹ ọdún 1 ti ìpín kan náà?",
+  "options": [
+   "Nítorí àtẹ ọ̀sẹ̀ 1 máa ń jẹ́ àṣìṣe nígbà gbogbo",
+   "Láti wo ìgbésẹ̀ kúkúrú ní ìfiwéra pẹ̀lú àwòrán ńlá",
+   "Láti mọ èrè ilé-iṣẹ́ náà",
+   "Nítorí àtẹ ọdún kan ń ṣe àtúnṣe léraléra ju àwọn míì lọ"
+  ],
+  "explanation": "Àtẹ kúkúrú ń fi mímì tó ṣẹ̀ṣẹ̀ kọjá hàn, àtẹ gígùn ń fi ọ̀nà gbogbogbò hàn. Wíwo méjèèjì ń dá ọ̀sẹ̀ búburú kan dúró láti dà bí àjálù."
+ },
+ "d_risk_21": {
+  "q": "Kí ló túmọ̀ sí láti pín ìdókòwò rẹ ká (diversify)?",
+  "options": [
+   "Fi gbogbo owó rẹ sínú ìpín tí o fẹ́ràn jù",
+   "Dókòwò nínú ilé-iṣẹ́ láti orílẹ̀-èdè kan nìkan",
+   "Pín owó rẹ ká sórí oríṣiríṣi ìdókòwò",
+   "Máa ra àti ta ìpín kan náà lójoojúmọ́"
+  ],
+  "explanation": "Pínpín owó ká túmọ̀ sí pé o kò kó gbogbo ẹyin rẹ sínú apẹ̀rẹ̀ kan, nítorí náà ìdókòwò búburú kan kò lè rì gbogbo nǹkan."
+ },
+ "d_risk_22": {
+  "q": "Ṣé iye ìpín lè lọ sílẹ̀ bí ó ṣe lè gòkè?",
+  "options": [
+   "Rárá, ìpín máa ń gòkè nìkan bí àkókò ti ń lọ",
+   "Rárá, exchange máa ń dá sí i láti dá ìsàlẹ̀ dúró",
+   "Bẹ́ẹ̀ ni, iye ìpín lè lọ sílẹ̀ bí ó ṣe lè gòkè",
+   "Ní òpin ọ̀sẹ̀ nìkan nígbà tí ọjà bá tì"
+  ],
+  "explanation": "Iye ìpín ń gbéra ní ọ̀nà méjèèjì. Ẹnikẹ́ni tí ó ń dókòwò gbọ́dọ̀ múra sílẹ̀ fún ìsàlẹ̀ àti ìgòkè."
+ },
+ "d_risk_23": {
+  "q": "O fi 100 NT sínú ìpín kan, ó sì já sí òdo. Èló lo pàdánù?",
+  "options": [
+   "50 NT",
+   "0 NT",
+   "200 NT",
+   "100 NT"
+  ],
+  "explanation": "Bí ìpín bá di aláìníye, o pàdánù ohun tí o fi sínú rẹ̀, 100 NT níbí, ṣùgbọ́n kò ju ìyẹn lọ."
+ },
+ "d_risk_24": {
+  "q": "Èwo ló sábà máa ń léwu jù láti ní: ilé-iṣẹ́ kékeré kan ṣoṣo, tàbí owó-àkójọ ilé-iṣẹ́ ńlá 100?",
+  "options": [
+   "Owó-àkójọ ilé-iṣẹ́ ńlá 100",
+   "Ewu wọn máa ń jọra gan-an nígbà gbogbo",
+   "Ilé-iṣẹ́ kékeré kan ṣoṣo náà",
+   "Kò sí èyí tí ó ní ewu kankan rárá"
+  ],
+  "explanation": "Ilé-iṣẹ́ kékeré kan lè kùnà pátápátá. Owó-àkójọ ń pín owó rẹ ká sórí ọ̀pọ̀ ilé-iṣẹ́, nítorí náà ìkùnà kan ń dunni díẹ̀ jù."
+ },
+ "d_risk_25": {
+  "q": "Kí ni òfin tó bọ́gbọ́n mu fún owó tí o fi ń dókòwò nínú ìpín?",
+  "options": [
+   "Dókòwò gbogbo owó ìfipamọ́ rẹ nígbà gbogbo",
+   "Yá owó kí o lè dókòwò púpọ̀ sí i",
+   "Dókòwò owó tí a ti yà sọ́tọ̀ láti san owó ìnáwó ilé",
+   "Dókòwò kìkì owó tí o kò ní nílò láìpẹ́"
+  ],
+  "explanation": "Ìpín lè lọ sílẹ̀ fún ìgbà díẹ̀, nítorí náà lo owó tí o lè fi sílẹ̀ nínú ìdókòwò, tí o kò ní nílò fún ìnáwó ojoojúmọ́."
+ },
+ "d_risk_26": {
+  "q": "Kí ni àṣẹ stop-loss ń ràn ọ́ lọ́wọ́ láti ṣe?",
+  "options": [
+   "Rí i dájú pé ìpín tí o ní máa ń gòkè ní iye nígbà gbogbo",
+   "Yẹra fún sísan owó iṣẹ́ ìṣòwò kankan",
+   "Ra ìpín ṣáájú ẹnikẹ́ni mìíràn",
+   "Dín iye tí o pàdánù kù bí iye owó bá lọ sílẹ̀"
+  ],
+  "explanation": "Stop-loss ń tà láìfọwọ́kàn bí iye owó bá lọ sílẹ̀ dé ìpele tí o yàn, èyí tí ó ń ràn ọ́ lọ́wọ́ láti fi ààlà sí àdánù."
+ },
+ "d_risk_27": {
+  "q": "Portfolio rẹ lọ sílẹ̀ ní 5% lọ́jọ́ kan. Kí ni ìgbésẹ̀ àkọ́kọ́ tí ó farabalẹ̀ jù?",
+  "options": [
+   "Ta gbogbo nǹkan lẹ́ẹ̀kan náà láti wà láìléwu",
+   "Yá owó lẹ́sẹ̀kẹsẹ̀ kí o lè rà púpọ̀ sí i gan-an",
+   "Pa app náà rẹ́, kí o má sì wò ó mọ́ láé",
+   "Ṣàyẹ̀wò bóyá ètò rẹ ti yí padà lóòótọ́"
+  ],
+  "explanation": "Ìsàlẹ̀ ojoojúmọ́ jẹ́ ohun tó wọ́pọ̀. Bi ara rẹ bóyá ohun pàtàkì kan ti yí padà kí o tó ṣiṣẹ́ lórí ìmọ̀lára náà."
+ },
+ "d_risk_28": {
+  "q": "Ọ̀rẹ́ kan sọ pé ìdókòwò kan kò lè pàdánù owó. Kí ló yẹ kí o rò?",
+  "options": [
+   "Ó gbọ́dọ̀ jẹ́ òótọ́ bí ọ̀rẹ́ bá sọ ọ́",
+   "Ìdókòwò olówó-ńlá nìkan ló lè pàdánù",
+   "Gbogbo ìdókòwò ló ní ewu díẹ̀",
+   "Àwọn olùbẹ̀rẹ̀ nìkan ni àdánù ń ṣẹlẹ̀ sí"
+  ],
+  "explanation": "Kò sí ìdókòwò gidi tí kò ní ewu. Ìlérí pé o kò lè pàdánù jẹ́ ìdí láti ṣọ́ra sí i, kì í ṣe láti ṣọ́ra díẹ̀."
+ },
+ "d_risk_29": {
+  "q": "Kí ló dé tí ẹnìkan fi lè ní ìpín àti cash méjèèjì?",
+  "options": [
+   "Kí ìsàlẹ̀ ìpín má bàa kọlu gbogbo nǹkan",
+   "Nítorí cash máa ń jèrè ju ìpín lọ nígbà gbogbo",
+   "Nítorí a kò lè ta ìpín fún owó",
+   "Nítorí òfin béèrè fún méjèèjì"
+  ],
+  "explanation": "Dída ìpín pọ̀ mọ́ cash túmọ̀ sí pé ìsàlẹ̀ ọjà ìpín ń kan apá kan nínú owó rẹ nìkan."
+ },
+ "d_risk_30": {
+  "q": "O ní ìpín 5 tí ọ̀kọ̀ọ̀kan níye 100 NT. Ọ̀kan lọ sílẹ̀ sí 50 NT. Kí ni àpapọ̀ rẹ báyìí?",
+  "options": [
+   "500 NT",
+   "250 NT",
+   "400 NT",
+   "450 NT"
+  ],
+  "explanation": "Ìpín mẹ́rin ṣì níye 100 NT ọ̀kọ̀ọ̀kan, 400 NT, pẹ̀lú 50 NT fún èyí tí ó lọ sílẹ̀, ó di 450 NT."
+ },
+ "d_risk_31": {
+  "q": "Kí ni volatile túmọ̀ sí nígbà tí àwọn ènìyàn bá ń sọ̀rọ̀ nípa ìpín kan?",
+  "options": [
+   "Iye rẹ̀ kì í yí padà láé",
+   "Iye rẹ̀ ń gòkè ó sì ń sọ̀kalẹ̀ púpọ̀",
+   "Ó dájú pé ó máa gòkè",
+   "Ó ń san dividend ńlá"
+  ],
+  "explanation": "Ìpín volatile ń mì púpọ̀ nínú iye rẹ̀. Ìyẹn lè mú èrè tó tóbi wá ṣùgbọ́n àdánù tó tóbi pẹ̀lú."
+ },
+ "d_crypto_21": {
+  "q": "Kí ni Bitcoin?",
+  "options": [
+   "Owó wúrà tí a pa mọ́ sínú àpótí báńkì",
+   "Ìpín nínú ọ̀kan lára àwọn ilé-iṣẹ́ ìmọ̀-ẹ̀rọ ńlá Amẹ́ríkà",
+   "Owó oní-nọ́ńbà (digital) tí ó ń ṣiṣẹ́ lórí blockchain",
+   "Irú káàdì ìyáwó (credit card) kan láti báńkì"
+  ],
+  "explanation": "Bitcoin ni cryptocurrency àkọ́kọ́ àti èyí tí a mọ̀ jù, tí a kọ sílẹ̀ lórí blockchain gbangba dípò láti ọwọ́ báńkì."
+ },
+ "d_crypto_22": {
+  "q": "Kí ni a ń lo wallet crypto fún?",
+  "options": [
+   "Dídi àwọn kọ́kọ́rọ́ tí ó ń darí coin rẹ mú",
+   "Pípa owó ìwé mọ́ láìléwu nílé",
+   "Sísan owó fún ìpín lórí JSE",
+   "Pípa àlàyé káàdì báńkì rẹ mọ́ fún rírajà lórí ayélujára"
+  ],
+  "explanation": "Wallet ń di àwọn kọ́kọ́rọ́ (keys) tí ó ń jẹ́ kí o fi coin ránṣẹ́ àti gbà wọ́n mú. Ẹnikẹ́ni tí ó bá ní àwọn kọ́kọ́rọ́ ló ń darí àwọn coin."
+ },
+ "d_crypto_23": {
+  "q": "Ta ló ń darí iye Bitcoin?",
+  "options": [
+   "Ìjọba orílẹ̀-èdè kan ṣoṣo",
+   "Ilé-iṣẹ́ kan ṣoṣo tí ó ni ín",
+   "Àwọn olùrà àti olùtà rẹ̀",
+   "Báńkì tí ó ṣẹ̀dá rẹ̀"
+  ],
+  "explanation": "Bí ìpín, iye coin kan ni ohun tí àwọn olùrà máa san àti ohun tí àwọn olùtà máa gbà ń dá."
+ },
+ "d_crypto_24": {
+  "q": "Ní ìfiwéra pẹ̀lú ìpín ilé-iṣẹ́ ńlá, báwo ni iye crypto ṣe sábà máa ń gbéra?",
+  "options": [
+   "Wọ́n ń gòkè, wọ́n sì ń sọ̀kalẹ̀ púpọ̀ jù",
+   "Wọn kì í fi bẹ́ẹ̀ gbéra rárá",
+   "Wọ́n ń gbéra bákan náà gan-an",
+   "Wọ́n ń gbéra lẹ́ẹ̀kan lóṣù nìkan"
+  ],
+  "explanation": "Iye crypto lè gòkè tàbí lọ sílẹ̀ jìnnà gan-an lọ́jọ́ kan ṣoṣo, èyí tí ó mú kí ewu wọn ga jù."
+ },
+ "d_crypto_25": {
+  "q": "Ṣé a lè fagilé ìfiránṣẹ́ crypto tí a ti fìdí rẹ̀ múlẹ̀ ní gbogbogbò?",
+  "options": [
+   "Bẹ́ẹ̀ ni, nípa pípe ọ́fíìsì ìrànlọ́wọ́ network náà",
+   "Bẹ́ẹ̀ ni, bí o bá kàn sí network láàárín ọjọ́ 30 lẹ́yìn ìfiránṣẹ́",
+   "Bẹ́ẹ̀ ni, bí o bá bẹ ẹni náà pẹ̀lú ọ̀wọ̀",
+   "Rárá, ní kété tí a bá fìdí rẹ̀ múlẹ̀ kò ṣeé dá padà"
+  ],
+  "explanation": "Crypto kò ní báńkì àárín kankan láti dá ìsanwó padà, nítorí náà máa ṣàyẹ̀wò àdírẹ́sì lẹ́ẹ̀mejì nígbà gbogbo kí o tó fi ránṣẹ́."
+ },
+ "d_crypto_26": {
+  "q": "Kí ni blockchain?",
+  "options": [
+   "Ẹ̀wọ̀n tí ó ń ti àpótí owó báńkì",
+   "Àkọsílẹ̀ àwọn coin crypto tí a fòfin dè",
+   "Àkọsílẹ̀ ìṣòwò àjùmọ̀ní tí ọ̀pọ̀ kọ̀ǹpútà ń pa mọ́",
+   "Irú ẹ̀rọ kan tí a ń lò láti wa coin crypto tuntun"
+  ],
+  "explanation": "Blockchain jẹ́ àkọsílẹ̀ tí a ṣe ẹ̀dà rẹ̀ sórí ọ̀pọ̀ kọ̀ǹpútà, èyí tí ó mú kí ó ṣòro gan-an fún ẹnikẹ́ni láti yí àwọn àkọsílẹ̀ àtẹ̀yìnwá padà."
+ },
+ "d_crypto_27": {
+  "q": "Ẹnìkan béèrè fún seed phrase àṣírí wallet rẹ láti ràn ọ́ lọ́wọ́. Kí ló yẹ kí o ṣe?",
+  "options": [
+   "Fi ránṣẹ́, bí ó bá dà bí ọ̀rẹ́",
+   "Fi ìdajì rẹ̀ ránṣẹ́ láti wà láìléwu",
+   "Kọ̀, kí o má sì pín in láé",
+   "Fi í síta gbangba kí àwọn míì lè ṣàyẹ̀wò rẹ̀"
+  ],
+  "explanation": "Ẹnikẹ́ni tí ó bá ní seed phrase rẹ lè kó coin rẹ lọ. Kò sí olùrànlọ́wọ́ gidi tí ó nílò rẹ̀ láé."
+ },
+ "d_crypto_28": {
+  "q": "Bitcoin gòkè láti 100,000 NT dé 110,000 NT. Ìgòkè ìdá-ọgọ́rùn-ún mélòó ni ìyẹn?",
+  "options": [
+   "1%",
+   "11%",
+   "10%",
+   "110%"
+  ],
+  "explanation": "Ìgòkè náà jẹ́ 10,000 NT, èyí tó jẹ́ ìdá kan nínú mẹ́wàá 100,000 NT, nítorí náà 10%."
+ },
+ "d_crypto_29": {
+  "q": "Kí ni Ethereum?",
+  "options": [
+   "Network blockchain tí ó ní coin tirẹ̀, Ether",
+   "Báńkì tí ó ń pa Bitcoin mọ́ nìkan",
+   "Ìpín tí ó wà lórí JSE",
+   "Òfin tí ó fi ààlà sí iye crypto"
+  ],
+  "explanation": "Ethereum jẹ́ blockchain níbi tí àwọn ètò kọ̀ǹpútà (programs) ti lè ṣiṣẹ́, Ether sì ni coin tí a ń lò lórí rẹ̀."
+ },
+ "d_crypto_30": {
+  "q": "Ṣé ìjọba ló ń ṣe àtìlẹ́yìn fún coin crypto bí owó lásán?",
+  "options": [
+   "Bẹ́ẹ̀ ni, wúrà tí ó wà nínú àpótí ló ń ti gbogbo coin lẹ́yìn",
+   "Ìjọba kankan kò ṣe àtìlẹ́yìn fún èyí tó pọ̀ jù nínú wọn",
+   "Bẹ́ẹ̀ ni, Àjọ Àgbáyé (United Nations) ló ń tì wọ́n lẹ́yìn",
+   "Bẹ́ẹ̀ ni, orílẹ̀-èdè kọ̀ọ̀kan ń ti coin tirẹ̀ lẹ́yìn"
+  ],
+  "explanation": "Ìjọba kò gbé èyí tó pọ̀ jù nínú cryptocurrency jáde, kò sì dáàbò bò wọ́n, èyí jẹ́ apá kan nínú ìdí tí iye wọn fi ń mì tó bẹ́ẹ̀."
+ },
+ "d_crypto_31": {
+  "q": "Nínú app náà, kí lo lè fi NT àfarawé (virtual) rẹ ṣòwò?",
+  "options": [
+   "Coin gidi tí o lè yọ jáde",
+   "Káàdì ẹ̀bùn láti àwọn ṣọ́ọ̀bù crypto",
+   "Ìṣòwò àdánwò nínú coin àti ìpín, láìsí owó gidi",
+   "Ìpín nínú app NoobTrader fúnra rẹ̀"
+  ],
+  "explanation": "NT jẹ́ owó àfarawé fún kíkọ́ ẹ̀kọ́. Ìṣòwò níbí ń ṣe àdánwò ìpinnu gidi láìfi owó gidi wewu."
+ },
+ "d_costs_20": {
+  "q": "Kí ni owó iṣẹ́ ìṣòwò (trading fee)?",
+  "options": [
+   "Owó tí ilé-iṣẹ́ ń san fún ọ lọ́dọọdún",
+   "Owó tí o ń san nígbàkúgbà tí o bá rà tàbí tà",
+   "Èlé tí owó ìfipamọ́ rẹ ń jèrè lóṣooṣù",
+   "Ẹ̀bùn tí app ń fún ọ fún dídì ìpín mú fún ìgbà pípẹ́"
+  ],
+  "explanation": "Ọ̀pọ̀ pèpéle ń gba owó iṣẹ́ lórí gbogbo ìṣòwò. Ó jẹ́ ìnáwó lórí iye ìpín náà."
+ },
+ "d_costs_21": {
+  "q": "Ìṣòwò kan ń ná 1 NT ní owó iṣẹ́, o sì ṣe ìṣòwò 10. Èló lo san ní owó iṣẹ́?",
+  "options": [
+   "1 NT",
+   "10 NT",
+   "11 NT",
+   "100 NT"
+  ],
+  "explanation": "Ìṣòwò 10 ní 1 NT ọ̀kọ̀ọ̀kan jẹ́ 10 NT ní owó iṣẹ́."
+ },
+ "d_costs_22": {
+  "q": "Kí ló dé tí ọ̀pọ̀ ìṣòwò kékeré fi lè wọ́n?",
+  "options": [
+   "Wọ́n ń gba owó-orí ìlọ́po méjì lórí ìṣòwò kékeré",
+   "App ń dí èrè lórí ìṣòwò kékeré",
+   "Iye owó ń gòkè nígbàkúgbà tí o bá ṣòwò",
+   "Owó iṣẹ́ ń pọ̀ sí i lórí gbogbo ìṣòwò kan ṣoṣo"
+  ],
+  "explanation": "Ìṣòwò kọ̀ọ̀kan ń ná nǹkan kan, nítorí náà ṣíṣòwò léraléra lè jẹ owó rẹ kódà bí iye owó kò bá gbéra."
+ },
+ "d_costs_23": {
+  "q": "Owó iṣẹ́ jẹ́ 1% ìṣòwò náà. O ra ìpín 300 NT. Kí ni owó iṣẹ́ náà?",
+  "options": [
+   "1 NT",
+   "3 NT",
+   "30 NT",
+   "0.30 NT"
+  ],
+  "explanation": "Ìdá kan nínú ọgọ́rùn-ún 300 NT jẹ́ 3 NT."
+ },
+ "d_costs_24": {
+  "q": "O ra ìpín kan, o sì tà á lẹ́sẹ̀kẹsẹ̀ ní iye kan náà. Kí ló dé tí owó rẹ fi dín kù?",
+  "options": [
+   "O san owó iṣẹ́ lórí rírà àti títà méjèèjì",
+   "Iye ìpín máa ń lọ sílẹ̀ nígbà gbogbo lẹ́yìn tí o bá rà",
+   "App ń pa ìdajì gbogbo títà mọ́",
+   "Ìpín ń pàdánù iye nígbà tí o bá ní wọn"
+  ],
+  "explanation": "Rírà àti títà ń ná owó iṣẹ́ ọ̀kọ̀ọ̀kan, nítorí náà lọ-àti-bọ̀ ní iye kan náà ń fi ọ́ sílẹ̀ ní ipò tí ó burú díẹ̀."
+ },
+ "d_costs_25": {
+  "q": "Kí ni spread túmọ̀ sí nínú ìṣòwò?",
+  "options": [
+   "Iye gbogbo ìpín tí ilé-iṣẹ́ kan ti tà fún gbogbo ènìyàn",
+   "Owó iṣẹ́ tí wọ́n ń gbà lẹ́ẹ̀kan lọ́dún lórí owó ìfipamọ́",
+   "Àlàfo láàárín iye rírà àti iye títà",
+   "Bí iye owó ṣe gbéra jìnnà tó ní oṣù kan"
+  ],
+  "explanation": "O sábà máa ń rà ní òkè díẹ̀, o sì ń tà ní ìsàlẹ̀ díẹ̀ sí iye àárín. Àlàfo yẹn, spread, jẹ́ ìnáwó tí ó pamọ́."
+ },
+ "d_costs_26": {
+  "q": "App méjì ń fúnni ní ìpín kan náà. Ọ̀kan ń gba 0.1% lórí ìṣòwò, èkejì 1%. Èwo ló dín owó jù?",
+  "options": [
+   "Èyí tí ó ń gba 0.1%",
+   "Èyí tí ó ń gba 1%",
+   "Wọ́n ń ná bákan náà gan-an",
+   "O kò lè mọ̀ láti inú owó iṣẹ́"
+  ],
+  "explanation": "0.1% jẹ́ ìdá kan nínú mẹ́wàá 1%, nítorí náà fún ìṣòwò kan náà app àkọ́kọ́ ń gbà díẹ̀ jù gidigidi."
+ },
+ "d_costs_27": {
+  "q": "O san 2 NT láti ra ìpín kan àti 2 NT láti tà á. Èló ni iye owó gbọ́dọ̀ gòkè kí o kàn lè dọ́gba?",
+  "options": [
+   "Kò sí nǹkan, owó iṣẹ́ kò ṣe pàtàkì",
+   "Tó láti bo 4 NT owó iṣẹ́ náà",
+   "2 NT gan-an",
+   "Tó láti sọ owó rẹ di ìlọ́po méjì"
+  ],
+  "explanation": "Lápapọ̀, owó iṣẹ́ méjèèjì ń ná 4 NT, nítorí náà ìpín náà gbọ́dọ̀ jèrè ó kéré tán 4 NT ní iye kí o tó jèrè ohunkóhun."
+ },
+ "d_costs_28": {
+  "q": "Kí ló dé tí ó fi yẹ láti ṣàyẹ̀wò owó iṣẹ́ kí o tó yan ibi tí o máa ṣòwò?",
+  "options": [
+   "Owó iṣẹ́ gíga máa ń túmọ̀ sí ìpín tó dára jù",
+   "Owó iṣẹ́ tó kéré ń fi púpọ̀ nínú owó rẹ sílẹ̀ nínú ìdókòwò",
+   "Owó iṣẹ́ ṣe pàtàkì fún àwọn olówó ńlá nìkan",
+   "Owó iṣẹ́ jọra gan-an lórí gbogbo app ìṣòwò tí o lè lò"
+  ],
+  "explanation": "Owó iṣẹ́ ń jáde tààrà láti inú owó rẹ. Lórí ọ̀pọ̀ ìṣòwò àti ọ̀pọ̀ ọdún, ìnáwó tó kéré ń ṣe ìyàtọ̀ gidi."
+ },
+ "d_costs_29": {
+  "q": "Owó-àkójọ kan ń gba 0.5% lọ́dún. O ní 1,000 NT nínú rẹ̀. Ní nǹkan bí, èló ni ìyẹn lọ́dún?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "50 NT",
+   "500 NT"
+  ],
+  "explanation": "Ìdajì ìdá kan nínú ọgọ́rùn-ún 1,000 NT jẹ́ 5 NT lọ́dún."
+ },
+ "d_costs_30": {
+  "q": "Ṣé dídì ìpín mú fún ìgbà pípẹ́ sábà máa ń ná owó iṣẹ́ ìṣòwò ju ṣíṣòwò rẹ̀ lójoojúmọ́ lọ?",
+  "options": [
+   "Rárá, ṣíṣòwò lójoojúmọ́ ń ná owó iṣẹ́ jù gidigidi",
+   "Bẹ́ẹ̀ ni, dídì í mú máa ń wọ́n jù nígbà gbogbo",
+   "Bẹ́ẹ̀ ni, owó iṣẹ́ ń pọ̀ sí i bí o ṣe ń pẹ́ tó",
+   "Wọ́n ń ná bákan náà gan-an"
+  ],
+  "explanation": "O ń san owó iṣẹ́ ìṣòwò nígbà tí o bá rà àti tà. Ṣíṣòwò lójoojúmọ́ túmọ̀ sí sísan wọ́n léraléra."
+ },
+ "d_income_20": {
+  "q": "Kí ni dividend?",
+  "options": [
+   "Owó iṣẹ́ tí o ń san láti ra ìpín",
+   "Apá kan nínú èrè tí ilé-iṣẹ́ ń san fún àwọn olóhun ìpín",
+   "Gbèsè tí báńkì ń fún ilé-iṣẹ́ láti ràn án lọ́wọ́ láti dàgbà",
+   "Ìgòkè nínú iye ìpín kan"
+  ],
+  "explanation": "Nígbà tí ilé-iṣẹ́ kan bá jèrè, ó lè san apá kan nínú rẹ̀ fún àwọn olóhun ìpín gẹ́gẹ́ bí dividend."
+ },
+ "d_income_21": {
+  "q": "Ilé-iṣẹ́ kan san dividend 2 NT lórí ìpín kọ̀ọ̀kan. O ní ìpín 10. Èló lo gbà?",
+  "options": [
+   "20 NT",
+   "2 NT",
+   "12 NT",
+   "200 NT"
+  ],
+  "explanation": "2 NT fún ọ̀kọ̀ọ̀kan nínú ìpín 10 rẹ jẹ́ 20 NT."
+ },
+ "d_income_22": {
+  "q": "Kí ni èlé àgbo (compound interest)?",
+  "options": [
+   "Jíjèrè èlé lórí èlé rẹ pẹ̀lú",
+   "Èlé tí a ń san lẹ́ẹ̀kan péré ní ìgbésí ayé rẹ",
+   "Owó iṣẹ́ fún yíyọ owó jáde ní kùtùkùtù",
+   "Èlé tí ó ń kéré sí i lọ́dọọdún"
+  ],
+  "explanation": "Pẹ̀lú èlé àgbo, èlé tí o jèrè ni a fi kún owó rẹ, lẹ́yìn náà òun náà ń jèrè èlé."
+ },
+ "d_income_23": {
+  "q": "O fi 100 NT pamọ́ ní èlé 10% lọ́dún. Èló ni èlé tí o jèrè ní ọdún àkọ́kọ́?",
+  "options": [
+   "10 NT",
+   "1 NT",
+   "100 NT",
+   "110 NT"
+  ],
+  "explanation": "10% nínú 100 NT jẹ́ 10 NT, nítorí náà lẹ́yìn ọdún kan o máa ní 110 NT."
+ },
+ "d_income_24": {
+  "q": "Kí ló dé tí bíbẹ̀rẹ̀ ìfowópamọ́ ní kùtùkùtù fi ń ṣèrànwọ́ tó bẹ́ẹ̀?",
+  "options": [
+   "Báńkì ń san jù fún àwọn ọ̀dọ́",
+   "Owó rẹ ní ọdún púpọ̀ sí i láti dàgbà",
+   "Iye ọjà kéré fún àwọn ọ̀dọ́ tí ń fowó pamọ́",
+   "Owó ìfipamọ́ ń dẹ́kun dídàgbà lẹ́yìn ọmọ ọdún 30"
+  ],
+  "explanation": "Èlé àgbo nílò àkókò. Bí o bá ṣe bẹ̀rẹ̀ ní kùtùkùtù tó, bẹ́ẹ̀ ni owó rẹ ṣe ní ọdún púpọ̀ tó láti kọ́ lé ara rẹ̀."
+ },
+ "d_income_25": {
+  "q": "Ṣé gbogbo ilé-iṣẹ́ ló ń san dividend?",
+  "options": [
+   "Rárá, ọ̀pọ̀ ń pa èrè wọn mọ́ láti dàgbà",
+   "Bẹ́ẹ̀ ni, òfin ń mú kí gbogbo wọn san án",
+   "Bẹ́ẹ̀ ni, lóṣooṣù láìkùnà",
+   "Àwọn ilé-iṣẹ́ tí ó ń pàdánù owó nìkan"
+  ],
+  "explanation": "Àwọn ilé-iṣẹ́ kan ń san dividend, àwọn mìíràn ń dá èrè wọn padà láti dàgbà. Kò sí ọ̀kan nínú ìpinnu méjèèjì tí ó dára jù nígbà gbogbo."
+ },
+ "d_income_26": {
+  "q": "Kí ni àkáǹtì ìfipamọ́ (savings account)?",
+  "options": [
+   "Àkáǹtì fún rírà ìpín lórí JSE",
+   "Gbèsè tí o ń san padà lóṣooṣù",
+   "Wallet tí a ń lò láti pa coin crypto mọ́ láìléwu",
+   "Àkáǹtì báńkì tí ó ń san èlé fún ọ lórí owó rẹ"
+  ],
+  "explanation": "Àkáǹtì ìfipamọ́ ń pa owó rẹ mọ́ sí báńkì, ó sì ń san èlé, tí ewu rẹ̀ sábà máa ń kéré gan-an."
+ },
+ "d_income_27": {
+  "q": "O ń fi 50 NT pamọ́ lóṣooṣù fún ọdún kan. Èló lo ti fi pamọ́, ṣáájú èlé?",
+  "options": [
+   "50 NT",
+   "500 NT",
+   "600 NT",
+   "650 NT"
+  ],
+  "explanation": "50 NT lọ́nà oṣù 12 jẹ́ 600 NT."
+ },
+ "d_income_28": {
+  "q": "Kí ló sábà máa ń ṣẹlẹ̀ sí iye ìpín kan ní ọjọ́ tí kò ní ẹ̀tọ́ sí dividend mọ́?",
+  "options": [
+   "Ó di ìlọ́po méjì lẹ́sẹ̀kẹsẹ̀",
+   "Ó dúró bí ó ṣe wà gan-an láìyí",
+   "Ó sábà ń lọ sílẹ̀ ní nǹkan bí dividend",
+   "Wọ́n dá ìṣòwò nínú rẹ̀ dúró"
+  ],
+  "explanation": "Olùrà tuntun kò ní gba ìsanwó yẹn mọ́, nítorí náà iye owó sábà máa ń lọ sílẹ̀ ní nǹkan bí ìtóbi dividend náà."
+ },
+ "d_income_29": {
+  "q": "Èwo ló ń mú owó dàgbà yá jù lórí ọ̀pọ̀ ọdún, bí gbogbo nǹkan yòókù bá dọ́gba: 5% lọ́dún tàbí 8% lọ́dún?",
+  "options": [
+   "5% lọ́dún",
+   "Wọ́n ń dàgbà bákan náà",
+   "Ó sinmi lé ọjọ́ tí o bẹ̀rẹ̀",
+   "8% lọ́dún"
+  ],
+  "explanation": "Ìwọ̀n ìdàgbà ọdọọdún tí ó ga jù ń di àgbo yá jù, àlàfo náà sì ń pọ̀ sí i lọ́dọọdún."
+ },
+ "d_income_30": {
+  "q": "Kí ló túmọ̀ sí láti dá dividend padà (reinvest)?",
+  "options": [
+   "Ná án sórí ohun kan tí o ti ń fẹ́ fún ìgbà díẹ̀",
+   "Dá a padà fún ilé-iṣẹ́ náà",
+   "Fi í sílẹ̀ kúrò nínú àkáǹtì rẹ",
+   "Lò ó láti ra púpọ̀ sí i nínú ìpín kan náà"
+  ],
+  "explanation": "Dídá a padà ń sọ dividend kọ̀ọ̀kan di ìpín púpọ̀ sí i, èyí tí ó lè san dividend tirẹ̀ lẹ́yìn náà."
+ },
+ "d_orders_21": {
+  "q": "Kí ló túmọ̀ sí láti ra ìpín kan?",
+  "options": [
+   "Yá ọjà ìpín ní owó",
+   "San owó láti ni apá kan nínú ilé-iṣẹ́ kan",
+   "Ta apá kan nínú ilé-iṣẹ́ tí o ní",
+   "San owó fún ilé-iṣẹ́ kan láti dẹ́kun ìṣòwò"
+  ],
+  "explanation": "Rírà ìpín ń pààrọ̀ owó rẹ fún apá kan nínú níní ilé-iṣẹ́ yẹn."
+ },
+ "d_orders_22": {
+  "q": "Kí ló túmọ̀ sí láti ta ìpín kan?",
+  "options": [
+   "Ra ìpín púpọ̀ sí i nínú ilé-iṣẹ́ kan náà",
+   "Yá báńkì ní ìpín náà",
+   "Dá ìpín náà padà lọ́fẹ̀ẹ́",
+   "Pààrọ̀ ìpín tí o ní fún owó"
+  ],
+  "explanation": "Títà ń fi ìpín rẹ lé olùrà lọ́wọ́ ní pàṣípààrọ̀ fún owó ní iye tí ẹ fohùn ṣọ̀kan lé lórí."
+ },
+ "d_orders_23": {
+  "q": "Ìgbà wo ni JSE sábà máa ń ṣí fún ìṣòwò?",
+  "options": [
+   "Ní ọjọ́ iṣẹ́, ní ọ̀sán",
+   "Ní gbogbo ọjọ́ ọdún, ní gbogbo òru",
+   "Ní òpin ọ̀sẹ̀ nìkan",
+   "Ní ọjọ́ ìsinmi gbogbogbò nìkan"
+  ],
+  "explanation": "JSE ń ṣòwò láti ọjọ́ Ajé dé ọjọ́ Ẹtì ní wákàtí iṣẹ́ South Africa, ó sì máa ń tì ní òpin ọ̀sẹ̀ àti ní ọjọ́ ìsinmi gbogbogbò."
+ },
+ "d_orders_24": {
+  "q": "O dá àṣẹ kan sí nígbà tí ọjà ti tì. Ìgbà wo ló lè ṣẹlẹ̀?",
+  "options": [
+   "Lẹ́sẹ̀kẹsẹ̀, ní òru",
+   "Láé, wọ́n pa á rẹ́",
+   "Ní òpin ọ̀sẹ̀ tó ń bọ̀ nìkan",
+   "Nígbà tí ọjà bá tún ṣí"
+  ],
+  "explanation": "Àwọn àṣẹ tí a dá sí lẹ́yìn wákàtí ìṣòwò ń dúró títí ọjà yóò fi tún ṣí kí wọ́n tó lè ṣòwò."
+ },
+ "d_orders_25": {
+  "q": "Kí ni àṣẹ ìdíwọ̀n (limit order)?",
+  "options": [
+   "Àṣẹ tí ó fi ààlà sí iye ìpín tí ó wà",
+   "Àṣẹ láti ṣòwò kìkì ní iye tí o yàn tàbí èyí tó dára jù",
+   "Àṣẹ tí ó gbọ́dọ̀ ṣẹlẹ̀ lẹ́sẹ̀kẹsẹ̀ ní iye èyíkéyìí rárá",
+   "Àṣẹ tí o lè dá sí lẹ́ẹ̀kan lọ́dún"
+  ],
+  "explanation": "Àṣẹ ìdíwọ̀n ń dá iye tó burú jù tí o máa gbà sí. Ó ń ṣòwò kìkì bí ọjà bá dé iye yẹn."
+ },
+ "d_orders_26": {
+  "q": "Irú àṣẹ wo ló ń ṣẹlẹ̀ yá jù?",
+  "options": [
+   "Àṣẹ ìdíwọ̀n tí ó jìnnà sí iye owó",
+   "Àṣẹ ọjà (market order)",
+   "Stop-loss tí kò tíì ṣiṣẹ́",
+   "Àṣẹ tí a dá sí ní òpin ọ̀sẹ̀"
+  ],
+  "explanation": "Àṣẹ ọjà ń ṣòwò lẹ́sẹ̀kẹsẹ̀ ní iye tó dára jù tí ó wà, nítorí náà òun ló ń ṣẹlẹ̀ yá jù."
+ },
+ "d_orders_27": {
+  "q": "O ní ìpín 10, o sì fẹ́ ta 4. Mélòó ló máa kù fún ọ?",
+  "options": [
+   "Ìpín 4",
+   "Ìpín 6",
+   "Ìpín 14",
+   "Ìpín 10"
+  ],
+  "explanation": "Ìpín 10 yọ 4 tí o tà fi 6 sílẹ̀."
+ },
+ "d_orders_28": {
+  "q": "Ṣé o lè ta ìpín tí o kò ní nínú ìṣòwò lásán app náà?",
+  "options": [
+   "Bẹ́ẹ̀ ni, iye tí o bá fẹ́",
+   "Rárá, ìpín tí o ní nìkan lo lè tà",
+   "Bẹ́ẹ̀ ni, ṣùgbọ́n ní ọjọ́ Ẹtì nìkan",
+   "Bẹ́ẹ̀ ni, ṣùgbọ́n kìkì bí iye ìpín bá ń lọ sílẹ̀ nígbà náà"
+  ],
+  "explanation": "Nínú ìṣòwò lásán, ohun tí o ní nìkan lo lè tà. App ń kọ títà tí ó tóbi ju ìpín rẹ lọ."
+ },
+ "d_orders_29": {
+  "q": "Kí ni ìtàn àṣẹ rẹ (order history)?",
+  "options": [
+   "Gbogbo ìtàn iye owó gbogbo ìpín tí ó wà lórí JSE",
+   "Àkọsílẹ̀ àwọn ilé-iṣẹ́ lórí JSE",
+   "Àkọsílẹ̀ àwọn ìṣòwò àti àṣẹ tí o ti ṣe",
+   "Ìròyìn nípa ìpín kan tí o ní"
+  ],
+  "explanation": "Ìtàn rẹ ń fi rírà àti títà kọ̀ọ̀kan hàn, pẹ̀lú iye owó àti owó iṣẹ́, kí o lè ṣàyẹ̀wò ohun tí o ṣe."
+ },
+ "d_orders_30": {
+  "q": "O fẹ́ ra ìpín kan báyìí, ohun yòówù kí iye pàtó jẹ́. Àṣẹ wo ló bá a mu?",
+  "options": [
+   "Àṣẹ ìdíwọ̀n (limit)",
+   "Àṣẹ ọjà (market)",
+   "Àṣẹ stop-loss",
+   "Kò nílò àṣẹ kankan"
+  ],
+  "explanation": "Àṣẹ ọjà ń rà lẹ́sẹ̀kẹsẹ̀ ní iye tó dára jù ti ìsinsìnyí, èyí tí ó bá ọ mu bí ìyára bá ṣe pàtàkì ju iye pàtó lọ."
+ },
+ "d_orders_31": {
+  "q": "Kí ló dé tí o fi yẹ kí o ṣàyẹ̀wò iye owó àti iye ìpín kí o tó fìdí ìṣòwò múlẹ̀?",
+  "options": [
+   "Nítorí a lè dá ìṣòwò padà nígbàkúgbà",
+   "Nítorí app máa yí i padà lẹ́yìn náà",
+   "Láti rí i dájú pé o ń ṣòwò ohun tí o ní lọ́kàn",
+   "Nítorí iye owó kì í yí padà láé"
+  ],
+  "explanation": "Àyẹ̀wò kíákíá ń mú àṣìṣe bíi òdo àfikún kan kí ó tó ná ọ ní owó."
+ },
+ "d_mindset_20": {
+  "q": "Kí ni ìdí rere láti ra ìpín kan?",
+  "options": [
+   "Ẹnìkan tí o ń tẹ̀lé lórí ayélujára sọ pé ó máa gòkè láìpẹ́",
+   "O lóye ilé-iṣẹ́ náà, ó sì bá ètò rẹ mu",
+   "Ó ní àmì (logo) tó dùn-ún wò jù",
+   "Ọ̀rẹ́ rẹ rà á lánàá"
+  ],
+  "explanation": "Ìpinnu rere ń wá láti inú ìdí àti ètò tìrẹ, kì í ṣe láti inú ariwo tàbí ohun tí àwọn ẹlòmíràn ń ṣe."
+ },
+ "d_mindset_21": {
+  "q": "Kí ló dé tí sùúrù fi wúlò nínú ìdókòwò?",
+  "options": [
+   "Ìdókòwò rere lè gba ọ̀pọ̀ ọdún láti dàgbà",
+   "Iye owó ń gbéra lẹ́ẹ̀kan lọ́dún nìkan",
+   "Àwọn onísùúrù kì í san owó iṣẹ́",
+   "App ń fi ìpín ọ̀fẹ́ san èrè fún dídúró"
+  ],
+  "explanation": "Iye ìpín ń fò kiri ní àkókò kúkúrú. Àwọn olùdókòwò tí ó lè dúró sábà máa ń fún ìdókòwò wọn ní àkókò láti dàgbà."
+ },
+ "d_mindset_22": {
+  "q": "Inú rẹ dùn gidigidi, o sì fẹ́ fi gbogbo NT rẹ sínú ìpín kan báyìí. Kí ló yẹ kí o ṣe?",
+  "options": [
+   "Ṣe é kíákíá kí ìmọ̀lára náà tó lọ",
+   "Yá NT sí i láti fi kún un",
+   "Dúró díẹ̀ kí o sì ronú kí o tó ṣe nǹkan",
+   "Sọ fún gbogbo ènìyàn pé kí wọ́n ṣe bákan náà"
+  ],
+  "explanation": "Ìdùnnú tó lágbára jẹ́ àmì láti falẹ̀, kì í ṣe láti kánjú. Ìpinnu tí a ṣe pẹ̀lú ọkàn tútù sábà máa ń dára jù."
+ },
+ "d_mindset_23": {
+  "q": "Kí ni FOMO nínú ìdókòwò?",
+  "options": [
+   "Ẹ̀rù pé nǹkan máa fò ọ́ ru, kíkánjú wọlé nítorí àwọn míì ń ṣe é",
+   "Irú àṣẹ kan tí ó ń tà lẹ́ẹ̀kan náà",
+   "Owó iṣẹ́ tí wọ́n ń gbà lórí ìṣòwò kíákíá",
+   "Ọ̀nà kan láti wọn èrè ilé-iṣẹ́ kan"
+  ],
+  "explanation": "FOMO ń ti àwọn ènìyàn láti rà kìkì nítorí iye owó ń gòkè tí àwọn ẹlòmíràn sì ń darapọ̀, tí ó sábà máa ń súnmọ́ òkè."
+ },
+ "d_mindset_24": {
+  "q": "Ṣé ó wọ́pọ̀ láti ní àwọn ìṣòwò kan tí ó pàdánù?",
+  "options": [
+   "Rárá, olùdókòwò rere kì í pàdánù láé",
+   "Rárá, àdánù túmọ̀ sí pé nǹkan kan nínú app ti bàjẹ́",
+   "Àwọn olùbẹ̀rẹ̀ nìkan ló máa ń pàdánù owó",
+   "Bẹ́ẹ̀ ni, gbogbo olùdókòwò ló ní ìṣòwò tí ó pàdánù"
+  ],
+  "explanation": "Kódà àwọn olùdókòwò tó dára jù ń pàdánù lórí àwọn ìṣòwò kan. Ohun tí ó ṣe pàtàkì ni bí o ṣe ń ṣàkóso àdánù tí o sì ń kọ́ ẹ̀kọ́ láti inú wọn."
+ },
+ "d_mindset_25": {
+  "q": "Kí ló dé tí ó fi wúlò láti kọ àkọsílẹ̀ kúkúrú ti ìdí tí o fi ṣe ìṣòwò kọ̀ọ̀kan?",
+  "options": [
+   "Nítorí app máa ń pa ìṣòwò rẹ́ bí kò bá sí i",
+   "Nítorí àkọsílẹ̀ máa ń mú kí ìpín gòkè",
+   "Nítorí òfin ló béèrè fún un",
+   "Kí o lè kọ́ láti inú ohun tó ṣiṣẹ́ àti èyí tí kò ṣe"
+  ],
+  "explanation": "Kíkọ ìdí rẹ sílẹ̀ ń jẹ́ kí o wo ẹ̀yìn kí o sì rí àwọn èrò tí ó ṣiṣẹ́, nítorí náà o ń dára sí i bí àkókò ti ń lọ."
+ },
+ "d_mindset_26": {
+  "q": "Ìpín kan tí o ní lọ sílẹ̀ ní 3% lónìí. Kí ni ìfèsì tí ó bọ́gbọ́n mu jù ní gbogbogbò?",
+  "options": [
+   "Bẹ̀rù kí o sì ta gbogbo ohun tí o ní",
+   "Ra púpọ̀ bí o ti lè rà tó pẹ̀lú owó yíyá",
+   "Farabalẹ̀, ìsàlẹ̀ kékeré ojoojúmọ́ wọ́pọ̀",
+   "Dẹ́kun ìdókòwò títí láé"
+  ],
+  "explanation": "Iye owó ń gbéra lójoojúmọ́. Ìsàlẹ̀ kékeré kì í sábà jẹ́ ìdí láti yí ètò tí ó bọ́gbọ́n mu padà."
+ },
+ "d_mindset_27": {
+  "q": "Kí ló dé tí ṣíṣe àdánwò pẹ̀lú owó àfarawé (virtual) fi wúlò?",
+  "options": [
+   "A lè yọ èrè àfarawé jáde láti inú app bí owó gidi",
+   "O lè kọ́ ẹ̀kọ́ láti inú àṣìṣe láìpàdánù owó gidi",
+   "Ìṣòwò àfarawé máa ń jèrè owó nígbà gbogbo",
+   "Ó ń jẹ́ kí o fo kíkọ́ àwọn ìpìlẹ̀"
+  ],
+  "explanation": "Àdánwò ń jẹ́ kí o gbìyànjú èrò kí o sì ṣe àṣìṣe láìléwu, nítorí náà o múra sílẹ̀ dáadáa bí o bá dókòwò ní ti gidi lọ́jọ́ kan."
+ },
+ "d_mindset_28": {
+  "q": "Ọ̀rẹ́ rẹ jèrè púpọ̀ lórí coin kan. Ṣé ìyẹn túmọ̀ sí pé ìwọ náà máa jèrè bí o bá rà á báyìí?",
+  "options": [
+   "Bẹ́ẹ̀ ni, ó máa máa gòkè fún gbogbo ènìyàn",
+   "Bẹ́ẹ̀ ni, bí o bá rà ju ohun tí wọ́n rà lọ",
+   "Rárá, èrè àtẹ̀yìnwá kò ṣèlérí ti ọjọ́ iwájú",
+   "Bẹ́ẹ̀ ni, nítorí àwọn ọ̀rẹ́ ń pín oríire"
+  ],
+  "explanation": "Nígbà tí o bá fi máa gbọ́ nípa èrè ńlá, iye owó lè ti ga tẹ́lẹ̀. Ohun tí ó ṣẹlẹ̀ tẹ́lẹ̀ kì í ṣe ìlérí ohun tí ó ń bọ̀."
+ },
+ "d_mindset_29": {
+  "q": "Kí ló túmọ̀ sí láti ní ìwòye ọjọ́ pípẹ́ (long term)?",
+  "options": [
+   "Ṣíṣàyẹ̀wò iye owó ní ìṣẹ́jú díẹ̀ díẹ̀",
+   "Títà ní kété tí èrè èyíkéyìí bá wà",
+   "Rírà kìkì àwọn ìpín tí ó gòkè jù lónìí",
+   "Rírò nípa bí ìdókòwò ṣe ń ṣe lórí ọ̀pọ̀ ọdún"
+  ],
+  "explanation": "Ìwòye ọjọ́ pípẹ́ ń wo kọjá ariwo ojoojúmọ́ sí bí ìdókòwò ṣe lè dàgbà lórí ọ̀pọ̀ ọdún."
+ },
+ "d_mindset_30": {
+  "q": "O kò lóye bí ilé-iṣẹ́ kan ṣe ń rí owó. Kí ni ìpinnu tó bọ́gbọ́n mu?",
+  "options": [
+   "Rà á lọ́nàkọnà nítorí ó gbajúmọ̀",
+   "Kọ́ nípa rẹ̀ sí i kí o tó dókòwò nínú rẹ̀",
+   "Fi gbogbo owó rẹ sínú rẹ̀ lẹ́ẹ̀kan náà",
+   "Gbẹ́kẹ̀lé ọ̀rọ̀ àkọ́kọ́ tí o kà"
+  ],
+  "explanation": "Bí o kò bá lè ṣàlàyé bí iṣẹ́ kan ṣe ń rí owó, ó ṣòro láti pinnu bóyá iye rẹ̀ bọ́gbọ́n mu."
+ },
+ "d_scams_20": {
+  "q": "Kí ló yẹ kí o ṣe bí ẹnìkan bá béèrè fún password rẹ, kódà bí wọ́n bá sọ pé àwọn wá láti app náà?",
+  "options": [
+   "Pín in bí wọ́n bá dà bí aláṣẹ",
+   "Pín in nípasẹ̀ ímeèlì nìkan",
+   "Pín in bí wọ́n bá mọ orúkọ rẹ",
+   "Má ṣe pín in pẹ̀lú ẹnikẹ́ni láé"
+  ],
+  "explanation": "Òṣìṣẹ́ gidi kò nílò password rẹ láé. Ẹnikẹ́ni tí ó bá ń béèrè fún un ń gbìyànjú láti wọ inú àkáǹtì rẹ."
+ },
+ "d_scams_21": {
+  "q": "Kí ló ń mú password lágbára?",
+  "options": [
+   "Orúkọ rẹ àti ọjọ́ ìbí rẹ",
+   "Ọ̀rọ̀ náà password pẹ̀lú 1 ní ìparí",
+   "Àdàpọ̀ gígùn ọ̀rọ̀, nọ́mbà àti àmì",
+   "Password kan náà tí o ti ń lò lórí gbogbo àkáǹtì rẹ yòókù"
+  ],
+  "explanation": "Password gígùn, tí kò wọ́pọ̀, ṣòro láti tàn mọ̀. Lo èyí tó yàtọ̀ fún àkáǹtì kọ̀ọ̀kan."
+ },
+ "d_scams_22": {
+  "q": "Ìfilọ̀ kan ṣèlérí láti sọ owó rẹ di ìlọ́po méjì ní ọ̀sẹ̀ kan láìsí ewu. Kí ló ṣeé ṣe jù kí ó jẹ́?",
+  "options": [
+   "Àdéhùn ìfipamọ́ báńkì tó dára gan-an",
+   "Èrè ọjà ìpín lásán",
+   "Ètò ìfipamọ́ ìjọba",
+   "Jìbìtì"
+  ],
+  "explanation": "Kò sí ìdókòwò olóòótọ́ tí ó lè ṣèlérí láti sọ owó rẹ di ìlọ́po méjì kíákíá láìsí ewu. Ìlérí yẹn ni àmì ìkìlọ̀."
+ },
+ "d_scams_23": {
+  "q": "Àjèjì kan lórí ayélujára fẹ́ di olùkọ́ ìṣòwò rẹ, ó sì ní kí o kọ́kọ́ fi owó ránṣẹ́. Kí ló yẹ kí o ṣe?",
+  "options": [
+   "Fi owó kékeré ránṣẹ́ láti dán an wò",
+   "Sọ pé rárá kí o sì dẹ́kun bíbá a sọ̀rọ̀",
+   "Fi owó ránṣẹ́ bí ó bá dà bí onínúure",
+   "Fún un ní ìwọlé àkáǹtì rẹ dípò bẹ́ẹ̀"
+  ],
+  "explanation": "Bíbéèrè owó lọ́wọ́ àjèjì ṣáájú jẹ́ jìbìtì àtijọ́. Ẹ̀kọ́ gidi kì í bẹ̀rẹ̀ pẹ̀lú sísan owó fún ẹni tí o ṣẹ̀ṣẹ̀ pàdé."
+ },
+ "d_scams_24": {
+  "q": "O gba link kan nínú ọ̀rọ̀ ìfiránṣẹ́ (text) tí ó sọ pé wọ́n ti ti àkáǹtì rẹ pa. Kí ni ìgbésẹ̀ tó láìléwu jù?",
+  "options": [
+   "Ṣí app náà fúnra rẹ dípò link náà",
+   "Tẹ link náà lẹ́sẹ̀kẹsẹ̀",
+   "Fèsì pẹ̀lú password rẹ",
+   "Fi link náà ránṣẹ́ sí àwọn ọ̀rẹ́"
+  ],
+  "explanation": "Ọ̀rọ̀ ìfiránṣẹ́ jìbìtì ń ṣe àdàkọ àwọn ilé-iṣẹ́ gidi. Lílọ sí app náà tààrà ń yẹra fún ojú-ìwé ìwọlé ayédèrú."
+ },
+ "d_scams_25": {
+  "q": "Kí ló dé tí kò fi bọ́gbọ́n mu láti lo password kan náà lórí gbogbo ojú-ìwé ayélujára?",
+  "options": [
+   "Jíjò kan ṣoṣo máa ṣí gbogbo àkáǹtì rẹ",
+   "Àwọn ojú-ìwé ń kọ password tí o ti lò lórí ojú-ìwé míì",
+   "Ó ń mú kí password rẹ parí yá",
+   "Ó ń mú kí fóònù rẹ lọ́ra"
+  ],
+  "explanation": "Bí wọ́n bá gige ojú-ìwé kan, àwọn ọ̀daràn máa ń gbìyànjú password kan náà níbi gbogbo. Password ọ̀tọ̀ọ̀tọ̀ ń mú ìbàjẹ́ mọ́ àkáǹtì kan."
+ },
+ "d_scams_26": {
+  "q": "Ẹnìkan pín 'ìmọ̀ràn àṣírí' pé ìpín kan fẹ́ fò sókè gan-an, ó sì sọ fún ọ pé kí o rà á báyìí. Kí ló yẹ kí o rò?",
+  "options": [
+   "Ṣe ìfura, ó lè jẹ́ ẹ̀tàn láti gbé iye owó sókè",
+   "Rà á kíákíá kí àwọn míì tó gbọ́",
+   "Yá owó láti rà púpọ̀ sí i",
+   "Pín ìmọ̀ràn náà pẹ̀lú gbogbo ẹni tí o mọ̀"
+  ],
+  "explanation": "A sábà máa ń lo ìmọ̀ràn àṣírí láti ti iye owó sókè kí àwọn tí ó wà lẹ́yìn rẹ̀ lè tà. Fi ìṣọ́ra hùwà sí wọn."
+ },
+ "d_scams_27": {
+  "q": "Ìfiránṣẹ́ kan sọ pé o gbọ́dọ̀ san owó kan kí wọ́n tó tú èrè ìdíje rẹ sílẹ̀. Kí ni èyí?",
+  "options": [
+   "Jìbìtì, èrè ìdíje gidi kò nílò owó",
+   "Owó-orí lásán tí o gbọ́dọ̀ kọ́kọ́ san",
+   "Owó iṣẹ́ báńkì tó wọ́pọ̀",
+   "Àmì pé o ti borí lóòótọ́"
+  ],
+  "explanation": "Kí wọ́n ní kí o sanwó láti gba ẹ̀bùn jẹ́ jìbìtì tó wọ́pọ̀. Ẹ̀bùn gidi kò nílò ìsanwó ṣáájú."
+ },
+ "d_scams_28": {
+  "q": "Ta ni o yẹ kí o bá sọ̀rọ̀ bí o bá rò pé wọ́n ti lù ọ́ ní jìbìtì?",
+  "options": [
+   "Àgbàlagbà tí o gbẹ́kẹ̀lé, kí o sì ròyìn rẹ̀",
+   "Kò sí ẹnikẹ́ni, pa á mọ́ ní àṣírí",
+   "Oníjìbìtì náà, láti bẹ̀ ẹ́ kí ó dá a padà",
+   "Àwọn ènìyàn lórí ayélujára tí o kò mọ̀ nìkan"
+  ],
+  "explanation": "Sísọ fún àgbàlagbà tí o gbẹ́kẹ̀lé àti ríròyìn rẹ̀ kíákíá ń fúnni ní àǹfààní tó dára jù láti dín ìpalára kù."
+ },
+ "d_scams_29": {
+  "q": "Kí ni app ayédèrú?",
+  "options": [
+   "App tí ó ń ṣe àdàkọ èyí gidi láti jí àlàyé rẹ",
+   "App tí kò ní ìpolówó rárá",
+   "App tí wọ́n ṣì ń dán wò kí wọ́n tó gbé e jáde ní kíkún",
+   "App tí ó ń ṣiṣẹ́ láìsí íńtánẹ́ẹ̀tì nìkan"
+  ],
+  "explanation": "App ayédèrú dà bí àwọn gidi ṣùgbọ́n a ṣe wọ́n láti kó ìwọlé tàbí owó. Gba app sílẹ̀ láti ilé ìtajà app tí a fọwọ́ sí nìkan."
+ },
+ "d_scams_30": {
+  "q": "Kí ló dé tí o fi yẹ kí o ṣọ́ra láti pín àlàyé ara ẹni bíi ilé-ìwé tàbí àdírẹ́sì rẹ lórí ayélujára?",
+  "options": [
+   "Ó ń mú kí bátírì fóònù rẹ tán",
+   "Àwọn app ń dẹ́kun iṣẹ́ bí o bá pín wọn",
+   "Oníjìbìtì lè fi wọ́n tàn ọ́ tàbí dojú kọ ọ́",
+   "Ó ń dín owó iṣẹ́ ìṣòwò rẹ kù"
+  ],
+  "explanation": "Bí àjèjì kan bá ṣe mọ̀ nípa rẹ tó, bẹ́ẹ̀ ni ẹ̀tàn rẹ̀ ṣe lè dà bí òótọ́ tó. Pa àlàyé ara ẹni mọ́ ní ìkọ̀kọ̀."
+ },
+ "d_scams_31": {
+  "q": "Ojú-ìwé ayélujára kan dà bí ti báńkì rẹ ṣùgbọ́n àdírẹ́sì rẹ̀ ní àṣìṣe sípẹ́lì. Kí ló yẹ kí o ṣe?",
+  "options": [
+   "Wọlé kíákíá láti ṣàyẹ̀wò owó rẹ",
+   "Tẹ àlàyé rẹ láti tún àṣìṣe náà ṣe",
+   "Pín link náà láti kìlọ̀ fún báńkì rẹ",
+   "Fi í sílẹ̀ kí o sì lọ sí ojú-ìwé gidi fúnra rẹ"
+  ],
+  "explanation": "Àdírẹ́sì tí ó ní àṣìṣe sípẹ́lì jẹ́ àmì ojú-ìwé ayédèrú. Pa á dé, kí o sì tẹ àdírẹ́sì gidi tàbí lo app tí a fọwọ́ sí."
+ },
+ "d_basics_32": {
+  "q": "Kí ni ìròyìn ọdọọdún (annual report) ilé-iṣẹ́ kan?",
+  "options": [
+   "Àkọsílẹ̀ ọdọọdún ti bí iṣẹ́ náà ṣe lọ",
+   "Àkọsílẹ̀ gbogbo ìṣòwò tí àwọn olóhun ìpín rẹ̀ ṣe lọ́dún yẹn",
+   "Àsọtẹ́lẹ̀ iye ìpín ọdún tó ń bọ̀ tí exchange dá",
+   "Ìwé owó-orí tí ilé-iṣẹ́ ń fi ránṣẹ́ sí olóhun ìpín kọ̀ọ̀kan"
+  ],
+  "explanation": "Àwọn ilé-iṣẹ́ tí ó wà lórí ọjà ń tẹ ìròyìn ọdọọdún jáde lọ́dọọdún. Ó ń fi títà wọn, ìnáwó, èrè àti gbèsè hàn, àwọn alákòóso sì ń ṣàlàyé bí ọdún náà ṣe lọ, kí àwọn olóhun lè ṣe ìdájọ́ iṣẹ́ náà."
+ },
+ "d_basics_33": {
+  "q": "Kí ni IPO?",
+  "options": [
+   "Owó iṣẹ́ tí wọ́n ń gbà nígbà tí o bá ta ìpín ní àdánù",
+   "Òfin tí ó ń dá ìṣòwò ìpín dúró lẹ́yìn ìsàlẹ̀ ńlá",
+   "Títà àkọ́kọ́ ìpín ilé-iṣẹ́ kan fún gbogbo ènìyàn",
+   "Ìpàdé ọdọọdún níbi tí gbogbo olóhun ìpín ti ń dìbò"
+  ],
+  "explanation": "IPO dúró fún initial public offering. Ó jẹ́ àkókò tí ilé-iṣẹ́ aládàáni kan kọ́kọ́ fi ìpín rẹ̀ lọ àwọn olùdókòwò láti ìta, tí ó sì wọ orí exchange."
+ },
+ "d_basics_34": {
+  "q": "Naspers ń ṣòwò lórí JSE lábẹ́ code NPN. Kí ni a ń pe irú code bẹ́ẹ̀?",
+  "options": [
+   "Ìwé-ẹ̀rí ìpín",
+   "Àmì ticker",
+   "Nọ́mbà dividend",
+   "Atọ́ka ọjà"
+  ],
+  "explanation": "Àmì ticker jẹ́ code kúkúrú tí ó ń dá ìpín kan mọ̀ lórí exchange, kí o lè rí i kíákíá. Kò sọ nǹkankan nípa iye owó tàbí dídára ilé-iṣẹ́ náà."
+ },
+ "d_basics_35": {
+  "q": "Ìpín kan bẹ̀rẹ̀ ọ̀sẹ̀ ní 50 NT. Ó gòkè 10 NT ní ọjọ́ Ajé, ó sì lọ sílẹ̀ 4 NT ní ọjọ́ Ìṣẹ́gun. Èló ló níye báyìí?",
+  "options": [
+   "54 NT",
+   "60 NT",
+   "46 NT",
+   "56 NT"
+  ],
+  "explanation": "Fi ìgòkè kún un kí o sì yọ ìsàlẹ̀: 50 + 10 = 60, lẹ́yìn náà 60 - 4 = 56 NT."
+ },
+ "d_basics_36": {
+  "q": "Kí ni àwọn ènìyàn ń pè ní ilé-iṣẹ́ blue chip?",
+  "options": [
+   "Ilé-iṣẹ́ tuntun tí ó ṣẹ̀ṣẹ̀ wọ orí exchange lọ́dún yìí",
+   "Ilé-iṣẹ́ ńlá, tí ó ti fìdí múlẹ̀ pẹ̀lú àkọsílẹ̀ gígùn",
+   "Ilé-iṣẹ́ tí ìpín rẹ̀ kò tó 1 NT ọ̀kọ̀ọ̀kan",
+   "Ilé-iṣẹ́ tí ìjọba ni, tí ó sì ń darí fúnra rẹ̀"
+  ],
+  "explanation": "Blue chip jẹ́ iṣẹ́ ńlá tí ó ti pẹ́, pẹ̀lú àkọsílẹ̀ tó fẹsẹ̀ múlẹ̀, bíi báńkì ńlá tàbí àwọn olùṣe oúnjẹ. Iye wọn ṣì lè lọ sílẹ̀; orúkọ náà ń ṣàpèjúwe ìtóbi àti ìtàn wọn, kì í ṣe ìlérí."
+ },
+ "d_basics_37": {
+  "q": "Ìpín nínú ẹ̀ka (sector) kan náà sábà máa ń gbéra papọ̀. Kí ni sector?",
+  "options": [
+   "Àwùjọ ilé-iṣẹ́ nínú irú iṣẹ́ kan náà",
+   "Apá kan nínú ilé exchange níbi tí ìṣòwò ti ń ṣẹlẹ̀",
+   "Àkókò ọjọ́ tí ìpín kan ń ṣòwò jù",
+   "Àkójọ ìpín tí iye wọn fẹ́rẹ̀ẹ́ jọra"
+  ],
+  "explanation": "Báńkì, ìwakùsà àti ìtajà jẹ́ àpẹẹrẹ sector. Àwọn ilé-iṣẹ́ nínú sector kan ń dojú kọ ipò tó jọra, nítorí náà ìròyìn nípa iṣẹ́ yẹn lè gbé gbogbo wọn lẹ́ẹ̀kan náà."
+ },
+ "d_basics_38": {
+  "q": "Iye ìpín JSE sábà máa ń wà ní sẹ́ǹtì. Ìpín kan fi 1,250 sẹ́ǹtì hàn. Èló ni ìyẹn ní rand?",
+  "options": [
+   "R1,250",
+   "R125",
+   "R12.50",
+   "R1.25"
+  ],
+  "explanation": "Sẹ́ǹtì 100 ló wà nínú rand kan, nítorí náà 1,250 sẹ́ǹtì tí a pín sí 100 jẹ́ R12.50."
+ },
+ "d_basics_39": {
+  "q": "Kí ni iṣẹ́ pàtàkì alágbàtà (broker) tàbí app ìṣòwò?",
+  "options": [
+   "Láti pinnu àwọn ìpín tí o yẹ kí o ní lọ́dún yìí",
+   "Láti dá iye tí gbogbo ìpín ń ṣòwò sí",
+   "Láti rí i dájú pé gbogbo ìṣòwò parí ní èrè",
+   "Láti gbé àṣẹ rírà àti títà rẹ lọ sí ọjà"
+  ],
+  "explanation": "Alágbàtà ń so ọ́ pọ̀ mọ́ ọjà, ó sì ń ṣe àwọn àṣẹ rẹ. Ìpinnu jẹ́ tìrẹ, iye owó ń wá láti ọ̀dọ̀ àwọn olùrà àti olùtà, kò sì sí alágbàtà tí ó lè ṣèlérí èrè."
+ },
+ "d_basics_40": {
+  "q": "O ni 1% ilé-iṣẹ́ kan. Iye gbogbo rẹ̀ gòkè láti mílíọ̀nù 200 NT dé mílíọ̀nù 220 NT. Èló ni ìpín-ìní rẹ níye báyìí?",
+  "options": [
+   "Mílíọ̀nù 2 NT",
+   "Mílíọ̀nù 2.2 NT",
+   "Mílíọ̀nù 2.02 NT",
+   "Mílíọ̀nù 20 NT"
+  ],
+  "explanation": "Ìpín-ìní rẹ jẹ́ 1% gbogbo ilé-iṣẹ́ náà. 1% nínú mílíọ̀nù 220 NT jẹ́ mílíọ̀nù 2.2 NT, láti mílíọ̀nù 2 NT."
+ },
+ "d_basics_41": {
+  "q": "Kí ni ibi gíga ọ̀sẹ̀ 52 (week high) ti ìpín kan?",
+  "options": [
+   "Iye tó ga jù tí exchange máa gbà kí ó dé",
+   "Iye tí ó gbọ́dọ̀ dé kí ó tó lè san dividend",
+   "Iye tó ga jù tí ó dé ní ọdún tó kọjá",
+   "Iye tó ga jù tí àwọn onímọ̀ retí fún ọdún tó ń bọ̀"
+  ],
+  "explanation": "Ọ̀sẹ̀ 52 ló wà nínú ọdún kan, nítorí náà ibi gíga ọ̀sẹ̀ 52 ni iye tó ga jù ní oṣù méjìlá tó kọjá. Ó jẹ́ òtítọ́ nípa ohun tó kọjá, kì í ṣe ààlà tàbí àfojúsùn."
+ },
+ "d_basics_42": {
+  "q": "Kí ni èrè (profit) ilé-iṣẹ́ kan?",
+  "options": [
+   "Gbogbo owó tí ó ń wọlé láti inú títà rẹ̀",
+   "Àpapọ̀ iye gbogbo ìpín rẹ̀ lórí ọjà ìpín",
+   "Owó tí ó rí nípa títa ìpín tuntun",
+   "Ohun tí ó kù láti inú títà rẹ̀ lẹ́yìn sísan ìnáwó rẹ̀"
+  ],
+  "explanation": "Títà, tí a tún ń pè ní revenue, ni gbogbo ohun tí ó ń wọlé. Èrè ni ohun tí ó kù lẹ́yìn tí a bá ti san owó oṣù, owó ilé, ohun èlò, èlé àti owó-orí. Ilé-iṣẹ́ kan lè ní títà ńlá kí ó sì tún pàdánù owó."
+ },
+ "d_charts_32": {
+  "q": "Ìpín kan jẹ́ 40 NT ní ọ̀sẹ̀ kan sẹ́yìn, ó sì jẹ́ 38 NT báyìí. Kí ni àtẹ ọ̀sẹ̀ kan rẹ̀ ń fi hàn?",
+  "options": [
+   "Ìsàlẹ̀ 2 NT, èyí tó jẹ́ 5%",
+   "Ìgòkè 2 NT, èyí tó jẹ́ 5%",
+   "Ìsàlẹ̀ 2 NT, èyí tó jẹ́ 2%",
+   "Ìsàlẹ̀ 5 NT, èyí tó jẹ́ 2%"
+  ],
+  "explanation": "Iye náà lọ sílẹ̀ láti 40 NT dé 38 NT, ìsàlẹ̀ 2 NT. Gẹ́gẹ́ bí ìdá-ọgọ́rùn-ún iye ìbẹ̀rẹ̀, 2 tí a pín sí 40 jẹ́ 5%."
+ },
+ "d_charts_33": {
+  "q": "Àbẹ́là kan lórí àtẹ ní ara ṣùgbọ́n kò ní wick rárá. Kí ni ìyẹn sọ fún ọ?",
+  "options": [
+   "Kò sí ẹni tí ó ṣòwò ìpín náà rárá ní gbogbo àkókò yẹn",
+   "Ó ṣí ó sì tì ní ibi gíga àti ìsàlẹ̀ àkókò yẹn",
+   "Iye owó kò gbéra rárá ní àkókò yẹn",
+   "Àtẹ náà kò ní dátà fún àkókò yẹn"
+  ],
+  "explanation": "Wick ń fi iye tí ó dé kọjá ìṣísílẹ̀ àti ìtìpa hàn. Láìsí wick, ìṣísílẹ̀ àti ìtìpa ni òpin méjèèjì: iye owó kò kọjá wọn rárá."
+ },
+ "d_charts_34": {
+  "q": "App kan fi ìpín kan hàn ní +3.2% lónìí. Kí ni a sábà máa ń fi ìyípadà yẹn wé?",
+  "options": [
+   "Iye ìtìpa àná",
+   "Iye tí o fi rà á",
+   "Iye rẹ̀ tó ga jù rí",
+   "Ìpíndọ́gba iye rẹ̀ lọ́dún yìí"
+  ],
+  "explanation": "Ìyípadà ojoojúmọ́ ń fi iye tuntun wé ìtìpa ọjọ́ tó ṣáájú. A ń wọn èrè tàbí àdánù tìrẹ ní ìfiwéra pẹ̀lú ohun tí o san, èyí tí ó jẹ́ nọ́mbà ọ̀tọ̀."
+ },
+ "d_charts_35": {
+  "q": "Ìpín rẹ fi -8% hàn, síbẹ̀ ìpín kan náà fi +2% hàn lónìí. Báwo ni àwọn méjèèjì ṣe lè jẹ́ òótọ́?",
+  "options": [
+   "App gbọ́dọ̀ ti ṣe àṣìṣe pẹ̀lú ọ̀kan nínú nọ́mbà méjèèjì",
+   "Ìpín rẹ pàdánù 8% lónìí nígbà tí ìpín náà fúnra rẹ̀ gòkè 2%",
+   "Ìpín tí o ní máa ń wà ní ọjọ́ díẹ̀ lẹ́yìn iye gidi ìpín náà",
+   "Ọ̀kan ń wé iye tí o fi rà, èkejì ń wé ti àná"
+  ],
+  "explanation": "-8% ìpín rẹ ń fi iye òní wé ohun tí o san. +2% ń fi iye òní wé ìtìpa àná. Ìpín kan lè wà lókè lọ́jọ́ náà kí ó sì ṣì wà nísàlẹ̀ iye tí o fi rà á."
+ },
+ "d_charts_36": {
+  "q": "Kí ni àwọn oníṣòwò ń pe àtẹ tí ó ń ṣe òkè tó kéré sí i àti ìsàlẹ̀ tó kéré sí i léraléra?",
+  "options": [
+   "Ìgòkè (uptrend)",
+   "Ìjáde (breakout)",
+   "Ìsọ̀kalẹ̀ (downtrend)",
+   "Ààlà ìbú (sideways range)"
+  ],
+  "explanation": "Nínú ìsọ̀kalẹ̀ (downtrend), fífò padà kọ̀ọ̀kan ń dúró ní ìsàlẹ̀ ju ti tẹ́lẹ̀ lọ, ìsàlẹ̀ kọ̀ọ̀kan sì ń lọ sílẹ̀ jù pẹ̀lú. Ó ń ṣàpèjúwe ohun tó kọjá, kò sì ṣèlérí ìgbésẹ̀ tó kàn."
+ },
+ "d_charts_37": {
+  "q": "Ìpín kan ti há sísàlẹ̀ 50 NT fún ọ̀pọ̀ oṣù. Ó tì ní 53 NT níkẹyìn pẹ̀lú volume tó wúwo. Kí ni àwọn oníṣòwò ń pe ìgbésẹ̀ yẹn?",
+  "options": [
+   "Pípín ìpín (stock split)",
+   "Dividend",
+   "Àlàfo sísàlẹ̀ (gap down)",
+   "Ìjáde (breakout)"
+  ],
+  "explanation": "Breakout jẹ́ ìgbésẹ̀ kọjá ìpele tí iye owó ti ń kùnà láti kọjá. Volume tó wúwo fi hàn pé ọ̀pọ̀ ènìyàn ló ṣòwò rẹ̀, ṣùgbọ́n breakout ṣì lè kùnà kí ó sì padà sílẹ̀."
+ },
+ "d_charts_38": {
+  "q": "Lórí àtẹ log scale, ìgòkè láti 10 NT dé 20 NT ga bákan náà pẹ̀lú ìgòkè láti 100 NT dé 200 NT. Kí nìdí?",
+  "options": [
+   "Wọ́n ya àtẹ náà ní àṣìṣe",
+   "Méjèèjì jẹ́ ìgòkè 10 NT",
+   "Méjèèjì jẹ́ ìgòkè 100%",
+   "Àtẹ log kì í ka iye ńlá sí"
+  ],
+  "explanation": "Log scale ń ṣe ààyè láàárín iye owó nípa ìdá-ọgọ́rùn-ún dípò NT. Ọ̀kọ̀ọ̀kan nínú ìgbésẹ̀ yẹn sọ iye náà di ìlọ́po méjì, nítorí náà ọ̀kọ̀ọ̀kan ní gíga kan náà."
+ },
+ "d_charts_39": {
+  "q": "Báwo ni moving average ọjọ́ 200 ṣe sábà máa ń rí lẹ́gbẹ̀ẹ́ ti ọjọ́ 20?",
+  "options": [
+   "Ó ń fò jù, ó ń fèsì sí gbogbo ìgbésẹ̀",
+   "Ó rọ̀ jù, ó ń fi trend tó gùn jù hàn",
+   "Ìlà kan náà gan-an pẹ̀lú ti ọjọ́ 20",
+   "Ó máa ń wà lókè iye ìpín nígbà gbogbo"
+  ],
+  "explanation": "Ṣíṣe ìpíndọ́gba iye owó ọjọ́ 200 ń tẹ́ mímì kúkúrú, nítorí náà ìlà náà ń gbéra díẹ̀díẹ̀, ó sì ń fi trend ńlá hàn. Ìpíndọ́gba ọjọ́ 20 ń tẹ̀lé ìgbésẹ̀ tó ṣẹ̀ṣẹ̀ kọjá tímọ́tímọ́ jù."
+ },
+ "d_charts_40": {
+  "q": "Ìpín kan dé 120 NT ní oṣù Ṣẹ́rẹ́, ó sì jẹ́ 90 NT báyìí. Báwo ló ṣe jìnnà tó nísàlẹ̀ ibi gíga yẹn, ní ìdá-ọgọ́rùn-ún?",
+  "options": [
+   "25%",
+   "30%",
+   "33%",
+   "75%"
+  ],
+  "explanation": "Ó ti lọ sílẹ̀ ní 30 NT láti 120 NT. 30 tí a pín sí 120 jẹ́ 0.25, nítorí náà ó wà ní 25% nísàlẹ̀ ibi gíga náà."
+ },
+ "d_charts_41": {
+  "q": "A ya ìpín méjì sórí àtẹ kan gẹ́gẹ́ bí ìyípadà ìdá-ọgọ́rùn-ún láti ọjọ́ ìbẹ̀rẹ̀ kan náà. Kí ló dé tí ìyẹn fi wúlò?",
+  "options": [
+   "Ó ń fi ilé-iṣẹ́ tí iye gbogbo rẹ̀ tóbi jù hàn",
+   "Ó ń fi ìgbésẹ̀ wọn wéra lọ́nà tó tọ́, láìka iye wọn sí",
+   "Ó ń fi ìpín tí ó máa gòkè jù láti ìsinsìnyí lọ hàn",
+   "Ó ń da iye wọn pọ̀ sí ìlà kan ṣoṣo"
+  ],
+  "explanation": "A kò lè fi ìpín 1,000 NT àti ìpín 10 NT wéra dáadáa ní NT. Fífi àwọn méjèèjì hàn bí ìyípadà ìdá-ọgọ́rùn-ún láti ọjọ́ kan náà ń fi wọ́n sí ipò tó dọ́gba."
+ },
+ "d_charts_42": {
+  "q": "Báwo ni àbẹ́là doji ṣe rí?",
+  "options": [
+   "Ara gíga gan-an láìsí wick kankan ní òpin kankan",
+   "Àlàfo láàárín àbẹ́là yìí àti èyí tó ṣáájú rẹ̀",
+   "Ara tínínrín gan-an, nítorí ìṣísílẹ̀ àti ìtìpa fẹ́rẹ̀ẹ́ dọ́gba",
+   "Àbẹ́là tí ìdajì rẹ̀ jẹ́ àwọ̀ ewé, ìdajì pupa"
+  ],
+  "explanation": "Doji ń ṣẹlẹ̀ nígbà tí ìpín kan bá tì ní nǹkan bí iye tí ó ṣí. Ara rẹ̀ kàn jẹ́ ìlà, tí ó sábà máa ń ní wick, tí ó fi hàn pé àwọn olùrà àti olùtà parí àkókò náà ní fẹ́rẹ̀ẹ́ dọ́gba."
+ },
+ "d_costs_31": {
+  "q": "Kí ni total expense ratio, tàbí TER, ti owó-àkójọ kan?",
+  "options": [
+   "Ìnáwó ọdọọdún rẹ̀, gẹ́gẹ́ bí ìdá-ọgọ́rùn-ún owó rẹ nínú rẹ̀",
+   "Owó iṣẹ́ tí o ń san lẹ́ẹ̀kan, ní ọjọ́ tí o darapọ̀ nìkan",
+   "Apá èrè rẹ̀ tí ó ń san jáde gẹ́gẹ́ bí dividend",
+   "Ìdá-ọgọ́rùn-ún ìpín rẹ̀ tí ó ń tà lọ́dọọdún"
+  ],
+  "explanation": "TER ń kó gbogbo owó iṣẹ́ ọdọọdún owó-àkójọ kan jọ sí ìdá-ọgọ́rùn-ún kan. TER 0.5% ń gba nǹkan bí 5 NT lọ́dún lórí gbogbo 1,000 NT tí a dókòwò, bóyá owó-àkójọ náà gòkè tàbí ó lọ sílẹ̀."
+ },
+ "d_costs_32": {
+  "q": "Ìṣòwò kan jèrè 2 NT nítorí iye owó lọ sí ọ̀nà rẹ, ṣùgbọ́n owó iṣẹ́ rírà àti títà jẹ́ 3 NT lápapọ̀. Kí ni àbájáde rẹ?",
+  "options": [
+   "Èrè 1 NT",
+   "Èrè 5 NT",
+   "Èrè 2 NT",
+   "Àdánù 1 NT"
+  ],
+  "explanation": "Yọ ìnáwó kúrò nínú èrè: 2 NT yọ 3 NT fi -1 NT sílẹ̀. Ìgbésẹ̀ iye owó tí ó jèrè ṣì lè parí sí àdánù lẹ́yìn owó iṣẹ́."
+ },
+ "d_costs_33": {
+  "q": "Kí ló dé tí coin tàbí ìpín tí kò fi bẹ́ẹ̀ sí ẹni tí ó ń ṣòwò wọn fi sábà máa ń ní spread tó fẹ̀?",
+  "options": [
+   "Exchange ń mọ̀ọ́mọ̀ gba owó àfikún lórí ìpín tí ó ṣọ̀wọ́n",
+   "Ilé-iṣẹ́ tí ó wà lẹ́yìn wọn ń dá spread tó fẹ̀ láti rí owó",
+   "Spread máa ń fẹ̀ jù lórí coin àti ìpín tí ó dín owó jù",
+   "Pẹ̀lú olùrà àti olùtà díẹ̀, iye wọn jìnnà sí ara wọn jù"
+  ],
+  "explanation": "Spread ni àlàfo láàárín iye rírà àti títà tó dára jù tí ó wà. Nígbà tí ènìyàn díẹ̀ bá ń ṣòwò, ìdíje díẹ̀ ló wà láti dín àlàfo yẹn kù, nítorí náà o ń pàdánù jù láti là á kọjá."
+ },
+ "d_costs_34": {
+  "q": "App kan ń gba 0.25% lórí ìṣòwò kan, pẹ̀lú owó iṣẹ́ tí ó kéré jù ní 2 NT. Kí ni owó iṣẹ́ lórí ìṣòwò 400 NT?",
+  "options": [
+   "1 NT",
+   "0.25 NT",
+   "2 NT",
+   "3 NT"
+  ],
+  "explanation": "0.25% nínú 400 NT jẹ́ 1 NT péré, èyí tí ó wà nísàlẹ̀ èyí tó kéré jù, nítorí náà app ń gba èyí tó kéré jù, 2 NT. Owó iṣẹ́ tí ó kéré jù ń pa ìṣòwò kékeré lára jù."
+ },
+ "d_costs_35": {
+  "q": "Àkáǹtì kan ń gba 10 NT lóṣù kìkì láti wà ní ṣíṣí. O ní 200 NT nínú rẹ̀. Kí ló dé tí ìyẹn fi jẹ́ ìṣòro?",
+  "options": [
+   "Ó ń gba 120 NT lọ́dún, èyí tó jẹ́ 60% owó náà",
+   "Ó ṣe pàtàkì kìkì bí o bá tún ń ṣe ìṣòwò púpọ̀",
+   "Àwọn ìpín tí o ní ló ń sàn án, kì í ṣe ìwọ",
+   "Ó kéré, nítorí 10 NT jẹ́ 5% àkáǹtì náà péré"
+  ],
+  "explanation": "10 NT lọ́nà oṣù 12 jẹ́ 120 NT lọ́dún. Lórí àkáǹtì 200 NT, ìyẹn jẹ́ 60%, nítorí náà owó iṣẹ́ náà máa jẹ èyí tó pọ̀ jù nínú owó náà kódà bí iye owó kò bá gbéra rárá."
+ },
+ "d_costs_36": {
+  "q": "Owó-àkójọ A jèrè 7%, ó sì ń gba 1% lọ́dún. Owó-àkójọ B jèrè 6.5%, ó sì ń gba 0.2% lọ́dún. Èwo ló fi púpọ̀ sílẹ̀ fún àwọn olùdókòwò rẹ̀?",
+  "options": [
+   "A, ní 7% sí 6.5%",
+   "B, ní 6.3% sí 6%",
+   "A, ní 6% sí 5.3%",
+   "Àwọn méjèèjì fi iye kan náà gan-an sílẹ̀"
+  ],
+  "explanation": "Yọ owó iṣẹ́ kọ̀ọ̀kan kúrò nínú èrè: 7% - 1% = 6% fún A, àti 6.5% - 0.2% = 6.3% fún B. Owó-àkójọ tí èrè àkọlé rẹ̀ kéré jù ló pa púpọ̀ mọ́ fún àwọn olùdókòwò rẹ̀."
+ },
+ "d_costs_37": {
+  "q": "Àwọn orílẹ̀-èdè kan ń gba owó-orí kékeré lórí ìṣòwò ìpín, bíi stamp duty ní UK. Ìgbà wo ni wọ́n ń gba stamp duty UK?",
+  "options": [
+   "Kìkì nígbà tí o bá tà ní èrè",
+   "Ní gbogbo oṣù tí o bá ní wọn",
+   "Kìkì lórí dividend tí o gbà",
+   "Nígbà tí o bá ra ìpín"
+  ],
+  "explanation": "Wọ́n ń gba stamp duty UK lórí ìpín nígbà rírà, ní 0.5% iye tí a rà. Bí owó iṣẹ́, ó jẹ́ ìnáwó tí ìpín ní láti gòkè láti bò."
+ },
+ "d_costs_38": {
+  "q": "Kí ló dé tí àwọn olùdókòwò kan fi ń pe owó iṣẹ́ ní àdánù kan ṣoṣo tí ó dájú nínú ìṣòwò?",
+  "options": [
+   "Wọ́n ń dá owó iṣẹ́ padà bí ìṣòwò bá jèrè",
+   "O ń san wọ́n ohun yòówù kí iye owó ṣe tẹ̀lé e",
+   "Owó iṣẹ́ wà kìkì nígbà tí ìṣòwò bá parí ní àdánù",
+   "Exchange ń gbà wọ́n kìkì lórí ìpín tí ń lọ sílẹ̀"
+  ],
+  "explanation": "Ìgbésẹ̀ iye owó kò dájú, ṣùgbọ́n wọ́n ń gba owó iṣẹ́ lórí gbogbo ìṣòwò, jèrè tàbí pàdánù. Ìdí nìyẹn tí dídín ìnáwó kù fi jẹ́ ọ̀kan nínú ọ̀nà díẹ̀ tí ó dájú láti pa púpọ̀ mọ́ nínú èrè rẹ."
+ },
+ "d_costs_39": {
+  "q": "Owó-àkójọ A ń gba 0.5% lọ́dún, Owó-àkójọ B sì ń gba 0.1% lọ́dún. Lórí 2,000 NT, èló ni A fi ná jù lọ́dún?",
+  "options": [
+   "8 NT",
+   "4 NT",
+   "10 NT",
+   "0.4 NT"
+  ],
+  "explanation": "Owó-àkójọ A ń gba 0.5% nínú 2,000 NT, èyí tó jẹ́ 10 NT. Owó-àkójọ B ń gba 0.1%, èyí tó jẹ́ 2 NT. Ìyàtọ̀ náà jẹ́ 10 - 2 = 8 NT lọ́dún."
+ },
+ "d_costs_40": {
+  "q": "Kí ni owó iṣẹ́ àìṣiṣẹ́ (inactivity fee)?",
+  "options": [
+   "Owó iṣẹ́ fún ṣíṣòwò ní wákàtí ìdákẹ́jẹ́ ṣáájú kí ọjà tó ṣí",
+   "Owó tí wọ́n ń gbà fún ìpín kọ̀ọ̀kan tí iye rẹ̀ kò gbéra ní gbogbo ọjọ́",
+   "Owó tí àwọn pèpéle kan ń gbà bí o kò bá ṣòwò fún ìgbà díẹ̀",
+   "Owó ìdápadà fún àwọn tí ó ń ṣòwò lẹ́ẹ̀kan tàbí lẹ́ẹ̀mejì lọ́dún"
+  ],
+  "explanation": "Àwọn alágbàtà kan ń gba owó iṣẹ́ nígbà tí àkáǹtì kan bá jókòó láìlò fún ọ̀pọ̀ oṣù. Ó yẹ láti ka àkọsílẹ̀ owó iṣẹ́, nítorí àkáǹtì tí ó dákẹ́ ṣì lè dín kù."
+ },
+ "d_costs_41": {
+  "q": "O ṣe ìṣòwò 10. Ọ̀kọ̀ọ̀kan ń ná 0.5 NT ní owó iṣẹ́, ó sì ń pàdánù nǹkan bí 0.3 NT sí spread. Èló ni wọ́n ná lápapọ̀?",
+  "options": [
+   "5 NT",
+   "3 NT",
+   "0.8 NT",
+   "8 NT"
+  ],
+  "explanation": "Ìṣòwò kọ̀ọ̀kan ń ná 0.5 + 0.3 = 0.8 NT. Ìṣòwò mẹ́wàá ń ná 10 lọ́nà 0.8, èyí tó jẹ́ 8 NT."
+ },
+ "d_crypto_32": {
+  "q": "Kí ni exchange crypto?",
+  "options": [
+   "Báńkì tí ó ń ṣe ìdánilójú iye coin rẹ",
+   "Pèpéle tí àwọn ènìyàn ti ń ra àti ta coin",
+   "Kọ̀ǹpútà tí ó ń ṣẹ̀dá coin tuntun láti inú òfo",
+   "Ọ́fíìsì ìjọba tí ó ń dá iye coin"
+  ],
+  "explanation": "Exchange crypto ń so àwọn olùrà àti olùtà coin pọ̀, bí ọjà ìpín ṣe ń ṣe fún ìpín. Kò ṣe ìdánilójú iye owó, àwọn exchange kan sì ti kùnà."
+ },
+ "d_crypto_33": {
+  "q": "Gẹ́gẹ́ bí code rẹ̀, nǹkan bí bitcoin mélòó ló máa wà láé?",
+  "options": [
+   "Nǹkan bí mílíọ̀nù 1",
+   "Nǹkan bí mílíọ̀nù 100",
+   "Nǹkan bí mílíọ̀nù 21",
+   "Kò sí ààlà"
+  ],
+  "explanation": "Òfin Bitcoin fi ààlà sí ìpèsè ní ìsàlẹ̀ díẹ̀ sí mílíọ̀nù 21 coin, tí a ń tú sílẹ̀ díẹ̀díẹ̀ bí àkókò ti ń lọ. Ààlà nìkan kò pinnu iye owó; ìbéèrè ló ń pinnu rẹ̀."
+ },
+ "d_crypto_34": {
+  "q": "Kí ni altcoin?",
+  "options": [
+   "Coin èyíkéyìí yàtọ̀ sí Bitcoin",
+   "Coin tí ó ń ṣiṣẹ́ láìsí íńtánẹ́ẹ̀tì nìkan",
+   "Coin tí báńkì àárín gbé jáde",
+   "Coin tí kò lè pàdánù iye láé"
+  ],
+  "explanation": "Altcoin ni ìkékúrú alternative coin (coin mìíràn). Ether àti ẹgbẹẹgbẹ̀rún coin kéékèèké jẹ́ altcoin; ọ̀pọ̀ nínú àwọn kéékèèké náà léwu gan-an."
+ },
+ "d_crypto_35": {
+  "q": "Coin kan lọ sílẹ̀ láti 2 NT dé 0.50 NT. Ìdá-ọgọ́rùn-ún mélòó ló fi lọ sílẹ̀?",
+  "options": [
+   "25%",
+   "50%",
+   "75%",
+   "150%"
+  ],
+  "explanation": "Ó pàdánù 1.50 NT nínú iye 2 NT rẹ̀. 1.50 tí a pín sí 2 jẹ́ 0.75, nítorí náà ó lọ sílẹ̀ ní 75%."
+ },
+ "d_crypto_36": {
+  "q": "Kí ni ìyàtọ̀ pàtàkì láàárín hot wallet àti cold wallet?",
+  "options": [
+   "Hot wallet ń di Bitcoin nìkan mú, cold ń di coin èyíkéyìí",
+   "Hot wallet jẹ́ ọ̀fẹ́, cold wallet ń gba owó lọ́dọọdún",
+   "Hot wallet ń jèrè èlé, cold wallet kì í jèrè",
+   "Hot wallet wà lórí íńtánẹ́ẹ̀tì, cold wallet wà níta rẹ̀"
+  ],
+  "explanation": "Hot wallet so mọ́ íńtánẹ́ẹ̀tì, èyí tí ó rọrùn fún níná ṣùgbọ́n ó rọrùn láti kọlù. Cold wallet ń pa àwọn kọ́kọ́rọ́ mọ́ láìsí íńtánẹ́ẹ̀tì, èyí tí ó láìléwu jù fún coin tí o kò ń lò."
+ },
+ "d_crypto_37": {
+  "q": "Kí ni meme coin?",
+  "options": [
+   "Coin tí a kọ́ lé àwàdà tàbí aṣa orí ayélujára",
+   "Coin tí wúrà inú àpótí ń tì lẹ́yìn",
+   "Coin tí báńkì àárín orílẹ̀-èdè kan gbé jáde",
+   "Coin tí ó ń san èlé pàtó fún àwọn tí ó ní in"
+  ],
+  "explanation": "Meme coin sábà máa ń ní ìlò díẹ̀ tàbí kò ní rárá yàtọ̀ sí àwàdà tí ó wà lẹ́yìn wọn, nítorí náà iye wọn gbára lé ariwo. Wọ́n lè gòkè kíákíá kí wọ́n sì lọ sílẹ̀ kíákíá jù."
+ },
+ "d_crypto_38": {
+  "q": "Wọ́n yọ coin kan tí o ní kúrò lórí exchange (delisted). Kí ni ìyẹn túmọ̀ sí?",
+  "options": [
+   "Wọ́n pa coin náà rẹ́ kúrò nínú gbogbo wallet tí ó ní in",
+   "Exchange yẹn dẹ́kun jíjẹ́ kí àwọn ènìyàn ṣòwò rẹ̀",
+   "Wọ́n ti pa blockchain coin náà títí láé",
+   "Iye rẹ̀ dúró ní òdo lórí gbogbo exchange"
+  ],
+  "explanation": "Delisting ń yọ coin kan kúrò nínú ọjà exchange kan. Coin náà ṣì lè wà, kí wọ́n sì máa ṣòwò rẹ̀ níbòmíràn, ṣùgbọ́n ó sábà máa ń ṣòro láti tà, iye rẹ̀ sì lè lọ sílẹ̀."
+ },
+ "d_crypto_39": {
+  "q": "Nínú èdè àdúgbò crypto, kí ni HODL túmọ̀ sí?",
+  "options": [
+   "Rírà coin kan ní ìṣẹ́jú tí wọ́n bá gbé e jáde",
+   "Fífi coin kan ránṣẹ́ sí wallet mìíràn",
+   "Pípín coin kan sí apá kéékèèké",
+   "Dídì coin kan mú dípò títà á"
+  ],
+  "explanation": "HODL bẹ̀rẹ̀ gẹ́gẹ́ bí àṣìṣe títẹ̀ ọ̀rọ̀ hold (dì í mú) nínú ìfiránṣẹ́ kan lórí ayélujára, ó sì di èdè àdúgbò fún pípa coin mọ́ nígbà ìgòkè àti ìsọ̀kalẹ̀. Dídì í mú jẹ́ ìpinnu, kì í ṣe ìdánilójú èrè."
+ },
+ "d_crypto_40": {
+  "q": "Coin kan jẹ́ 50,000 NT. O ra 0.01 coin kan. Èló lo san, ṣáájú owó iṣẹ́?",
+  "options": [
+   "500 NT",
+   "5,000 NT",
+   "50 NT",
+   "5 NT"
+  ],
+  "explanation": "A lè ra coin ní apá kan. 0.01 lọ́nà 50,000 NT jẹ́ 500 NT."
+ },
+ "d_crypto_41": {
+  "q": "Kí ni orúkọ ìwọ̀n tó kéré jù nínú Bitcoin?",
+  "options": [
+   "Wei",
+   "Sẹ́ǹtì",
+   "Satoshi",
+   "Block"
+  ],
+  "explanation": "Satoshi kan jẹ́ ìdá kan nínú ọgọ́rùn-ún mílíọ̀nù bitcoin, tí a sọ ní orúkọ olùṣẹ̀dá Bitcoin, Satoshi Nakamoto. Wei ni ìwọ̀n tó kéré jù nínú Ether, kì í ṣe Bitcoin."
+ },
+ "d_crypto_42": {
+  "q": "Kí ni airdrop crypto?",
+  "options": [
+   "Owó iṣẹ́ tí a ń san láti gbé coin láti wallet kan sí òmíràn",
+   "Token ọ̀fẹ́ tí a fi ránṣẹ́ sí ọ̀pọ̀ wallet, láti polówó coin kan",
+   "Ìwólulẹ̀ òjijì nínú iye gbogbo coin lẹ́ẹ̀kan náà",
+   "Ọ̀nà láti pa coin mọ́ láìsí íńtánẹ́ẹ̀tì lórí káàdì ìwé"
+  ],
+  "explanation": "Àwọn iṣẹ́ àkànṣe máa ń pín token ọ̀fẹ́ nígbà mìíràn láti tan ọ̀rọ̀ náà ká. Ṣọ́ra: airdrop ayédèrú jẹ́ ẹ̀tàn tó wọ́pọ̀ láti mú kí àwọn ènìyàn so wallet wọn mọ́ ojú-ìwé jìbìtì."
+ },
+ "d_income_31": {
+  "q": "Kí ni inflation (ìlọ́sókè iye ọjà)?",
+  "options": [
+   "Ìgòkè gbogbogbò nínú iye ọjà bí àkókò ti ń lọ",
+   "Ìgòkè nínú iye ìpín kan",
+   "Èlé tí báńkì ń san lórí owó ìfipamọ́",
+   "Owó-orí tí wọ́n ń gbà lórí rírajà ní ṣọ́ọ̀bù"
+  ],
+  "explanation": "Inflation túmọ̀ sí pé owó kan náà ń ra nǹkan tí ó kéré díẹ̀ sí i lọ́dọọdún. Bí iye ọjà bá gòkè ní 5% lọ́dún, ohun tí ó jẹ́ 100 NT báyìí máa jẹ́ nǹkan bí 105 NT lọ́dún kan lẹ́yìn náà."
+ },
+ "d_income_32": {
+  "q": "Kí ni fixed deposit ní báńkì?",
+  "options": [
+   "Àkáǹtì tí o lè yọ owó kúrò nínú rẹ̀ nígbàkúgbà",
+   "Owó iṣẹ́ tí báńkì ń gbà lóṣooṣù láti pa owó rẹ mọ́",
+   "Gbèsè tí báńkì ń fún ọ láti ra ìpín lórí ọjà",
+   "Owó tí a tì pa fún àkókò pàtó ní ìwọ̀n èlé pàtó"
+  ],
+  "explanation": "Pẹ̀lú fixed deposit, o gbà láti fi owó náà sílẹ̀ fún, fún àpẹẹrẹ, ọdún kan, o sì gba ìwọ̀n èlé tí a mọ̀ ní pàṣípààrọ̀. Yíyọ ọ́ jáde ní kùtùkùtù lè ná ọ ní apá kan nínú èlé náà."
+ },
+ "d_income_33": {
+  "q": "Ìpín kan gòkè láti 50 NT dé 54 NT lórí ọdún kan, ó sì tún san dividend 1 NT. Kí ni àpapọ̀ èrè rẹ?",
+  "options": [
+   "8%",
+   "2%",
+   "10%",
+   "5%"
+  ],
+  "explanation": "Àpapọ̀ èrè ń ka èrè iye owó àti owó tí ń wọlé méjèèjì. 4 NT èrè iye owó pẹ̀lú 1 NT dividend jẹ́ 5 NT, 5 tí a pín sí 50 sì jẹ́ 10%."
+ },
+ "d_income_34": {
+  "q": "Kí ni a sábà máa ń pe ìsanwó èlé déédéé lórí bond?",
+  "options": [
+   "Dividend",
+   "Kúpọ́ọ̀nù (coupon)",
+   "Owó àfikún (premium)",
+   "Spread (àlàfo)"
+  ],
+  "explanation": "Bond ìwé àtijọ́ ní kúpọ́ọ̀nù tí o máa ń gé kúrò tí o sì máa ń fi lé wọn lọ́wọ́ láti gba ìsanwó kọ̀ọ̀kan, orúkọ náà sì dúró. A ń san dividend lórí ìpín, kì í ṣe bond."
+ },
+ "d_income_35": {
+  "q": "Kí ló sábà máa ń ṣẹlẹ̀ sí iye bond tí ó ti wà tẹ́lẹ̀ nígbà tí ìwọ̀n èlé bá gòkè?",
+  "options": [
+   "Ó sábà máa ń gòkè",
+   "Ó máa ń dúró bákan náà nígbà gbogbo",
+   "Ó di ìlọ́po méjì lẹ́sẹ̀kẹsẹ̀",
+   "Ó sábà máa ń lọ sílẹ̀"
+  ],
+  "explanation": "Bond tuntun ń san jù báyìí, nítorí náà bond àtijọ́ tí èlé wọn kéré kò fani mọ́ra tó. Iye wọn ń lọ sílẹ̀ títí èrè wọn yóò fi fẹ́rẹ̀ẹ́ bá ìwọ̀n tuntun mu."
+ },
+ "d_income_36": {
+  "q": "Ilé-iṣẹ́ kan ń san dividend 1.50 NT lórí ìpín kan lẹ́ẹ̀mejì lọ́dún. O ní ìpín 40. Kí lo máa gbà lọ́dún?",
+  "options": [
+   "60 NT",
+   "120 NT",
+   "80 NT",
+   "150 NT"
+  ],
+  "explanation": "Ìsanwó kọ̀ọ̀kan jẹ́ 1.50 NT lọ́nà ìpín 40, èyí tó jẹ́ 60 NT. Ìsanwó méjì lọ́dún jẹ́ 120 NT."
+ },
+ "d_income_37": {
+  "q": "Kí ni a túmọ̀ sí passive income (owó tí ń wọlé láìṣiṣẹ́)?",
+  "options": [
+   "Owó tí o ń rí láti iṣẹ́ àbọ̀ṣẹ́ lẹ́yìn ilé-ìwé",
+   "Owó tí ó ń pàdánù iye nítorí kò sí ẹni tí ó ń lò ó",
+   "Owó tí ń wọlé láìsí iṣẹ́ ojoojúmọ́, bíi èlé",
+   "Owó tí ilé-iṣẹ́ kan jẹ ọ́ ṣùgbọ́n kò tíì san"
+  ],
+  "explanation": "Èlé, dividend àti owó ilé jẹ́ àpẹẹrẹ passive income. Ó sábà máa ń nílò owó tàbí akitiyan tí a kọ́kọ́ fi sínú rẹ̀, kì í sì í sábà wà láìní ewu."
+ },
+ "d_income_38": {
+  "q": "Kí ni special dividend?",
+  "options": [
+   "Ìsanwó àfikún lẹ́ẹ̀kan ṣoṣo, lórí àwọn tí ó wọ́pọ̀",
+   "Dividend tí wọ́n ń san fún àwọn ọ̀gá ilé-iṣẹ́ nìkan",
+   "Dividend tí wọ́n ṣèlérí pé yóò máa pọ̀ sí i lọ́dọọdún",
+   "Ìsanwó tí àwọn olóhun ìpín ń ṣe fún ilé-iṣẹ́"
+  ],
+  "explanation": "Ilé-iṣẹ́ tí ó ní owó àṣẹ́kù, bóyá lẹ́yìn títa apá kan nínú iṣẹ́ rẹ̀, lè san special dividend lẹ́ẹ̀kan ṣoṣo. Kò yẹ kí àwọn olóhun ìpín retí pé yóò tún ṣẹlẹ̀."
+ },
+ "d_income_39": {
+  "q": "Ilé-iṣẹ́ kan ní payout ratio 40%. Kí ni ìyẹn túmọ̀ sí?",
+  "options": [
+   "Iye ìpín rẹ̀ ti gòkè ní 40% lọ́dún yìí",
+   "Ó ń san 40% èrè rẹ̀ jáde gẹ́gẹ́ bí dividend",
+   "Ó ń pa 40% èrè mọ́, ó sì ń san ìyókù jáde",
+   "40% àwọn olóhun ìpín rẹ̀ ló ń gba dividend"
+  ],
+  "explanation": "Payout ratio ni apá èrè tí a fún àwọn olóhun ìpín gẹ́gẹ́ bí dividend. Ní 40%, ilé-iṣẹ́ náà ń pa 60% yòókù mọ́ láti ṣiṣẹ́ àti láti mú iṣẹ́ náà dàgbà."
+ },
+ "d_income_40": {
+  "q": "Àwọn báńkì àárín, bíi South African Reserve Bank pẹ̀lú repo rate rẹ̀, ń dá ìwọ̀n èlé pàtàkì kan sí. Kí ni a ń lò ó fún ní pàtàkì?",
+  "options": [
+   "Láti dá iye gbogbo ìpín lórí ọjà ìpín",
+   "Láti pinnu iye tí ilé-iṣẹ́ kọ̀ọ̀kan ń san ní dividend",
+   "Láti darí iye owó yíyá kí ó sì ká inflation lọ́wọ́ kò",
+   "Láti dá iye coin kọ̀ọ̀kan sí lórí exchange crypto"
+  ],
+  "explanation": "Gbígbé ìwọ̀n náà sókè ń mú kí yíyá owó wọ́n, èyí tí ó sábà máa ń dín ìnáwó kù tí ó sì ń falẹ̀ ìgòkè iye ọjà. Dídín in kù ń ṣe òdìkejì. Ó ń kan gbèsè, owó ìfipamọ́ àti ọjà, ṣùgbọ́n kò dá iye ìpín kankan."
+ },
+ "d_income_41": {
+  "q": "O yá 1,000 NT ní èlé 20% lọ́dún, o kò sì san nǹkankan padà. Èló ni èlé tí o jẹ lẹ́yìn ọdún kan?",
+  "options": [
+   "200 NT",
+   "20 NT",
+   "120 NT",
+   "1,200 NT"
+  ],
+  "explanation": "20% nínú 1,000 NT jẹ́ 200 NT. Èlé ń ṣiṣẹ́ lòdì sí ọ nígbà tí o bá yá owó, ìdí nìyẹn tí gbèsè olówó-ńlá fi lè dàgbà kíákíá."
+ },
+ "d_mindset_31": {
+  "q": "Nínú ìdókòwò, kí ni anchoring?",
+  "options": [
+   "Rírà púpọ̀ sí i nínú ìpín kan ní gbogbo ìgbà tí iye rẹ̀ bá lọ sílẹ̀",
+   "Dídì àwọn ìpín kan náà mú fún ọ̀pọ̀ ọdún",
+   "Ṣíṣe àdàkọ ìṣòwò olùdókòwò olókìkí kan",
+   "Gbígbé ọkàn lé nọ́mbà kan, bíi iye tí o san"
+  ],
+  "explanation": "Anchoring ni nígbà tí nọ́mbà kan, bíi iye tí o fi rà tàbí ibi gíga àtijọ́, bá lẹ̀ mọ́ ọkàn rẹ tí ó sì ń darí ìpinnu rẹ. Ọjà kò mọ̀, kò sì bìkítà nípa ohun tí o san."
+ },
+ "d_mindset_32": {
+  "q": "Kí ló dé tí o fi yẹ kí o ṣètò àfojúsùn kí o tó dókòwò, bíi fífi 2,000 NT pamọ́ fún láptọ́ọ̀pù kan kí ọdún tó ń bọ̀ tó dé?",
+  "options": [
+   "Ó ṣe ìdánilójú pé ọjà máa gòkè lásìkò fún un",
+   "Ó túmọ̀ sí pé o kò ní nílò láti ṣàyẹ̀wò ìpín rẹ láé",
+   "Ó ń jẹ́ kí o fo sísan owó iṣẹ́ lórí ìṣòwò rẹ",
+   "Ó ń ràn ọ́ lọ́wọ́ láti yan ewu àti àkókò tí ó bá a mu"
+  ],
+  "explanation": "Owó tí a nílò láìpẹ́ kò yẹ kí ó wà nínú ohun tí ó lè lọ sílẹ̀ ní àkókò tí kò tọ́. Àfojúsùn tó ṣe kedere àti ọjọ́ kan ń ràn ọ́ lọ́wọ́ láti yan ìdókòwò tó bọ́gbọ́n mu fún owó yẹn."
+ },
+ "d_mindset_33": {
+  "q": "Àkọlé ìròyìn kan ń pariwo pé ọjà ti wó. O ṣàyẹ̀wò, index náà sì wà ní 1.5% nísàlẹ̀ lónìí. Kí ni ìtumọ̀ tó farabalẹ̀?",
+  "options": [
+   "Ìsàlẹ̀ 1.5% túmọ̀ sí pé ìwólulẹ̀ gígùn ti bẹ̀rẹ̀ dájúdájú",
+   "Ìsàlẹ̀ 1.5% jẹ́ ìgbésẹ̀ ojoojúmọ́ tí ìtóbi rẹ̀ wọ́pọ̀ díẹ̀",
+   "O yẹ kí o ta gbogbo nǹkan kí ó tó lọ sílẹ̀ sí i",
+   "Àkọlé ìròyìn máa ń tọ̀nà gan-an nípa ìtóbi nígbà gbogbo"
+  ],
+  "explanation": "Ọjà sábà máa ń gbéra ní 1% tàbí 2% lọ́jọ́ kan. Àkọlé ìròyìn aláruwo ń fa àfiyèsí; ṣíṣàyẹ̀wò àwọn nọ́mbà gidi ń ràn ọ́ lọ́wọ́ láti fèsì sí òtítọ́ dípò ariwo."
+ },
+ "d_mindset_34": {
+  "q": "Kí ló dé tí o fi yẹ kí o fi àbájáde rẹ wé index dípò ìṣòwò tó dára jù ti ọ̀rẹ́ kan?",
+  "options": [
+   "Index máa ń ṣẹ́gun gbogbo olùdókòwò kọ̀ọ̀kan nígbà gbogbo",
+   "Ìṣòwò ọ̀rẹ́ kì í jẹ́ gidi tàbí olóòótọ́ láé",
+   "Index ń fi ohun tí àkójọ ìpín lásán ṣe hàn",
+   "Index máa ń gòkè nìkan ní ọdún ìṣòwò èyíkéyìí"
+  ],
+  "explanation": "Index jẹ́ òṣùwọ̀n tó tọ́: ó ń fi ohun tí o ìbá jèrè hàn nípa dídì àkójọ gbòòrò mú lásán fún àkókò kan náà. Ìṣòwò oríire kan kì í ṣe ìfiwéra tó tọ́."
+ },
+ "d_mindset_35": {
+  "q": "Kí ni ọ̀rọ̀ náà 'àkókò nínú ọjà ju yíyan àkókò ọjà lọ' túmọ̀ sí?",
+  "options": [
+   "Wíwà nínú ìdókòwò fún ọ̀pọ̀ ọdún ṣe pàtàkì ju ọjọ́ pípé lọ",
+   "O yẹ kí o ṣòwò ní àkókò pàtó kan ṣoṣo lójoojúmọ́",
+   "Ọjà máa ń ṣí pẹ́ ju bí ọ̀pọ̀ ènìyàn ṣe rò lọ",
+   "Títà kíákíá máa ń dára ju dídì í mú fún ọ̀pọ̀lọpọ̀ ọdún lọ nígbà gbogbo"
+  ],
+  "explanation": "Kò sí ẹni tí ó lè máa yan àwọn ọjọ́ tó dára jù láti rà àti tà. Àwọn olùdókòwò tí ó dúró nínú rẹ̀ nígbà ìgòkè àti ìsọ̀kalẹ̀ sábà máa ń ṣe dáadáa ju àwọn tí ń wọlé tí wọ́n sì ń jáde lọ."
+ },
+ "d_mindset_36": {
+  "q": "O jèrè lórí ìṣòwò kan tí o kò lóye dáadáa. Kí ni ẹ̀kọ́ tó dára jù láti kọ́?",
+  "options": [
+   "Ó hàn gbangba pé o ní ẹ̀bùn fún yíyan àwọn tí ó máa borí",
+   "Àbájáde rere kò fi hàn pé ìpinnu náà dára",
+   "O yẹ kí o tún ṣe ohun kan náà, ṣùgbọ́n tóbi jù",
+   "Òye ìṣòwò kan kò pọn dandan rárá"
+  ],
+  "explanation": "Oríire lè mú kí ìpinnu búburú yọrí sí rere, àìríre sì lè ba ìpinnu rere jẹ́. Ṣe ìdájọ́ ìpinnu nípa ìdí tí ó wà lẹ́yìn wọn, kì í ṣe nípa bí wọ́n ṣe parí nìkan."
+ },
+ "d_mindset_37": {
+  "q": "Kí ló dé tí lílé àwọn ìpín tí ó wà lókè àkọsílẹ̀ àwọn tí ó gbéra jù lónìí fi lè léwu?",
+  "options": [
+   "Wọ́n ti fòfin de ìpín inú àkọsílẹ̀ yẹn láti ṣòwò lọ́la",
+   "Àkọsílẹ̀ movers ń fi ìpín tí ó lọ sílẹ̀ nìkan hàn",
+   "Ìfò ńlá lè wá pẹ̀lú ewu ńlá, ó sì lè yí padà",
+   "App ń yan àwọn ìpín yẹn láti mú kí o pàdánù owó"
+  ],
+  "explanation": "Ìpín tí ó fò sókè ní 20% lónìí ti gbéra tẹ́lẹ̀, tí ó sábà máa ń jẹ́ nítorí ìròyìn tàbí ariwo. Iye tí ó gòkè kíákíá gan-an lè lọ sílẹ̀ kíákíá bákan náà, nítorí náà ìgbésẹ̀ ńlá jẹ́ ìdí láti wò ó dáadáa, kì í ṣe láti kánjú."
+ },
+ "d_mindset_38": {
+  "q": "O ṣètò àfojúsùn láti kọ́ èrò tuntun kan lọ́sọ̀ọ̀sẹ̀ dípò láti gbìyànjú láti borí gbogbo ìṣòwò. Kí ló dé tí ìyẹn fi jẹ́ àfojúsùn rere?",
+  "options": [
+   "Àfojúsùn ẹ̀kọ́ ń mú kí gbogbo ìṣòwò borí",
+   "Ìṣòwò tí ó borí kò ṣe pàtàkì rárá",
+   "Ọjà ń san èrè fún àwọn tí ó ń kàwé jù",
+   "Ìwọ ló ń darí ẹ̀kọ́ rẹ, kì í ṣe ọjà"
+  ],
+  "explanation": "Kò sí ẹni tí ó ń darí ohun tí iye owó máa ṣe tẹ̀lé e. Àfojúsùn nípa àṣà àti ẹ̀kọ́ tìrẹ ni èyí tí o lè ṣe ní tòótọ́, wọ́n sì ń sọ ọ́ di olùdókòwò tó dára jù bí àkókò ti ń lọ."
+ },
+ "d_mindset_39": {
+  "q": "Kí ló dé tí o fi yẹ kí o ṣàyẹ̀wò ju orísun kan lọ kí o tó gba ìtàn kan nípa ìpín gbọ́?",
+  "options": [
+   "Orísun kan lè ṣàṣìṣe, ṣègbè tàbí ti pẹ́",
+   "Ìròyìn nípa ìpín máa ń jẹ́ irọ́ nígbà gbogbo",
+   "Orísun àkọ́kọ́ tí o rí máa ń gba owó nígbà gbogbo",
+   "Orísun púpọ̀ túmọ̀ sí pé iye máa gòkè"
+  ],
+  "explanation": "Kódà orísun olóòótọ́ máa ń ṣe àṣìṣe, a sì ń kọ àwọn ìfiránṣẹ́ kan láti gbé iye owó. Ṣíṣàyẹ̀wò orísun kejì tàbí ìkẹta tí ó ṣeé gbẹ́kẹ̀lé ń ràn ọ́ lọ́wọ́ láti rí àṣìṣe àti ìyílọ́kànpadà."
+ },
+ "d_mindset_40": {
+  "q": "Kí ni overtrading (ṣíṣòwò àṣejù)?",
+  "options": [
+   "Rírà ìpín ní iye tí ó ga ju èyí tí o fẹ́ lọ",
+   "Dídì ìpín mú fún ju ọdún kan lọ",
+   "Ṣíṣòwò ju irú ìdókòwò kan lọ",
+   "Ṣíṣòwò léraléra ju bí ètò rẹ ṣe nílò lọ"
+  ],
+  "explanation": "Overtrading sábà máa ń wá láti inú àárẹ̀ ọkàn tàbí ìdùnnú dípò ìdí kan. Ìṣòwò kọ̀ọ̀kan ń fi ìnáwó àti àǹfààní àṣìṣe kún un, nítorí náà ìṣòwò púpọ̀ kì í sábà túmọ̀ sí àbájáde tó dára jù."
+ },
+ "d_mindset_41": {
+  "q": "Ẹnìkan sọ pé 'ìgbà yìí yàtọ̀' nípa ọjà kan tí ó ti fò sókè gan-an. Kí ló dé tí àwọn olùdókòwò onírìírí fi ń ṣọ́ra fún gbólóhùn yẹn?",
+  "options": [
+   "Ó jẹ́ ìkìlọ̀ lábẹ́ òfin pé iye owó máa lọ sílẹ̀",
+   "A sábà máa ń gbọ́ ọ nítòsí òkè ìfọ́nká (bubble)",
+   "Ó túmọ̀ sí pé ọjà fẹ́ tì",
+   "Àwọn aláṣẹ ọjà nìkan ló máa ń sọ ọ́"
+  ],
+  "explanation": "Nígbà tí iye owó bá gòkè kọjá ohun tí àwọn iṣẹ́ ń jèrè gidigidi, àwọn ènìyàn sábà máa ń jiyàn pé àwọn òfin àtijọ́ kò ṣiṣẹ́ mọ́. Ìtàn fi hàn pé ìgbàgbọ́ yẹn ti ṣáájú ọ̀pọ̀ ìsàlẹ̀ gidigidi."
+ },
+ "d_orders_32": {
+  "q": "Kí ni iye bid ìpín kan?",
+  "options": [
+   "Iye tó ga jù tí olùrà ń fúnni báyìí",
+   "Iye tí ilé-iṣẹ́ san nígbà tí ó kọ́kọ́ wọ orí ọjà",
+   "Iye tó kéré jù tí olùtà máa gbà báyìí",
+   "Iye tí ìpín náà tì sí lánàá"
+  ],
+  "explanation": "Bid ni ohun tí àwọn olùrà ṣetán láti san, ask sì ni ohun tí àwọn olùtà fẹ́. Bí o bá tà lẹ́sẹ̀kẹsẹ̀ pẹ̀lú àṣẹ ọjà, o sábà máa ń gba nǹkan bí bid."
+ },
+ "d_orders_33": {
+  "q": "O dá àṣẹ ìdíwọ̀n títà (limit sell) sí 30 NT nígbà tí ìpín náà ń ṣòwò ní 33 NT. Kí ló sábà máa ń ṣẹlẹ̀?",
+  "options": [
+   "Ó ń dúró títí iye owó yóò fi lọ sílẹ̀ dé 30 NT",
+   "App kọ̀ ọ́ gẹ́gẹ́ bí àṣìṣe",
+   "Ó tà lẹ́sẹ̀kẹsẹ̀, ní nǹkan bí 33 NT",
+   "Ó tà ní 30 NT gan-an lẹ́sẹ̀kẹsẹ̀"
+  ],
+  "explanation": "Àṣẹ ìdíwọ̀n títà túmọ̀ sí tà á ní 30 NT tàbí èyí tó dára jù. Àwọn olùrà ti ń san nǹkan bí 33 NT tẹ́lẹ̀, èyí tí ó dára ju ìdíwọ̀n rẹ lọ, nítorí náà àṣẹ náà ṣẹlẹ̀ lẹ́ẹ̀kan náà nítòsí iye yẹn."
+ },
+ "d_orders_34": {
+  "q": "Kí ni trailing stop?",
+  "options": [
+   "Stop tí ó ń lọ sílẹ̀ nígbàkúgbà tí iye ìpín bá lọ sílẹ̀",
+   "Àṣẹ tí ó ń ra ìpín púpọ̀ sí i nígbàkúgbà tí iye bá lọ sílẹ̀",
+   "Stop tí ó ń ṣiṣẹ́ kìkì lẹ́yìn tí ọjà bá ti tì",
+   "Stop tí ó ń gòkè bí iye ṣe ń gòkè, pẹ̀lú àlàfo pàtó"
+  ],
+  "explanation": "Trailing stop ń tẹ̀lé iye owó sókè ṣùgbọ́n kì í sọ̀kalẹ̀ láé. Ó ń gbìyànjú láti so apá kan nínú èrè mọ́: bí iye owó bá padà sílẹ̀ ní àlàfo pàtó náà, stop náà ń tà."
+ },
+ "d_orders_35": {
+  "q": "Trailing stop rẹ wà ní 10% nísàlẹ̀ iye tó ga jù tí ó ti dé. Ìpín náà gòkè láti 50 NT dé 70 NT. Níbo ni stop náà wà báyìí?",
+  "options": [
+   "63 NT",
+   "45 NT",
+   "60 NT",
+   "70 NT"
+  ],
+  "explanation": "Iye tó ga jù báyìí ni 70 NT. 10% nínú 70 NT jẹ́ 7 NT, nítorí náà stop náà wà ní 70 - 7 = 63 NT."
+ },
+ "d_orders_36": {
+  "q": "Kí ló túmọ̀ sí nígbà tí àṣẹ kan bá ṣẹlẹ̀ ní apá kan (partly filled)?",
+  "options": [
+   "Wọ́n fagilé àṣẹ náà ní àárín",
+   "Díẹ̀ nínú àwọn ìpín nìkan ló ti ṣòwò títí di báyìí",
+   "O san apá kan péré nínú owó iṣẹ́ àṣẹ náà",
+   "App fi àṣẹ náà ránṣẹ́ sí exchange méjì"
+  ],
+  "explanation": "Bí o bá béèrè fún ìpín 100 tí 60 péré sì wà ní iye rẹ, 60 ló máa ṣòwò, 40 yòókù sì máa dúró. Àṣẹ ńlá nínú ìpín tí kò fi bẹ́ẹ̀ ní ìṣòwò sábà máa ń ṣẹlẹ̀ ní apá apá."
+ },
+ "d_orders_37": {
+  "q": "O ra ìpín 20 ní 15 NT, lẹ́yìn náà 20 mìíràn ní 25 NT. Kí ni ìpíndọ́gba iye rẹ lórí ìpín kan?",
+  "options": [
+   "15 NT",
+   "25 NT",
+   "20 NT",
+   "40 NT"
+  ],
+  "explanation": "O san 300 NT pẹ̀lú 500 NT, èyí tó jẹ́ 800 NT fún ìpín 40. 800 tí a pín sí 40 jẹ́ 20 NT lórí ìpín kan."
+ },
+ "d_orders_38": {
+  "q": "O fagilé àṣẹ ìdíwọ̀n tí kò tíì ṣẹlẹ̀. Kí ló ṣẹlẹ̀?",
+  "options": [
+   "Ó ṣẹlẹ̀ lẹ́sẹ̀kẹsẹ̀ ní iye ọjà",
+   "Wọ́n sọ ọ́ di àṣẹ stop-loss",
+   "Ó wà ní ṣíṣí títí di ọjọ́ kejì",
+   "Wọ́n yọ ọ́ kúrò kí ìpín kankan tó ṣòwò"
+  ],
+  "explanation": "A lè fagilé àṣẹ tí ó ṣì ṣí nígbàkúgbà kí ó tó ṣòwò. A kò lè dá àwọn ìpín tí ó ti ṣòwò lórí àṣẹ tí ó ṣẹlẹ̀ ní apá kan padà."
+ },
+ "d_orders_39": {
+  "q": "Bid ìpín kan jẹ́ 9.95 NT, ask rẹ̀ sì jẹ́ 10.05 NT. O dá àṣẹ ọjà rírà sí. Ní nǹkan bí iye wo ló máa ṣẹlẹ̀?",
+  "options": [
+   "9.95 NT",
+   "10.05 NT",
+   "10.00 NT",
+   "9.90 NT"
+  ],
+  "explanation": "Àṣẹ ọjà rírà ń gba iye tó dára jù tí àwọn olùtà ń béèrè, èyí tó jẹ́ ask 10.05 NT. Títà ní iye ọjà ìbá gba bid 9.95 NT dípò bẹ́ẹ̀."
+ },
+ "d_orders_40": {
+  "q": "O ta ìpín 30 ní 12 NT ọ̀kọ̀ọ̀kan. Èló lo gbà, ṣáájú owó iṣẹ́?",
+  "options": [
+   "360 NT",
+   "42 NT",
+   "300 NT",
+   "400 NT"
+  ],
+  "explanation": "Fi iye owó sọ àwọn ìpín di púpọ̀: 30 lọ́nà 12 NT jẹ́ 360 NT. Owó iṣẹ́ èyíkéyìí ni wọ́n máa yọ kúrò nínú iye yẹn."
+ },
+ "d_orders_41": {
+  "q": "Àṣẹ ọjọ́ kan (day order) kò tíì ṣẹlẹ̀ nígbà tí ọjà fi máa tì. Kí ló ṣẹlẹ̀ sí i?",
+  "options": [
+   "Ó ṣẹlẹ̀ ní iye ìtìpa lọ́nàkọnà",
+   "Ó di àṣẹ ọjà ní ọjọ́ kejì",
+   "Wọ́n fagilé e ní òpin ọjọ́ náà",
+   "Ó wà ní ṣíṣí títí o fi fagilé e"
+  ],
+  "explanation": "Àṣẹ ọjọ́ kan ń wà láàyè fún ọjọ́ ìṣòwò yẹn nìkan. Àṣẹ tí ó yẹ kí ó wà ní ṣíṣí pẹ́ jù gbọ́dọ̀ jẹ́ àṣẹ good till cancelled dípò bẹ́ẹ̀."
+ },
+ "d_orders_42": {
+  "q": "O dá stop-loss sí 45 NT lórí ìpín tí o rà ní 50 NT. Bí iye owó bá ń gbéra jẹ́ẹ́jẹ́, kí ni èyí tó pọ̀ jù tí o ṣètò láti pàdánù lórí ìpín kan?",
+  "options": [
+   "Nǹkan bí 45 NT",
+   "Nǹkan bí 50 NT",
+   "Nǹkan bí 10 NT",
+   "Nǹkan bí 5 NT"
+  ],
+  "explanation": "Àlàfo láàárín iye tí o fi rà àti stop jẹ́ 50 - 45 = 5 NT. Bí iye owó bá fò kọjá stop, títà lè ṣẹlẹ̀ nísàlẹ̀ jù, nítorí náà èyí jẹ́ ètò, kì í ṣe ìlérí."
+ },
+ "d_risk_32": {
+  "q": "O ní ìpín mẹ́rin, ọ̀kọ̀ọ̀kan jẹ́ 25% portfolio rẹ. Ọ̀kan di ìlọ́po méjì, àwọn mẹ́ta yòókù kò sì gbéra. Èló ni gbogbo portfolio náà gòkè?",
+  "options": [
+   "100%",
+   "50%",
+   "25%",
+   "4%"
+  ],
+  "explanation": "Ìpín tí ó di ìlọ́po méjì jèrè 100% lórí ìdá mẹ́rin owó rẹ. 100% nínú 25% jẹ́ 25% gbogbo portfolio náà."
+ },
+ "d_risk_33": {
+  "q": "Kí ni drawdown?",
+  "options": [
+   "Ìsàlẹ̀ láti òkè kan dé ìsàlẹ̀ tó tẹ̀lé e",
+   "Owó tí o yọ kúrò nínú àkáǹtì rẹ",
+   "Owó iṣẹ́ tí wọ́n ń gbà nígbà tí o bá tà",
+   "Ọjọ́ àkọ́kọ́ tí ìpín wọ orí ọjà"
+  ],
+  "explanation": "Bí portfolio kan bá gòkè dé 1,000 NT tí ó sì wá sílẹ̀ sí 800 NT, drawdown náà jẹ́ 20%. Ó ń wọn bí àwọn ìsàlẹ̀ lójú ọ̀nà ṣe jìn tó."
+ },
+ "d_risk_34": {
+  "q": "Portfolio méjì bẹ̀rẹ̀ pẹ̀lú 1,000 NT ọ̀kọ̀ọ̀kan. Ọ̀kan lọ sílẹ̀ ní 10%, èkejì lọ sílẹ̀ ní 100 NT. Èwo ló pàdánù jù?",
+  "options": [
+   "Èyí tí ó lọ sílẹ̀ ní 10%",
+   "Kò sí ọ̀kan, àwọn méjèèjì pàdánù 100 NT",
+   "Èyí tí ó lọ sílẹ̀ ní 100 NT",
+   "O kò lè mọ̀ láti inú èyí"
+  ],
+  "explanation": "10% nínú 1,000 NT jẹ́ 100 NT, nítorí náà àwọn méjèèjì pàdánù iye kan náà. Ìdá-ọgọ́rùn-ún àti NT jẹ́ ọ̀nà méjì láti ṣàpèjúwe ìgbésẹ̀ kan náà."
+ },
+ "d_risk_35": {
+  "q": "Kí ló dé tí níní ilé-iṣẹ́ tí ó ní gbèsè ńlá gan-an fi lè léwu jù?",
+  "options": [
+   "Ó gbọ́dọ̀ san gbèsè rẹ̀ kódà nígbà tí títà bá lọ sílẹ̀",
+   "Gbèsè máa ń ti iye ìpín rẹ̀ sókè nígbà gbogbo",
+   "Wọ́n ń san fún ayánilówó kìkì lẹ́yìn olóhun ìpín",
+   "Wọ́n ti fòfin de gbèsè ńlá fún ilé-iṣẹ́ lórí ọjà"
+  ],
+  "explanation": "A gbọ́dọ̀ san èlé àti ìsanpadà ní ọdún rere àti búburú. Bí títà bá lọ sílẹ̀, owó tí ó kù fún àwọn olóhun ìpín lè dín kù kíákíá, ní èyí tó burú jù, ilé-iṣẹ́ náà sì lè kùnà."
+ },
+ "d_risk_36": {
+  "q": "O ra ìpín tí ó wà lórí ọjà ní orílẹ̀-èdè mìíràn. Kí ni ewu owó ilẹ̀ òkèèrè (currency risk)?",
+  "options": [
+   "Orílẹ̀-èdè mìíràn náà lè fòfin dè ọ́ láti ta ìpín náà",
+   "Ìpín ilẹ̀ òkèèrè máa ń ní owó iṣẹ́ tó ga ju ti ìbílẹ̀ lọ",
+   "Báńkì rẹ lè kọ̀ láti di owó ilẹ̀ òkèèrè mú fún ọ",
+   "Ìyípadà ìwọ̀n pàṣípààrọ̀ lè yí iye wọn fún ọ padà"
+  ],
+  "explanation": "Kódà bí iye ìpín bá dúró, ìyípadà nínú ìwọ̀n pàṣípààrọ̀ ń yí iye rẹ̀ padà nínú owó tìrẹ. Ìyẹn lè ṣèrànwọ́ tàbí pani lára."
+ },
+ "d_risk_37": {
+  "q": "Kí ló túmọ̀ sí láti ṣe àtúntò (rebalance) portfolio?",
+  "options": [
+   "Láti ta gbogbo ìpín rẹ kí o sì di cash mú",
+   "Láti ṣòwò padà sí àdàpọ̀ tí o ṣètò",
+   "Láti gbé gbogbo owó rẹ sínú ìpín kan",
+   "Láti ṣàyẹ̀wò iye owó rẹ lẹ́ẹ̀kan lójúmọ́"
+  ],
+  "explanation": "Bí iye owó ṣe ń gbéra, àdàpọ̀ rẹ ń yà kúrò nínú ètò rẹ. Àtúntò túmọ̀ sí títa díẹ̀ nínú ohun tí ó dàgbà àti rírà díẹ̀ nínú ohun tí ó dín kù láti padà sí àdàpọ̀ tí o yàn."
+ },
+ "d_risk_38": {
+  "q": "Ètò rẹ jẹ́ ìdajì ìpín àti ìdajì cash, 500 NT ọ̀kọ̀ọ̀kan. Àwọn ìpín gòkè dé 700 NT. Kí ni àtúntò sí ìdajì-àti-ìdajì máa nílò?",
+  "options": [
+   "Títa ìpín 200 NT, kí 500 NT wà nínú ọ̀kọ̀ọ̀kan",
+   "Rírà ìpín 200 NT sí i pẹ̀lú díẹ̀ nínú cash",
+   "Títa ìpín 100 NT, kí 600 NT wà nínú ọ̀kọ̀ọ̀kan",
+   "Títa gbogbo ìpín kí o sì pa gbogbo 1,200 NT mọ́ ní cash"
+  ],
+  "explanation": "Àpapọ̀ báyìí jẹ́ 700 + 500 = 1,200 NT, nítorí náà ìdajì jẹ́ 600 NT. Títa ìpín 100 NT fi ìpín 600 NT àti cash 600 NT sílẹ̀."
+ },
+ "d_risk_39": {
+  "q": "Kí ni position sizing?",
+  "options": [
+   "Pípinnu iye owó tí o máa fi sínú ìṣòwò kọ̀ọ̀kan",
+   "Pípinnu iye ilé-iṣẹ́ tí ó wà lórí exchange",
+   "Wíwọn bí àbẹ́là ṣe ga tó lórí àtẹ",
+   "Ṣíṣírò bí ó ṣe yẹ kí o pẹ́ tó pẹ̀lú ìpín kan"
+  ],
+  "explanation": "Position sizing jẹ mọ́ àìfi púpọ̀ jù wewu lórí èrò kan. Mímú ìpín kọ̀ọ̀kan ní ìtóbi tó bọ́gbọ́n mu túmọ̀ sí pé ìṣòwò búburú kan kò lè ba gbogbo portfolio jẹ́."
+ },
+ "d_risk_40": {
+  "q": "Òfin kan sọ pé má ṣe fi ju 2% àkáǹtì rẹ wewu lórí ìṣòwò kan láé. Pẹ̀lú 5,000 NT, kí ni èyí tó pọ̀ jù tí o máa fi wewu?",
+  "options": [
+   "250 NT",
+   "100 NT",
+   "50 NT",
+   "1,000 NT"
+  ],
+  "explanation": "2% nínú 5,000 NT jẹ́ 100 NT. Irú òfin bẹ́ẹ̀ ń mú àdánù kan ṣoṣo kéré tó láti bọ̀ sípò láti inú rẹ̀."
+ },
+ "d_risk_41": {
+  "q": "Èwo ló sábà máa ń jẹ́ ayánilówó tí ó láìléwu jù láti yá ní owó?",
+  "options": [
+   "Ilé-iṣẹ́ kékeré tuntun pátápátá",
+   "Ilé-iṣẹ́ tí ó ní gbèsè ńlá",
+   "Ìjọba ńlá tí ó dúró ṣinṣin",
+   "Coin tí wọ́n gbé jáde lọ́sẹ̀ tó kọjá"
+  ],
+  "explanation": "Àwọn ìjọba ńlá tí ó dúró ṣinṣin lè gbé owó-orí sókè, wọ́n sì ní àkọsílẹ̀ gígùn ti sísan àwọn ayánilówó padà, nítorí náà bond wọn sábà máa ń ní ewu díẹ̀. Ewu díẹ̀ sábà máa ń túmọ̀ sí èlé tó kéré pẹ̀lú."
+ },
+ "d_risk_42": {
+  "q": "Ìpín A sábà máa ń gbéra 1% lójúmọ́, Ìpín B sì sábà máa ń gbéra 5%. O ní 100 NT nínú ọ̀kọ̀ọ̀kan. Ní ọjọ́ lásán, èwo ló ń gbé owó rẹ jù?",
+  "options": [
+   "Ìpín A, nítorí òun ni ó dúró ṣinṣin jù",
+   "Àwọn méjèèjì ń gbé owó rẹ ní iye kan náà",
+   "Kò sí ọ̀kan, nítorí ìpíndọ́gba ìgbésẹ̀ ojoojúmọ́ jẹ́ òdo",
+   "Ìpín B, nǹkan bí 5 NT sí 1 NT"
+  ],
+  "explanation": "1% nínú 100 NT jẹ́ 1 NT, 5% nínú 100 NT sì jẹ́ 5 NT. Bí ìpín kan ṣe ń mì tó, bẹ́ẹ̀ ni ìgòkè àti ìsọ̀kalẹ̀ ojoojúmọ́ nínú owó rẹ ṣe ń tóbi tó."
+ },
+ "d_scams_32": {
+  "q": "Kí ni rug pull?",
+  "options": [
+   "Ìsàlẹ̀ òjijì nínú gbogbo ọjà ní òwúrọ̀ kan náà",
+   "Owó iṣẹ́ tí wọ́n ń gbà nígbà tí o bá gbé coin sí wallet tuntun",
+   "Òfin tí ó ń dá ìṣòwò dúró lẹ́yìn ìfò iye owó ńlá",
+   "Àwọn tí ó ṣe coin kan kó owó olùrà, wọ́n sì pòórá"
+  ],
+  "explanation": "Nínú rug pull, àwọn tí ó wà lẹ́yìn coin tuntun kan ń pariwo rẹ̀ sókè, wọ́n ń kó owó àwọn olùrà jọ, lẹ́yìn náà wọ́n ń ta gbogbo rẹ̀ tàbí kó owó náà lọ, wọ́n sì ń pòórá. Coin tuntun tí àwọn ẹgbẹ́ tí a kò mọ̀ wà lẹ́yìn rẹ̀ ní ewu yìí."
+ },
+ "d_scams_33": {
+  "q": "Kí ni ètò Ponzi?",
+  "options": [
+   "Owó-àkójọ tí ó ń tẹ̀lé ìpín 40 tó ga jù lórí exchange kan",
+   "Ètò ìfipamọ́ tí ìjọba ń ṣe ìdánilójú rẹ̀ fún ọ",
+   "A ń san fún àwọn olùdókòwò àkọ́kọ́ pẹ̀lú owó àwọn tó dé lẹ́yìn",
+   "Ọ̀nà láti ra ìpín ní iye kékeré lóṣooṣù"
+  ],
+  "explanation": "Ètò Ponzi ń díbọ́n pé òun ń jèrè, ṣùgbọ́n ó kàn ń san owó tuntun fún àwọn olùdókòwò àtijọ́. Ó ń wó ní kété tí owó tuntun bá dẹ́kun wíwọlé, ọ̀pọ̀ ènìyàn sì ń pàdánù."
+ },
+ "d_scams_34": {
+  "q": "Kí ni SIM swapping?",
+  "options": [
+   "Oníjìbìtì tí ó gbé nọ́mbà rẹ lọ sí SIM tirẹ̀",
+   "Yíyí padà sí àdéhùn fóònù tí ó dín owó jù lọ́dọọdún",
+   "Pípín káàdì SIM pẹ̀lú ọmọ ẹbí kan",
+   "Pípààrọ̀ coin láàárín wallet méjì tí o ní"
+  ],
+  "explanation": "Bí oníjìbìtì bá rọ ilé-iṣẹ́ fóònù láti gbé nọ́mbà rẹ lọ sí SIM rẹ̀, ó máa gba àwọn ọ̀rọ̀ ìfiránṣẹ́ rẹ, títí kan code ìwọlé. PIN lórí àkáǹtì fóònù rẹ àti code tí app ń ṣe ń ràn ọ́ lọ́wọ́ láti dáàbò bo ara rẹ."
+ },
+ "d_scams_35": {
+  "q": "Kí ló dé tí app authenticator fi sábà máa ń láìléwu ju code SMS lọ fún ìmúdájú ìgbésẹ̀-méjì?",
+  "options": [
+   "Ó túmọ̀ sí pé o kò nílò password rárá",
+   "Àwọn code wà lórí ẹ̀rọ rẹ, kì í ṣe lórí nọ́mbà rẹ",
+   "Wọ́n máa ń fi code SMS ránṣẹ́ sí nọ́mbà tí kò tọ́ nígbà gbogbo",
+   "A gbà kí app authenticator pín code"
+  ],
+  "explanation": "A lè jí code tí a fi ránṣẹ́ nípasẹ̀ ọ̀rọ̀ ìfiránṣẹ́ bí ẹnìkan bá gba nọ́mbà fóònù rẹ. App authenticator ń ṣe code lórí ẹ̀rọ tìrẹ, nítorí náà SIM swap kò ní tú wọn fó."
+ },
+ "d_scams_36": {
+  "q": "Fídíò kan ń fi bílíọ̀nà olókìkí kan hàn tí ó ń polówó app ìṣòwò kan, ṣùgbọ́n ètè rẹ̀ kò bá ọ̀rọ̀ náà mu dáadáa. Kí ló lè jẹ́?",
+  "options": [
+   "Ìpolówó lásán pẹ̀lú íńtánẹ́ẹ̀tì tí ó lọ́ra",
+   "Deepfake tí a ṣe láti tan àwọn òǹwòran jẹ",
+   "Ẹ̀rí pé wọ́n ti fọwọ́ sí app náà ní gbangba",
+   "Ìfọ̀rọ̀wánilẹ́nuwò tààrà tí ó ṣeé gbẹ́kẹ̀lé"
+  ],
+  "explanation": "Àwọn oníjìbìtì ń lo AI láti ṣe fídíò ayédèrú ti àwọn olókìkí tí ó ń ṣe àtìlẹ́yìn fún ètò wọn. Ṣàyẹ̀wò ikanni tí ó jẹ́ ti ẹni náà kí o tó gba irú àtìlẹ́yìn bẹ́ẹ̀ gbọ́."
+ },
+ "d_scams_37": {
+  "q": "App kan tí ó ń fi iye ìpín hàn nìkan béèrè láti ka gbogbo ìfiránṣẹ́ àti àwọn olùbásọ̀rọ̀ rẹ. Kí ló yẹ kí o rò?",
+  "options": [
+   "Gbogbo app nílò irú ààyè bẹ́ẹ̀ láti ṣiṣẹ́ dáadáa",
+   "Ó gbọ́dọ̀ láìléwu nítorí ó wà nínú ilé ìtajà app",
+   "Kò burú níwọ̀n ìgbà tí app náà bá jẹ́ ọ̀fẹ́",
+   "Ó ń fẹ́ ju ohun tí ó nílò lọ, nítorí náà ṣọ́ra"
+  ],
+  "explanation": "Àwọn app yẹ kí wọ́n béèrè fún ààyè tí wọ́n nílò nìkan. App iye owó kò ní ìdí láti ka ìfiránṣẹ́ rẹ, àwọn yẹn sì lè ní code ìwọlé nínú."
+ },
+ "d_scams_38": {
+  "q": "Kí ló dé tí wíwọlé sí àkáǹtì owó lórí Wi-Fi gbangba ọ̀fẹ́, bíi ní ilé kọfí, fi léwu?",
+  "options": [
+   "Àwọn míì lórí network yẹn lè yọ́ wò ó",
+   "Wi-Fi gbangba ń gba owó fún ìwọlé kọ̀ọ̀kan",
+   "Wọ́n ti dí app owó lórí gbogbo Wi-Fi gbangba",
+   "Ó ń mú kí iye owó àkáǹtì rẹ hàn ní àṣìṣe"
+  ],
+  "explanation": "Lórí network tí ó ṣí, oníjìbìtì lè ṣètò hotspot ayédèrú tàbí wo ìrìnnà dátà. Lo dátà fóònù tàbí network tí o gbẹ́kẹ̀lé fún ohunkóhun tí ó jẹ mọ́ owó tàbí password."
+ },
+ "d_scams_39": {
+  "q": "Àdírẹ́sì ojú-ìwé ayélujára kan bẹ̀rẹ̀ pẹ̀lú https, ó sì fi àmì kọ́kọ́rọ́ (padlock) hàn. Kí ni ìyẹn sọ fún ọ?",
+  "options": [
+   "Ìjọba ti ṣàyẹ̀wò ojú-ìwé náà, ó sì ti fọwọ́ sí i",
+   "Ojú-ìwé náà kò lè jẹ́ jìbìtì, nítorí jìbìtì kò ní padlock",
+   "Ìsopọ̀ náà ti di àṣírí, kì í ṣe pé ojú-ìwé náà jẹ́ olóòótọ́",
+   "Báńkì tàbí àjọ ìjọba mìíràn ló ni ojú-ìwé náà"
+  ],
+  "explanation": "Padlock túmọ̀ sí pé dátà tí ń rìn láàárín ìwọ àti ojú-ìwé náà ti di rúdurùdu fún àwọn míì. Ojú-ìwé jìbìtì náà lè ní padlock, nítorí náà ṣì ṣàyẹ̀wò pé àdírẹ́sì náà tọ̀nà gan-an."
+ },
+ "d_scams_40": {
+  "q": "Àjèjì kan fi QR code ránṣẹ́ sí ọ, ó sì sọ pé yíyẹ̀ ẹ́ wò (scanning) máa jẹ́ kí o gba ìsanwó. Kí ló yẹ kí o mọ̀?",
+  "options": [
+   "Yíyẹ QR code èyíkéyìí wò láìléwu lórí fóònù tuntun",
+   "Yíyẹ̀ ẹ́ wò lè ṣí ojú-ìwé ayédèrú tàbí mú kí o sanwó",
+   "Òun ni ọ̀nà tó wọ́pọ̀ tí àwọn ènìyàn ń gbà gba ìsanwó",
+   "QR code lè ṣí ojú-ìwé báńkì gidi nìkan"
+  ],
+  "explanation": "QR code kàn jẹ́ link tí ó pamọ́. Àwọn oníjìbìtì ń lò wọ́n láti rán àwọn ènìyàn lọ sí ojú-ìwé ìwọlé ayédèrú tàbí sí ojú ìsanwó tí ó ń gba owó dípò fífúnni."
+ },
+ "d_scams_41": {
+  "q": "Kí ló dé tí o fi yẹ kí o máa ṣe àtúnṣe (update) fóònù àti app rẹ?",
+  "options": [
+   "Àtúnṣe ń dí àwọn ihò ààbò tí àwọn olùkọlù ń lò",
+   "Àtúnṣe ń mú kí iye ìpín rẹ gòkè",
+   "App àtijọ́ kò lè fi iye owó kankan hàn rárá",
+   "Àtúnṣe ń pa gbogbo ìfiránṣẹ́ jìbìtì rẹ́ fún ọ"
+  ],
+  "explanation": "Ọ̀pọ̀ àtúnṣe ń dí àwọn àìlera tí àwọn ọ̀daràn ti rí. Fóònù tàbí app tí kò ní àtúnṣe rọrùn láti fọ́ wọlé."
+ },
+ "d_scams_42": {
+  "q": "Kí ni jíjí ìdánimọ̀ (identity theft)?",
+  "options": [
+   "Pípàdánù fóònù rẹ lójú ọ̀nà ilé láti ilé-ìwé",
+   "Gbígbàgbé password ọ̀kan nínú àwọn àkáǹtì rẹ",
+   "Yíyan orúkọ ìnagijẹ dípò orúkọ gidi rẹ lórí ayélujára",
+   "Ẹnìkan tí ó ń lo àlàyé ara ẹni rẹ láti díbọ́n pé òun ni ọ́"
+  ],
+  "explanation": "Pẹ̀lú orúkọ rẹ, nọ́mbà ìdánimọ̀ àti àwọn àlàyé mìíràn, ọ̀daràn kan lè ṣí àkáǹtì tàbí yá owó ní orúkọ rẹ. Pa àlàyé ara ẹni mọ́ ní ìkọ̀kọ̀, kí o sì gé tàbí pa àwọn ìwé àtijọ́ rẹ́."
+ },
+ "d_scams_43": {
+  "q": "O gba ímeèlì tí o kò retí pẹ̀lú àsomọ́ tí orúkọ rẹ̀ jẹ́ invoice.exe. Kí ló yẹ kí o ṣe?",
+  "options": [
+   "Ṣí i láti rí ohun tí o jẹ",
+   "Fi í ránṣẹ́ sí àwọn ọ̀rẹ́ rẹ láti ṣàyẹ̀wò",
+   "Má ṣe ṣí i, kí o sì pa á rẹ́",
+   "Fèsì kí o sì béèrè ẹni tí ó fi ránṣẹ́"
+  ],
+  "explanation": "Fáìlì tí ó parí pẹ̀lú .exe jẹ́ ètò kọ̀ǹpútà (program), kì í ṣe ìwé ìsanwó, ṣíṣí i sì lè fi malware sórí ẹ̀rọ rẹ. Àsomọ́ tí a kò retí jẹ́ ọ̀nà àtijọ́ láti fọ́ wọ inú ẹ̀rọ."
+ },
+ "d_basics_43": {
+  "q": "Kí ni CFD?",
+  "options": [
+   "Ìpín tí ó tún ń san dividend lóṣooṣù",
+   "Gbèsè láti exchange láti ra ìpín púpọ̀ sí i",
+   "Àdéhùn tí ó ń san ìyípadà iye owó fún ọ",
+   "Coin tí ó ń tẹ̀lé iye wúrà"
+  ],
+  "explanation": "CFD dúró fún contract for difference (àdéhùn fún ìyàtọ̀). O kò ni ìpín náà láé: ìwọ àti olùpèsè ń yanjú ìyàtọ̀ láàárín iye nígbà tí o ṣí àti iye nígbà tí o tì. Nínú Ibùdó CFD, gbogbo rẹ̀ jẹ́ NT àfarawé."
+ },
+ "d_basics_44": {
+  "q": "Nínú Ibùdó CFD, o yan 'Yóò lọ sílẹ̀'. Ìgbà wo lo máa jèrè?",
+  "options": [
+   "Nígbà tí iye owó bá lọ sílẹ̀ lẹ́yìn tí o ṣí i",
+   "Nígbà tí iye owó bá gòkè lẹ́yìn tí o ṣí i",
+   "Kìkì bí iye owó bá dúró bákan náà gan-an",
+   "Nígbà tí ilé-iṣẹ́ náà bá san dividend"
+  ],
+  "explanation": "'Yóò lọ sílẹ̀' jẹ́ ìṣòwò short: o jèrè bí iye owó bá lọ sílẹ̀ lẹ́yìn tí o ṣí i, o sì pàdánù bí ó bá gòkè. 'Yóò gòkè' ni òdìkejì rẹ̀."
+ },
+ "d_basics_45": {
+  "q": "Pẹ̀lú ìpín lásán, o máa jèrè kìkì nígbà tí iye bá gòkè. Kí ni CFD fi kún un?",
+  "options": [
+   "Ìlérí pé o kò lè pàdánù",
+   "Apá kan nínú níní ilé-iṣẹ́ náà",
+   "Ìbò ní ìpàdé ọdọọdún ilé-iṣẹ́ náà",
+   "Ọ̀nà láti jèrè nígbà tí iye bá lọ sílẹ̀"
+  ],
+  "explanation": "CFD ń jẹ́ kí o mú ìhà èyíkéyìí nínú iye owó, 'Yóò gòkè' tàbí 'Yóò lọ sílẹ̀'. Kò fún ọ ní apá kankan nínú ilé-iṣẹ́ náà, kò sí ìbò, kò sì sí ààbò: CFD lè pàdánù bí ó ṣe rọrùn fún un láti jèrè."
+ },
+ "d_risk_43": {
+  "q": "Kí ni leverage ń ṣe sí ìṣòwò kan?",
+  "options": [
+   "Ó ń mú èrè nìkan tóbi, kì í ṣe àdánù láé",
+   "Ó ń mú èrè àti àdánù méjèèjì tóbi",
+   "Ó ń yọ àǹfààní àdánù kúrò",
+   "Ó ń dín iye ìpín náà kù"
+  ],
+  "explanation": "Leverage ń jẹ́ kí owó ìdógò kékeré darí ìṣòwò tó tóbi. Gbogbo ìgbésẹ̀ ni a ń sọ di púpọ̀, àwọn búburú bí àwọn rere."
+ },
+ "d_risk_44": {
+  "q": "O lo leverage 4x, iye owó sì gbéra 5% lòdì sí ọ. Ní nǹkan bí, kí ló ṣẹlẹ̀ sí owó ìdógò rẹ?",
+  "options": [
+   "Ó lọ sílẹ̀ ní nǹkan bí 5%",
+   "Ó lọ sílẹ̀ ní nǹkan bí 1%",
+   "Ó dàgbà ní nǹkan bí 20%",
+   "Ó lọ sílẹ̀ ní nǹkan bí 20%"
+  ],
+  "explanation": "Pẹ̀lú leverage 4x, ìṣòwò rẹ jẹ́ ìlọ́po mẹ́rin owó ìdógò rẹ, nítorí náà ìgbésẹ̀ 5% lòdì sí ọ ń ná nǹkan bí 4 x 5% = 20% owó ìdógò náà."
+ },
+ "d_risk_45": {
+  "q": "Pẹ̀lú leverage 10x, báwo ni ìgbésẹ̀ lòdì sí ọ ṣe gbọ́dọ̀ tóbi tó kí ó tó pa gbogbo owó ìdógò rẹ rẹ́ (ṣáájú ìnáwó)?",
+  "options": [
+   "10%",
+   "1%",
+   "50%",
+   "100%"
+  ],
+  "explanation": "Ní 10x, ìṣòwò náà jẹ́ ìlọ́po mẹ́wàá owó ìdógò, nítorí náà ìgbésẹ̀ 10% lòdì sí ọ ń pàdánù 10 x 10% = 100% rẹ̀. Ní tòótọ́, wọ́n máa ń ti ìṣòwò náà pa (close-out) kí ó tó dé ibẹ̀."
+ },
+ "d_risk_46": {
+  "q": "Kí ni margin lórí CFD?",
+  "options": [
+   "Owó iṣẹ́ fún ṣíṣí àkáǹtì ìpín",
+   "Àlàfo láàárín àbẹ́là méjì lórí àtẹ",
+   "Owó ìdógò tí ó ń mú ìṣòwò leverage wà ní ṣíṣí",
+   "Iye tó ga jù tí ìpín kan dé lónìí"
+  ],
+  "explanation": "Margin ni owó tí o fi sílẹ̀ láti di ìṣòwò leverage mú. Bí àdánù bá dín in kù jù, ìṣòwò náà kò lè wà ní ṣíṣí mọ́."
+ },
+ "d_risk_47": {
+  "q": "Àdánù lórí CFD rẹ ti jẹ èyí tó pọ̀ jù nínú owó ìdógò rẹ. Kí ló lè ṣẹlẹ̀ tẹ̀lé e?",
+  "options": [
+   "Wọ́n fagilé àdánù náà",
+   "Wọ́n ti ìṣòwò náà pa fún ọ",
+   "Wọ́n gbé leverage rẹ sókè láti jèrè rẹ̀ padà",
+   "Ìṣòwò náà ń dúró títí iye yóò fi padà"
+  ],
+  "explanation": "Nígbà tí margin tí ó kù bá kéré jù, wọ́n máa ń ti ìṣòwò náà pa (close-out) fúnra rẹ̀ ní iye ti ìsinsìnyí. Àdánù náà ti dúró, kódà bí iye owó bá yí padà lẹ́yìn náà."
+ },
+ "d_risk_48": {
+  "q": "Kí ló dé tí ọ̀pọ̀ oníṣòwò fi ń yan leverage tí ó kéré ju èyí tó ga jù tí wọ́n ń fúnni?",
+  "options": [
+   "Kí ìsàlẹ̀ lásán má bàa tì wọ́n jáde",
+   "Nítorí leverage kékeré ń san ẹ̀bùn",
+   "Nítorí leverage kékeré kò ní ìnáwó rárá",
+   "Nítorí leverage gíga ń ṣiṣẹ́ lórí crypto nìkan"
+  ],
+  "explanation": "Iye owó ń mì lójoojúmọ́. Pẹ̀lú leverage gíga, kódà ìsàlẹ̀ lásán lè jẹ margin kí ó sì ti ìṣòwò náà pa. Leverage tí ó kéré ń fi ààyè sílẹ̀ fún iye owó láti gbéra."
+ },
+ "d_orders_43": {
+  "q": "Kí ni àṣẹ take-profit?",
+  "options": [
+   "Àṣẹ tí ó ń ra púpọ̀ sí i lóṣooṣù",
+   "Àṣẹ tí ó ń tì nígbà tí iye bá lọ sílẹ̀ dé ìlà kan",
+   "Àṣẹ tí ó ń fagilé ìṣòwò lẹ́yìn ọjọ́ kan",
+   "Àṣẹ tí ó ń tì ní àfojúsùn èrè tí o yàn"
+  ],
+  "explanation": "Take-profit ń ti ìṣòwò rẹ pa fúnra rẹ̀ nígbà tí iye owó bá dé àfojúsùn tí o dá sí, nítorí náà èrè náà wà lọ́wọ́ rẹ kódà bí o kò bá ń wò ó. Títì ní ìlà kan nísàlẹ̀ ni stop-loss."
+ },
+ "d_orders_44": {
+  "q": "O ṣí 'Yóò gòkè' ní 50, o sì dá take-profit sí 55. Ìgbà wo ló máa tì?",
+  "options": [
+   "Nígbà tí iye bá lọ sílẹ̀ dé 45",
+   "Nígbà tí iye bá gòkè dé 55",
+   "Nígbà tí iye bá padà sílẹ̀ dé 50",
+   "Ní òpin ọjọ́, ohun yòówù kí iye jẹ́"
+  ],
+  "explanation": "Ìṣòwò 'Yóò gòkè' ń jèrè bí iye owó ṣe ń gòkè, nítorí náà take-profit rẹ̀ wà lókè iye ìṣísílẹ̀. Nígbà tí iye owó bá dé 55, ìṣòwò náà ń tì pẹ̀lú èrè náà."
+ },
+ "d_orders_45": {
+  "q": "O ṣí 'Yóò lọ sílẹ̀' ní 200. Níbo ni take-profit ń lọ?",
+  "options": [
+   "Lókè 200",
+   "Gan-an ní 200",
+   "Nísàlẹ̀ 200",
+   "Níbikíbi, ọ̀nà kò ṣe pàtàkì"
+  ],
+  "explanation": "Ìṣòwò 'Yóò lọ sílẹ̀' ń jèrè bí iye owó ṣe ń lọ sílẹ̀, nítorí náà àfojúsùn èrè rẹ̀ wà nísàlẹ̀ iye ìṣísílẹ̀, fún àpẹẹrẹ ní 180."
+ },
+ "d_orders_46": {
+  "q": "O ṣí 'Yóò lọ sílẹ̀' ní 200. Níbo ni stop-loss rẹ ń lọ?",
+  "options": [
+   "Lókè 200",
+   "Nísàlẹ̀ 200",
+   "Gan-an ní 200",
+   "O kò lè dá a sí lórí ìṣòwò 'Yóò lọ sílẹ̀'"
+  ],
+  "explanation": "Lórí ìṣòwò 'Yóò lọ sílẹ̀', iye owó tí ń gòkè ni àdánù, nítorí náà stop-loss wà lókè iye ìṣísílẹ̀, fún àpẹẹrẹ ní 210. Ó jẹ́ àwòrán dígí ti ìṣòwò 'Yóò gòkè'."
+ },
+ "d_orders_47": {
+  "q": "Ìṣòwò kan ní stop-loss ní 90 àti take-profit ní 120. Iye owó kọ́kọ́ dé 120. Kí ló ṣẹlẹ̀?",
+  "options": [
+   "Ó tì ní 90 pẹ̀lú àdánù",
+   "Méjèèjì ṣiṣẹ́, wọ́n sì pa ara wọn rẹ́",
+   "Ó tì ní 120 pẹ̀lú èrè",
+   "Kò sí nǹkan títí ó fi tún kan 90"
+  ],
+  "explanation": "Ìlà èyíkéyìí tí iye owó bá kọ́kọ́ kàn ló ń ti ìṣòwò náà pa. Ní kété tí ó bá ti tì ní 120, stop-loss ní 90 kò ní nǹkan kankan láti dáàbò bò mọ́."
+ },
+ "d_orders_48": {
+  "q": "Kí ló dé tí o fi yẹ kí o fi stop-loss sórí ìṣòwò leverage?",
+  "options": [
+   "Láti mú leverage tóbi jù lórí ìṣòwò tó kàn",
+   "Láti fi ààlà sí àdánù kí owó ìdógò tó tán",
+   "Láti dá iye owó dúró láti gbéra",
+   "Láti gba dividend"
+  ],
+  "explanation": "Leverage ń mú kí àdánù dàgbà kíákíá. Stop-loss ń ti ìṣòwò náà pa ní ìpele tí o yàn, nítorí náà ìgbésẹ̀ búburú kan kò lè gba gbogbo owó ìdógò."
+ }
+}

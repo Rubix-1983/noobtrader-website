@@ -1,0 +1,3912 @@
+{
+ "d_basics_01": {
+  "q": "Vlastníš 3 akcie kavárenského řetězce. Přijdeš do jedné jeho kavárny a chceš si odnést kávovar domů, protože jsi přece spoluvlastník. Co je na tom špatně?",
+  "options": [
+   "Nic, spoluvlastníci si můžou brát majetek firmy",
+   "Akcie se počítají jako vlastnictví až po roce držení",
+   "Vlastníš kousek firmy, ne přímo její vybavení",
+   "Na to bys potřeboval aspoň 100 akcií"
+  ],
+  "explanation": "Stroje, kavárny i zboží patří firmě a akcie ti dává nárok na firmu jako celek: hlas a podíl na ziscích, které se rozhodne vyplatit. Nedává ti právo odnést si její věci."
+ },
+ "d_basics_02": {
+  "q": "Řetězec pekáren potřebuje 40 milionů NT na nové pobočky. Peníze získá vydáním nových akcií investorům, místo aby si půjčil od banky. Co za to pekárna obětuje?",
+  "options": [
+   "Peníze nikdy nemusí vracet, ale vlastnictví se dělí",
+   "Peníze musí vracet každý měsíc i s úroky navíc",
+   "Pekárna si nechá celé vlastnictví a nic nevrací",
+   "Pekárna musí akcie odkoupit zpátky do dvanácti měsíců"
+  ],
+  "explanation": "Vydáním akcií firma získá peníze, které na rozdíl od půjčky nikdy nemusí splatit. Cenou za to je zředění: původní majitelé teď drží menší kousek stejného podniku."
+ },
+ "d_basics_03": {
+  "q": "Koupíš akcie automobilky, která je na burze už roky, za 200 NT. Kdo ve skutečnosti dostane tvých 200 NT?",
+  "options": [
+   "Automobilka, která za ty peníze postaví další auta",
+   "Jiný investor, který právě ty akcie prodával",
+   "Burza, která si je nechá jako vlastní poplatek",
+   "Stát, který je drží, dokud zase neprodáš"
+  ],
+  "explanation": "Firma dostane peníze jen tehdy, když akcie sama vydává, a u dlouho obchodované firmy se to stalo před lety. Potom si stejné akcie přeprodávají investoři, takže tvoje peníze jdou tomu, kdo ti je prodal."
+ },
+ "d_basics_04": {
+  "q": "Někdo ti tvrdí, že burza každé ráno rozhodne, kolik bude která akcie ten den stát. Proč to není pravda?",
+  "options": [
+   "Burza určuje ceny jednou týdně, ne každé ráno",
+   "Cenu akcií si určuje vedení každé firmy samo",
+   "Cenu každé firmy na burze určuje stát",
+   "Ceny vznikají tak, že se kupující a prodávající dohodnou"
+  ],
+  "explanation": "Burza je místo, kde se párují nákupní a prodejní příkazy, ne komise, která stanovuje ceny. Cena, kterou vidíš, je prostě to, na čem se naposledy dohodl kupující s prodávajícím."
+ },
+ "d_basics_05": {
+  "q": "Akcie firmy A stojí 800 NT a akcie firmy B 20 NT. Která firma má celkově vyšší hodnotu?",
+  "options": [
+   "Firma A, protože má mnohem vyšší cenu akcie",
+   "Firma B, protože levnější akcie se prodávají víc",
+   "Nedá se to říct, dokud nevíš, kolik akcií má každá",
+   "Musí mít stejnou hodnotu, když jsou obě na burze"
+  ],
+  "explanation": "Celková hodnota firmy je cena akcie vynásobená počtem vydaných akcií, takže samotná cena nic nerozhoduje. Vysoká cena za akcii může jen znamenat, že firma je rozdělená na méně větších kousků."
+ },
+ "d_basics_06": {
+  "q": "Akcie firmy stojí 60 NT. Firma provede split dva za jednu, takže každý akcionář má dvakrát víc akcií po 30 NT. Co se stalo s hodnotou tvého podílu?",
+  "options": [
+   "Zdvojnásobila se, protože teď máš dvakrát víc akcií",
+   "Nezměnila se, stejná hodnota je rozkrájená na víc kousků",
+   "Klesla na polovinu, protože každá akcie má menší hodnotu",
+   "Změní se jen tehdy, když firma příští rok víc vydělá"
+  ],
+  "explanation": "Split mění, na kolik kousků je dort nakrájený, ne jak velký je dort. Dvakrát víc akcií za poloviční cenu je pořád stejný podíl ve stejné firmě."
+ },
+ "d_basics_07": {
+  "q": "Vlastníš 50 kmenových akcií skupiny supermarketů. Co ti jejich vlastnictví opravdu dává?",
+  "options": [
+   "Hlas v otázkách, o kterých akcionáři hlasují na schůzích",
+   "Zaručenou peněžní výplatu ze zisku každé čtvrtletí",
+   "Zákonné právo na slevu u pokladen toho supermarketu",
+   "Slovo v tom, co tvoje nejbližší pobočka dává do regálů"
+  ],
+  "explanation": "Kmenové akcie obvykle nesou hlas na valných hromadách, třeba o tom, kdo sedí v představenstvu. Neslibují žádnou výplatu a nedávají kontrolu nad každodenním chodem firmy."
+ },
+ "d_basics_08": {
+  "q": "Držíš akcie za 100 NT ve firmě, která zkrachuje a dluží dodavatelům velké částky. Kolik můžeš nejvíc ztratit?",
+  "options": [
+   "Podíl na dluzích, rozdělený mezi všechny akcionáře",
+   "Těch 100 NT plus dividendy, které ti už vyplatila",
+   "Nic, protože akcionáři dostanou peníze před věřiteli",
+   "Těch 100 NT, které jsi vložil, a nic navíc"
+  ],
+  "explanation": "Akcionáři mají omezené ručení, takže podíl může klesnout na nulu, ale dluhy firmy na ně osobně nikdy nepřejdou. Druhou stranou je, že akcionáři stojí ve frontě až na konci, za věřiteli a dodavateli."
+ },
+ "d_basics_09": {
+  "q": "Firma na burze dnes nic neoznámila a na svém podnikání nic nezměnila, a přesto její akcie zavřely o 3% níž. Jak je to možné?",
+  "options": [
+   "Burza cenu snížila, aby přilákala nové kupující",
+   "Za starou cenu chtělo víc lidí prodat než koupit",
+   "Akcie každý den automaticky ztrácí trochu hodnoty",
+   "Ceny při zavření vždy klesnou o pevnou částku"
+  ],
+  "explanation": "Ceny se hýbou podle toho, co kupující a prodávající skutečně dělají, nejen podle zpráv o firmě. Když nikdo nechce zaplatit starou cenu, prodávající, který chce ven, musí přijmout nižší."
+ },
+ "d_basics_10": {
+  "q": "Každý obchod má kupujícího a prodávajícího. Akcie změní majitele za 45 NT. Co ti ta cena říká o těch dvou lidech?",
+  "options": [
+   "Oba čekají, že cena odteď poroste",
+   "Oba se shodnou, že firma má přesně tuhle hodnotu na akcii",
+   "Jen to, že každý byl ochotný obchodovat za tuhle cenu",
+   "Prodávající musel prodat kvůli pravidlům burzy"
+  ],
+  "explanation": "K obchodu stačí shoda na ceně a nic jiného: jeden může kupovat na základě tušení, zatímco druhý jen potřebuje peníze. Proto je cena místem setkání dvou lidí, ne verdiktem o tom, kolik firma stojí."
+ },
+ "d_charts_01": {
+  "q": "Denní svíčka otevře na NT 40, zavře na NT 43, maximum má NT 45 a minimum NT 39. Které ceny pokrývá plné tělo?",
+  "options": [
+   "NT 39 až NT 45, celé rozpětí dne",
+   "NT 40 až NT 43, otevření a zavření",
+   "NT 43 až NT 45, horní část dne",
+   "NT 39 až NT 40, spodní část dne"
+  ],
+  "explanation": "Tělo vede od otevření k zavření, takže pokrývá NT 40 až NT 43. Tenké knoty ukazují zbytek, nahoru k maximu NT 45 a dolů k minimu NT 39."
+ },
+ "d_charts_02": {
+  "q": "Sloupec objemu pod dnešní svíčkou je nejvyšší v celém měsíčním grafu. Co ti ten vysoký sloupec říká sám o sobě?",
+  "options": [
+   "Cena akcie dnes určitě vzrostla",
+   "Cena akcie dnes určitě klesla",
+   "Kupujících bylo výrazně víc než prodávajících",
+   "Během dne změnilo majitele hodně akcií"
+  ],
+  "explanation": "Objem počítá akcie, které změnily majitele, ne směr, kterým se cena pohnula. Každý obchod má kupujícího i prodávajícího, takže vysoký sloupec znamená rušný den, ne vítězný."
+ },
+ "d_charts_03": {
+  "q": "Dvě akcie skončily obě 1% v plusu. Akcie A má malé tělo s dlouhým horním knotem, akcie B plné tělo skoro bez knotu. Co ten rozdíl ukazuje?",
+  "options": [
+   "Akcie A se během dne obchodovala mnohem výš a pak ji zatlačili zpátky",
+   "Akcie A vyplatila v průběhu dne dividendu",
+   "Akcie A změnila majitele mnohem častěji než akcie B",
+   "Zavírací cena akcie A musela být zapsaná špatně"
+  ],
+  "explanation": "Dlouhý horní knot označuje maximum, na které cena vyskočila a neudržela ho. Stejný zisk při zavření, úplně jiný průběh dne, a přesně to mají knoty ukazovat."
+ },
+ "d_charts_04": {
+  "q": "Akcie za šest měsíců vystoupala z NT 20 na NT 30 a skoro každý týden kolísala oběma směry. Dnes klesla o NT 0.40. Jak to férově číst?",
+  "options": [
+   "Růstový trend skončil, směr se otočil",
+   "Jeden malý den v minusu zapadá do běžného kolísání",
+   "Akcie byla celou dobu v klesajícím trendu",
+   "Dnešní pokles způsobila špatná zpráva o firmě"
+  ],
+  "explanation": "Trend je tvar napříč mnoha dny, šum je malé kolísání uvnitř něj. Pokles o NT 0.40 u akcie, která získala NT 10, je šum, ne obrat."
+ },
+ "d_charts_05": {
+  "q": "Akcie otevře o 12% výš než včerejší zavírací cena a v grafu nechá velkou mezeru. Co ti o důvodu říká samotný graf?",
+  "options": [
+   "Firma musela oznámit velmi silné zisky",
+   "Nějaký velký investor musel koupit velký podíl",
+   "Takhle velká mezera vždy znamená nabídku na převzetí",
+   "Nic, graf ukazuje, co se stalo, ne proč"
+  ],
+  "explanation": "Graf je záznam ceny a objemu, takže ukáže pohyb, ale nikdy příčinu. Pro odpověď na otázku proč musíš do zpráv, výsledků nebo oznámení."
+ },
+ "d_charts_06": {
+  "q": "Malá těžařská akcie dnes zobchodovala 200,000 akcií a obří banka 3 miliony. Jak posoudit, jestli byl objem u některé z nich neobvyklý?",
+  "options": [
+   "Porovnat každou s jejím vlastním běžným denním objemem",
+   "Ta, která zobchodovala víc akcií, měla neobvyklejší den",
+   "Porovnat obě s objemem celého trhu",
+   "Objem je důležitý jen u akcií dražších než NT 100"
+  ],
+  "explanation": "Objem něco znamená jen ve srovnání s obvyklou úrovní té konkrétní akcie. 200,000 může být obrovský den pro malou akcii a hodně klidný pro giganta."
+ },
+ "d_charts_07": {
+  "q": "Akcie se třikrát odrazila od NT 12. Jaké je nejlepší vysvětlení, proč ta úroveň pořád drží?",
+  "options": [
+   "Burza blokuje každý obchod pod touto cenou",
+   "Dost obchodníků u NT 12 pokaždé nakoupí",
+   "Firma musí za tuhle cenu odkupovat vlastní akcie",
+   "Cena nesmí klesat tři dny po sobě"
+  ],
+  "explanation": "Podpora drží, protože podle ní lidé jednají, ne proto, že by ji trh musel poslouchat. Proto se taky prolomí ve chvíli, kdy si dost těch kupujících rozmyslí."
+ },
+ "d_charts_08": {
+  "q": "Na ročním grafu vypadá akcie jako stálý růst. Na pětiminutovém grafu vypadá stejná akcie jako zmatek nahoru a dolů. Který graf má pravdu?",
+  "options": [
+   "Ten pětiminutový, pohled zblízka je ten pravdivý",
+   "Ten roční, jen široký pohled je pravdivý",
+   "Oba, ukazují stejné ceny za různě dlouhá období",
+   "Žádný, grafy, které si odporují, mají chybná data"
+  ],
+  "explanation": "Stejné ceny, jiné přiblížení. Zvolené období rozhoduje, co vypadá jako trend a co jako šum, tak si vyber takové, které odpovídá tomu, jak dlouho chceš držet."
+ },
+ "d_charts_09": {
+  "q": "Akcie vystoupá nad své předchozí maximum, ale propad těsně před tím růstem šel níž než propad před ním. Co se dá o trendu poctivě říct?",
+  "options": [
+   "Je to jasný růstový trend, nové maximum to rozhoduje",
+   "Je to jasný klesající trend, nižší propad to rozhoduje",
+   "Struktura je smíšená, takže žádný čistý trend tu není",
+   "Cena se teď musí vrátit doprostřed svého rozpětí"
+  ],
+  "explanation": "Růstový trend potřebuje vyšší maxima a zároveň vyšší minima. Jedna půlka bez druhé je graf, který se ještě rozhoduje, a říct to je lepší než mu násilím dávat nálepku."
+ },
+ "d_charts_10": {
+  "q": "Při listování starým grafem najdeš učebnicovou hlavu a ramena, klasický vrchol ze tří špiček, přesně tam, kde cena vrcholila. Proč je to méně působivé, než to vypadá?",
+  "options": [
+   "Zpětně je tvar jasný, naživo byl nedokončený",
+   "Ten vzor platí jen na grafech za rok a delší",
+   "Vzor platí až poté, co firma potvrdí zprávy",
+   "Vzory nalezené až po události jsou nejspolehlivější"
+  ],
+  "explanation": "Hotové grafy dělají vzory nevyhnutelnými. Naživo je stejný napůl nakreslený tvar jen jednou z několika možností a spousta z nich se nikdy nedokončí."
+ },
+ "d_risk_01": {
+  "q": "Jaden dá všech 1,000 NT do jedné těžařské akcie. Kea dá 200 NT do každé z pěti akcií, mezi nimi i do té samé těžařské. Těžařská akcie klesne o 60% a její další čtyři se drží. Co se stane?",
+  "options": [
+   "Oba ztratí 600 NT, protože drželi stejnou akcii, když klesla",
+   "Nikdo nic neztratí, protože pokles se počítá až po prodeji",
+   "Jaden ztratí 600 NT a Kea 120 NT, tedy pětinu",
+   "Kea ztratí víc, protože pět pozic stojí víc na poplatcích"
+  ],
+  "explanation": "Stejný pokles o 60% stojí Jadena 600 NT a Keu 120 NT, protože velikost pozice určuje velikost škody. Rozložení peněz nezastaví pokles akcie, ale zabrání tomu, aby jeden pokles rozhodl o všem."
+ },
+ "d_risk_02": {
+  "q": "Thandi drží osm akcií z bankovnictví, těžby, maloobchodu, technologií a zdravotnictví a k tomu široký indexový ETF. Celosvětová panika pošle skoro všechny trhy najednou dolů a její portfolio klesne o 22%. Co to ukazuje?",
+  "options": [
+   "Zmírní špatnou zprávu jedné firmy, ale nezastaví pád celého trhu",
+   "Její rozložení nebylo skutečné, protože pořádná diverzifikace zabrání každé ztrátě",
+   "Diverzifikace chrání portfolio jen tehdy, když trhy klesají pomalu",
+   "Potřebovala dvakrát víc pozic, a portfolio by zůstalo na nule"
+  ],
+  "explanation": "Diverzifikace řeší riziko firmy, tedy špatnou zprávu, která dopadne na jeden podnik. Neřeší tržní riziko, dny, kdy padá skoro všechno najednou, takže široký krach pořád bolí."
+ },
+ "d_risk_03": {
+  "q": "Akcie během jednoho měsíce několikrát kolísá mezi 40 NT a 60 NT a skončí na 50 NT, přesně za kolik jsi ji koupil. Kamarád říká, že je to hodně volatilní akcie. Co to slovo popisuje?",
+  "options": [
+   "Že každý, kdo ji držel celý měsíc, je teď v minusu",
+   "Že je to slabá firma, protože silné se hýbou jen pomalu",
+   "Že přijde pád, protože velké výkyvy přicházejí před krachem",
+   "Že má velké výkyvy, což nic neříká o směru"
+  ],
+  "explanation": "Volatilita popisuje, jak daleko cena kolísá, nahoru i dolů. Akcie může celý měsíc divoce kolísat a stejně skončit přesně tam, kde začala, takže velký výkyv není totéž co ztráta."
+ },
+ "d_risk_04": {
+  "q": "Sipho vlastní akcie pěti různých bank a říká, že má diverzifikované portfolio. Pak nová pravidla sníží zisky z úvěrů v celém bankovnictví. Co se stane s jeho portfoliem?",
+  "options": [
+   "Klesne jen jedna z pěti, protože každá banka má jiné zákazníky",
+   "Všech pět stojí v cestě stejné události, takže rozložení moc nepomohlo",
+   "Těch pět se navzájem vyruší a hodnota portfolia se nezmění",
+   "Je chráněný, protože pět různých akcií je diverzifikace"
+  ],
+  "explanation": "Pět pozic, které všechny závisí na jednom odvětví, obvykle roste a klesá společně. Skutečná diverzifikace znamená držet věci, které stejná zpráva pravděpodobně nezasáhne."
+ },
+ "d_risk_05": {
+  "q": "Ayanda a Rui drží každý deset různých akcií. Ayanda má v každé 10% svých peněz. Rui má 70% ve své oblíbené a zbytek rozdělí mezi zbylých devět. Kdo je víc vystavený špatné zprávě jedné firmy?",
+  "options": [
+   "Ayanda, protože pokles kterékoli z deseti zasáhne celé její portfolio",
+   "Nikdo, protože každý drží přesně deset různých firem",
+   "Rui, protože většina jeho peněz je v jedné firmě, ať je jich kolik chce",
+   "Oba stejně, protože špatná zpráva jedné firmy pohne všemi akciemi stejně"
+  ],
+  "explanation": "Diverzifikace je o tom, jak jsou peníze rozdělené, ne kolik jmen je na seznamu. Sedmdesát procent v jedné firmě je koncentrované portfolio, ať je na seznamu deset jmen nebo sto."
+ },
+ "d_risk_06": {
+  "q": "Lerato koupí široký indexový ETF a pak dá dalších 40% svých peněz do tří největších firem v tomtéž indexu. Diverzifikovala se tím víc?",
+  "options": [
+   "Ne, ty tři teď vlastní dvakrát, takže peníze jsou koncentrovanější",
+   "Ano, přímý nákup akcií vždy přidá ochranu navíc k ETF",
+   "Ano, protože tři další pozice jsou tři firmy navíc",
+   "Ne, protože ETF a jednotlivé akcie nemůžou být v jednom portfoliu"
+  ],
+  "explanation": "Indexový ETF ty firmy už vlastní, takže jejich nákup navíc zdvojí stejná jména. Tím víc záleží na pár firmách, ne míň."
+ },
+ "d_risk_07": {
+  "q": "Jedna pozice tvoří 8% tvého portfolia za 5,000 NT. Firma za ní zkrachuje a akcie ztratí veškerou hodnotu. Kolik z portfolia zmizelo?",
+  "options": [
+   "Skoro všechno, protože jeden krach stáhne dolů i ostatní pozice",
+   "Asi 1,250 NT, protože neúspěšná pozice stojí zhruba čtvrtinu",
+   "Nic, protože peníze se prostě přesunou do ostatních pozic",
+   "Asi 400 NT, tedy těch 8%, které byly v té firmě"
+  ],
+  "explanation": "Pozice tě může stát jen to, co jsi do ní vložil, takže 8% z 5,000 NT je v nejhorším 400 NT. Velikost pozice, ne sebejistota, rozhoduje, jak zlý může být tvůj nejhorší den."
+ },
+ "d_risk_08": {
+  "q": "Chceš držet jednu malou, divoce volatilní firmu, která se může zdvojnásobit, nebo úplně zkrachovat. Co z toho dělá obhajitelné rozhodnutí, a ne lehkomyslné?",
+  "options": [
+   "Koupit ji až po velkém růstu, který ukáže, že firma funguje",
+   "Dát do ní málo, takže ztráta všeho portfolio skoro nezmění",
+   "Číst o ní, dokud si nebudeš jistý, že se cena zdvojnásobí",
+   "Počkat, až bude cena pár týdnů klidná, a pak koupit"
+  ],
+  "explanation": "Riskantní neznamená špatné. Pozice, která může úplně selhat, je obhajitelná, když je dost malá na to, abys ztrátu přežil, a lehkomyslná, když je dost velká na to, aby s sebou vzala celé portfolio."
+ },
+ "d_risk_09": {
+  "q": "Přechod z jedné pozice na deset prudce sníží vliv jakékoli jedné firmy. Přechod z padesáti pozic na pět set skoro nic nezmění. Proč se přínos zplošťuje?",
+  "options": [
+   "Poplatky za každou novou pozici rostou a vyruší rozložení navíc",
+   "Žádné portfolio nesmí držet víc než zhruba padesát firem",
+   "Zbývá tržní riziko, které nese každá pozice stejně",
+   "První vybrané pozice už byly nejbezpečnější na trhu"
+  ],
+  "explanation": "Přidávání pozic rychle odstraní riziko spojené s jednotlivými firmami, pak se přínos zploští. Zbývá tržní riziko, které sdílí všechno najednou, a žádný počet pozic ho neodstraní."
+ },
+ "d_risk_10": {
+  "q": "Kamarád říká, že každá akcie, jejíž cena se za den pohne o víc než pár procent, je špatná akcie. Co je na té úvaze špatně?",
+  "options": [
+   "Pohyb měří velikost výkyvů, ne kvalitu firmy",
+   "Nic, protože dobře vedené firmy mají ceny, které se skoro nehýbou",
+   "Je to špatně, protože akcie s velkými výkyvy vždy vyplácí větší dividendy",
+   "Je to špatně, protože cenu akcie určuje firma jednou denně"
+  ],
+  "explanation": "Velikost pohybu ceny ti řekne, jak moc se cena hýbe, a nic víc. Silné firmy se můžou pohnout prudce a slabé můžou tiše driftovat, takže pohyb a kvalita jsou dvě různá měření."
+ },
+ "d_crypto_01": {
+  "q": "Omylem pošleš kryptoměnu za 50 NT na špatnou adresu peněženky a síť převod potvrdí. Co se stane dál?",
+  "options": [
+   "Síť ho vrátí, když si mince nikdo nevyzvedne",
+   "Aplikace peněženky ho může do hodiny zrušit",
+   "Nic ho nevrátí, protože potvrzený převod je konečný",
+   "Burza ti peníze vrátí, jakmile chybu nahlásíš"
+  ],
+  "explanation": "Potvrzený převod na blockchainu nemá tlačítko zpět a nad sítí nesedí žádná zákaznická podpora. Kontrola adresy před odesláním je jediná ochrana, kterou máš."
+ },
+ "d_crypto_02": {
+  "q": "V sobotu odpoledne vyjde velká zpráva, která se týká mince, kterou držíš, i firmy, jejíž akcie vlastníš. Která cena zareaguje první?",
+  "options": [
+   "Mince se pohne hned, akcie počká do pondělí",
+   "Obě se pohnou zároveň, protože trhy čtou stejné zprávy",
+   "Akcie se pohne první, protože zprávy o firmách se oceňují rychleji",
+   "Ani jedna, protože trhy víkendové zprávy ignorují"
+  ],
+  "explanation": "Kryptoměny se obchodují každý den v týdnu, takže zpráva se promítne do ceny hned. Akciové burzy mají otevírací dobu, takže reakce počká a často se ukáže jako mezera při dalším otevření."
+ },
+ "d_crypto_03": {
+  "q": "Odměna za těžbu mince se v bodě, který její kód určil roky dopředu, sníží na polovinu. Co se tím doopravdy změní?",
+  "options": [
+   "Pravidla sítě sníží zůstatek každého držitele na polovinu",
+   "Nové mince přibývají polovičním tempem a zůstatky zůstávají",
+   "Strop celkové zásoby se sníží na polovinu",
+   "Cena se automaticky zdvojnásobí, aby zásoba udržela hodnotu"
+  ],
+  "explanation": "Halving mění jen rychlost, jakou vznikají nové mince. Už držené mince zůstávají přesně takové, jaké byly, a nic v kódu neslibuje pohyb ceny."
+ },
+ "d_crypto_04": {
+  "q": "Držíš token vydaný na síti jiného blockchainu a nemáš žádnou vlastní minci té sítě. Co se stane, když se pokusíš token poslat?",
+  "options": [
+   "Odejde normálně, protože tokeny nikdy nemají síťový poplatek",
+   "Odejde a poplatek se vždy strhne z částky tokenu",
+   "Tentokrát odejde, ale další převody už budou zpoplatněné",
+   "Selže, protože poplatek se platí ve vlastní minci sítě"
+  ],
+  "explanation": "Mince jsou vlastní peníze svého blockchainu, kdežto token je vydaný nad cizím. Přesun tokenu pořád stojí síťový poplatek a ten se platí v minci hostitelské sítě."
+ },
+ "d_crypto_05": {
+  "q": "Stablecoin, který má mít hodnotu 1 NT, se obchoduje za 0.93 NT. Jak to rozumně číst?",
+  "options": [
+   "Je ve slevě, takže nákup jsou peníze zadarmo, až se vrátí",
+   "Trh pochybuje, že se dá opravdu vyměnit zpátky za 1 NT",
+   "Stablecoiny takhle kolísají každý obyčejný den",
+   "Burza má chybu v zobrazení, protože cena je pevná"
+  ],
+  "explanation": "Navázání drží jen tak dlouho, dokud lidé věří, že se mince dá vyměnit za to, co ji má krýt. Cena pod navázáním je ta pochybnost promítnutá do ceny a některé mince navázání ztratily a už nikdy ho nezískaly zpátky."
+ },
+ "d_crypto_06": {
+  "q": "Kamarád ti chce poslat kryptoměnu a ptá se na údaj z tvé peněženky. Který je bezpečné dát?",
+  "options": [
+   "Tvou veřejnou adresu peněženky, kam peníze přicházejí",
+   "Tvých dvanáct tajných slov pro obnovu, aby převod prošel",
+   "Tvůj soukromý klíč, aby se ověřilo, že peněženka je tvoje",
+   "Tvoje přihlášení a heslo k burze, aby to mohl vložit"
+  ],
+  "explanation": "Adresa pro příjem je od toho, aby se sdílela, i když podle ní může kdokoli zjistit zůstatek té peněženky. Soukromý klíč a slova pro obnovu ovládají samotnou peněženku, takže kdo je má, může ji vybrat."
+ },
+ "d_crypto_07": {
+  "q": "Proč může mince za den kolísat mnohem víc než akcie velké ziskové firmy?",
+  "options": [
+   "Mince se vždy kupují za půjčené peníze, akcie nikdy",
+   "Kryptoburzy používají větší cenové kroky, takže každý pohyb váží víc",
+   "Akcie je nárok na podnik se zisky, podle kterých se dá ocenit",
+   "Ceny akcií drží zákon, když pokles dosáhne určité velikosti"
+  ],
+  "explanation": "Zisky, majetek a dividendy dávají kupujícím akcií hrubou kotvu pro to, kolik firma stojí. Mince nemá žádné zisky, na které by se dalo ukázat, takže její cena stojí skoro jen na tom, kolik zaplatí další kupující."
+ },
+ "d_crypto_08": {
+  "q": "Někdo tvrdí, že mince musí časem růst, protože její zásoba je navždy omezená. Kde je v té úvaze chyba?",
+  "options": [
+   "Žádná chyba tam není, pevná zásoba tlačí cenu nahoru",
+   "Stropy se vždycky později zvednou, když mincí začne být málo",
+   "Strop platí jen u mincí, které se těží, ne vydávají",
+   "Strop určuje zásobu, ale cena potřebuje poptávku, a ta může klesnout"
+  ],
+  "explanation": "Vzácnost má význam, jen když tu věc lidé opravdu chtějí. Strop odstraní jeden zdroj zředění, ale nevytvoří kupující, takže mince s klesající poptávkou klesá v ceně, ať její strop říká cokoli."
+ },
+ "d_crypto_09": {
+  "q": "Tisíce samostatných počítačů mají každý stejnou kopii záznamu blockchainu. Co všechno to kopírování doopravdy přináší?",
+  "options": [
+   "Rozdělí práci, takže každý počítač ukládá jinou část",
+   "Neexistuje jediná kopie, kterou by šlo vypnout nebo potichu přepsat",
+   "Uchovává heslo každého uživatele zálohované na několika místech",
+   "Umožní jednomu majiteli opravovat chyby v celé síti"
+  ],
+  "explanation": "Mnoho shodných kopií znamená, že žádný jednotlivý stroj ani firma nemá jedinou pravdu. Přepsat záznam by znamenalo přimět většinu sítě, aby změnu přijala, a proto je těžké na něj zaútočit."
+ },
+ "d_crypto_10": {
+  "q": "Web nového tokenu tvrdí, že jich bude existovat jen jeden milion, takže musí být vzácný. Co bys měl zkontrolovat jako první?",
+  "options": [
+   "Jestli kód blokuje nové tokeny a kdo ten kód může změnit",
+   "Jestli logo tokenu odpovídá tomu, které ukazuje burza",
+   "Jestli zakladatelé písemně slíbili, že žádné neprodají",
+   "Jestli se token právě teď obchoduje nad, nebo pod 1 NT"
+  ],
+  "explanation": "Token může vytvořit kdokoli a na web napsat jakékoli číslo zásoby. Mnoho kontraktů tokenů umožňuje tomu, kdo je ovládá, později vytvořit další, takže tvrzení o zásobě má cenu jen takovou, jakou vynutí kód."
+ },
+ "d_costs_01": {
+  "q": "Koupíš globální akcie za 1,000 NT, u kterých aplikace účtuje 0.50% za obchod, a o týden později všechno prodáš. Cena se nepohnula. Kolik tě poplatky stály celkem?",
+  "options": [
+   "5 NT, poplatek se platí při nákupu, ne při prodeji",
+   "50 NT, protože poplatek vychází na 5% za obchod",
+   "10 NT, jeden poplatek při vstupu a druhý při výstupu",
+   "Nic, poplatek se platí jen při zisku"
+  ],
+  "explanation": "Poplatek se platí u každého obchodu, takže cestu tam a zpátky zaplatíš dvakrát. I když cena stojí, vstup a okamžitý výstup tě nechá o 10 NT pozadu."
+ },
+ "d_costs_02": {
+  "q": "Máš 1,000 NT k investování a vybíráš mezi ETF s poplatkem 0.30% za obchod a mincí s poplatkem 0.60%. Kolik stojí nákup v každém případě?",
+  "options": [
+   "5 NT u obou, protože tu jedna sazba platí pro všechny trhy",
+   "Nic u žádného, poplatek se platí až při prodeji",
+   "6 NT za ETF a 3 NT za minci, koše stojí víc",
+   "3 NT za ETF a 6 NT za minci, dvojnásobná sazba"
+  ],
+  "explanation": "Poplatek je procento z toho, co obchoduješ, a sazba není na každém trhu stejná: při dvojnásobné sazbě stojí nákup mince dvakrát víc než nákup ETF. Než se do trhu pustíš, zkontroluj jeho sazbu."
+ },
+ "d_costs_03": {
+  "q": "Akcie má kotaci 49.90 NT, když prodáváš, a 50.10 NT, když kupuješ. Koupíš 100 akcií a za minutu je zase prodáš, bez jakéhokoli poplatku. Jak na tom jsi?",
+  "options": [
+   "Na nule, protože se samotná kotace vůbec nepohnula",
+   "O 20 NT v minusu, což je rozdíl mezi těmi dvěma cenami",
+   "O 20 NT v plusu, protože jsi prodal za uvedenou prodejní cenu",
+   "O 2 NT v minusu, protože rozdíl dělá dva centy na akcii"
+  ],
+  "explanation": "Kupuješ za vyšší z obou cen a prodáváš za nižší, takže cesta tam a zpátky zaplatí rozdíl 0.20 NT na všech 100 akciích. Ten rozdíl je spread a stojí tě peníze, i když se nikdy neobjeví jako poplatek."
+ },
+ "d_costs_04": {
+  "q": "Aplikace láká na 'nulové provize, obchoduj zdarma'. Jaká je nejpravděpodobnější pravda za tím tvrzením?",
+  "options": [
+   "Vydělává na rozdílu mezi svou nákupní a prodejní cenou",
+   "Zpracování obchodu ji nic nestojí, takže nic neúčtuje",
+   "Obchody jsou opravdu zdarma, regulátoři poplatek zrušili",
+   "Poplatky se ti každé čtvrtletí vrací na účet"
+  ],
+  "explanation": "Firma, která spravuje tvoje peníze, musí dostat zaplaceno nějak jinak. Když je provize nulová, náklad se obvykle přesune někam, kde je méně vidět: do spreadu, do převodu měn nebo do úroků z hotovosti, která leží na účtu."
+ },
+ "d_costs_05": {
+  "q": "Držíš globální akcie za 10,000 NT s poplatkem 0.50% za obchod a dvakrát měsíčně všechno prodáš a hned zase koupíš. Pokud pozice zůstane kolem 10,000 NT, kolik dají poplatky za rok dohromady?",
+  "options": [
+   "Asi 1,200 NT, jedna cesta tam a zpátky každý měsíc",
+   "Asi 100 NT, protože poplatek se účtuje jednou ročně",
+   "Asi 50 NT, což je jednou 0.50% z pozice",
+   "Asi 2,400 NT, skoro čtvrtina pozice"
+  ],
+  "explanation": "Každá cesta tam a zpátky se platí dvakrát, zhruba 100 NT u pozice za 10,000 NT, a 24 takových za rok dá asi 2,400 NT. Akcie musí vyrůst zhruba o čtvrtinu, jen abys byl na nule."
+ },
+ "d_costs_06": {
+  "q": "Platforma A účtuje 0.60% z každého obchodu a kupujícím i prodávajícím ukazuje jednu cenu. Platforma B neúčtuje žádný poplatek, ale její nákupní cena je o 2% nad prodejní. Která je levnější na nákup a pozdější prodej?",
+  "options": [
+   "Platforma B, protože bez poplatku se nic nestrhává",
+   "Stojí stejně, jedna jen poplatek otevřeně pojmenuje",
+   "Platforma A, jejíž 1.2% za cestu tam a zpátky porazí 2% rozdíl u B",
+   "Platforma B, protože rozdíl se platí jednou a poplatek dvakrát"
+  ],
+  "explanation": "A účtuje 0.60% při vstupu a 0.60% při výstupu, tedy 1.2% za cestu tam a zpátky, kdežto překročení rozdílu u B stojí skoro celá 2%. Oceňuj náklad, ne nálepku, protože tady je levnější ta platforma, která svůj náklad pojmenuje."
+ },
+ "d_costs_07": {
+  "q": "Chceš během příštího roku snížit, kolik tě stojí obchodování, a všechno ostatní necháš stejné. Která volba to opravdu udělá?",
+  "options": [
+   "Kontrolovat ceny častěji, abys chytil lepší chvíle",
+   "Dělat méně rozhodnutí a držet ta, co uděláš, déle",
+   "Přesouvat stejné peníze dovnitř a ven častěji než dřív",
+   "Rozdělit každý nákup na deset menších místo jednoho"
+  ],
+  "explanation": "Procentní poplatek dopadne na každý obchod, takže kolik zaplatíš, závisí na tom, jak často obchoduješ, ne jak pozorně sleduješ. Rozdělení jednoho nákupu na deset taky nic nezmění, protože na stejnou celkovou částku platí stejná sazba."
+ },
+ "d_costs_08": {
+  "q": "Koupíš v aplikaci kryptoměnu za 500 NT s poplatkem 0.60% každým směrem. Když nebudeš počítat spread, o kolik musí cena vzrůst, aby ti prodej vrátil peníze?",
+  "options": [
+   "Asi o 1.2%, což pokryje poplatek oběma směry",
+   "Asi o 0.6%, protože zatím se platil jen nákup",
+   "Vůbec, poplatek se strhne z případného zisku",
+   "Asi o 6%, což je desetinásobek sazby za každý obchod"
+  ],
+  "explanation": "Těch 0.60% se platí při vstupu a znovu při výstupu, takže cesta tam a zpátky stojí asi 1.2% dřív, než cena vůbec něco udělá. Prodáš pod tím a jsi pořád pozadu, ať ten nápad vypadal jakkoli dobře."
+ },
+ "d_costs_09": {
+  "q": "Dvě aplikace lákají na nulové provize z obchodů. Co bys měl porovnat, abys zjistil, která tě opravdu stojí méně?",
+  "options": [
+   "Nic, protože nulová provize znamená stejné náklady",
+   "Rozdíl mezi jejich nákupní a prodejní cenou a další poplatky",
+   "Počet trhů a mincí, které ti každá umožní obchodovat",
+   "Výši bonusu za registraci, který každá dává novým uživatelům"
+  ],
+  "explanation": "Titulek o nulové provizi nic neříká o rozdílu mezi oběma cenami a ten rozdíl se platí u každého obchodu, ať je pojmenovaný, nebo ne. Náklad, který nevidíš, je ten, po kterém stojí za to pátrat."
+ },
+ "d_income_01": {
+  "q": "Dva lidé vlastní akcie stejné firmy. Jeden drží 30 akcií, druhý 90. Firma vyhlásí dividendu 0.50 NT na akcii. Co jim přijde na účet?",
+  "options": [
+   "Každému 15 NT, protože výplata se dělí rovným dílem",
+   "Každému 45 NT, protože dividendy se platí na držitele",
+   "15 NT a 45 NT, protože se platí za každou drženou akcii",
+   "Zatím nic, dividendy se vyplácí až při prodeji"
+  ],
+  "explanation": "Dividenda je pevná částka na akcii, takže 30 akcií vyplatí 15 NT a 90 akcií 45 NT. Peníze přijdou, aniž by kdokoli z nich cokoli prodal."
+ },
+ "d_income_02": {
+  "q": "Rychle rostoucí softwarová firma je tři roky po sobě v zisku a nikdy nevyplatila dividendu. Jaký je nejpravděpodobnější důvod?",
+  "options": [
+   "Zisk investuje zpátky do podnikání, aby rostla rychleji",
+   "Pravidla burzy technologickým firmám výplatu zakazují",
+   "Firma musí před výplatou splatit všechny své dluhy",
+   "Zisky se počítají jako skutečné až po výplatě dividendy"
+  ],
+  "explanation": "Stejný zisk se dá buď vyplatit, nebo vrátit do podnikání, ne obojí. Mladší, rychleji rostoucí firmy často usoudí, že investice do podnikání vytvoří víc hodnoty než výplata."
+ },
+ "d_income_03": {
+  "q": "Firma vyplácí stejnou dividendu každé čtvrtletí už jedenáct let. Obchodu se přestane dařit a dochází hotovost. Co může udělat s další výplatou?",
+  "options": [
+   "Nic, jedenáctiletá historie výplatu ze zákona zamyká",
+   "Snížení může schválit jen soud, a to jen jednou ročně",
+   "Musí ji vyplatit a pak si půjčit, kolik potřebuje",
+   "Může výplatu snížit, nebo ji úplně zastavit"
+  ],
+  "explanation": "O dividendě rozhoduje představenstvo pokaždé znovu, takže dlouhá historie je zvyk, nikdy slib. Snížení obvykle přichází přesně tehdy, když si firma hotovost může dovolit nejméně."
+ },
+ "d_income_04": {
+  "q": "Pět let jsi reinvestoval každou dividendu z jedné pozice a nevložil žádné nové peníze. Co se na tvé pozici doopravdy změnilo?",
+  "options": [
+   "Počet akcií je stejný, každá má jen vyšší hodnotu",
+   "Teď držíš víc akcií, aniž bys vložil nové peníze",
+   "Broker ti zvýšil dividendu na akcii",
+   "Tvoje akcie teď mají zaručenou výplatu každý rok"
+  ],
+  "explanation": "Reinvestování utratí příjem za další akcie, takže počet akcií roste bez jakýchkoli nových peněz. Ty akcie navíc pak vydělávají vlastní dividendy."
+ },
+ "d_income_05": {
+  "q": "Dva účty platí každý 10% ročně z 1,000 NT. Jeden ti úrok každý rok vyplácí, druhý ho nechává v zůstatku. Který má po deseti letech celkem víc peněz?",
+  "options": [
+   "Ten, co vyplácí, protože hotovost v ruce se vyhne riziku",
+   "Ani jeden, oba počítají 10% ze stejných počátečních 1,000 NT",
+   "Ten, co vyplácí, protože zůstatek zůstává stabilní",
+   "Ten, co ho nechává, protože pak úrok vydělává úrok"
+  ],
+  "explanation": "Při vyplácení skončíš se zůstatkem 1,000 NT plus deseti výplatami po 100 NT, tedy 2,000 NT. Když ho necháš, úrok z každého roku se přidá k zůstatku a sám vydělává úrok, až na asi 2,594 NT."
+ },
+ "d_income_06": {
+  "q": "Dva kamarádi vloží každý celkem 12,000 NT do stejného fondu, který vynáší v průměru 8% ročně a veškerý příjem se v něm nechává růst. Jeden vkládá 1,000 NT ročně v letech 1 až 12 a pak přestane. Druhý vkládá 1,000 NT ročně v letech 13 až 24. Oba všechno nechají ve fondu až do roku 40. Kdo skončí s víc penězi?",
+  "options": [
+   "Ten, kdo vkládal dřív, zhruba dva a půlkrát víc",
+   "Ten, kdo vkládal později, protože nové peníze rostou nejrychleji",
+   "Skončí stejně, oba vložili celkem 12,000 NT",
+   "Ten, kdo vkládal dřív, ale jen o pár set NT"
+  ],
+  "explanation": "Oba vložili 12,000 NT, ale každý vklad toho, kdo začal dřív, byl ve fondu o dvanáct let déle, a dvanáct let při 8% vynásobí, co tam je, zhruba dva a půlkrát. Kdy peníze vložíš, může záležet víc než kolik."
+ },
+ "d_income_07": {
+  "q": "Akcie se obchoduje za 50 NT a chystá se vyplatit dividendu 1 NT. Co se obvykle stane s její cenou první den, kdy se akcie obchoduje bez nároku na tu výplatu?",
+  "options": [
+   "Vzroste asi o 1 NT, protože výplata dokazuje zisky",
+   "Klesne asi o 1 NT, protože ta hotovost z firmy odešla",
+   "Na den se zmrazí, zatímco probíhá výplata",
+   "Kolísá dvakrát víc než obvykle oběma směry"
+  ],
+  "explanation": "Tomu prvnímu dni se říká ex-dividendový den a kdo kupuje od té chvíle, výplatu nedostane. Hotovost z firmy odchází, takže akcie má zhruba o dividendu nižší hodnotu než den předtím."
+ },
+ "d_income_08": {
+  "q": "Akcie stála 40 NT a vyplácela 2 NT ročně, což je výnos 5%. Špatná zpráva sníží cenu na polovinu, na 20 NT, a dividenda zůstane stejná. Jaký je teď výnos?",
+  "options": [
+   "2.5%, protože výnos klesá s cenou akcie",
+   "5%, protože výnos se zamkne při nákupu",
+   "10%, protože stejná výplata teď stojí polovinu",
+   "0%, protože pokles ceny zruší další výplatu"
+  ],
+  "explanation": "Výnos je roční dividenda vydělená aktuální cenou, takže 2 NT u akcie za 20 NT je 10%. Výnos, který vyskočí jen proto, že se zhroutila cena, je často varováním, že ohrožená je samotná výplata."
+ },
+ "d_income_09": {
+  "q": "Kamarád říká, že nemá smysl dávat teď 20 NT na úročený účet, protože 20 NT je moc málo, a že pořádně začne za deset let. Proč je ta úvaha slabá?",
+  "options": [
+   "Malé částky dostávají vyšší úrok než velké",
+   "Částku pod 1,000 NT poklesy trhu neovlivní",
+   "Pozdější začátek znamená daň z celého konečného zůstatku",
+   "Těch deset let růstu se později nedá dokoupit"
+  ],
+  "explanation": "Větší vklad se dá najít později, ale chybějící roky ne. Složené úročení platí za čas, který peníze stráví investované, a proto má malý brzký start větší cenu, než se zdá."
+ },
+ "d_orders_01": {
+  "q": "Klepneš na Koupit u akcie, která ukazuje 42.10 NT, a aplikace potvrdí, že se tvůj příkaz vyplnil za 42.16 NT. Jaké je nejpravděpodobnější vysvětlení?",
+  "options": [
+   "Tržní příkaz se může vyplnit jen nad cenou na obrazovce.",
+   "Tvůj příkaz se bez upozornění změnil na limitní příkaz.",
+   "Tržní příkaz se vyplní za cenu, kterou trh zrovna nabízí.",
+   "Ceny v aplikaci se vždy ukazují kousek pod skutečnou tržní cenou."
+  ],
+  "explanation": "Tržní příkaz ti koupí jistotu vyplnění, ne jistotu ceny. Číslo na obrazovce je poslední zobchodovaná cena, a než tvůj příkaz dorazí na trh, dostaneš to, co se skutečně nabízí."
+ },
+ "d_orders_02": {
+  "q": "V pondělí zadáš limitní nákup za 30 NT. Celý týden je nejnižší cena, za kterou se akcie obchoduje, 31.20 NT. Co ti ten příkaz do pátku koupil?",
+  "options": [
+   "Nic, protože příkaz pořád čeká na 30 NT.",
+   "Akcie, za 31.20 NT jako nejbližší dostupnou cenu.",
+   "Polovinu akcií, protože cena se přiblížila na pár NT.",
+   "Akcie, protože nevyplněné limitní příkazy se vyplní při zavření."
+  ],
+  "explanation": "Limitní příkaz určí nejhorší cenu, kterou přijmeš, a pak čeká. Za tu kontrolu platíš skutečnou možností, že se obchod vůbec neuskuteční."
+ },
+ "d_orders_03": {
+  "q": "Vlastníš akcii, která se obchoduje za 60 NT, a zkusíš nastavit stop-loss na 75 NT. Aplikace příkaz odmítne. Proč je to správně?",
+  "options": [
+   "Stop-loss příkazy jsou povolené jen u akcií dražších než 100 NT.",
+   "Burza nikdy nepřijme příkaz s cenou nad trhem.",
+   "Stop-loss se dá nastavit jen v den, kdy jsi akcii koupil.",
+   "Spouštěcí podmínka už platí, takže by se prodalo za dnešní cenu."
+  ],
+  "explanation": "Stop-loss se spustí, když cena klesne na tvou úroveň, takže ta úroveň musí ležet pod současnou cenou. Nad ní je podmínka splněná hned při nastavení, a to je obyčejný prodej, ne záchranná síť."
+ },
+ "d_orders_04": {
+  "q": "Zadáš limitní prodej, pak zavřeš aplikaci a celý den na telefon nesáhneš. Co se s tím příkazem děje?",
+  "options": [
+   "Pozastaví se, dokud znovu neotevřeš aplikaci a nepotvrdíš ho.",
+   "Čeká na trhu a může se vyplnit, i když tam nejsi.",
+   "Smaže se, jakmile telefon ztratí připojení.",
+   "Zkontroluje se jen jednou, na začátku obchodního dne."
+  ],
+  "explanation": "Trvalý příkaz je pokyn, který necháš u svého brokera, ne něco, co za tebe hlídá telefon. Jakmile ho přijme, pracuje celý obchodní den, ať se díváš, nebo ne."
+ },
+ "d_orders_05": {
+  "q": "Burza už na dnešek zavřela a ty zadáš tržní nákup ve 21:00. Co se stane dál?",
+  "options": [
+   "Hned se vyplní za cenu, která byla při zavření trhu.",
+   "Vyplní se za průměr cen zobchodovaných během toho dne.",
+   "Počká a vyřídí se, až burza zase otevře.",
+   "Vyplní se přes noc, protože párovací počítače nikdy nespí."
+  ],
+  "explanation": "Každý obchod potřebuje někoho na druhé straně, a když je burza zavřená, nikdo tam není. Příkazy zadané mimo otevírací dobu čekají na další obchodní den a otevírací cena může být hodně daleko od té poslední, kterou jsi viděl."
+ },
+ "d_orders_06": {
+  "q": "Tvůj kamarád v Kapském Městě chce koupit akcii z newyorské burzy hned při otevření. Proč newyorské otevření vychází u něj na odpoledne?",
+  "options": [
+   "Burzy otevírají podle svého místního času a Jižní Afrika je napřed.",
+   "Burzy se střídají, takže je vždy otevřená jen jedna.",
+   "New York otevírá pozdě, aby evropští obchodníci stihli skončit.",
+   "Otevírací dobu určuje země, která vlastní nejvíc akcií."
+  ],
+  "explanation": "Burza má běžnou pracovní dobu ve svém vlastním městě. Hodiny v Jižní Africe jdou o několik hodin napřed před newyorskými, takže newyorské dopoledne přijde během jihoafrického odpoledne."
+ },
+ "d_orders_07": {
+  "q": "Proč se akciová burza obtěžuje s pevnou dobou otevření a zavření, místo aby běžela nonstop?",
+  "options": [
+   "Aby se ceny akcií měly přes noc čas vzpamatovat ze špatných zpráv.",
+   "Protože obchodovat s akciemi po setmění zakazuje zákon.",
+   "Aby si firmy mohly upravit cenu svých akcií, když se nikdo nedívá.",
+   "Pevná doba svede kupující a prodávající dohromady ve stejný čas."
+  ],
+  "explanation": "Když se příkazy všech nahustí do stejného okna, je přítomno víc kupujících a prodávajících najednou, takže se příkazy snáz spárují a cena je spolehlivější. Zavřené hodiny dávají burzám a brokerům i čas zpracovat obchody dne."
+ },
+ "d_orders_08": {
+  "q": "Šokující oznámení pošle akcii, kterou vlastníš, rychle dolů. Tvůj stop-loss na 40 NT se spustí a prodej proběhne za 37.30 NT. Co se stalo?",
+  "options": [
+   "Broker udělal chybu a dluží ti rozdíl 2.70 NT.",
+   "Stop nastavil spouštěč a prodej se vyplnil tam, kde byli kupující.",
+   "Stop-loss selhal, takže ho nastav znovu níž.",
+   "Stop-loss příkazy se vždy vyplní pár NT pod tvou úrovní."
+  ],
+  "explanation": "Stop-loss říká odejdi, neříká odejdi přesně za tohle číslo. Když cena rychle padá, na tvé úrovni už nemusí být žádný kupující, takže prodej proběhne za nejlepší cenu, která je skutečně k dispozici."
+ },
+ "d_orders_09": {
+  "q": "Akcie v pátek zavře na 52 NT a tvůj stop-loss leží na 48 NT. V sobotu vyjde špatná zpráva. Co ten stop-loss může přes víkend udělat?",
+  "options": [
+   "Nic, protože když je burza zavřená, neobchoduje se.",
+   "Prodat přesně za 48 NT, jakmile se zpráva zveřejní.",
+   "Sám se zrušit, jakmile se zpráva vyhodnotí jako dost špatná.",
+   "Prodat za páteční zavírací cenu 52 NT, abys byl v bezpečí."
+  ],
+  "explanation": "Příkaz se dá provést jen tehdy, když se na jeho trhu obchoduje. Zpráva, která přijde během zavřené doby, se ukáže v prvních cenách dalšího obchodního dne, a ty už můžou být hluboko pod tvou úrovní."
+ },
+ "d_orders_10": {
+  "q": "Necháš přes noc limitní nákup za 50 NT. Akcie další ráno otevře na 47 NT. Jakou cenu bys měl čekat, že zaplatíš?",
+  "options": [
+   "Přesně 50 NT, protože to je číslo, které jsi zadal.",
+   "Střed 48.50 NT, napůl mezi oběma cenami.",
+   "Asi 47 NT, protože limit se vyplní za tvou cenu nebo lepší.",
+   "Vůbec nic, protože mezera příkaz přes noc zruší."
+  ],
+  "explanation": "Limitní příkaz určí nejhorší cenu, kterou přijmeš, ne pevnou cenu. Když trh otevře pod tvým nákupním limitem, příkaz se může vyplnit za lepší cenu, kterou trh skutečně nabízí."
+ },
+ "d_mindset_01": {
+  "q": "V pondělí tvoje portfolio získá 200 NT. V úterý ztratí 200 NT, takže jsi zpátky tam, kde jsi začal. Úterní pokles tě trápil mnohem víc, než tě potěšil pondělní růst. Co ti to říká?",
+  "options": [
+   "Ztráta obvykle působí silněji než stejně velký zisk",
+   "Tvoje portfolio má nižší hodnotu než v pondělí ráno",
+   "Úterní cena byla přesnější než pondělní",
+   "Stejně velký zisk a ztráta se emočně vyruší"
+  ],
+  "explanation": "Většina lidí cítí ztrátu silněji než stejně velký zisk, i když matematika je úplně stejná. Když tenhle rozdíl poznáš, snáz si všimneš, kdy tě k jednání tlačí pocit, a ne číslo."
+ },
+ "d_mindset_02": {
+  "q": "Držíš dvě akcie. Jedna je 40 NT v plusu, druhá 40 NT v minusu, a potřebuješ hotovost, takže jedna musí pryč. Většina lidí v téhle situaci prodá tu vítěznou. Proč?",
+  "options": [
+   "Akcie, která vzrostla, nemůže klesnout zpátky na začátek",
+   "Prodej té ztrátové by udělal ztrátu konečnou",
+   "Klesající akcie se vždycky vzpamatuje, když počkáš",
+   "Brokeři účtují pokutu za prodej se ztrátou"
+  ],
+  "explanation": "Dokud klesající akcii držíš, ztráta zůstává na papíře a působí nerozhodnutě, takže se lidé jejímu uzavření vyhýbají. Co si necháš, by mělo záviset na tom, jakou má každá akcie hodnotu odteď, ne na tom, který prodej by víc bolel."
+ },
+ "d_mindset_03": {
+  "q": "Akcie po silných výsledcích za jedno dopoledne vyskočí o 25% a ty hned koupíš, protože letí. Co jsi doopravdy udělal?",
+  "options": [
+   "Zamkl sis těch 25% růstu pro sebe",
+   "Zaručil sis, že cena bude dál stoupat",
+   "Zaplatil jsi cenu, která už v sobě má dobrou zprávu",
+   "Koupil jsi dřív, než trh stihl na zprávu zareagovat"
+  ],
+  "explanation": "Růst proběhl před tvým příkazem, takže akcii vlastníš za novou vyšší cenu, ne za tu starou. Pohyb, za kterým ses hnal, patří tomu, kdo už akcii držel."
+ },
+ "d_mindset_04": {
+  "q": "Účet s obrovským počtem sledujících zveřejní, že malinká firma se chystá vybouchnout nahoru, a přidá snímek obrazovky se svým ziskem. Čeho je nejdůležitější si všimnout?",
+  "options": [
+   "Snímek se ziskem dokazuje, že tip je přesný",
+   "Velký počet sledujících znamená, že rada je ověřená",
+   "Příspěvek zdarma znamená, že autor od tebe nic nechce",
+   "Autor vydělá, když koupíš, a ztráty nikdo nezveřejňuje"
+  ],
+  "explanation": "Každý, kdo už akcii drží, vydělá, když se do ní ostatní nahrnou, a nikdo nezveřejňuje snímky obchodů, které se nepovedly. Ber tip jako reklamu, dokud si firmu neověříš sám."
+ },
+ "d_mindset_05": {
+  "q": "Před nákupem sis zapsal cenu, za kterou prodáš, když to půjde dolů. Cena tam dojde a ty jsi si jistý, že se odrazí. Proč sis to číslo zapsal předem?",
+  "options": [
+   "Vybral jsi ho v klidu, než tě mohl tahat strach a naděje",
+   "Zápis ceny do poznámek k ní zaváže tvého brokera",
+   "Zapsaná úroveň zabrání ceně klesnout pod ni",
+   "Zapsané úrovně trh obvykle respektuje"
+  ],
+  "explanation": "Smysl brzkého rozhodnutí je, že pravidlo nastaví ta klidná verze tebe a ta nervózní ho jen musí dodržet. Posouvat úroveň, zatímco cena padá, je přesně to rozhodnutí, kterému měl plán zabránit."
+ },
+ "d_mindset_06": {
+  "q": "Po nákupu akcie vyhledáš zprávy o ní, přečteš si tři příspěvky, že poroste, a přeskočíš dlouhou zprávu, která tvrdí opak. Co je na takovém průzkumu špatně?",
+  "options": [
+   "Čtení více názorů rozhodnutí vždycky zlepší",
+   "Sbíral jsi souhlas, místo abys nápad otestoval",
+   "Tři zdroje jsou minimum pro jakékoli rozhodnutí",
+   "Dlouhé zprávy jsou méně spolehlivé než krátké příspěvky"
+  ],
+  "explanation": "Sbírat jen názory, které se shodují s tvým, působí jako průzkum, ale nedokáže změnit tvůj názor, a přesně k tomu průzkum je. Užitečné je najít nejsilnější argument proti sobě a zjistit, jestli tvůj nápad obstojí."
+ },
+ "d_mindset_07": {
+  "q": "Tvoje portfolio kleslo a ty se rozhodneš počkat a uvidíš, místo abys cokoli koupil nebo prodal. Které tvrzení o té volbě je pravdivé?",
+  "options": [
+   "Čekání znamená, že nezaujímáš žádnou pozici",
+   "Čekání odstraní tvoje riziko, dokud zase nezačneš jednat",
+   "Držení je volba zůstat investovaný za dnešní cenu",
+   "Čekání pozastaví další zisky i další ztráty"
+  ],
+  "explanation": "Rozhodnout se držet je totéž jako rozhodnout se koupit pozici znovu za dnešní cenu. Nic se nepozastaví: tvoje peníze jsou dál plně vystavené tomu, co přijde, takže nedělat nic je rozhodnutí jako každé jiné."
+ },
+ "d_mindset_08": {
+  "q": "Hodinu sleduješ trh a nic neodpovídá tvému plánu, ale máš pocit, že bys měl obchodovat, když už jsi aplikaci otevřel. Jaký je nejsilnější důvod zůstat v klidu?",
+  "options": [
+   "Trh po první hodině přestane přijímat příkazy",
+   "Obchody zadané později během dne vždy stojí víc",
+   "Ceny se hýbou, až když obchodní den skoro končí",
+   "Obchod udělaný jen kvůli nutkání není ve tvém plánu"
+  ],
+  "explanation": "Žádný obchod je naprosto platný výsledek a je ten správný, když nic nesplňuje tvoje pravidla. Obchodovat, protože máš pocit, že bys měl, je způsob, jak plán potichu nahradí nálada."
+ },
+ "d_mindset_09": {
+  "q": "Pozice koupená za 100 NT má teď hodnotu 50 NT. Kamarád říká, že jí stačí vzrůst o 50%, aby byla na nule. Jaký růst je ve skutečnosti potřeba?",
+  "options": [
+   "50%",
+   "75%",
+   "100%",
+   "200%"
+  ],
+  "explanation": "Pád ze 100 NT na 50 NT je pokles o 50%, ale výstup z 50 NT zpátky na 100 NT je růst o 100%. Ztráta vždycky potřebuje k vymazání větší procento, než kolik ji vytvořilo, a proto je vyhnout se velké ztrátě důležitější než ji získávat zpátky."
+ },
+ "d_scams_01": {
+  "q": "Příspěvek ve skupinovém chatu říká: proměň 500 NT na 5,000 NT do pátku, zaručeně, nulové riziko. Jaký je největší problém té nabídky?",
+  "options": [
+   "Doba je krátká, takže poplatky by ukously ze zisku",
+   "Pátek je klidný obchodní den, takže zisky bývají menší",
+   "Výnos nemůže nikdo zaručit a vyšší zisky znamenají riziko",
+   "Počáteční částka je moc malá na to, aby tolik vyrostla"
+  ],
+  "explanation": "Výnos a riziko jdou ruku v ruce, takže velký zisk úplně bez rizika nemůže nikdo poctivě prodávat. Slovo zaručeně je varování, ne uklidnění."
+ },
+ "d_scams_02": {
+  "q": "Chatovací kanál řekne svým 2,000 členům, ať všichni koupí stejnou malinkou minci přesně v 9 večer, aby cena vyskočila. Kdo nejspíš skončí s penězi?",
+  "options": [
+   "Organizátoři, kteří prodávají do nákupů, které sami vyvolali",
+   "Všichni stejně, protože cena roste všem držitelům",
+   "Poslední kupující, protože hybnost drží ceny nahoře",
+   "Nikdo, protože koordinované nakupování cenou nepohne"
+  ],
+  "explanation": "Tohle je pump and dump. Lidé, kteří nákupy zorganizovali, minci už drží a prodávají do toho návalu, takže kdo koupil během špičky, s ní zůstane na cestě dolů."
+ },
+ "d_scams_03": {
+  "q": "Tvůrce s velkým počtem sledujících týden každý den píše o stejné úplně nové minci a říká, že se chystá vystřelit. Na čem nejvíc záleží, než to vezmeš vážně?",
+  "options": [
+   "Kolik sledujících tvůrce tento měsíc získal",
+   "Jestli mince už rostla pět dní po sobě",
+   "Jak sebejistě a podrobně tvůrce ve videu zní",
+   "Jestli dostal za příspěvek zaplaceno, nebo koupil brzy"
+  ],
+  "explanation": "Kdo dostal zaplaceno za propagaci mince, nebo jí už má hromadu, vydělá ve chvíli, kdy koupíš ty. To dělá z příspěvku reklamu a reklama není rada."
+ },
+ "d_scams_04": {
+  "q": "Účet, který kopíruje jméno slavného člověka, odpoví pod jeho příspěvkem: pošli 100 NT na tuhle adresu a hned ti pošleme zpátky 200 NT, jen pro prvních 500 lidí. Proč tohle nikdy nemůže fungovat?",
+  "options": [
+   "Protože síťový poplatek by zisk vyrušil",
+   "Protože platba jde jedním směrem a nic se nevrátí",
+   "Protože rozdávání musí být registrované u burzy",
+   "Protože bys musel platit daň ze všeho, co ti pošlou zpátky"
+  ],
+  "explanation": "Účet je kopie slavného jména a peníze poslané cizímu člověku, který slíbil je zdvojnásobit, prostě zůstanou u něj. Skutečné rozdávání po tobě nikdy nechce, abys nejdřív zaplatil."
+ },
+ "d_scams_05": {
+  "q": "E-mail, který se vydává za bezpečnostní tým aplikace, říká, že tvůj účet je terčem útoku, a chce, abys odpověděl svým heslem, aby ho mohli zamknout. Co bys měl udělat?",
+  "options": [
+   "Odpovědět heslem a hned potom ho změnit",
+   "Odpovědět jen jeho polovinou, aby se samo nedalo použít",
+   "Nikdy ho neposílat, skuteční zaměstnanci zamknou účet i bez něj",
+   "Poslat ho, jen když adresa odesílatele vypadá zhruba správně"
+  ],
+  "explanation": "Skutečný bezpečnostní tým umí účet zamknout nebo resetovat ze své strany, takže žádost o tvoje heslo je ten útok, ne oprava. Jména a adresy odesílatelů se dají snadno zfalšovat, tak si aplikaci otevři sám a heslo změň tam."
+ },
+ "d_scams_06": {
+  "q": "Cizí člověk ti pošle nabídku a dodá, že se okno za deset minut zavře a že o tom zatím nemáš nikomu říkat. Proč podvodníci přidávají takový termín?",
+  "options": [
+   "Aby ti zabránili to ověřit nebo se někoho zeptat, než jednáš",
+   "Protože dobré příležitosti opravdu vyprší během minut",
+   "Protože obchodní systémy se každý večer zavírají v pevný čas",
+   "Aby měl každý pozvaný férovou a rovnou šanci"
+  ],
+  "explanation": "Termín má vzít čas na přemýšlení a tajnost má vzít druhý názor. Tlak, abys jednal rychle, je sám o sobě varovným znamením."
+ },
+ "d_scams_07": {
+  "q": "Mince se normálně obchoduje za pár set NT denně. Jednoho večera se do ní společně nahrne chatovací skupina, cena za hodinu vzroste o 400% a do půlnoci to všechno zase vrátí. Co ten tvar nejlépe vysvětluje?",
+  "options": [
+   "Projekt spustil produkt a pak ho zase stáhl",
+   "Velká burza minci zalistovala a pak ji zase odstranila",
+   "Poplatky za obchodování mince prudce vzrostly a pak klesly",
+   "Trh je mělký, takže nával nákupů s ní pohnul daleko"
+  ],
+  "explanation": "Kde něco obchoduje jen málo lidí, krátký nával nákupů pohne cenou daleko, protože tu skoro nejsou prodávající, kteří by ho pohltili. Jakmile nával skončí a první držitelé do něj prodají, cenu nic nedrží a spadne zpátky."
+ },
+ "d_scams_08": {
+  "q": "Vidíš dvě reklamy na investice. Který detail ukazuje na čistý podvod, a ne na běžnou riskantní investici?",
+  "options": [
+   "Reklama varuje, že hodnota může klesat i stoupat",
+   "Reklama slibuje pevný zisk 3% každý týden",
+   "Firma posledních pět let nevyplatila dividendu",
+   "Cena akcie se za poslední měsíc prudce pohnula"
+  ],
+  "explanation": "Riskantní a nepoctivé není totéž a poctivá reklama přizná, že hodnota může klesnout. Nic skutečného nevyplácí pevný zisk každý týden bez ohledu na trh, takže všechny vyplácené peníze pocházejí z vkladů jiných lidí, ne ze zisků."
+ },
+ "d_scams_09": {
+  "q": "Kamarád ti přepošle odkaz s nabídkou mincí zdarma a stránka vypadá přesně jako aplikace, kterou používáš, a chce, aby ses přihlásil a mince si vyzvedl. Co to je?",
+  "options": [
+   "Stránka s doporučením, která potřebuje přihlášení, aby ti je připsala",
+   "Uložená kopie aplikace, takže je bezpečné se přihlásit jako obvykle",
+   "Raná testovací verze aplikace, kterou stojí za to vidět dřív než ostatní",
+   "Kopie postavená tak, aby zachytila přihlašovací údaje, které zadáš"
+  ],
+  "explanation": "Stránka, která napodobuje aplikaci a chce po tobě přihlášení, je phishing a jedno špatné písmeno ve webové adrese se snadno přehlédne. Otevři aplikaci, kterou už máš, místo abys šel přes odkaz, který ti někdo poslal."
+ },
+ "d_basics_11": {
+  "q": "Firma, jejíž akcie držíš, odkoupí část vlastních akcií a zruší je. Ty žádné ze svých neprodáš. Co se stane s tvým kouskem firmy?",
+  "options": [
+   "Zvětší se, protože stejnou firmu si teď dělí méně akcií",
+   "Zmenší se, protože firma utratila vlastní hotovost",
+   "Zůstane přesně stejný, protože jsi nic neprodal",
+   "Zruší se taky, spolu s odkoupenými akciemi"
+  ],
+  "explanation": "Zrušením akcií se stejný podnik rozdělí mezi méně akcií, takže každá zbývající je větší kousek. Držíš stejný počet akcií, ale větší procento firmy."
+ },
+ "d_basics_12": {
+  "q": "Co je index, třeba JSE Top 40?",
+  "options": [
+   "Firma, která vlastní čtyřicet největších firem na burze",
+   "Fond, který spravuje stát, aby chránil úspory lidí",
+   "Měřítko, které sleduje ceny určité skupiny akcií",
+   "Seznam čtyřiceti nejbezpečnějších akcií k nákupu letos"
+  ],
+  "explanation": "Index je výsledková tabule: spojí ceny určené skupiny akcií, tady 40 největších na JSE, do jednoho čísla. Samotný index koupit nejde, i když existují fondy, které ho kopírují."
+ },
+ "d_basics_13": {
+  "q": "ETF drží 100 podobně velkých firem. Jedna z nich má hrozný rok a její hodnota klesne na polovinu, zatímco ostatní se skoro nehnou. Co se zhruba stane s ETF?",
+  "options": [
+   "Trochu klesne, protože ta firma je jen malý kousek",
+   "Klesne taky na polovinu, protože jedna z jeho pozic klesla na polovinu",
+   "Zavře se a všem vrátí peníze",
+   "Zůstane na místě, protože ETF jsou chráněné před ztrátami"
+  ],
+  "explanation": "ETF rozloží tvoje peníze do všeho, co drží. Když jedna ze sta podobně velkých pozic klesne na polovinu, fond klesne asi o půl procenta, ne na polovinu."
+ },
+ "d_basics_14": {
+  "q": "Zisky firmy letos výrazně vzrostou, a přesto její akcie po zveřejnění výsledků klesnou. Které vysvětlení je nejpravděpodobnější?",
+  "options": [
+   "Vyšší zisky obecně tlačí ceny akcií dolů",
+   "Burza po nezvykle dobrých výsledcích sníží ceny",
+   "Silné zisky firmu donutí přestat vyplácet dividendy",
+   "Investoři doufali v ještě větší růst, než jaký firma předvedla"
+  ],
+  "explanation": "Ceny se hýbou podle překvapení, ne jen podle zpráv. Když kupující už v ceně počítali s větším růstem, výsledky, které jsou dobré, ale pod očekáváním, můžou cenu poslat dolů."
+ },
+ "d_basics_15": {
+  "q": "Co znamená, když se o firmě řekne, že je kotovaná na burze?",
+  "options": [
+   "Stát ji schválil jako bezpečnou investici",
+   "Je na seznamu firem, které vyplácejí dividendy",
+   "Její akcie se dají kupovat a prodávat na burze",
+   "Má víc než tisíc zaměstnanců"
+  ],
+  "explanation": "Kotovaná firma má akcie přijaté k obchodování na burze, takže je může koupit nebo prodat kdokoli s obchodním účtem. To, že je kotovaná, nic neříká o tom, jestli je to dobrá investice."
+ },
+ "d_basics_16": {
+  "q": "Tvoje akcie se obchodují za 18 NT. Větší konkurent se dohodne, že koupí celou firmu za 25 NT na akcii v hotovosti. Co se obvykle stane s tvou pozicí?",
+  "options": [
+   "Po dokončení obchodu dostaneš 25 NT za každou akcii",
+   "Dostaneš akcie konkurenta za starou cenu 18 NT",
+   "Tvoje akcie se zruší a nedostaneš nic",
+   "Musíš prodat před obchodem, jinak přijdeš o těch 7 NT navíc"
+  ],
+  "explanation": "Při převzetí za hotovost kupující po dokončení obchodu zaplatí každému akcionáři dohodnutou cenu za akcii. Proto akcie často vyskočí k nabídkové ceně hned, jak se nabídka oznámí."
+ },
+ "d_basics_17": {
+  "q": "Dvě akcie letos vzrostly obě o 10%. Jedna firma prodá zboží za 1 miliardu NT ročně, druhá zatím nemá žádné tržby. Co ti říká těch stejných 10%?",
+  "options": [
+   "Jsou to stejně dobré podniky se stejnou budoucností",
+   "Ta bez tržeb k tomu podstoupila menší riziko",
+   "Větší firma příští rok vzroste o dalších 10%",
+   "Jak se hýbaly jejich ceny, ne jak se dařilo podnikům"
+  ],
+  "explanation": "Změna ceny zaznamenává, kolik kupující zaplatili, ne verdikt o podniku. Dvě velmi odlišné firmy můžou mít stejný výnos ze zcela různých důvodů."
+ },
+ "d_basics_18": {
+  "q": "Firma má vydaných 10 milionů akcií a každá se obchoduje za 15 NT. Jaká je celková tržní hodnota firmy?",
+  "options": [
+   "15 milionů NT",
+   "25 milionů NT",
+   "150 milionů NT",
+   "1.5 miliardy NT"
+  ],
+  "explanation": "Tržní hodnota, neboli tržní kapitalizace, je cena akcie vynásobená počtem akcií: 15 NT krát 10 milionů akcií je 150 milionů NT."
+ },
+ "d_basics_19": {
+  "q": "Co lidé myslí býčím trhem?",
+  "options": [
+   "Trh, kde se kupují a prodávají zemědělské firmy",
+   "Jediný den, kdy ceny klesnou o víc než 10%",
+   "Trh, který smí ovládat pár velkých investorů",
+   "Dlouhé období, kdy ceny celkově rostou"
+  ],
+  "explanation": "Býčí trh je dlouhé období rostoucích cen a medvědí trh je dlouhý pokles, často počítaný jako 20% nebo víc od nedávného maxima. Ani jedna nálepka ti neřekne, co bude dál."
+ },
+ "d_basics_20": {
+  "q": "Kamarád říká, že akcie, která klesla z 90 NT na 30 NT, teď musí být levná. Co v té úvaze chybí?",
+  "options": [
+   "Jestli má podnik hodnotu vyšší, nebo nižší než 30 NT na akcii",
+   "Jestli se akcie někdy dřív obchodovala nad 90 NT",
+   "Jestli pokles proběhl ve všední den, nebo o víkendu",
+   "Jestli je akcie kotovaná na víc než jedné burze"
+  ],
+  "explanation": "Nižší cena není totéž co dobrá hodnota. Když vyhlídky firmy klesly ještě víc než její cena, může být i 30 NT drahých; záleží na tom, jakou hodnotu má podnik."
+ },
+ "d_charts_11": {
+  "q": "Čárový graf spojuje jednu cenu za každý den. Kterou cenu obvykle používá?",
+  "options": [
+   "Nejvyšší cenu, které ten den dosáhla",
+   "Zavírací cenu každého dne",
+   "Otevírací cenu každého dne",
+   "Průměrnou cenu za týden"
+  ],
+  "explanation": "Většina čárových grafů vynáší zavírací cenu každého dne a spojuje body. Tím skrývá, jak daleko cena během dne došla, a to ukazují svíčky."
+ },
+ "d_charts_12": {
+  "q": "Cenová osa grafu vede od 98 NT do 102 NT, takže malý pohyb vyplní celou obrazovku. Proč zkontrolovat osu, než zareaguješ?",
+  "options": [
+   "Úzká osa udělá z 2% výkyvu krach",
+   "Osa ukazuje cenu, kterou firma čeká příští rok",
+   "Úzká osa znamená, že obchodování s akcií je pozastavené",
+   "Firma si osu nastavuje tak, aby její akcie vypadala lépe"
+  ],
+  "explanation": "Grafové aplikace přibliží osu podle dat, takže stejný malý pohyb může vypadat dramaticky, nebo plochě. Čti čísla na ose, ne sklon na obrazovce."
+ },
+ "d_charts_13": {
+  "q": "Akcie vzroste z 10 NT na 20 NT a pak z 20 NT na 30 NT. Který růst byl v procentech větší?",
+  "options": [
+   "Ten druhý, protože skončil na vyšší ceně",
+   "Jsou stejné, protože oba vzrostly přesně o 10 NT",
+   "Ten první, který byl 100% oproti 50%",
+   "Růsty v různých obdobích se nedají porovnat"
+  ],
+  "explanation": "První pohyb cenu zdvojnásobil, což je zisk 100%, kdežto druhý přidal stejných 10 NT k většímu základu, což je zisk 50%. Stejné kroky v NT nejsou stejné kroky v procentech."
+ },
+ "d_charts_14": {
+  "q": "V grafu je nakreslený 50denní klouzavý průměr. Co ukazuje každý bod té čáry?",
+  "options": [
+   "Cenu, na kterou má akcie dojít za 50 dní",
+   "Nejvyšší cenu předchozích 50 dní",
+   "Průměrnou zavírací cenu předchozích 50 dní",
+   "Počet akcií zobchodovaných za předchozích 50 dní"
+  ],
+  "explanation": "Klouzavý průměr vyhlazuje cenu tak, že v každém bodě zprůměruje posledních 50 zavíracích cen. Za cenou z principu zaostává, takže popisuje nedávnou minulost, ne budoucnost."
+ },
+ "d_charts_15": {
+  "q": "Cena akcie překročí svůj 50denní klouzavý průměr směrem nahoru. Jak to poctivě číst?",
+  "options": [
+   "Akcie teď určitě poroste dál",
+   "Poslední cena je nad svým nedávným průměrem",
+   "Firma právě oznámila rekordní zisky",
+   "Prodávající už nemůžou cenu stlačit dolů"
+  ],
+  "explanation": "Překročení klouzavého průměru je fakt o nedávných cenách, nic víc. Někteří obchodníci to berou jako signál, ale často se to otočí a nic jistého to neříká o tom, co přijde."
+ },
+ "d_charts_16": {
+  "q": "Co na většině grafů znamená červená svíčka?",
+  "options": [
+   "Firma v tom období byla ve ztrátě",
+   "Obchodování s akcií bylo ten den zastavené",
+   "Akcie klesla pod svou nejnižší cenu v historii",
+   "Akcie zavřela níž, než otevřela"
+  ],
+  "explanation": "Na většině grafů červená svíčka znamená, že zavírací cena byla v tom období pod otevírací. Některé aplikace používají jiné barvy, tak se podívej na legendu grafu."
+ },
+ "d_charts_17": {
+  "q": "Akcie se několikrát otočila dolů u 80 NT, když k nim stoupala. Jak obchodníci takové úrovni říkají?",
+  "options": [
+   "Podpora",
+   "Rezistence",
+   "Objem",
+   "Mezera"
+  ],
+  "explanation": "Úroveň, kde se rostoucí ceny opakovaně zastavily, se jmenuje rezistence, protože se tam obvykle objevují prodávající. Opak, podlaha, kde pořád nastupují kupující, je podpora."
+ },
+ "d_charts_18": {
+  "q": "Desetiletý cenový graf akcie je skoro plochý. Jakou důležitou část výnosu může graf vynechat?",
+  "options": [
+   "Vyplacené dividendy, které mohly dát skutečný výnos",
+   "Obchodní hodiny akcie, které vysvětlují plochou čáru",
+   "Počet zaměstnanců, který určuje cenu",
+   "Nic, protože plochá cena znamená nulový výnos"
+  ],
+  "explanation": "Cenový graf ukazuje jen cenu. Akcie, která deset let vyplácela stálou dividendu, mohla při ploché ceně slušně vynést; graf celkového výnosu ty výplaty započítá."
+ },
+ "d_charts_19": {
+  "q": "Akcie klesne o 50% a pak vzroste o 50%. Kde je v porovnání se začátkem?",
+  "options": [
+   "Zpátky na začátku",
+   "O 25% níž než na začátku",
+   "O 25% výš než na začátku",
+   "O 50% níž než na začátku"
+  ],
+  "explanation": "Ze 100 NT po poklesu o 50% zbude 50 NT a růst o 50% z 50 NT dojde jen na 75 NT. Zisk se měří z menší částky, takže vrátí méně, než pokles vzal."
+ },
+ "d_charts_20": {
+  "q": "Sloupce u spodního okraje cenového grafu ukazují objem. Co každý sloupec měří?",
+  "options": [
+   "Jak moc cena v tom období vzrostla nebo klesla",
+   "Kolik lidí v tu chvíli akcii vlastní",
+   "Kolik akcií v tom období změnilo majitele",
+   "Jak silně analytici akcii doporučují"
+  ],
+  "explanation": "Objem počítá akcie zobchodované v každém období. Ukazuje, jak rušný byl trh, ne kterým směrem šla cena nebo proč."
+ },
+ "d_risk_11": {
+  "q": "Investuješ 1,000 NT do akcie a ta klesne o 30%. Jakou hodnotu má teď tvoje pozice?",
+  "options": [
+   "300 NT",
+   "700 NT",
+   "970 NT",
+   "1,300 NT"
+  ],
+  "explanation": "Pokles o 30% vezme 30% z 1,000 NT, tedy 300 NT, a zbude 700 NT."
+ },
+ "d_risk_12": {
+  "q": "Proč si hodně lidí nechává část úspor v hotovosti, i když hotovost skoro nic nevydělává?",
+  "options": [
+   "Protože hotovost roste za dlouhá období rychleji než akcie",
+   "Protože hotovost si udrží kupní sílu, i když ceny rostou",
+   "Protože zákon říká, že každý investor musí mít nějakou hotovost",
+   "Aby šlo zaplatit nouzové výdaje bez prodeje v propadu"
+  ],
+  "explanation": "Hotovost je polštář: když potřebuješ peníze, zatímco trhy jsou dole, můžeš použít ji, místo abys prodával akcie se ztrátou. Její slabinou je, že rostoucí ceny pomalu ukusují její kupní sílu."
+ },
+ "d_risk_13": {
+  "q": "Akcie rostla každý měsíc celý rok. Co ti to říká o příštím měsíci?",
+  "options": [
+   "Velmi málo, protože minulé růsty nic nezaručují",
+   "Musí zase vzrůst, protože trend je teď pevný",
+   "Musí klesnout, protože pokles už měl dávno přijít",
+   "Pohne se přesně o svůj průměrný měsíční zisk"
+  ],
+  "explanation": "Série růstů popisuje minulost. Ceny reagují na nové informace a žádná série nenutí další měsíc, aby ji následoval, ani jedním směrem."
+ },
+ "d_risk_14": {
+  "q": "Tvoje portfolio za 2,000 NT je napůl v akciích a napůl v hotovosti. Akcie klesnou o 20%. O kolik kleslo celé portfolio?",
+  "options": [
+   "20%",
+   "40%",
+   "10%",
+   "5%"
+  ],
+  "explanation": "Kleslo jen 1,000 NT v akciích, které ztratily 200 NT. To je 200 NT z 2,000 NT, takže celé portfolio je v minusu 10%."
+ },
+ "d_risk_15": {
+  "q": "Ceny v obchodech rostou o 6% ročně a tvoje úspory vydělávají 2% ročně. Co se děje s tím, co si za svoje peníze můžeš koupit?",
+  "options": [
+   "Roste asi o 2% ročně",
+   "Zůstává přesně stejné",
+   "Roste asi o 8% ročně",
+   "Klesá asi o 4% ročně"
+  ],
+  "explanation": "Tvůj zůstatek roste o 2%, zatímco ceny rostou o 6%, takže si za svoje peníze každý rok koupíš zhruba o 4% méně. Úrok pod tempem růstu cen je reálně pořád ztráta."
+ },
+ "d_risk_16": {
+  "q": "Jak obecně souvisí možný výnos a riziko investice?",
+  "options": [
+   "Vyšší výnosy obvykle přicházejí s nižším rizikem",
+   "Riziko a výnos spolu nemají nic společného",
+   "Vyšší možné výnosy obvykle přicházejí s vyšším rizikem",
+   "Investice s nízkým rizikem obvykle vynášejí nejvíc"
+  ],
+  "explanation": "Investoři chtějí za větší nejistotu vyšší možnou odměnu, takže šance na velký zisk skoro vždy přichází se šancí na velkou ztrátu. Cokoli, co slibuje vysoké výnosy bez rizika, si zaslouží podezření."
+ },
+ "d_risk_17": {
+  "q": "Šetříš na něco, za co musíš zaplatit za šest měsíců. Proč jsou akcie pro ty peníze riskantní místo?",
+  "options": [
+   "Akcie se nedají prodat, dokud je nedržíš rok",
+   "Pokles v příštích měsících se nemusí včas vzpamatovat",
+   "Akcie se dají prodat jen jednou měsíčně, poslední den",
+   "Akcie každý měsíc, kdy je držíš kratší dobu než rok, ztrácí hodnotu"
+  ],
+  "explanation": "Za pár měsíců můžou akcie prudce klesnout a nemusí být čas, aby se vzpamatovaly dřív, než peníze budeš potřebovat. Akcie se hodí na peníze, které můžeš nechat investované roky."
+ },
+ "d_risk_18": {
+  "q": "Dvě akcie mají stejný průměrný roční výnos, ale jedna z roku na rok kolísá mnohem víc. Která je v obvyklém smyslu riskantnější?",
+  "options": [
+   "Ta, která kolísá méně",
+   "Nesou úplně stejné riziko",
+   "Žádná, protože záleží jen na průměru",
+   "Ta, která kolísá víc"
+  ],
+  "explanation": "Volatilita, tedy jak široce výnosy kolísají kolem svého průměru, je obvyklé měřítko rizika. Větší výkyvy znamenají širší rozsah výsledků, včetně špatných ve chvíli, kdy potřebuješ prodat."
+ },
+ "d_risk_19": {
+  "q": "Všechny tvoje akcie jsou firmy z jedné země a recese zasáhne jen tu zemi. Co by přidalo rozložení do více zemí?",
+  "options": [
+   "Odstranilo by každou šanci, že přijdeš o peníze",
+   "Zahraniční akcie garantují jejich vlády",
+   "Akcie v zahraničí nemůžou klesnout, když klesá domácí trh",
+   "Ztráty doma by mohly zmírnit jiné trhy"
+  ],
+  "explanation": "Různé ekonomiky nezpomalují všechny najednou, takže držení firem v několika zemích může zmírnit propad v jedné z nich. Zmenší škodu; riziko neodstraní."
+ },
+ "d_risk_20": {
+  "q": "Jeden rok ztratíš 10% a další rok získáš 10%. Kde jsi celkově?",
+  "options": [
+   "1% v minusu",
+   "Přesně na nule",
+   "1% v plusu",
+   "10% v plusu"
+  ],
+  "explanation": "100 NT klesne na 90 NT, pak zisk 10% přidá 9 NT a dojdeš na 99 NT. Stejné procentní ztráty a zisky se nevyruší."
+ },
+ "d_crypto_11": {
+  "q": "Co je seed fráze, neboli soukromý klíč, kryptopeněženky?",
+  "options": [
+   "Veřejná adresa, na kterou ti lidé posílají mince",
+   "Heslo, které ti burza může resetovat, když ho zapomeneš",
+   "Tajemství, které ovládá mince a musí zůstat soukromé",
+   "Kód, který ukazuje, kolik mincí celkem existuje"
+  ],
+  "explanation": "Kdo má seed frázi, ovládá mince, a žádná podpora krádež nevrátí. Nikdy ji nezadávej na žádný web ani ji s nikým nesdílej, ať vypadá jakkoli oficiálně."
+ },
+ "d_crypto_12": {
+  "q": "Necháváš si mince na burze, ne v peněžence, kterou ovládáš ty. Jaké riziko navíc tím podstupuješ?",
+  "options": [
+   "Při krachu či hacku burzy můžeš přijít o přístup",
+   "Mince se přestanou počítat do celkové zásoby",
+   "Mince nemůžou na burze růst v ceně",
+   "Burza může na tvoje jméno vytvářet nové mince"
+  ],
+  "explanation": "Mince nechané na burze drží burza tvým jménem. Když zkrachuje, zmrazí výběry nebo ji hacknou, jejich získání zpátky může být pomalé, nebo nemožné."
+ },
+ "d_crypto_13": {
+  "q": "Cena mince za den klesne o 30%. Kamarád říká, že samotný blockchain musí být rozbitý. Co je pravděpodobnější?",
+  "options": [
+   "Síť přestala zaznamenávat všechny své transakce",
+   "Kód mince smazal 30% všech mincí",
+   "Burza vzala všem 30% jejich mincí",
+   "Kupující a prodávající změnili názor na její hodnotu"
+  ],
+  "explanation": "Blockchain může dál fungovat úplně bez chyby, zatímco cena kolísá. Cenu určuje to, kolik jsou lidé ochotní zaplatit, a ceny kryptoměn se za den můžou pohnout hodně daleko."
+ },
+ "d_crypto_14": {
+  "q": "Za co obvykle platí transakční poplatek u kryptoměn?",
+  "options": [
+   "Za práci se zpracováním a zápisem transakce",
+   "Za pojištění proti poklesu ceny mince",
+   "Za daň, která jde rovnou státu",
+   "Za záruku, že převod jde kdykoli vrátit"
+  ],
+  "explanation": "Poplatky odměňují počítače, které v síti transakce zpracovávají a zapisují. Nepojišťují tě a potvrzený převod se pořád nedá vrátit."
+ },
+ "d_crypto_15": {
+  "q": "Mince, kterou držíš, se objeví na velké nové burze a její cena vyskočí. Co se změnilo na samotné minci?",
+  "options": [
+   "Její kód teď vytváří nové mince rychleji",
+   "Její celková zásoba se snížila na polovinu",
+   "Nic, jen s ní teď může obchodovat víc lidí",
+   "Stala se oficiální měnou"
+  ],
+  "explanation": "Zalistování usnadní nákup mince, což může na chvíli zvednout poptávku i cenu. Návrh a zásoba mince jsou přesně takové, jaké byly."
+ },
+ "d_crypto_16": {
+  "q": "Kryptotrhy se obchodují každou hodinu každého dne, včetně víkendů. Co to znamená pro někoho, kdo drží mince?",
+  "options": [
+   "Velké pohyby můžou přijít, když spíš, nebo o víkendu",
+   "Ceny se hýbou pomalu, protože obchodování je rozložené",
+   "Ztráty se přes noc pozastaví, dokud obchodování nepokračuje",
+   "Víkendové obchody se každé pondělí ráno vrací"
+  ],
+  "explanation": "U kryptoměn žádný zavírací zvon není, takže velký pohyb může přijít ve 3 ráno v neděli. Držitelé potřebují plán, který nezávisí na sledování obrazovky."
+ },
+ "d_crypto_17": {
+  "q": "Jaký je hlavní účel stablecoinu krytého hotovostními rezervami?",
+  "options": [
+   "Růst časem rychleji než obyčejné mince",
+   "Platit všem držitelům zaručený vysoký úrok",
+   "Umožnit majiteli těžit nové mince zadarmo",
+   "Držet stálou hodnotu, obvykle navázanou na měnu"
+  ],
+  "explanation": "Stablecoin se snaží držet stejnou hodnotu jako nějaká měna, aby lidé mohli přesouvat hodnotu na blockchainu bez cenových výkyvů. Je jen tak stabilní, jak stabilní jsou rezervy a firma za ním."
+ },
+ "d_crypto_18": {
+  "q": "Co znamená tržní kapitalizace mince?",
+  "options": [
+   "Nejvyšší cenu, jaké mince kdy dosáhla",
+   "Počet lidí, kteří minci drží",
+   "Cenu jedné mince krát počet mincí v oběhu",
+   "Celkovou částku, kterou tvůrci mince při spuštění vybrali"
+  ],
+  "explanation": "Tržní kapitalizace je cena jedné mince vynásobená počtem mincí v oběhu. Mince za zlomek 1 NT může mít pořád obrovskou tržní hodnotu, když jich existují miliardy."
+ },
+ "d_crypto_19": {
+  "q": "Proč má stejná mince na dvou burzách někdy trochu jinou cenu?",
+  "options": [
+   "Každá burza má své vlastní kupující a prodávající",
+   "Jedna z těch dvou burz musí být podvod",
+   "Mince na různých burzách jsou různé mince",
+   "Majitel každé burzy nastavuje cenu ručně"
+  ],
+  "explanation": "Každá burza provozuje vlastní trh, takže její cena závisí na jejích vlastních příkazech. Obchodníci, kteří na jedné kupují a na druhé prodávají, obvykle drží rozdíl malý."
+ },
+ "d_crypto_20": {
+  "q": "Tvůrci mince drží polovinu všech jejích mincí a můžou je prodat, kdykoli chtějí. Proč na tom kupujícímu záleží?",
+  "options": [
+   "Zaručuje to, že tvůrci budou cenu podporovat",
+   "Znamená to, že se zásoba mince nikdy nezmění",
+   "Jejich velké prodeje by mohly cenu prudce srazit",
+   "Dělá to minci bezpečnější než minci s rozptýleným vlastnictvím"
+  ],
+  "explanation": "Když pár držitelů vlastní velkou část mince, jejich prodeje můžou trh zaplavit. Zjistit, kdo drží zásobu, je jedna z prvních věcí, které udělat před nákupem nové mince."
+ },
+ "d_costs_10": {
+  "q": "Aplikace účtuje 0.25% z každého obchodu. Koupíš akcie za 2,000 NT. Jaký je poplatek?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "25 NT",
+   "50 NT"
+  ],
+  "explanation": "0.25% je čtvrtina jednoho procenta. Jedno procento z 2,000 NT je 20 NT a čtvrtina z toho je 5 NT."
+ },
+ "d_costs_11": {
+  "q": "Fond si účtuje 1% ročně za správu tvých peněz. Kolik si zhruba vezme za rok z 10,000 NT?",
+  "options": [
+   "1 NT",
+   "10 NT",
+   "100 NT",
+   "1,000 NT"
+  ],
+  "explanation": "Jedno procento z 10,000 NT je 100 NT, strhávaných každý rok, ať fond roste, nebo klesá."
+ },
+ "d_costs_12": {
+  "q": "Fond A si účtuje 0.2% ročně a fond B 2% ročně. Oba sledují stejný index. Co se za mnoho let obvykle stane?",
+  "options": [
+   "Fond B skončí napřed, protože víc peněz koupí lepší výsledky",
+   "Oba skončí stejně, protože roční poplatky jsou moc malé, aby na nich záleželo",
+   "Fond B skončí napřed, protože obchoduje index častěji",
+   "Fond A skončí napřed, protože nižší poplatky nechají víc investovaného"
+  ],
+  "explanation": "Když dva fondy drží stejné akcie, levnější si každý rok nechá víc z výnosu a ten rozdíl se složeně úročí. Za desítky let se rozdíl 1.8% ročně nasčítá na velkou částku."
+ },
+ "d_costs_13": {
+  "q": "Aplikace účtuje pevných 5 NT za každý obchod. Proč je to tvrdé u obchodu za 50 NT?",
+  "options": [
+   "Stojí to 10% obchodu dřív, než se cena pohne",
+   "Stojí to 0.1% obchodu, což je velmi málo",
+   "Pevné poplatky se u malých obchodů vrací",
+   "Způsobí to pokles ceny akcie o 5 NT"
+  ],
+  "explanation": "5 NT z 50 NT je 10%, takže cena musí vzrůst o 10%, jen aby pokryla poplatek za nákup. Pevné poplatky bolí malé obchody mnohem víc než velké."
+ },
+ "d_costs_14": {
+  "q": "Obchoduješ 20krát měsíčně a každý obchod stojí 2 NT. Kolik tě poplatky stojí za rok?",
+  "options": [
+   "24 NT",
+   "40 NT",
+   "480 NT",
+   "240 NT"
+  ],
+  "explanation": "20 obchodů po 2 NT je 40 NT měsíčně a 12 měsíců toho je 480 NT."
+ },
+ "d_costs_15": {
+  "q": "Proč může obchodování mnohokrát za den poškodit malý účet, i když polovina obchodů vyjde?",
+  "options": [
+   "Poplatky a spready se platí u každého obchodu, ať vyjde, nebo ne",
+   "Výherní obchody se daní vyšší sazbou než ztráty",
+   "Aplikace blokuje zisky na účtech, které obchodují často",
+   "Každý obchod sníží cenu akcie pro všechny ostatní"
+  ],
+  "explanation": "Každý obchod zaplatí poplatek a překročí rozdíl mezi nákupní a prodejní cenou. Když se výhry a ztráty zhruba vyruší, zbydou právě tyhle náklady, a ty rostou s každým obchodem."
+ },
+ "d_costs_16": {
+  "q": "Nákup akcie oceněné v jiné měně stojí poplatek za převod 1%. Koupíš za 500 NT. Kolik stojí převod?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "50 NT",
+   "1 NT"
+  ],
+  "explanation": "Jedno procento z 500 NT je 5 NT. Poplatky za převod se snadno přehlédnou, protože jsou schované ve směnném kurzu, ne u obchodu."
+ },
+ "d_costs_17": {
+  "q": "Dva fondy vynesly oba 8% před poplatky. Jeden si účtuje 0.5% ročně a druhý 1.5%. Kolik si zhruba nechal každý investor?",
+  "options": [
+   "8% a 8%",
+   "8.5% a 9.5%",
+   "7.5% a 6.5%",
+   "0.5% a 1.5%"
+  ],
+  "explanation": "Poplatky se strhávají z výnosu, takže 8% minus 0.5% nechá 7.5% a 8% minus 1.5% nechá 6.5%."
+ },
+ "d_costs_18": {
+  "q": "Proč záleží na poplatcích víc za 30 let než za jeden rok?",
+  "options": [
+   "Poplatky ze zákona rostou každý rok, kdy zůstáváš investovaný",
+   "Peníze ztracené na poplatcích přijdou i o celý budoucí růst",
+   "Poplatky se začnou účtovat až po deseti letech držení",
+   "Náklady se platí jednou, najednou úplně na konci"
+  ],
+  "explanation": "Každá NT zaplacená na poplatcích je NT, která už nemůže růst. Za desítky let může být ztracený růst z těch poplatků mnohem větší než poplatky samotné."
+ },
+ "d_costs_19": {
+  "q": "Akcie stojí 100 NT. Utratíš 1,000 NT a dostaneš 9.95 akcie. Co ti to říká?",
+  "options": [
+   "Cena akcie během nákupu vzrostla o 5%",
+   "Aplikace ti příkaz zaokrouhlila dolů, aby ušetřila",
+   "Za obchod ti naúčtovali 50 NT na poplatcích",
+   "Z tvých peněz odešel poplatek asi 5 NT"
+  ],
+  "explanation": "Za 1,000 NT bys koupil 10 akcií po 100 NT. Když dostaneš 9.95, znamená to, že akcie se koupily asi za 995 NT, takže zhruba 5 NT, neboli 0.5%, šlo na poplatek."
+ },
+ "d_income_10": {
+  "q": "Spořicí účet platí 6% ročně. Vložíš 1,000 NT a úrok tam necháš. Kolik tam bude přesně po dvou letech?",
+  "options": [
+   "1,060.00 NT",
+   "1,120.00 NT",
+   "1,123.60 NT",
+   "1,200.00 NT"
+  ],
+  "explanation": "První rok přidá 6% z 1,000 NT, takže dojdeš na 1,060 NT. Druhý rok přidá 6% z 1,060 NT, tedy 63.60 NT, takže zůstatek je 1,123.60 NT."
+ },
+ "d_income_11": {
+  "q": "Co je dividendový výnos akcie?",
+  "options": [
+   "Celkový zisk, který firma měla minulý rok",
+   "Roční dividenda jako procento z ceny",
+   "Počet nových akcií, které každý rok dostaneš",
+   "Růst ceny, který můžeš čekat příští rok"
+  ],
+  "explanation": "Dividendový výnos vydělí dividendy za rok cenou akcie. Dividenda 2 NT u akcie za 40 NT je výnos 5% a výnos se mění, kdykoli se změní cena."
+ },
+ "d_income_12": {
+  "q": "Podle pravidla palce se peníze zdvojnásobí zhruba za 72 vydělených jejich ročním tempem růstu. Za jak dlouho se zhruba zdvojnásobí při 8% ročně?",
+  "options": [
+   "Asi za 9 let",
+   "Asi za 6 let",
+   "Asi za 12 let",
+   "Asi za 72 let"
+  ],
+  "explanation": "72 děleno 8 je 9, takže při 8% ročně se peníze zhruba zdvojnásobí za devět let. Je to zkratka, ne přesná odpověď."
+ },
+ "d_income_13": {
+  "q": "Firma rok co rok vyplácí na dividendách víc, než vydělá. Jaké je riziko?",
+  "options": [
+   "Cena akcie má zaručeno, že bude dál růst",
+   "Akcionáři budou muset dividendy vrátit",
+   "Dividenda se může snížit, protože ji zisky nepokrývají",
+   "Firma musí příští rok svou dividendu zdvojnásobit"
+  ],
+  "explanation": "Firma může vyplácet víc, než vydělá, jen omezenou dobu, z úspor nebo z půjček. Dřív nebo později musí dividenda obvykle klesnout na to, co si podnik může dovolit."
+ },
+ "d_income_14": {
+  "q": "Co je z pohledu střadatele úrok?",
+  "options": [
+   "Poplatek, který platíš bance za to, že ti hlídá peníze",
+   "Daň z peněz uložených v bance",
+   "Peníze, které ti banka půjčí zadarmo",
+   "To, co ti banka platí za použití tvých peněz"
+  ],
+  "explanation": "Když peníze vložíš, banka je půjčí dál jiným. Úrok je její platba tobě za použití těch peněz, obvykle jako roční procento."
+ },
+ "d_income_15": {
+  "q": "Co obvykle platí dluhopis tomu, kdo ho drží?",
+  "options": [
+   "Pravidelný úrok a na konci vrácení původní částky",
+   "Podíl na zisku firmy a hlas na schůzích",
+   "Pevný růst ceny za každý rok držení",
+   "Vůbec nic, pokud emitent nezkrachuje"
+  ],
+  "explanation": "Dluhopis je půjčka firmě nebo státu. Dlužník platí úrok v pevných termínech a na konci dluhopisu vrátí původní částku, pokud nemůže platit, tak ne."
+ },
+ "d_income_16": {
+  "q": "Firma letos nevyplatila žádnou dividendu, ale ty jsi na jejích akciích stejně vydělal. Jak?",
+  "options": [
+   "Cena jejích akcií vzrostla, takže tvoje akcie mají vyšší hodnotu",
+   "Vyplatila ti úrok z akcií, které jsi držel",
+   "Na konci roku ti vrátila peníze, které jsi investoval",
+   "Poslala každému držiteli k výsledkům peněžní bonus"
+  ],
+  "explanation": "Akcie ti můžou vydělávat dvěma způsoby: dividendami a rostoucí cenou. Firma, která si zisky nechává na růst, může držitele odměnit přes cenu akcie."
+ },
+ "d_income_17": {
+  "q": "Jednoduchý úrok se platí jen z původní částky, složený i z úroků. U 1,000 NT při 10% na 3 roky, o kolik víc vyplatí složený?",
+  "options": [
+   "0 NT",
+   "10 NT",
+   "31 NT",
+   "100 NT"
+  ],
+  "explanation": "Jednoduchý úrok vyplácí 100 NT ročně, celkem 300 NT. Složený dá 100 NT, pak 110 NT, pak 121 NT, což je 331 NT, tedy o 31 NT víc."
+ },
+ "d_income_18": {
+  "q": "Jaké je hlavní nebezpečí nákupu té akcie, která má nejvyšší dividendový výnos?",
+  "options": [
+   "Akcie s vysokým výnosem jsou chráněné před poklesem ceny",
+   "Dividendy nad 5% jsou ve většině zemí zakázané",
+   "Vysoké výnosy se vyplácí v mincích, ne v hotovosti",
+   "Velmi vysoký výnos může být znamením, že se výplata sníží"
+  ],
+  "explanation": "Výnos často vypadá vysoký, protože cena akcie klesla kvůli špatné zprávě. Když pak firma dividendu sníží, držitel přijde o příjem a často i o další část ceny."
+ },
+ "d_income_19": {
+  "q": "Reinvestovat dividendy znamená za každou výplatu koupit další stejné akcie. Proč to může zrychlit růst?",
+  "options": [
+   "Reinvestované dividendy jsou osvobozené od všech daní, teď i navždy",
+   "Nové akcie příště vydělají vlastní dividendy",
+   "Firma vyplácí dvojnásobek těm, kdo reinvestují",
+   "Zamkne to cenu akcie, takže nemůže klesnout"
+  ],
+  "explanation": "Každá reinvestovaná výplata koupí akcie navíc a ty vydělávají vlastní dividendy. Časem růst staví sám na sobě, stejně jako složený úrok."
+ },
+ "d_orders_11": {
+  "q": "Co je tržní příkaz?",
+  "options": [
+   "Koupit nebo prodat za cenu, kterou si zvolíš předem",
+   "Koupit nebo prodat, až trh zavře",
+   "Koupit nebo prodat hned za nejlepší dostupnou cenu",
+   "Koupit nebo prodat celý tržní index najednou"
+  ],
+  "explanation": "Tržní příkaz se vyplní hned za nejlepší cenu dostupnou v tu chvíli. Je rychlý, ale přesnou cenu si nevybíráš."
+ },
+ "d_orders_12": {
+  "q": "Chceš koupit akcii, ale jen pokud klesne na 25 NT. Který příkaz se hodí?",
+  "options": [
+   "Tržní nákup",
+   "Limitní nákup za 25 NT",
+   "Stop-loss na 25 NT",
+   "Tržní prodej"
+  ],
+  "explanation": "Limitní nákup čeká, až cena dojde na 25 NT nebo níž, a pak koupí. Tržní nákup by se hned vyplnil za dnešní cenu."
+ },
+ "d_orders_13": {
+  "q": "Vlastníš akcii koupenou za 60 NT a chceš ji automaticky prodat, když dojde na 80 NT. Který příkaz se hodí?",
+  "options": [
+   "Stop-loss na 80 NT",
+   "Tržní nákup za 80 NT",
+   "Limitní nákup za 80 NT",
+   "Limitní prodej za 80 NT"
+  ],
+  "explanation": "Limitní prodej leží nad současnou cenou a prodá, jakmile se cena dosáhne, takže zisk zamkne. Stop-loss leží pod cenou a chrání před poklesem."
+ },
+ "d_orders_14": {
+  "q": "Proč se limitní příkaz nemusí vyplnit vůbec?",
+  "options": [
+   "Cena nikdy nedošla na tvůj limit",
+   "Aplikace po minutě příkazy zapomíná",
+   "Limitní příkazy fungují jednou ročně",
+   "Burza odmítá každý limitní příkaz"
+  ],
+  "explanation": "Limitní příkaz obchoduje jen za tvou cenu nebo lepší. Když tam trh nikdy nedojde, nic se nestane, a to je přesně ochrana, o kterou sis řekl."
+ },
+ "d_orders_15": {
+  "q": "Co znamená, když se příkaz vyplnil?",
+  "options": [
+   "Obchod proběhl za určitou cenu",
+   "Příkaz čeká ve frontě",
+   "Aplikace příkaz zrušila",
+   "Akcie dosáhla své nejvyšší ceny"
+  ],
+  "explanation": "Vyplněno znamená, že obchod proběhl: akcie teď vlastníš, nebo jsi je prodal, za cenu uvedenou v historii."
+ },
+ "d_orders_16": {
+  "q": "Zkusíš koupit 10 akcií, ale máš peníze jen na 8. Co by měla udělat dobře postavená aplikace?",
+  "options": [
+   "Koupit 10 a nechat tvůj zůstatek pod nulou",
+   "Půjčit si zbytek od jiných uživatelů",
+   "Odmítnout příkaz, nebo tě nechat ho změnit",
+   "Koupit 10 a naúčtovat ti to příští měsíc"
+  ],
+  "explanation": "Obchodní aplikace by nikdy neměla nechat zůstatek klesnout do minusu. Příkaz odmítne, nebo tě nechá ho snížit na to, na co máš."
+ },
+ "d_orders_17": {
+  "q": "Proč se ceny často prudce hýbou v prvních minutách po otevření trhu?",
+  "options": [
+   "Ceny se každé ráno nastaví na nulu",
+   "Burza každý den přidá pevný skok",
+   "Profesionálové smějí obchodovat první",
+   "Příkazy nahromaděné přes noc se setkají najednou"
+  ],
+  "explanation": "Zprávy, které přišly přes noc, se při otevření promítnou do návalu příkazů. Hodně obchodníků pár minut počká, než se ceny usadí."
+ },
+ "d_orders_18": {
+  "q": "Nastavíš obyčejný stop-loss 10% pod nákupní cenou a akcie pak hodně vzroste. Co udělá stop-loss?",
+  "options": [
+   "Sám od sebe roste spolu s cenou akcie",
+   "Zůstane, kde je, dokud ho neposuneš",
+   "Sám se zruší, jakmile jsi v zisku",
+   "Změní se na nákupní příkaz"
+  ],
+  "explanation": "Obyčejný stop-loss zůstává na úrovni, kterou sis vybral. Jestli chceš, aby šel s cenou nahoru a chránil tvoje zisky, musíš ho posunout sám."
+ },
+ "d_orders_19": {
+  "q": "Chceš prodat 5,000 akcií firmy, u které se denně zobchoduje jen pár set kusů. Jaké je riziko tržního prodeje?",
+  "options": [
+   "Aplikace odmítne prodat víc než 100 akcií",
+   "Tvůj prodej může při vyplňování stlačit cenu dolů",
+   "Cena se zmrazí, dokud se neprodá všech 5,000",
+   "Dostaneš zaplaceno nejvyšší cenu dne"
+  ],
+  "explanation": "U málo obchodované akcie nemusí být za současnou cenu dost kupujících. Velký tržní prodej se prožere čekajícími nabídkami, každou za nižší cenu."
+ },
+ "d_orders_20": {
+  "q": "Co je příkaz platný do zrušení?",
+  "options": [
+   "Příkaz, který se sám zruší na konci dne",
+   "Příkaz, který se určitě vyplní přesně za cenu, kterou jsi nastavil",
+   "Příkaz, který zůstane otevřený, dokud se nevyplní nebo ho nezrušíš",
+   "Příkaz zadaný o víkendu na pondělní otevření"
+  ],
+  "explanation": "Příkaz platný do zrušení zůstává aktivní den za dnem, dokud neproběhne nebo ho nezrušíš. Denní příkaz naopak skončí, když trh zavře."
+ },
+ "d_mindset_10": {
+  "q": "Tvoje první tři obchody vydělaly a teď máš pocit, že nemůžeš prohrát. V čem je nebezpečí?",
+  "options": [
+   "Tři výhry po sobě dokazují, že strategie opravdu funguje",
+   "Přílišná sebejistota může vést k riskantnějším sázkám",
+   "Série výher musí určitě pokračovat dál",
+   "Sebejistota snižuje poplatky, které platíš"
+  ],
+  "explanation": "Tři obchody jsou příliš málo na to, aby ukázaly dovednost, a ne štěstí. Pocit neporazitelnosti láká lidi k větším a riskantnějším sázkám právě tehdy, když toho vědí nejméně."
+ },
+ "d_mindset_11": {
+  "q": "Polovina tvé třídy kupuje stejnou akcii. Na čem by mělo u tvého vlastního rozhodnutí záležet nejvíc?",
+  "options": [
+   "Kolik kamarádů ji už koupilo",
+   "Jestli tento týden vzrostla o víc než 10%",
+   "Kdo z kamarádů ji koupil první",
+   "Jestli zapadá do tvého vlastního plánu a průzkumu"
+  ],
+  "explanation": "Popularita není důvod ke koupi: když se do akcie nahrne hodně lidí, můžou její cenu vytlačit nad to, kolik podnik stojí. Rozhoduj se podle vlastních důvodů a vlastního plánu."
+ },
+ "d_mindset_12": {
+  "q": "Proč si hodně zkušených investorů před obchodem zapíše plán?",
+  "options": [
+   "Aby jednali podle důvodů, a ne podle momentálních pocitů",
+   "Zápis zaručí, že obchod vyjde",
+   "Burza potřebuje ke každému obchodu písemný plán",
+   "Znamená to, že už nemusí platit vůbec žádné poplatky"
+  ],
+  "explanation": "V tu chvíli jsou strach a vzrušení hlasité. Plán sepsaný v klidu předem, s důvody a body pro výstup, ti dá něco lepšího, čím se řídit."
+ },
+ "d_mindset_13": {
+  "q": "Kontroluješ portfolio každých pár minut, celý den. Jaký je pravděpodobný účinek?",
+  "options": [
+   "Tvoje výnosy rostou, čím častěji se díváš",
+   "Časté kontroly snižují riziko ztráty",
+   "Malé výkyvy působí větší a tlačí tě k častějšímu obchodování",
+   "Ceny mají sklon jít tvým směrem, když je sleduješ"
+  ],
+  "explanation": "Krátkodobé ceny neustále poskakují. Sledování každého zakmitnutí udělá z běžného šumu krizi a láká tě k obchodům, které jsi neplánoval."
+ },
+ "d_mindset_14": {
+  "q": "Po velké ztrátě to chceš všechno rychle vyhrát zpátky jednou riskantní sázkou. Jak se tomu nutkání často říká?",
+  "options": [
+   "Pomstychtivé obchodování",
+   "Diverzifikace",
+   "Rebalancování",
+   "Postupné přikupování"
+  ],
+  "explanation": "Pomstychtivé obchodování je honba za ztrátou pomocí větších, uspěchaných sázek. Obvykle z jedné ztráty udělá větší; lepší je odstoupit a všechno projít."
+ },
+ "d_mindset_15": {
+  "q": "Akcie se loni zdvojnásobila a ty si myslíš, že jsi to věděl. Proč je ten pocit zavádějící?",
+  "options": [
+   "Dokazuje, že u každého obchodu máš věřit svému instinktu",
+   "Znamená, že se akcie letos zase zdvojnásobí",
+   "Ukazuje, že trh pokaždé odměňuje sebejistotu",
+   "Zpětně výsledky působí jasněji, než byly"
+  ],
+  "explanation": "Zpětný pohled dělá minulost předvídatelnou, protože si pamatujeme výsledek. Tehdy bylo možných budoucností mnoho a většina takových tušení je špatně."
+ },
+ "d_mindset_16": {
+  "q": "Proč je riskantní kopírovat obchody slavného investora týden poté, co je udělal?",
+  "options": [
+   "Slavní investoři nesmí své obchody sdílet",
+   "Kopírovat obchody někoho jiného je na většině míst nelegální",
+   "Cena se mohla pohnout dřív, než koupíš",
+   "Jejich obchody po prvním týdnu obvykle prodělávají"
+  ],
+  "explanation": "Než je obchod veřejný, ostatní často koupili taky a cena se pohnula. Navíc neznáš jejich celý plán, načasování ani to, kdy budou prodávat."
+ },
+ "d_mindset_17": {
+  "q": "Co je při investování past utopených nákladů?",
+  "options": [
+   "Držet ztrátovou akcii kvůli tomu, kolik jsi za ni už zaplatil",
+   "Prodat akcii, jakmile má i ten nejmenší zisk",
+   "Utratit na poplatcích víc, než obchod vydělá",
+   "Kupovat akcie firem, které nevyplácejí dividendu"
+  ],
+  "explanation": "Cenu, kterou jsi zaplatil, už změnit nejde, takže by neměla rozhodovat o tom, co uděláš dál. Užitečná otázka je, jestli bys akcii koupil dnes za dnešní cenu."
+ },
+ "d_mindset_18": {
+  "q": "Akcie, kterou jsi prodal, dál roste. Jaká reakce je nejužitečnější?",
+  "options": [
+   "Projít, jestli byl tvůj důvod k prodeji rozumný",
+   "Hned ji koupit zpátky a chybu napravit",
+   "Odteď přestat akcie prodávat úplně",
+   "Svalit načasování prodeje na aplikaci"
+  ],
+  "explanation": "I po dobrém rozhodnutí může přijít špatný výsledek. Zkontroluj svou úvahu: když byla rozumná, růst není chyba, za kterou se hnát; když nebyla, něco ses naučil."
+ },
+ "d_mindset_19": {
+  "q": "Na obchodu jsi ztratil 50 NT virtuálních peněz a je ti z toho zle. Jak se na to dívat zdravě?",
+  "options": [
+   "Jako na důkaz, že investování prostě není pro tebe",
+   "Jako na znamení, že trh je proti tobě zmanipulovaný",
+   "Jako na cenu za učení, když zjistíš, co se pokazilo",
+   "Jako na důvod přestat se o penězích učit"
+  ],
+  "explanation": "Ztráty potkávají každého investora. Hodnota je v tom pochopit, proč k ní došlo, a trénink s virtuálními penězi znamená, že lekce je levná."
+ },
+ "d_scams_10": {
+  "q": "Někdo na internetu nabízí, že ti za poplatek předem získá zpátky kryptoměnu, o kterou jsi přišel kvůli podvodu. Co to nejspíš je?",
+  "options": [
+   "Státní služba zřízená na pomoc obětem podvodů",
+   "Druhý podvod zaměřený na lidi, které už jednou podvedli",
+   "Běžný poplatek, který si účtuje každá burza",
+   "Vrácení peněz, které burza musí vyplatit"
+  ],
+  "explanation": "Podvody s vymáháním cílí na lidi, kteří právě přišli o peníze, protože jsou zoufalí. Skutečná pomoc, třeba policie nebo tvoje banka, nechce poplatek předem."
+ },
+ "d_scams_11": {
+  "q": "Zpráva říká, že jsi vyhrál cenu, ale musíš zaplatit malý poplatek, aby ti ji uvolnili. Co bys měl předpokládat?",
+  "options": [
+   "Je to pravé, když je poplatek pod 50 NT",
+   "Je to pravé, protože použili tvoje jméno",
+   "Je to bezpečné, když má zpráva logo",
+   "Je to podvod, skutečné ceny poplatek nepotřebují"
+  ],
+  "explanation": "Skutečná cena po tobě nikdy nechce, abys za její převzetí platil. Ten malý poplatek je ten podvod a jeho zaplacení obvykle vede k dalším žádostem."
+ },
+ "d_scams_12": {
+  "q": "Co z toho je varovné znamení, že aplikace nebo web může být falešný?",
+  "options": [
+   "Má stránku se zásadami ochrany soukromí",
+   "Chce po tobě nastavit silné heslo",
+   "Jeho webová adresa je trochu špatně napsaná",
+   "Jeho ceny se během dne mění"
+  ],
+  "explanation": "Falešné weby kopírují skutečné a používají adresy se změněným nebo přidaným písmenem. Pečlivě zkontroluj adresu, nebo si skutečnou aplikaci otevři sám, místo abys šel přes odkaz."
+ },
+ "d_scams_13": {
+  "q": "Proč by sis měl na svých účtech zapnout dvoufázové ověření?",
+  "options": [
+   "Samotné ukradené heslo pak na přihlášení nestačí",
+   "Účet se pak při každé návštěvě načítá rychleji",
+   "Zabrání cenám hýbat se proti tvým pozicím",
+   "Umožní kamarádům přihlásit se bez hesla"
+  ],
+  "explanation": "Dvoufázové ověření chce druhý důkaz, třeba kód na telefonu. I když ti někdo ukradne heslo, bez něj se dovnitř nedostane."
+ },
+ "d_scams_14": {
+  "q": "Kamarád ti napíše z nového čísla a prosí tě, ať mu urychleně pošleš peníze. Co bys měl udělat nejdřív?",
+  "options": [
+   "Ověřit si to u něj jinak, třeba zavoláním",
+   "Rychle poslat, když říká, že je to naléhavé",
+   "Poslat polovinu teď a druhou později",
+   "Odpovědět svými bankovními údaji, ať ti to může vrátit"
+  ],
+  "explanation": "Podvodníci se z nových čísel vydávají za kamarády a rodinu. Rychlý hovor nebo otázka, na kterou umí odpovědět jen ten skutečný člověk, odhalí většinu takových zpráv."
+ },
+ "d_scams_15": {
+  "q": "Kurz obchodování slibuje, že budeš za 30 dní bohatý, když zaplatíš 2,000 NT za vstup. Co je nejjasnější varovné znamení?",
+  "options": [
+   "Že si za vstup účtuje poplatek",
+   "Že se nabízí online",
+   "Slib rychlého a jistého bohatství",
+   "Že mluví o akciích"
+  ],
+  "explanation": "Spousta poctivých kurzů si účtuje poplatky a probíhá online. Tenhle prozradí jeho slib: rychlé bohatství z obchodování nemůže zaručit nikdo."
+ },
+ "d_scams_16": {
+  "q": "Co je phishing?",
+  "options": [
+   "Nákup akcie těsně předtím, než vzroste",
+   "Legální způsob, jak snížit poplatky za obchodování",
+   "Metoda těžby nových kryptomincí",
+   "Napálení tě, abys prozradil své přihlašovací údaje"
+  ],
+  "explanation": "Phishing používá falešné zprávy, weby nebo hovory, které vypadají oficiálně, aby získal tvoje hesla nebo kódy. Nejbezpečnější zvyk je nikdy se nepřihlašovat přes odkaz, který ti někdo poslal."
+ },
+ "d_scams_17": {
+  "q": "Někdo, koho jsi poznal na internetu, ti nabídne, že tě naučí obchodovat, a chce, abys vložil peníze na web, který doporučí. Co se často stane dál?",
+  "options": [
+   "Web je falešný a peníze z něj nejde vybrat",
+   "Ukáže se, že web je banka, takže peníze jsou v bezpečí",
+   "Weby doporučené kamarády vynášejí víc",
+   "Nový kamarád ti musí uhradit každou ztrátu"
+  ],
+  "explanation": "U tohoto běžného podvodu web ukazuje velké vymyšlené zisky, aby tě navnadil na větší vklady, a pak zablokuje výběry. Přátelský cizinec je součástí podvodu."
+ },
+ "d_scams_18": {
+  "q": "Proč je riskantní zveřejnit snímek obrazovky své peněženky nebo obchodního účtu?",
+  "options": [
+   "Snímky snižují hodnotu zobrazených mincí",
+   "Může prozradit údaje, které zneužijí podvodníci",
+   "Aplikace ti za to okamžitě smaže účet",
+   "Zveřejnění se počítá jako obchod na tvém účtu"
+  ],
+  "explanation": "Zůstatky, adresy a údaje o účtu říkají podvodníkům, na koho cílit a jak. Nech si je pro sebe a všechno, co sdílíš, rozmaž."
+ },
+ "d_scams_19": {
+  "q": "Příspěvek tvrdí, že slavná celebrita podporuje novou minci, a ukazuje její fotku. Co bys měl udělat?",
+  "options": [
+   "Rychle koupit, než cena začne růst",
+   "Sdílet to, ať můžou koupit i kamarádi",
+   "Brát to s rezervou a ověřit oficiální zdroje",
+   "Věřit tomu, protože fotka vypadá pravá"
+  ],
+  "explanation": "Fotky celebrit a falešná doporučení se dají snadno vyrobit. Podívej se na oficiální kanály toho člověka a pamatuj, že ani skutečné doporučení z investice bezpečnou nedělá."
+ },
+ "d_basics_21": {
+  "q": "Co vlastníš, když koupíš akcii?",
+  "options": [
+   "Půjčku, kterou jsi dal bance",
+   "Vstupenku na akce firmy",
+   "Malou část firmy",
+   "Slib pevné týdenní výplaty"
+  ],
+  "explanation": "Akcie je kousek vlastnictví firmy. Když se firmě daří, tvůj kousek může mít vyšší hodnotu."
+ },
+ "d_basics_22": {
+  "q": "Co je akciová burza?",
+  "options": [
+   "Banka, která půjčuje peníze úplně novým firmám na růst",
+   "Obchod, který prodává výrobky firem",
+   "Tržiště, kde se akcie kupují a prodávají",
+   "Úřad, který určuje zisky každé firmy"
+  ],
+  "explanation": "Akciová burza, třeba JSE, je místo, kde se párují kupující a prodávající akcií."
+ },
+ "d_basics_23": {
+  "q": "Co znamená zkratka JSE?",
+  "options": [
+   "Joint Savings Enterprise",
+   "Junior Share Exchange",
+   "Johannesburg Savings Estate",
+   "Johannesburg Stock Exchange"
+  ],
+  "explanation": "JSE je Johannesburg Stock Exchange, johannesburská burza, největší akciová burza v Africe."
+ },
+ "d_basics_24": {
+  "q": "Cena akcie vzroste z 10 NT na 12 NT. O kolik NT vzrostla?",
+  "options": [
+   "12 NT",
+   "20 NT",
+   "2 NT",
+   "1.2 NT"
+  ],
+  "explanation": "12 NT minus 10 NT je růst o 2 NT, což je zisk 20% z počáteční ceny 10 NT."
+ },
+ "d_basics_25": {
+  "q": "Kdo je akcionář?",
+  "options": [
+   "Někdo, kdo pracuje na burze",
+   "Někdo, kdo půjčuje peníze bance",
+   "Někdo, kdo určuje ceny firmy",
+   "Někdo, kdo vlastní akcie firmy"
+  ],
+  "explanation": "Každý, kdo vlastní aspoň jednu akcii firmy, je akcionář, tedy spoluvlastník té firmy."
+ },
+ "d_basics_26": {
+  "q": "Co je ETF?",
+  "options": [
+   "Druh bankovního účtu s pevným úrokem",
+   "Fond, který drží hodně akcií a obchoduje se jako jedna akcie",
+   "Druh bankovního účtu, který každý rok platí pevnou úrokovou sazbu",
+   "Daň účtovaná při každém prodeji akcie"
+  ],
+  "explanation": "Burzovně obchodovaný fond spojuje hodně akcií dohromady, takže jedním nákupem rozložíš peníze do všech."
+ },
+ "d_basics_27": {
+  "q": "Proč firmy prodávají akcie veřejnosti?",
+  "options": [
+   "Aby zaplatily měsíční mzdy zaměstnanců",
+   "Aby snížily ceny svých výrobků",
+   "Aby nemusely vytvářet žádný zisk",
+   "Aby získaly peníze na růst podnikání"
+  ],
+  "explanation": "Prodej akcií přinese peníze, které firma může použít na stavbu, nábor a rozšíření, výměnou za to, že kupujícím dá kousek vlastnictví."
+ },
+ "d_basics_28": {
+  "q": "Koupíš 4 akcie po 25 NT. Kolik utratíš, bez poplatků?",
+  "options": [
+   "29 NT",
+   "25 NT",
+   "125 NT",
+   "100 NT"
+  ],
+  "explanation": "4 akcie krát 25 NT je 100 NT."
+ },
+ "d_basics_29": {
+  "q": "Co je medvědí trh?",
+  "options": [
+   "Dlouhé období klesajících cen",
+   "Trh pro zoologické a zvířecí firmy",
+   "Den, kdy se ceny skoro nehnou",
+   "Trh otevřený jen v noci"
+  ],
+  "explanation": "Medvědí trh je dlouhý pokles cen, často o 20% nebo víc od nedávného maxima. Býčí trh je opak."
+ },
+ "d_basics_30": {
+  "q": "Co je portfolio?",
+  "options": [
+   "Jedna akcie koupená minulý týden",
+   "Všechny investice, které člověk drží",
+   "Poplatky, které si aplikace účtuje každý měsíc",
+   "Zpráva, kterou firma píše každý rok"
+  ],
+  "explanation": "Tvoje portfolio je celá sbírka toho, co vlastníš, třeba akcie, fondy, mince a hotovost."
+ },
+ "d_basics_31": {
+  "q": "Akcie stála 50 NT a teď stojí 40 NT. Šla nahoru, nebo dolů, a o kolik?",
+  "options": [
+   "Nahoru o 10 NT",
+   "Dolů o 40 NT",
+   "Dolů o 10 NT",
+   "Nahoru o 90 NT"
+  ],
+  "explanation": "Klesla z 50 NT na 40 NT, tedy o 10 NT, což je 20% z počáteční ceny."
+ },
+ "d_charts_21": {
+  "q": "Co obvykle ukazuje na cenovém grafu čára, která jde zleva doprava nahoru?",
+  "options": [
+   "Cena časem klesla",
+   "Firma přijala víc zaměstnanců",
+   "Obchodování s akcií skončilo",
+   "Cena časem vzrostla"
+  ],
+  "explanation": "Grafy vedou od staršího vlevo k novějšímu vpravo, takže čára stoupající doprava znamená, že cena šla nahoru."
+ },
+ "d_charts_22": {
+  "q": "Co na většině cenových grafů ukazuje spodní osa?",
+  "options": [
+   "Čas, třeba dny nebo měsíce",
+   "Počet zaměstnanců firmy",
+   "Ceny jiných akcií",
+   "Počet lidí, kteří se dívají"
+  ],
+  "explanation": "Vodorovná osa je čas a svislá osa je cena, takže každý bod ukazuje cenu v určitém okamžiku."
+ },
+ "d_charts_23": {
+  "q": "Co na většině grafů znamená zelená svíčka?",
+  "options": [
+   "Cena zavřela výš, než otevřela",
+   "Firma je velmi ohleduplná k přírodě",
+   "Obchodování bylo ten den zastavené",
+   "Cena klesla o víc než 10%"
+  ],
+  "explanation": "Zelená svíčka ukazuje, že zavírací cena byla v tom období nad otevírací. Červená znamená, že zavřela níž."
+ },
+ "d_charts_24": {
+  "q": "Co ukazuje horní konec tenkého knotu svíčky?",
+  "options": [
+   "Otevírací cenu toho období",
+   "Průměrnou cenu za rok",
+   "Cenu očekávanou zítra",
+   "Nejvyšší cenu v tom období"
+  ],
+  "explanation": "Tenká čára nad tělem ukazuje, jak vysoko cena došla, i když tam nezůstala."
+ },
+ "d_charts_25": {
+  "q": "Graf ukazuje ceny za jeden rok. Která část ukazuje nejnovější cenu?",
+  "options": [
+   "Úplně levý konec",
+   "Přesně prostředek",
+   "Úplně pravý konec",
+   "Spodní okraj grafu"
+  ],
+  "explanation": "Čas jde zleva doprava, takže nejnovější cena je na pravém konci čáry."
+ },
+ "d_charts_26": {
+  "q": "Graf akcie jde měsíce do strany, moc neroste ani neklesá. Co ti to říká?",
+  "options": [
+   "Její cena zůstala docela stálá",
+   "Příští týden určitě prudce vyskočí",
+   "Firma ukončila činnost",
+   "Graf přestal fungovat"
+  ],
+  "explanation": "Plochá čára znamená, že se kupující a prodávající pořád shodovali na podobných cenách. Nic jistého to neříká o tom, co přijde."
+ },
+ "d_charts_27": {
+  "q": "Co ukazuje graf 1D neboli 1 den?",
+  "options": [
+   "Jak se cena hýbala za jeden rok",
+   "Cenu v první den obchodování",
+   "Zprávy o firmě za jeden den",
+   "Jak se cena hýbala během jednoho dne"
+  ],
+  "explanation": "Tlačítka grafu jako 1D, 1M a 1Y vybírají zobrazené období, od jednoho dne až po rok nebo víc."
+ },
+ "d_charts_28": {
+  "q": "Graf akcie má za jeden den velký skok nahoru a hned zpátky dolů. Jaký je rozumný první krok?",
+  "options": [
+   "Hledat zprávy, které by to mohly vysvětlit",
+   "Hned koupit, kolik jen můžeš",
+   "Předpokládat, že graf je rozbitý",
+   "Najednou prodat všechno, co vlastníš"
+  ],
+  "explanation": "Náhlý skok má obvykle příčinu, třeba zprávu nebo nával obchodů. Než se rozhodneš, zjisti proč."
+ },
+ "d_charts_29": {
+  "q": "Může ti cenový graf s jistotou říct, kam akcie půjde dál?",
+  "options": [
+   "Ano, když čára jde nahoru",
+   "Ne, ukazuje jen, kde cena byla",
+   "Ano, když se podíváš dost daleko do minulosti",
+   "Ano, když je graf zelený"
+  ],
+  "explanation": "Grafy zaznamenávají minulost. Vzory ti můžou pomoct přemýšlet, ale žádný graf nemůže slíbit budoucnost."
+ },
+ "d_charts_30": {
+  "q": "Akcie šla z 20 NT na 30 NT. Jaký je to procentní zisk?",
+  "options": [
+   "10%",
+   "50%",
+   "30%",
+   "150%"
+  ],
+  "explanation": "Růst je 10 NT a 10 NT je polovina počáteční ceny 20 NT, takže jde o zisk 50%."
+ },
+ "d_charts_31": {
+  "q": "Proč lidé porovnávají týdenní (1 týden) a roční (1 rok) graf stejné akcie?",
+  "options": [
+   "Protože graf za 1 týden je vždycky špatně",
+   "Aby viděli krátkodobé pohyby v širších souvislostech",
+   "Aby zjistili zisky firmy",
+   "Protože roční graf se aktualizuje častěji než ostatní"
+  ],
+  "explanation": "Krátký graf ukazuje nedávné zakmitnutí, dlouhý graf ukazuje celkový směr. Pohled na oba zabrání tomu, aby jeden špatný týden vypadal jako katastrofa."
+ },
+ "d_risk_21": {
+  "q": "Co znamená diverzifikovat investice?",
+  "options": [
+   "Dát všechny peníze do své oblíbené akcie",
+   "Investovat jen do firem z jedné země",
+   "Rozložit peníze do různých investic",
+   "Každý den dokola kupovat a prodávat stejnou akcii"
+  ],
+  "explanation": "Diverzifikovat znamená nedávat všechna vejce do jednoho košíku, aby jedna špatná investice nepotopila všechno."
+ },
+ "d_risk_22": {
+  "q": "Může cena akcie klesat stejně jako růst?",
+  "options": [
+   "Ne, akcie časem jen rostou",
+   "Ne, burza zasáhne a zastaví pokles cen",
+   "Ano, ceny akcií můžou klesat i růst",
+   "Jen o víkendech, když jsou trhy zavřené"
+  ],
+  "explanation": "Ceny akcií se hýbou oběma směry. Každý, kdo investuje, by měl být připravený na poklesy i růsty."
+ },
+ "d_risk_23": {
+  "q": "Dáš 100 NT do jedné akcie a ta spadne na nulu. Kolik ztratíš?",
+  "options": [
+   "50 NT",
+   "0 NT",
+   "200 NT",
+   "100 NT"
+  ],
+  "explanation": "Když akcie ztratí veškerou hodnotu, ztratíš, co jsi vložil, tady 100 NT, ale nic víc."
+ },
+ "d_risk_24": {
+  "q": "Co je obvykle riskantnější držet: jednu malou firmu, nebo fond 100 velkých firem?",
+  "options": [
+   "Fond 100 velkých firem",
+   "Jsou vždy přesně stejně riskantní",
+   "Jednu malou firmu",
+   "Ani jedno nenese žádné riziko"
+  ],
+  "explanation": "Jedna malá firma může úplně zkrachovat. Fond rozloží tvoje peníze do mnoha firem, takže jeden krach bolí mnohem méně."
+ },
+ "d_risk_25": {
+  "q": "Jaké je rozumné pravidlo pro peníze, které investuješ do akcií?",
+  "options": [
+   "Pokaždé investovat všechny své úspory",
+   "Půjčit si, abys mohl investovat víc",
+   "Investovat peníze odložené na placení účtů",
+   "Investovat jen peníze, které brzy nebudeš potřebovat"
+  ],
+  "explanation": "Akcie můžou nějakou dobu klesat, tak použij peníze, které můžeš nechat investované a nebudeš je potřebovat na běžné výdaje."
+ },
+ "d_risk_26": {
+  "q": "S čím ti pomáhá stop-loss příkaz?",
+  "options": [
+   "Zajistit, aby akcie, kterou držíš, vždycky rostla",
+   "Vyhnout se všem poplatkům za obchodování",
+   "Koupit akcie dřív než kdokoli jiný",
+   "Omezit, kolik ztratíš, když cena klesne"
+  ],
+  "explanation": "Stop-loss automaticky prodá, když cena klesne na úroveň, kterou sis vybral, a tím pomáhá ztrátu omezit."
+ },
+ "d_risk_27": {
+  "q": "Tvoje portfolio za jeden den klesne o 5%. Jaký je nejklidnější první krok?",
+  "options": [
+   "Pro jistotu najednou všechno prodat",
+   "Hned si půjčit, abys mohl koupit mnohem víc",
+   "Smazat aplikaci a už se nikdy nedívat",
+   "Zkontrolovat, jestli se tvůj plán opravdu změnil"
+  ],
+  "explanation": "Denní poklesy jsou normální. Než začneš jednat podle pocitu, zeptej se, jestli se změnilo něco důležitého."
+ },
+ "d_risk_28": {
+  "q": "Kamarád tvrdí, že na nějaké investici nejde prodělat. Co si o tom myslet?",
+  "options": [
+   "Musí to být pravda, když to říká kamarád",
+   "Prodělat se dá jen na drahých investicích",
+   "Každá investice nese nějaké riziko",
+   "Ztráty potkávají jen začátečníky"
+  ],
+  "explanation": "Žádná skutečná investice není bez rizika. Tvrzení, že nemůžeš prodělat, je důvod být opatrnější, ne méně."
+ },
+ "d_risk_29": {
+  "q": "Proč by někdo mohl držet akcie i hotovost?",
+  "options": [
+   "Aby pokles akcií nezasáhl všechno",
+   "Protože hotovost vždy vydělává víc než akcie",
+   "Protože akcie se nedají prodat za hotovost",
+   "Protože obojí vyžaduje zákon"
+  ],
+  "explanation": "Kombinace akcií a hotovosti znamená, že pokles akciového trhu zasáhne jen část tvých peněz."
+ },
+ "d_risk_30": {
+  "q": "Držíš 5 akcií, každou v hodnotě 100 NT. Jedna klesne na 50 NT. Kolik máš teď celkem?",
+  "options": [
+   "500 NT",
+   "250 NT",
+   "400 NT",
+   "450 NT"
+  ],
+  "explanation": "Čtyři akcie mají pořád hodnotu 100 NT každá, tedy 400 NT, plus 50 NT za tu, která klesla, dohromady 450 NT."
+ },
+ "d_risk_31": {
+  "q": "Co znamená, když lidé o akcii říkají, že je volatilní?",
+  "options": [
+   "Její cena se nikdy nemění",
+   "Její cena hodně skáče nahoru a dolů",
+   "Má zaručený růst",
+   "Vyplácí velkou dividendu"
+  ],
+  "explanation": "Volatilní akcie hodně kolísá v ceně. To může přinést větší zisky, ale i větší ztráty."
+ },
+ "d_crypto_21": {
+  "q": "Co je Bitcoin?",
+  "options": [
+   "Zlatá mince uložená v bankovním trezoru",
+   "Akcie jedné z velkých amerických technologických firem",
+   "Digitální měna, která běží na blockchainu",
+   "Druh kreditní karty od banky"
+  ],
+  "explanation": "Bitcoin je první a nejznámější kryptoměna, zaznamenávaná na veřejném blockchainu, ne bankou."
+ },
+ "d_crypto_22": {
+  "q": "K čemu slouží kryptopeněženka?",
+  "options": [
+   "K držení klíčů, které ovládají tvoje mince",
+   "K bezpečnému uložení papírových peněz doma",
+   "K placení za akcie na JSE",
+   "K bezpečnému uchování údajů platební karty pro nákupy online"
+  ],
+  "explanation": "Peněženka drží klíče, které ti umožní posílat a přijímat mince. Kdo drží klíče, ovládá mince."
+ },
+ "d_crypto_23": {
+  "q": "Kdo určuje cenu Bitcoinu?",
+  "options": [
+   "Vláda jedné konkrétní země",
+   "Jedna firma, která ho vlastní",
+   "Kupující a prodávající na trhu",
+   "Banka, která ho vytvořila"
+  ],
+  "explanation": "Stejně jako u akcie určuje cenu mince to, kolik kupující zaplatí a kolik prodávající přijmou."
+ },
+ "d_crypto_24": {
+  "q": "Jak se obvykle hýbou ceny kryptoměn ve srovnání s akciemi velkých firem?",
+  "options": [
+   "Kolísají nahoru a dolů mnohem víc",
+   "Skoro se nehýbou",
+   "Hýbou se úplně stejně",
+   "Hýbou se jen jednou za měsíc"
+  ],
+  "explanation": "Ceny kryptoměn můžou za jediný den hodně vzrůst nebo klesnout, a proto jsou rizikovější."
+ },
+ "d_crypto_25": {
+  "q": "Dá se potvrzený převod kryptoměny normálně zrušit?",
+  "options": [
+   "Ano, zavoláním na zákaznickou linku sítě",
+   "Ano, když síť kontaktuješ do 30 dní od odeslání",
+   "Ano, když toho člověka hezky poprosíš",
+   "Ne, po potvrzení se nedá vrátit"
+  ],
+  "explanation": "Kryptoměny nemají žádnou centrální banku, která by platbu vrátila, takže před odesláním vždycky dvakrát zkontroluj adresu."
+ },
+ "d_crypto_26": {
+  "q": "Co je blockchain?",
+  "options": [
+   "Řetěz, který zamyká bankovní trezor",
+   "Seznam zakázaných kryptomincí",
+   "Sdílený záznam transakcí, který vede mnoho počítačů",
+   "Druh stroje, který se používá k těžbě nových kryptomincí"
+  ],
+  "explanation": "Blockchain je záznam zkopírovaný na mnoho počítačů, a proto je pro kohokoli velmi těžké měnit staré zápisy."
+ },
+ "d_crypto_27": {
+  "q": "Někdo po tobě chce tajnou seed frázi tvé peněženky, aby ti pomohl. Co bys měl udělat?",
+  "options": [
+   "Poslat ji, když vypadá přátelsky",
+   "Pro jistotu poslat polovinu",
+   "Odmítnout a nikdy ji nesdílet",
+   "Zveřejnit ji, aby ji ostatní mohli zkontrolovat"
+  ],
+  "explanation": "Kdokoli s tvou seed frází ti může vzít mince. Žádný skutečný pomocník ji nikdy nepotřebuje."
+ },
+ "d_crypto_28": {
+  "q": "Bitcoin vzroste ze 100,000 NT na 110,000 NT. O kolik procent vzrostl?",
+  "options": [
+   "1%",
+   "11%",
+   "10%",
+   "110%"
+  ],
+  "explanation": "Růst je 10,000 NT, což je desetina ze 100,000 NT, tedy 10%."
+ },
+ "d_crypto_29": {
+  "q": "Co je Ethereum?",
+  "options": [
+   "Blockchainová síť s vlastní mincí Ether",
+   "Banka, která uchovává jen Bitcoin",
+   "Akcie kotovaná na JSE",
+   "Pravidlo, které omezuje ceny kryptoměn"
+  ],
+  "explanation": "Ethereum je blockchain, na kterém můžou běžet programy, a Ether je mince, která se na něm používá."
+ },
+ "d_crypto_30": {
+  "q": "Jsou kryptomince kryté státem jako normální měna?",
+  "options": [
+   "Ano, každá jednotlivá mince je krytá zlatem v trezoru",
+   "Většina není krytá žádným státem",
+   "Ano, kryje je Organizace spojených národů",
+   "Ano, každá země kryje svou vlastní minci"
+  ],
+  "explanation": "Většinu kryptoměn nevydává ani nechrání žádný stát, a to je jeden z důvodů, proč jejich ceny tolik kolísají."
+ },
+ "d_crypto_31": {
+  "q": "S čím můžeš v aplikaci obchodovat za svoje virtuální NT?",
+  "options": [
+   "Se skutečnými mincemi, které si můžeš vybrat",
+   "S dárkovými kartami z kryptoobchodů",
+   "Cvičné obchody s mincemi a akciemi, bez skutečných peněz",
+   "S akciemi samotné aplikace NoobTrader"
+  ],
+  "explanation": "NT jsou virtuální peníze na učení. Obchody tady trénují skutečná rozhodnutí, aniž bys riskoval skutečné peníze."
+ },
+ "d_costs_20": {
+  "q": "Co je poplatek za obchod?",
+  "options": [
+   "Peníze, které ti firma každý rok vyplácí",
+   "Částka, kterou zaplatíš při každém nákupu nebo prodeji",
+   "Úrok, který tvoje úspory vydělají každý měsíc",
+   "Odměna od aplikace za dlouhé držení akcií"
+  ],
+  "explanation": "Většina platforem si účtuje poplatek za každý obchod. Je to náklad navíc k ceně akcií."
+ },
+ "d_costs_21": {
+  "q": "Obchod stojí na poplatcích 1 NT a ty uděláš 10 obchodů. Kolik zaplatíš na poplatcích?",
+  "options": [
+   "1 NT",
+   "10 NT",
+   "11 NT",
+   "100 NT"
+  ],
+  "explanation": "10 obchodů po 1 NT je 10 NT na poplatcích."
+ },
+ "d_costs_22": {
+  "q": "Proč může být spousta malých obchodů drahá?",
+  "options": [
+   "Malé obchody se daní dvojnásobnou sazbou",
+   "Aplikace blokuje zisky z malých obchodů",
+   "Ceny rostou při každém tvém obchodu",
+   "Poplatky se sčítají u každého jednotlivého obchodu"
+  ],
+  "explanation": "Každý obchod něco stojí, takže časté obchodování ti může ukusovat peníze, i když se ceny nehýbou."
+ },
+ "d_costs_23": {
+  "q": "Poplatek je 1% z obchodu. Koupíš akcie za 300 NT. Jaký je poplatek?",
+  "options": [
+   "1 NT",
+   "3 NT",
+   "30 NT",
+   "0.30 NT"
+  ],
+  "explanation": "Jedno procento z 300 NT jsou 3 NT."
+ },
+ "d_costs_24": {
+  "q": "Koupíš akcii a hned ji prodáš za stejnou cenu. Proč skončíš s méně penězi?",
+  "options": [
+   "Zaplatil jsi poplatky při nákupu i prodeji",
+   "Cena akcie po tvém nákupu vždycky klesne",
+   "Aplikace si z každého prodeje nechá polovinu",
+   "Akcie ztrácí hodnotu, dokud je držíš"
+  ],
+  "explanation": "Nákup i prodej stojí každý poplatek, takže cesta tam a zpátky za stejnou cenu tě nechá o kousek chudším."
+ },
+ "d_costs_25": {
+  "q": "Co při obchodování znamená spread?",
+  "options": [
+   "Celkový počet akcií, které firma vydala veřejnosti",
+   "Poplatek účtovaný jednou ročně z úspor",
+   "Rozdíl mezi nákupní a prodejní cenou",
+   "Jak daleko se cena za měsíc pohnula"
+  ],
+  "explanation": "Obvykle kupuješ kousek nad a prodáváš kousek pod střední cenou. Ten rozdíl, spread, je skrytý náklad."
+ },
+ "d_costs_26": {
+  "q": "Dvě aplikace nabízejí stejné akcie. Jedna si účtuje 0.1% za obchod a druhá 1%. Která je levnější?",
+  "options": [
+   "Ta, co si účtuje 0.1%",
+   "Ta, co si účtuje 1%",
+   "Stojí úplně stejně",
+   "Z poplatků se to nedá poznat"
+  ],
+  "explanation": "0.1% je desetina z 1%, takže za stejný obchod si první aplikace vezme mnohem méně."
+ },
+ "d_costs_27": {
+  "q": "Za nákup akcie zaplatíš 2 NT a za prodej 2 NT. O kolik musí cena vzrůst, abys byl aspoň na nule?",
+  "options": [
+   "Vůbec, na poplatcích nezáleží",
+   "Dost na pokrytí 4 NT na poplatcích",
+   "Přesně o 2 NT",
+   "Dost na zdvojnásobení tvých peněz"
+  ],
+  "explanation": "Oba poplatky dohromady stojí 4 NT, takže akcie musí získat na hodnotě aspoň 4 NT, než něco vyděláš."
+ },
+ "d_costs_28": {
+  "q": "Proč se vyplatí zkontrolovat poplatky, než si vybereš, kde obchodovat?",
+  "options": [
+   "Vyšší poplatky vždy znamenají lepší akcie",
+   "Nižší poplatky nechají víc tvých peněz investovaných",
+   "Na poplatcích záleží jen velmi bohatým lidem",
+   "Poplatky jsou úplně stejné v každé obchodní aplikaci"
+  ],
+  "explanation": "Poplatky jdou přímo z tvých peněz. Za mnoho obchodů a let udělají nižší náklady skutečný rozdíl."
+ },
+ "d_costs_29": {
+  "q": "Fond si účtuje 0.5% ročně. Máš v něm 1,000 NT. Kolik to zhruba dělá za rok?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "50 NT",
+   "500 NT"
+  ],
+  "explanation": "Půl procenta z 1,000 NT je 5 NT ročně."
+ },
+ "d_costs_30": {
+  "q": "Stojí dlouhé držení akcie obvykle víc na poplatcích za obchod než každodenní obchodování?",
+  "options": [
+   "Ne, denní obchodování stojí na poplatcích mnohem víc",
+   "Ano, držení je vždycky o dost dražší",
+   "Ano, poplatky rostou, čím déle držíš",
+   "Obojí stojí přesně stejně"
+  ],
+  "explanation": "Poplatky za obchod platíš, když kupuješ a prodáváš. Každodenní obchodování znamená platit je znovu a znovu."
+ },
+ "d_income_20": {
+  "q": "Co je dividenda?",
+  "options": [
+   "Poplatek, který platíš za nákup akcie",
+   "Podíl na zisku, který firma vyplácí akcionářům",
+   "Půjčka, kterou banka dá firmě, aby mohla vyrůst",
+   "Růst ceny akcie"
+  ],
+  "explanation": "Když firma vydělá, může část zisku vyplatit akcionářům jako dividendu."
+ },
+ "d_income_21": {
+  "q": "Firma vyplácí dividendu 2 NT na akcii. Vlastníš 10 akcií. Kolik dostaneš?",
+  "options": [
+   "20 NT",
+   "2 NT",
+   "12 NT",
+   "200 NT"
+  ],
+  "explanation": "2 NT za každou z tvých 10 akcií je 20 NT."
+ },
+ "d_income_22": {
+  "q": "Co je složené úročení?",
+  "options": [
+   "Vydělávání úroku i ze svého úroku",
+   "Úrok vyplacený jen jednou za život",
+   "Poplatek za předčasný výběr peněz",
+   "Úrok, který je každý rok menší"
+  ],
+  "explanation": "Při složeném úročení se úrok, který vyděláš, přidá k zůstatku a pak vydělává úrok taky."
+ },
+ "d_income_23": {
+  "q": "Ušetříš 100 NT s úrokem 10% ročně. Kolik na úroku vyděláš za první rok?",
+  "options": [
+   "10 NT",
+   "1 NT",
+   "100 NT",
+   "110 NT"
+  ],
+  "explanation": "10% ze 100 NT je 10 NT, takže po roce bys měl 110 NT."
+ },
+ "d_income_24": {
+  "q": "Proč tolik pomáhá začít spořit brzy?",
+  "options": [
+   "Banky platí mladším lidem víc",
+   "Tvoje peníze mají víc let na růst",
+   "Ceny jsou pro mladé střadatele nižší",
+   "Úspory po 30 letech věku přestanou růst"
+  ],
+  "explanation": "Složené úročení potřebuje čas. Čím dřív začneš, tím víc let mají tvoje peníze na to, aby stavěly samy na sobě."
+ },
+ "d_income_25": {
+  "q": "Vyplácejí dividendy všechny firmy?",
+  "options": [
+   "Ne, hodně si jich nechává zisky na růst",
+   "Ano, zákon je k tomu nutí všechny",
+   "Ano, každý měsíc bez výjimky",
+   "Jen firmy, které prodělávají"
+  ],
+  "explanation": "Některé firmy vyplácejí dividendy, jiné reinvestují zisky do růstu. Ani jedna volba není vždycky lepší."
+ },
+ "d_income_26": {
+  "q": "Co je spořicí účet?",
+  "options": [
+   "Účet na nákup akcií na JSE",
+   "Půjčka, kterou splácíš každý měsíc",
+   "Peněženka pro bezpečné uložení kryptomincí",
+   "Bankovní účet, který ti platí úrok z tvých peněz"
+  ],
+  "explanation": "Spořicí účet drží tvoje peníze v bance a platí úrok, obvykle s velmi nízkým rizikem."
+ },
+ "d_income_27": {
+  "q": "Rok šetříš každý měsíc 50 NT. Kolik máš ušetřeno, bez úroků?",
+  "options": [
+   "50 NT",
+   "500 NT",
+   "600 NT",
+   "650 NT"
+  ],
+  "explanation": "50 NT krát 12 měsíců je 600 NT."
+ },
+ "d_income_28": {
+  "q": "Co se obvykle stane s cenou akcie v den, kdy přestane nést nárok na dividendu?",
+  "options": [
+   "Hned se zdvojnásobí",
+   "Zůstane úplně stejná",
+   "Často klesne zhruba o dividendu",
+   "Obchodování s ní se zastaví"
+  ],
+  "explanation": "Nový kupující už tu výplatu nedostane, takže cena obvykle klesne zhruba o výši dividendy."
+ },
+ "d_income_29": {
+  "q": "Co za mnoho let zvětší peníze rychleji, když je všechno ostatní stejné: 5% ročně, nebo 8% ročně?",
+  "options": [
+   "5% ročně",
+   "Rostou stejně",
+   "Záleží na dni, kdy začneš",
+   "8% ročně"
+  ],
+  "explanation": "Vyšší roční tempo růstu se skládá rychleji a rozdíl je každý rok větší."
+ },
+ "d_income_30": {
+  "q": "Co znamená reinvestovat dividendu?",
+  "options": [
+   "Utratit ji za něco, co jsi chtěl už delší dobu",
+   "Vrátit ji firmě",
+   "Nechat ji mimo svůj účet",
+   "Koupit za ni další stejné akcie"
+  ],
+  "explanation": "Reinvestování promění každou dividendu na další akcie, které pak můžou vyplácet vlastní dividendy."
+ },
+ "d_orders_21": {
+  "q": "Co znamená koupit akcii?",
+  "options": [
+   "Půjčit peníze burze",
+   "Zaplatit peníze za vlastnictví části firmy",
+   "Prodat část firmy, kterou vlastníš",
+   "Zaplatit firmě, aby přestala obchodovat"
+  ],
+  "explanation": "Nákupem akcie vyměníš své peníze za kousek vlastnictví té firmy."
+ },
+ "d_orders_22": {
+  "q": "Co znamená prodat akcii?",
+  "options": [
+   "Koupit další akcie stejné firmy",
+   "Půjčit tu akcii nějaké bance",
+   "Vrátit akcii úplně zadarmo",
+   "Vyměnit svou akcii za peníze"
+  ],
+  "explanation": "Prodejem předáš svou akcii kupujícímu výměnou za peníze za dohodnutou cenu."
+ },
+ "d_orders_23": {
+  "q": "Kdy je JSE normálně otevřená pro obchodování?",
+  "options": [
+   "Ve všední dny přes den",
+   "Každý den v roce, celou noc",
+   "Jen o víkendech",
+   "Jen o státních svátcích"
+  ],
+  "explanation": "JSE obchoduje od pondělí do pátku během jihoafrické pracovní doby a o víkendech a státních svátcích je zavřená."
+ },
+ "d_orders_24": {
+  "q": "Zadáš příkaz, když je trh zavřený. Kdy se může vyplnit?",
+  "options": [
+   "Hned, v noci",
+   "Nikdy, smaže se",
+   "Až o příštím víkendu",
+   "Až trh zase otevře"
+  ],
+  "explanation": "Příkazy zadané mimo obchodní hodiny čekají, až trh znovu otevře, a teprve pak můžou proběhnout."
+ },
+ "d_orders_25": {
+  "q": "Co je limitní příkaz?",
+  "options": [
+   "Příkaz, který omezuje, kolik akcií existuje",
+   "Příkaz obchodovat jen za tebou zvolenou cenu nebo lepší",
+   "Příkaz, který se musí hned vyplnit za jakoukoli cenu",
+   "Příkaz, který můžeš zadat jednou ročně"
+  ],
+  "explanation": "Limitní příkaz určuje nejhorší cenu, kterou přijmeš. Obchod proběhne, jen když trh na tu cenu dojde."
+ },
+ "d_orders_26": {
+  "q": "Který typ příkazu se vyplní nejrychleji?",
+  "options": [
+   "Limitní příkaz daleko od ceny",
+   "Tržní příkaz",
+   "Stop-loss, který se ještě nespustil",
+   "Příkaz zadaný o víkendu"
+  ],
+  "explanation": "Tržní příkaz obchoduje hned za nejlepší dostupnou cenu, takže se vyplní nejrychleji."
+ },
+ "d_orders_27": {
+  "q": "Vlastníš 10 akcií a chceš 4 prodat. Kolik ti jich zbude?",
+  "options": [
+   "4 akcie",
+   "6 akcií",
+   "14 akcií",
+   "10 akcií"
+  ],
+  "explanation": "10 akcií minus 4, které prodáš, je 6."
+ },
+ "d_orders_28": {
+  "q": "Můžeš při běžném obchodování v aplikaci prodat akcii, kterou nevlastníš?",
+  "options": [
+   "Ano, kolik jen chceš",
+   "Ne, prodáš jen akcie, které držíš",
+   "Ano, ale jen v pátek",
+   "Ano, ale jen když cena akcie zrovna klesá"
+  ],
+  "explanation": "Při běžném obchodování můžeš prodat jen to, co vlastníš. Aplikace odmítne prodej větší než tvoje pozice."
+ },
+ "d_orders_29": {
+  "q": "Co je tvoje historie příkazů?",
+  "options": [
+   "Celá cenová historie každé akcie kotované na JSE",
+   "Seznam firem na JSE",
+   "Seznam obchodů a příkazů, které jsi udělal",
+   "Zprávy o akcii, kterou vlastníš"
+  ],
+  "explanation": "Tvoje historie ukazuje každý nákup a prodej s cenou a poplatkem, takže si můžeš zkontrolovat, co jsi udělal."
+ },
+ "d_orders_30": {
+  "q": "Chceš koupit akcii hned, ať je přesná cena jakákoli. Který příkaz se hodí?",
+  "options": [
+   "Limitní příkaz",
+   "Tržní příkaz",
+   "Stop-loss příkaz",
+   "Žádný příkaz není potřeba"
+  ],
+  "explanation": "Tržní příkaz koupí hned za aktuální nejlepší cenu, což se hodí, když ti záleží víc na rychlosti než na přesné ceně."
+ },
+ "d_orders_31": {
+  "q": "Proč bys měl před potvrzením obchodu zkontrolovat cenu a počet akcií?",
+  "options": [
+   "Protože obchody se dají kdykoli vrátit",
+   "Protože aplikace to později změní",
+   "Abys měl jistotu, že obchoduješ to, co jsi chtěl",
+   "Protože ceny se nikdy nemění"
+  ],
+  "explanation": "Rychlá kontrola zachytí chyby, třeba nulu navíc, dřív než tě budou něco stát."
+ },
+ "d_mindset_20": {
+  "q": "Jaký je dobrý důvod koupit akcii?",
+  "options": [
+   "Někdo, koho sleduješ na internetu, řekl, že brzy poroste",
+   "Rozumíš firmě a zapadá do tvého plánu",
+   "Má nejlepší logo",
+   "Kamarád ji včera koupil"
+  ],
+  "explanation": "Dobrá rozhodnutí vychází z tvých vlastních důvodů a plánu, ne z humbuku nebo z toho, co dělají ostatní."
+ },
+ "d_mindset_21": {
+  "q": "Proč je při investování užitečná trpělivost?",
+  "options": [
+   "Dobré investice můžou růst roky",
+   "Ceny se hýbou jen jednou ročně",
+   "Trpěliví lidé neplatí poplatky",
+   "Aplikace odměňuje čekání akciemi zdarma"
+  ],
+  "explanation": "Ceny akcií krátkodobě poskakují. Investoři, kteří umí čekat, často dají svým investicím čas vyrůst."
+ },
+ "d_mindset_22": {
+  "q": "Jsi hodně nadšený a chceš hned teď dát všechny svoje NT do jedné akcie. Co bys měl udělat?",
+  "options": [
+   "Jednat rychle, než pocit vyprchá",
+   "Půjčit si další NT a přidat je",
+   "Zastavit se a nejdřív to promyslet",
+   "Říct všem, ať udělají totéž"
+  ],
+  "explanation": "Silné nadšení je signál zpomalit, ne spěchat. Rozhodnutí udělaná v klidu bývají lepší."
+ },
+ "d_mindset_23": {
+  "q": "Co je při investování FOMO?",
+  "options": [
+   "Strach, že něco propásneš, tak naskočíš jako ostatní",
+   "Typ příkazu, který vše prodá okamžitě",
+   "Poplatek účtovaný za rychlé obchody",
+   "Způsob, jak měřit zisky nějaké firmy"
+  ],
+  "explanation": "FOMO tlačí lidi kupovat jen proto, že cena roste a ostatní se přidávají, často blízko vrcholu."
+ },
+ "d_mindset_24": {
+  "q": "Je normální mít nějaké ztrátové obchody?",
+  "options": [
+   "Ne, dobří investoři nikdy neprodělají",
+   "Ne, ztráty znamenají, že v aplikaci musí být něco rozbité",
+   "O peníze přicházejí jen začátečníci",
+   "Ano, každý investor má ztrátové obchody"
+  ],
+  "explanation": "I ti nejlepší investoři na některých obchodech prodělají. Záleží na tom, jak ztráty zvládáš a co se z nich naučíš."
+ },
+ "d_mindset_25": {
+  "q": "Proč pomáhá zapsat si krátkou poznámku, proč jsi který obchod udělal?",
+  "options": [
+   "Protože aplikace obchody bez poznámky maže",
+   "Protože poznámky dělají akcie dražšími",
+   "Protože to vyžaduje zákon",
+   "Abys se mohl učit z toho, co fungovalo a co ne"
+  ],
+  "explanation": "Zápis důvodů ti umožní ohlédnout se a zjistit, které nápady fungovaly, takže se časem zlepšuješ."
+ },
+ "d_mindset_26": {
+  "q": "Akcie, kterou vlastníš, dnes klesne o 3%. Jaká reakce je obvykle nejrozumnější?",
+  "options": [
+   "Zpanikařit a prodat všechno, co vlastníš",
+   "Koupit, kolik můžeš, za půjčené peníze",
+   "Zůstat v klidu, malé denní poklesy jsou normální",
+   "Navždy přestat investovat"
+  ],
+  "explanation": "Ceny se hýbou každý den. Malý pokles je zřídka důvod měnit rozumný plán."
+ },
+ "d_mindset_27": {
+  "q": "Proč je trénink s virtuálními penězi užitečný?",
+  "options": [
+   "Virtuální zisky se dají z aplikace vybrat jako skutečné peníze",
+   "Můžeš se učit z chyb, aniž bys přišel o skutečné peníze",
+   "Virtuální obchody vždycky vydělají",
+   "Můžeš přeskočit učení základů"
+  ],
+  "explanation": "Trénink ti umožní zkoušet nápady a bezpečně dělat chyby, takže budeš líp připravený, kdybys někdy investoval doopravdy."
+ },
+ "d_mindset_28": {
+  "q": "Kamarád na nějaké minci hodně vydělal. Znamená to, že vyděláš i ty, když ji teď koupíš?",
+  "options": [
+   "Ano, poroste dál pro všechny",
+   "Ano, když koupíš víc než on",
+   "Ne, minulé zisky neslibují budoucí",
+   "Ano, protože kamarádi sdílejí štěstí"
+  ],
+  "explanation": "Než se o velkém zisku doslechneš, cena už může být vysoko. To, co se stalo dřív, není žádný slib toho, co přijde."
+ },
+ "d_mindset_29": {
+  "q": "Co znamená mít dlouhodobý pohled?",
+  "options": [
+   "Kontrolovat ceny každých pár minut",
+   "Prodat, jakmile je tam jakýkoli zisk",
+   "Kupovat jen akcie, které dnes vzrostly nejvíc",
+   "Přemýšlet o tom, jak si investice vede za roky"
+  ],
+  "explanation": "Dlouhodobý pohled se dívá za denní šum, na to, jak by investice mohla růst za mnoho let."
+ },
+ "d_mindset_30": {
+  "q": "Nerozumíš tomu, jak firma vydělává peníze. Jaká volba je rozumná?",
+  "options": [
+   "Stejně ji koupit, protože je populární",
+   "Než do ní investuješ, zjistit víc",
+   "Dát do ní všechny peníze najednou",
+   "Věřit prvnímu komentáři, který si přečteš"
+  ],
+  "explanation": "Když nedokážeš vysvětlit, jak podnik vydělává, těžko posoudíš, jestli jeho cena dává smysl."
+ },
+ "d_scams_20": {
+  "q": "Co bys měl udělat, když po tobě někdo chce heslo, i když tvrdí, že je z aplikace?",
+  "options": [
+   "Sdílet ho, když zní oficiálně",
+   "Sdílet ho jen e-mailem",
+   "Sdílet ho, když zná tvoje jméno",
+   "Nikdy ho s nikým nesdílet"
+  ],
+  "explanation": "Skuteční zaměstnanci tvoje heslo nikdy nepotřebují. Kdo o něj žádá, snaží se dostat do tvého účtu."
+ },
+ "d_scams_21": {
+  "q": "Co dělá heslo silným?",
+  "options": [
+   "Tvoje jméno a datum narození",
+   "Slovo heslo s 1 na konci",
+   "Dlouhá směs slov, čísel a symbolů",
+   "Stejné heslo, jaké už používáš na všech ostatních účtech"
+  ],
+  "explanation": "Dlouhá, neobvyklá hesla se těžko hádají. Na každý účet používej jiné."
+ },
+ "d_scams_22": {
+  "q": "Nabídka slibuje, že ti za týden bez rizika zdvojnásobí peníze. Co to nejspíš je?",
+  "options": [
+   "Skvělá spořicí nabídka banky",
+   "Běžný výnos akciového trhu",
+   "Státní spořicí program",
+   "Podvod"
+  ],
+  "explanation": "Žádná poctivá investice nemůže slíbit rychlé zdvojnásobení peněz bez rizika. Ten slib je varovné znamení."
+ },
+ "d_scams_23": {
+  "q": "Cizí člověk na internetu chce být tvým trenérem obchodování a chce, abys mu nejdřív poslal peníze. Co bys měl udělat?",
+  "options": [
+   "Poslat malou částku, abys ho otestoval",
+   "Odmítnout a přestat si s ním psát",
+   "Poslat peníze, když vypadá mile",
+   "Dát mu místo toho přihlašovací údaje k účtu"
+  ],
+  "explanation": "Chtít po cizím člověku peníze předem je klasický podvod. Skutečné učení nezačíná placením někomu, koho jsi právě poznal."
+ },
+ "d_scams_24": {
+  "q": "Přijde ti SMS s odkazem, že tvůj účet je zamčený. Jaký je nejbezpečnější krok?",
+  "options": [
+   "Otevřít aplikaci sám, ne přes odkaz",
+   "Hned na odkaz klepnout",
+   "Odpovědět svým heslem",
+   "Přeposlat odkaz kamarádům"
+  ],
+  "explanation": "Podvodné SMS kopírují skutečné firmy. Když jdeš přímo do aplikace, vyhneš se falešným přihlašovacím stránkám."
+ },
+ "d_scams_25": {
+  "q": "Proč není moudré používat na každém webu stejné heslo?",
+  "options": [
+   "Jeden únik by odemkl všechny tvoje účty",
+   "Weby odmítají hesla, která jsi použil jinde",
+   "Hesla pak rychleji vyprší",
+   "Zpomalí to tvůj telefon"
+  ],
+  "explanation": "Když hacknou jeden web, zločinci zkoušejí stejné heslo všude. Různá hesla udrží škodu u jednoho účtu."
+ },
+ "d_scams_26": {
+  "q": "Někdo sdílí 'tajný tip', že akcie se chystá vystřelit, a říká ti, ať hned koupíš. Co si o tom myslet?",
+  "options": [
+   "Být podezíravý, může to být trik, jak vyhnat cenu nahoru",
+   "Rychle koupit, než se to dozví ostatní",
+   "Půjčit si a koupit ještě víc",
+   "Sdílet tip se všemi, koho znáš"
+  ],
+  "explanation": "Tajné tipy se často používají k vytlačení ceny nahoru, aby lidé za nimi mohli prodat. Ber je s opatrností."
+ },
+ "d_scams_27": {
+  "q": "Zpráva říká, že musíš zaplatit poplatek, abys odemkl svou výhru. Co to je?",
+  "options": [
+   "Podvod, skutečné výhry poplatek nepotřebují",
+   "Běžná daň, kterou musíš zaplatit předem",
+   "Standardní poplatek banky",
+   "Znamení, že jsi opravdu vyhrál"
+  ],
+  "explanation": "Žádost o platbu za převzetí ceny je běžný podvod. Skutečné ceny nepotřebují platbu předem."
+ },
+ "d_scams_28": {
+  "q": "S kým bys měl mluvit, když si myslíš, že tě někdo podvedl?",
+  "options": [
+   "S dospělým, kterému věříš, a nahlásit to",
+   "S nikým, nechat si to pro sebe",
+   "S podvodníkem, a požádat ho o vrácení",
+   "Jen s lidmi na internetu, které neznáš"
+  ],
+  "explanation": "Když to řekneš dospělému, kterému věříš, a rychle to nahlásíš, máš největší šanci škodu omezit."
+ },
+ "d_scams_29": {
+  "q": "Co je falešná aplikace?",
+  "options": [
+   "Aplikace, která kopíruje skutečnou, aby ukradla tvoje údaje",
+   "Aplikace úplně bez reklam",
+   "Aplikace, která se ještě testuje před plným vydáním",
+   "Aplikace, která funguje jen offline"
+  ],
+  "explanation": "Falešné aplikace vypadají jako skutečné, ale jsou postavené tak, aby zachytily přihlášení nebo peníze. Stahuj aplikace jen z oficiálních obchodů."
+ },
+ "d_scams_30": {
+  "q": "Proč bys měl být opatrný se sdílením osobních údajů, jako je tvoje škola nebo adresa, na internetu?",
+  "options": [
+   "Vybíjí to baterii telefonu",
+   "Aplikace přestanou fungovat, když je sdílíš",
+   "Podvodníci je můžou použít, aby tě napálili nebo si tě vybrali",
+   "Sníží to tvoje poplatky za obchodování"
+  ],
+  "explanation": "Čím víc o tobě cizí člověk ví, tím přesvědčivější můžou být jeho triky. Osobní údaje si nech pro sebe."
+ },
+ "d_scams_31": {
+  "q": "Web vypadá jako tvoje banka, ale adresa má pravopisnou chybu. Co bys měl udělat?",
+  "options": [
+   "Rychle se přihlásit a zkontrolovat peníze",
+   "Zadat údaje, aby se chyba opravila",
+   "Sdílet odkaz, abys varoval banku",
+   "Odejít a jít na skutečný web sám"
+  ],
+  "explanation": "Špatně napsaná adresa je znamení falešného webu. Zavři ho a napiš skutečnou adresu, nebo použij oficiální aplikaci."
+ },
+ "d_basics_32": {
+  "q": "Co je výroční zpráva firmy?",
+  "options": [
+   "Roční přehled o tom, jak se podniku dařilo",
+   "Seznam všech obchodů, které akcionáři ten rok udělali",
+   "Předpověď ceny akcie na příští rok, kterou stanoví burza",
+   "Daňový účet, který firma pošle každému akcionáři"
+  ],
+  "explanation": "Firmy kotované na burze každý rok zveřejňují výroční zprávu. Ukazuje jejich tržby, náklady, zisk a dluhy a vedení vysvětluje, jaký byl rok, aby majitelé mohli podnik posoudit."
+ },
+ "d_basics_33": {
+  "q": "Co je IPO?",
+  "options": [
+   "Poplatek účtovaný při prodeji akcií se ztrátou",
+   "Pravidlo, které zastaví obchodování akcie po velkém pádu",
+   "První prodej akcií firmy veřejnosti",
+   "Výroční schůze, kde hlasují všichni akcionáři"
+  ],
+  "explanation": "IPO znamená initial public offering, tedy první veřejná nabídka akcií. Je to chvíle, kdy soukromá firma poprvé nabídne své akcie vnějším investorům a dostane se na burzu."
+ },
+ "d_basics_34": {
+  "q": "Naspers se na JSE obchoduje pod kódem NPN. Jak se takovému kódu říká?",
+  "options": [
+   "Akciový certifikát",
+   "Ticker",
+   "Číslo dividendy",
+   "Tržní index"
+  ],
+  "explanation": "Ticker je krátký kód, který označuje akcii na burze, abys ji rychle našel. Nic neříká o ceně ani kvalitě firmy."
+ },
+ "d_basics_35": {
+  "q": "Akcie začne týden na 50 NT. V pondělí vzroste o 10 NT a v úterý klesne o 4 NT. Kolik má teď hodnotu?",
+  "options": [
+   "54 NT",
+   "60 NT",
+   "46 NT",
+   "56 NT"
+  ],
+  "explanation": "Přičti růst a odečti pokles: 50 + 10 = 60, pak 60 - 4 = 56 NT."
+ },
+ "d_basics_36": {
+  "q": "Co lidé myslí firmou typu blue chip?",
+  "options": [
+   "Novou firmu, která se na burzu dostala teprve letos",
+   "Velkou, zavedenou firmu s dlouhou historií",
+   "Firmu, jejíž akcie stojí méně než 1 NT",
+   "Firmu, kterou vlastní a řídí sám stát"
+  ],
+  "explanation": "Blue chips jsou velké, dlouho fungující podniky se solidní historií, třeba velké banky nebo výrobci potravin. Jejich cena může pořád klesnout; název popisuje jejich velikost a historii, ne slib."
+ },
+ "d_basics_37": {
+  "q": "Akcie ze stejného sektoru se často hýbou společně. Co je sektor?",
+  "options": [
+   "Skupina firem ve stejném oboru podnikání",
+   "Část budovy burzy, kde probíhá obchodování",
+   "Denní doba, kdy se akcie obchoduje nejvíc",
+   "Sada akcií, které všechny stojí zhruba stejně"
+  ],
+  "explanation": "Bankovnictví, těžba a maloobchod jsou příklady sektorů. Firmy v jednom sektoru čelí podobným podmínkám, takže zprávy o tom odvětví můžou pohnout všemi najednou."
+ },
+ "d_basics_38": {
+  "q": "Ceny akcií na JSE se obvykle uvádějí v centech. Akcie ukazuje 1,250 centů. Kolik je to v randech?",
+  "options": [
+   "R1,250",
+   "R125",
+   "R12.50",
+   "R1.25"
+  ],
+  "explanation": "Rand má 100 centů, takže 1,250 centů děleno 100 je R12.50."
+ },
+ "d_basics_39": {
+  "q": "Jaká je hlavní práce brokera nebo obchodní aplikace?",
+  "options": [
+   "Rozhodovat, které akcie bys letos měl vlastnit",
+   "Určovat cenu, za kterou se každá akcie obchoduje",
+   "Zajistit, aby každý obchod skončil ziskem",
+   "Předávat tvoje nákupní a prodejní příkazy na trh"
+  ],
+  "explanation": "Broker tě propojí s trhem a provádí tvoje příkazy. Rozhodnutí jsou tvoje, ceny vznikají mezi kupujícími a prodávajícími a žádný broker nemůže slíbit zisk."
+ },
+ "d_basics_40": {
+  "q": "Vlastníš 1% firmy. Její celková hodnota vzroste z 200 milionů NT na 220 milionů NT. Jakou hodnotu má teď tvůj podíl?",
+  "options": [
+   "2 miliony NT",
+   "2.2 milionu NT",
+   "2.02 milionu NT",
+   "20 milionů NT"
+  ],
+  "explanation": "Tvůj podíl je 1% celé firmy. 1% z 220 milionů NT je 2.2 milionu NT, oproti dřívějším 2 milionům NT."
+ },
+ "d_basics_41": {
+  "q": "Co je 52týdenní maximum akcie?",
+  "options": [
+   "Nejvyšší cena, na kterou ji burza nechá dojít",
+   "Cena, na kterou musí dojít, než může vyplácet dividendy",
+   "Nejvyšší cena, které dosáhla za poslední rok",
+   "Nejvyšší cena, kterou experti čekají na příští rok"
+  ],
+  "explanation": "Rok má 52 týdnů, takže 52týdenní maximum je nejvyšší cena za posledních dvanáct měsíců. Je to fakt o minulosti, ne limit nebo cíl."
+ },
+ "d_basics_42": {
+  "q": "Co je zisk firmy?",
+  "options": [
+   "Všechny peníze, které přijdou z jejích prodejů",
+   "Celková hodnota všech jejích akcií na burze",
+   "Hotovost, kterou získala prodejem nových akcií",
+   "To, co zbude z tržeb po zaplacení nákladů"
+  ],
+  "explanation": "Tržby, kterým se říká i obrat, jsou všechno, co přijde. Zisk je to, co zbude po zaplacení mezd, nájmu, materiálu, úroků a daní. Firma může mít velké tržby, a přesto být ve ztrátě."
+ },
+ "d_charts_32": {
+  "q": "Akcie stála před týdnem 40 NT a teď stojí 38 NT. Co ukazuje její týdenní graf?",
+  "options": [
+   "Pokles o 2 NT, což je 5%",
+   "Růst o 2 NT, což je 5%",
+   "Pokles o 2 NT, což je 2%",
+   "Pokles o 5 NT, což je 2%"
+  ],
+  "explanation": "Cena klesla ze 40 NT na 38 NT, tedy o 2 NT. V procentech z počáteční ceny je 2 děleno 40 rovno 5%."
+ },
+ "d_charts_33": {
+  "q": "Svíčka v grafu má tělo, ale vůbec žádné knoty. Co ti to říká?",
+  "options": [
+   "S akcií za celé to období nikdo neobchodoval",
+   "Otevřela a zavřela na maximu a minimu toho období",
+   "Cena se za celé to období vůbec nepohnula",
+   "V grafu chybí data za to období"
+  ],
+  "explanation": "Knoty ukazují ceny, které se dostaly za otevření a zavření. Bez knotů byly otevření a zavření krajní hodnoty: cena se nikdy nedostala za ně."
+ },
+ "d_charts_34": {
+  "q": "Aplikace u akcie ukazuje dnes +3.2%. Vůči čemu se ta změna obvykle měří?",
+  "options": [
+   "Vůči včerejší zavírací ceně",
+   "Vůči ceně, kterou jsi za ni zaplatil",
+   "Vůči její nejvyšší ceně v historii",
+   "Vůči její průměrné ceně za letošek"
+  ],
+  "explanation": "Denní změna porovnává poslední cenu se zavírací cenou předchozího dne. Tvůj vlastní zisk nebo ztráta se měří vůči tomu, co jsi zaplatil, a to je jiné číslo."
+ },
+ "d_charts_35": {
+  "q": "Tvoje pozice ukazuje -8%, a přitom stejná akcie ukazuje dnes +2%. Jak můžou platit obojí?",
+  "options": [
+   "Aplikace musela u jednoho z těch čísel udělat chybu",
+   "Tvoje pozice dnes ztratila 8%, zatímco akcie sama vzrostla o 2%",
+   "Pozice vždy pár dní zaostává za skutečnou cenou akcie",
+   "Jedno je vůči tvé nákupní ceně, druhé vůči včerejšku"
+  ],
+  "explanation": "Těch -8% u tvé pozice porovnává dnešní cenu s tím, co jsi zaplatil. Těch +2% porovnává dnešní cenu se včerejší zavírací. Akcie může být za den v plusu, a přesto pod tvou nákupní cenou."
+ },
+ "d_charts_36": {
+  "q": "Jak obchodníci říkají grafu, který pořád dělá nižší maxima a nižší minima?",
+  "options": [
+   "Růstový trend",
+   "Průraz",
+   "Klesající trend",
+   "Pohyb do strany"
+  ],
+  "explanation": "V klesajícím trendu se každý odraz zastaví níž než ten předchozí a každý propad jde taky níž. Popisuje to minulost a neslibuje to další pohyb."
+ },
+ "d_charts_37": {
+  "q": "Akcie byla měsíce zaseknutá pod 50 NT. Nakonec zavře na 53 NT při vysokém objemu. Jak obchodníci takovému pohybu říkají?",
+  "options": [
+   "Split akcií",
+   "Dividenda",
+   "Mezera dolů",
+   "Průraz"
+  ],
+  "explanation": "Průraz je pohyb přes úroveň, kterou cena pořád nedokázala překonat. Vysoký objem ukazuje, že s ní obchodovalo hodně lidí, ale průrazy můžou pořád selhat a spadnout zpátky."
+ },
+ "d_charts_38": {
+  "q": "Na grafu s logaritmickou stupnicí vypadá růst z 10 NT na 20 NT stejně vysoký jako růst ze 100 NT na 200 NT. Proč?",
+  "options": [
+   "Graf je nakreslený špatně",
+   "Obojí je růst o 10 NT",
+   "Obojí je růst o 100%",
+   "Logaritmické grafy ignorují vysoké ceny"
+  ],
+  "explanation": "Logaritmická stupnice rozmisťuje ceny podle procent, ne podle NT. Každý z těch pohybů cenu zdvojnásobil, takže každý má stejnou výšku."
+ },
+ "d_charts_39": {
+  "q": "Jak obvykle vypadá 200denní klouzavý průměr vedle 20denního?",
+  "options": [
+   "Skokověji, reaguje na každý pohyb",
+   "Hladší, ukazuje delší trend",
+   "Úplně stejná čára jako ten 20denní",
+   "Vždycky nad cenou akcie"
+  ],
+  "explanation": "Průměr cen za 200 dní vyhladí krátké výkyvy, takže čára se hýbe pomalu a ukazuje větší trend. 20denní průměr sleduje nedávné pohyby blíž."
+ },
+ "d_charts_40": {
+  "q": "Akcie v lednu dosáhla 120 NT a teď stojí 90 NT. O kolik procent je pod tím maximem?",
+  "options": [
+   "25%",
+   "30%",
+   "33%",
+   "75%"
+  ],
+  "explanation": "Ze 120 NT klesla o 30 NT. 30 děleno 120 je 0.25, takže je 25% pod maximem."
+ },
+ "d_charts_41": {
+  "q": "Dvě akcie jsou v jednom grafu nakreslené jako procentní změna od stejného data. Proč je to užitečné?",
+  "options": [
+   "Ukazuje to, která firma má vyšší celkovou hodnotu",
+   "Porovnává to jejich pohyby férově, ať mají jakékoli ceny",
+   "Ukazuje to, která akcie odteď poroste víc",
+   "Sečte to jejich ceny do jedné čáry"
+  ],
+  "explanation": "Akcii za 1,000 NT a akcii za 10 NT nejde v NT dobře porovnat. Když obě ukážeš jako procentní změnu od stejného dne, postavíš je na stejnou úroveň."
+ },
+ "d_charts_42": {
+  "q": "Jak vypadá svíčka doji?",
+  "options": [
+   "Velmi vysoké tělo bez knotů na obou koncích",
+   "Mezera mezi touto svíčkou a tou předchozí",
+   "Velmi tenké tělo, otevření a zavření jsou skoro stejné",
+   "Svíčka zbarvená napůl zeleně a napůl červeně"
+  ],
+  "explanation": "Doji vznikne, když akcie zavře zhruba na ceně, na které otevřela. Tělo je jen čárka, často s knoty, a ukazuje, že kupující a prodávající skončili období zhruba nerozhodně."
+ },
+ "d_costs_31": {
+  "q": "Co je celkový nákladový ukazatel fondu, neboli TER?",
+  "options": [
+   "Jeho roční náklad jako procento z tvých peněz v něm",
+   "Poplatek, který platíš jen jednou, a to v den vstupu",
+   "Část zisku, kterou vyplácí jako dividendy",
+   "Procento svých akcií, které každý rok prodá"
+  ],
+  "explanation": "TER spojuje roční poplatky fondu do jednoho procenta. TER 0.5% si vezme asi 5 NT ročně z každých investovaných 1,000 NT, ať fond roste, nebo klesá."
+ },
+ "d_costs_32": {
+  "q": "Obchod vydělá 2 NT, protože se cena pohnula tvým směrem, ale poplatky za nákup a prodej dají dohromady 3 NT. Jaký je tvůj výsledek?",
+  "options": [
+   "Zisk 1 NT",
+   "Zisk 5 NT",
+   "Zisk 2 NT",
+   "Ztráta 1 NT"
+  ],
+  "explanation": "Odečti náklady od zisku: 2 NT minus 3 NT je -1 NT. I výherní pohyb ceny může po poplatcích skončit ztrátou."
+ },
+ "d_costs_33": {
+  "q": "Proč mají mince nebo akcie, se kterými skoro nikdo neobchoduje, často široký spread?",
+  "options": [
+   "Burzy si u vzácných akcií schválně účtují víc",
+   "Firma za nimi nastaví široký spread, aby získala peníze",
+   "Spready jsou vždy nejširší u nejlevnějších mincí a akcií",
+   "S málo kupujícími a prodávajícími jsou jejich ceny dál od sebe"
+  ],
+  "explanation": "Spread je rozdíl mezi nejlepší nabízenou nákupní a prodejní cenou. Když obchoduje málo lidí, je menší konkurence, která by rozdíl zúžila, takže při jeho překročení ztratíš víc."
+ },
+ "d_costs_34": {
+  "q": "Aplikace účtuje 0.25% za obchod s minimálním poplatkem 2 NT. Jaký je poplatek za obchod za 400 NT?",
+  "options": [
+   "1 NT",
+   "0.25 NT",
+   "2 NT",
+   "3 NT"
+  ],
+  "explanation": "0.25% ze 400 NT je jen 1 NT, což je pod minimem, takže aplikace účtuje své minimum 2 NT. Minimální poplatky nejvíc koušou malé obchody."
+ },
+ "d_costs_35": {
+  "q": "Účet si účtuje 10 NT měsíčně jen za to, že je otevřený. Máš na něm 200 NT. Proč je to problém?",
+  "options": [
+   "Vezme 120 NT ročně, což je 60% peněz",
+   "Záleží na tom, jen když taky hodně obchoduješ",
+   "Platí ho akcie, které držíš, ne ty",
+   "Je to málo, 10 NT je jen 5% účtu"
+  ],
+  "explanation": "10 NT krát 12 měsíců je 120 NT ročně. U účtu s 200 NT je to 60%, takže poplatek by snědl většinu peněz, i kdyby se ceny vůbec nehnuly."
+ },
+ "d_costs_36": {
+  "q": "Fond A vydělal 7% a účtuje si 1% ročně. Fond B vydělal 6.5% a účtuje si 0.2% ročně. Který nechal svým investorům víc?",
+  "options": [
+   "Fond A, 7% oproti 6.5%",
+   "Fond B, 6.3% oproti 6%",
+   "Fond A, 6% oproti 5.3%",
+   "Oba nechali úplně stejně"
+  ],
+  "explanation": "Odečti od výnosu každý poplatek: 7% - 1% = 6% u A a 6.5% - 0.2% = 6.3% u B. Fond s nižším výnosem v titulku nechal svým investorům víc."
+ },
+ "d_costs_37": {
+  "q": "Některé země účtují malou daň z obchodů s akciemi, třeba kolkovné (stamp duty) ve Velké Británii. Kdy se britské kolkovné účtuje?",
+  "options": [
+   "Jen když prodáš se ziskem",
+   "Každý měsíc, kdy je držíš",
+   "Jen z dividend, které dostaneš",
+   "Když akcie kupuješ"
+  ],
+  "explanation": "Britské kolkovné z akcií se účtuje při nákupu, ve výši 0.5% z nakoupené hodnoty. Stejně jako poplatek je to náklad, který musí akcie svým růstem pokrýt."
+ },
+ "d_costs_38": {
+  "q": "Proč někteří investoři říkají poplatkům jediná jistá ztráta v obchodování?",
+  "options": [
+   "Poplatky se vrací, když obchod skončí ziskem",
+   "Platíš je, ať cena udělá cokoli",
+   "Poplatky se platí jen tehdy, když obchod skončí ztrátou",
+   "Burza si je nechává jen u klesajících akcií"
+  ],
+  "explanation": "Pohyby cen jsou nejisté, ale poplatek se účtuje u každého obchodu, ať vyjde, nebo ne. Proto je snižování nákladů jeden z mála jistých způsobů, jak si nechat víc z výnosu."
+ },
+ "d_costs_39": {
+  "q": "Fond A si účtuje 0.5% ročně a fond B 0.1% ročně. O kolik víc stojí fond A každý rok u 2,000 NT?",
+  "options": [
+   "8 NT",
+   "4 NT",
+   "10 NT",
+   "0.4 NT"
+  ],
+  "explanation": "Fond A si vezme 0.5% z 2,000 NT, tedy 10 NT. Fond B si vezme 0.1%, tedy 2 NT. Rozdíl je 10 - 2 = 8 NT ročně."
+ },
+ "d_costs_40": {
+  "q": "Co je poplatek za neaktivitu?",
+  "options": [
+   "Poplatek za obchodování v klidných hodinách před otevřením trhu",
+   "Poplatek za každou akcii, jejíž cena se celý den nepohne",
+   "Poplatek, který si některé platformy účtují, když nějakou dobu neobchoduješ",
+   "Vrácení peněz lidem, kteří obchodují jen jednou nebo dvakrát ročně"
+  ],
+  "explanation": "Někteří brokeři si účtují poplatek, když účet měsíce leží nevyužitý. Vyplatí se přečíst si sazebník, protože i klidný účet se může zmenšovat."
+ },
+ "d_costs_41": {
+  "q": "Uděláš 10 obchodů. Každý stojí 0.5 NT na poplatcích a asi 0.3 NT ztratí na spreadu. Kolik stojí celkem?",
+  "options": [
+   "5 NT",
+   "3 NT",
+   "0.8 NT",
+   "8 NT"
+  ],
+  "explanation": "Každý obchod stojí 0.5 + 0.3 = 0.8 NT. Deset obchodů stojí 10 krát 0.8, tedy 8 NT."
+ },
+ "d_crypto_32": {
+  "q": "Co je kryptoburza?",
+  "options": [
+   "Banka, která zaručuje hodnotu tvých mincí",
+   "Platforma, kde lidé kupují a prodávají mince",
+   "Počítač, který vytváří nové mince z ničeho",
+   "Státní úřad, který určuje ceny mincí"
+  ],
+  "explanation": "Kryptoburza páruje kupující a prodávající mincí, podobně jako akciová burza u akcií. Ceny nezaručuje a některé burzy už zkrachovaly."
+ },
+ "d_crypto_33": {
+  "q": "Kolik bitcoinů bude podle jeho kódu zhruba kdy existovat?",
+  "options": [
+   "Asi 1 milion",
+   "Asi 100 milionů",
+   "Asi 21 milionů",
+   "Neexistuje žádný limit"
+  ],
+  "explanation": "Pravidla Bitcoinu omezují zásobu na něco pod 21 milionů mincí, uvolňovaných postupně v čase. Samotný strop cenu neurčuje; určuje ji poptávka."
+ },
+ "d_crypto_34": {
+  "q": "Co je altcoin?",
+  "options": [
+   "Jakákoli mince kromě Bitcoinu",
+   "Mince, která funguje jen offline",
+   "Mince vydaná centrální bankou",
+   "Mince, která nikdy nemůže ztratit hodnotu"
+  ],
+  "explanation": "Altcoin je zkratka pro alternativní minci. Ether a tisíce menších mincí jsou altcoiny; hodně těch menších je velmi riskantních."
+ },
+ "d_crypto_35": {
+  "q": "Mince klesne z 2 NT na 0.50 NT. O kolik procent klesla?",
+  "options": [
+   "25%",
+   "50%",
+   "75%",
+   "150%"
+  ],
+  "explanation": "Ze své ceny 2 NT ztratila 1.50 NT. 1.50 děleno 2 je 0.75, takže klesla o 75%."
+ },
+ "d_crypto_36": {
+  "q": "Jaký je hlavní rozdíl mezi horkou a studenou peněženkou?",
+  "options": [
+   "Horká drží jen Bitcoin, studená jakoukoli minci",
+   "Horká je zdarma, studená se platí ročně",
+   "Horká vydělává úrok, studená ne",
+   "Horká je online, studená je uložená offline"
+  ],
+  "explanation": "Horká peněženka je připojená k internetu, což se hodí k utrácení, ale snáz se na ni útočí. Studená drží klíče offline, což je bezpečnější pro mince, které nepoužíváš."
+ },
+ "d_crypto_37": {
+  "q": "Co je meme coin?",
+  "options": [
+   "Mince postavená kolem vtipu nebo internetového trendu",
+   "Mince krytá zlatem uloženým v trezoru",
+   "Mince vydaná centrální bankou nějaké země",
+   "Mince, která držitelům platí pevný úrok"
+  ],
+  "explanation": "Meme coiny obvykle nemají skoro žádné využití kromě vtipu, který za nimi stojí, takže jejich ceny závisí na humbuku. Můžou rychle vyletět a ještě rychleji spadnout."
+ },
+ "d_crypto_38": {
+  "q": "Mince, kterou držíš, je stažena z burzy (delisting). Co to znamená?",
+  "options": [
+   "Mince se smaže ze všech peněženek, které ji drží",
+   "Ta burza přestane lidem umožňovat s ní obchodovat",
+   "Blockchain mince se nadobro vypnul",
+   "Její cena je na všech burzách pevně nula"
+  ],
+  "explanation": "Delisting odstraní minci z trhu jedné burzy. Mince může dál existovat a obchodovat se jinde, ale často je těžší ji prodat a cena může klesnout."
+ },
+ "d_crypto_39": {
+  "q": "Co ve kryptoslangu znamená HODL?",
+  "options": [
+   "Koupit minci hned při spuštění",
+   "Poslat minci do jiné peněženky",
+   "Rozdělit minci na menší části",
+   "Držet minci místo prodeje"
+  ],
+  "explanation": "HODL vzniklo jako překlep anglického slova hold (držet) v jednom internetovém příspěvku a stalo se slangem pro držení mincí přes všechny vzestupy a pády. Držení je volba, ne záruka zisku."
+ },
+ "d_crypto_40": {
+  "q": "Jedna mince stojí 50,000 NT. Koupíš 0.01 mince. Kolik zaplatíš, bez poplatků?",
+  "options": [
+   "500 NT",
+   "5,000 NT",
+   "50 NT",
+   "5 NT"
+  ],
+  "explanation": "Mince se dají kupovat po částech. 0.01 krát 50,000 NT je 500 NT."
+ },
+ "d_crypto_41": {
+  "q": "Jak se jmenuje nejmenší jednotka Bitcoinu?",
+  "options": [
+   "Wei",
+   "Cent",
+   "Satoshi",
+   "Blok"
+  ],
+  "explanation": "Jeden satoshi je jedna stomiliontina bitcoinu, pojmenovaná po tvůrci Bitcoinu, Satoshi Nakamotovi. Wei je nejmenší jednotka Etheru, ne Bitcoinu."
+ },
+ "d_crypto_42": {
+  "q": "Co je kryptoairdrop?",
+  "options": [
+   "Poplatek za přesun mincí z jedné peněženky do druhé",
+   "Tokeny zdarma poslané do mnoha peněženek, často na propagaci mince",
+   "Náhlý krach ceny všech mincí najednou",
+   "Způsob uložení mincí offline na papírové kartě"
+  ],
+  "explanation": "Projekty někdy rozdávají tokeny zdarma, aby se o nich vědělo. Pozor: falešné airdropy jsou běžný trik, jak přimět lidi připojit peněženku k podvodnému webu."
+ },
+ "d_income_31": {
+  "q": "Co je inflace?",
+  "options": [
+   "Obecný růst cen v čase",
+   "Růst ceny jedné akcie",
+   "Úrok, který banka platí z úspor",
+   "Daň z nákupů v obchodech"
+  ],
+  "explanation": "Inflace znamená, že si za stejné peníze každý rok koupíš o trochu méně. Když ceny rostou o 5% ročně, něco, co teď stojí 100 NT, bude za rok stát asi 105 NT."
+ },
+ "d_income_32": {
+  "q": "Co je termínovaný vklad v bance?",
+  "options": [
+   "Účet, ze kterého můžeš kdykoli vybrat peníze",
+   "Poplatek, který si banka každý měsíc účtuje za držení tvých peněz",
+   "Půjčka, kterou ti banka dá na nákup akcií na trhu",
+   "Peníze uložené na pevnou dobu za pevný úrok"
+  ],
+  "explanation": "U termínovaného vkladu se zavážeš nechat peníze uložené třeba rok a za to dostaneš známý úrok. Předčasný výběr tě může stát část úroku."
+ },
+ "d_income_33": {
+  "q": "Akcie za rok vzroste z 50 NT na 54 NT a navíc vyplatí dividendu 1 NT. Jaký je tvůj celkový výnos?",
+  "options": [
+   "8%",
+   "2%",
+   "10%",
+   "5%"
+  ],
+  "explanation": "Celkový výnos počítá růst ceny i příjem. 4 NT z růstu ceny plus 1 NT dividendy je 5 NT a 5 děleno 50 je 10%."
+ },
+ "d_income_34": {
+  "q": "Jak se často říká pravidelné úrokové platbě z dluhopisu?",
+  "options": [
+   "Dividenda",
+   "Kupón",
+   "Prémie",
+   "Spread"
+  ],
+  "explanation": "Staré papírové dluhopisy měly kupóny, které se odstřihly a odevzdaly za každou výplatu, a název zůstal. Dividendy se vyplácí z akcií, ne z dluhopisů."
+ },
+ "d_income_35": {
+  "q": "Co se obvykle stane s cenou existujících dluhopisů, když úrokové sazby vzrostou?",
+  "options": [
+   "Obvykle vzroste",
+   "Vždy zůstane stejná",
+   "Hned se zdvojnásobí",
+   "Obvykle klesne"
+  ],
+  "explanation": "Nové dluhopisy teď platí víc, takže starší dluhopisy s nižším úrokem jsou méně lákavé. Jejich ceny klesají, dokud jejich výnos zhruba neodpovídá novým sazbám."
+ },
+ "d_income_36": {
+  "q": "Firma vyplácí dvakrát ročně dividendu 1.50 NT na akcii. Držíš 40 akcií. Kolik dostaneš za rok?",
+  "options": [
+   "60 NT",
+   "120 NT",
+   "80 NT",
+   "150 NT"
+  ],
+  "explanation": "Každá výplata je 1.50 NT krát 40 akcií, tedy 60 NT. Dvě výplaty ročně dají 120 NT."
+ },
+ "d_income_37": {
+  "q": "Co se myslí pasivním příjmem?",
+  "options": [
+   "Peníze, které vyděláš na brigádě po škole",
+   "Peníze, které ztrácí hodnotu, protože je nikdo nepoužívá",
+   "Peníze, které přichází bez každodenní práce, třeba úroky",
+   "Peníze, které ti firma dluží, ale ještě nezaplatila"
+  ],
+  "explanation": "Úroky, dividendy a nájem jsou příklady pasivního příjmu. Obvykle je potřeba nejdřív vložit peníze nebo úsilí a málokdy je bez rizika."
+ },
+ "d_income_38": {
+  "q": "Co je mimořádná dividenda?",
+  "options": [
+   "Jednorázová výplata navíc k těm obvyklým",
+   "Dividenda vyplácená jen šéfům firmy",
+   "Dividenda, která má slíbený růst každý rok",
+   "Platba, kterou akcionáři posílají firmě"
+  ],
+  "explanation": "Firma s volnou hotovostí, třeba po prodeji části podniku, může vyplatit jednorázovou mimořádnou dividendu. Akcionáři by neměli čekat, že se zopakuje."
+ },
+ "d_income_39": {
+  "q": "Firma má výplatní poměr 40%. Co to znamená?",
+  "options": [
+   "Cena její akcie letos vzrostla o 40%",
+   "Vyplácí 40% svého zisku jako dividendy",
+   "Nechává si 40% zisku a zbytek vyplácí",
+   "Dividendu dostává 40% jejích akcionářů"
+  ],
+  "explanation": "Výplatní poměr je část zisku předaná akcionářům jako dividendy. Při 40% si firma nechá zbylých 60% na provoz a růst podniku."
+ },
+ "d_income_40": {
+  "q": "Centrální banky, třeba Jihoafrická rezervní banka se svou repo sazbou, určují klíčovou úrokovou sazbu. K čemu hlavně slouží?",
+  "options": [
+   "K určení ceny každé akcie na burze",
+   "K rozhodnutí, kolik každá firma vyplatí na dividendách",
+   "K řízení nákladů na půjčky a udržení inflace na uzdě",
+   "K pevnému nastavení hodnoty každé mince na kryptoburzách"
+  ],
+  "explanation": "Zvýšení sazby zdraží půjčky, což obvykle zchladí utrácení a zpomalí růst cen. Snížení dělá opak. Ovlivňuje půjčky, úspory i trhy, ale neurčuje cenu žádné akcie."
+ },
+ "d_income_41": {
+  "q": "Půjčíš si 1,000 NT s úrokem 20% ročně a nic nesplácíš. Kolik dlužíš na úrocích po jednom roce?",
+  "options": [
+   "200 NT",
+   "20 NT",
+   "120 NT",
+   "1,200 NT"
+  ],
+  "explanation": "20% z 1,000 NT je 200 NT. Když si půjčuješ, úrok pracuje proti tobě, a proto drahý dluh může rychle růst."
+ },
+ "d_mindset_31": {
+  "q": "Co je při investování ukotvení (anchoring)?",
+  "options": [
+   "Přikoupit akcii pokaždé, když její cena klesne",
+   "Držet stejné akcie mnoho let",
+   "Kopírovat obchody slavného investora",
+   "Upnout se na jedno číslo, např. nákupní cenu"
+  ],
+  "explanation": "Ukotvení je, když ti jedno číslo, třeba nákupní cena nebo staré maximum, uvízne v hlavě a řídí tvou volbu. Trh neví a nezajímá ho, kolik jsi zaplatil."
+ },
+ "d_mindset_32": {
+  "q": "Proč si před investováním stanovit cíl, třeba ušetřit 2,000 NT na notebook do příštího roku?",
+  "options": [
+   "Zaručí to, že trh včas vzroste",
+   "Znamená to, že nikdy nemusíš kontrolovat své pozice",
+   "Díky tomu nemusíš platit žádné poplatky za obchody",
+   "Pomůže ti to vybrat, jaké riziko a čas se hodí"
+  ],
+  "explanation": "Peníze, které budeš brzy potřebovat, by neměly ležet v něčem, co může klesnout ve špatnou chvíli. Jasný cíl a datum ti pomůžou vybrat pro ty peníze rozumné investice."
+ },
+ "d_mindset_33": {
+  "q": "Titulek křičí, že se trhy zhroutily. Podíváš se a index je dnes o 1.5% níž. Jak to v klidu číst?",
+  "options": [
+   "Pokles o 1.5% znamená, že určitě začal dlouhý propad",
+   "Pokles o 1.5% je docela běžně velký denní pohyb",
+   "Měl bys všechno prodat, než to klesne dál",
+   "Titulky mají ve velikosti vždycky přesně pravdu"
+  ],
+  "explanation": "Trhy se často pohnou o 1% nebo 2% za den. Dramatické titulky přitahují pozornost; kontrola skutečných čísel ti pomůže reagovat na fakta, ne na šum."
+ },
+ "d_mindset_34": {
+  "q": "Proč porovnávat své výsledky s indexem, a ne s nejlepším obchodem kamaráda?",
+  "options": [
+   "Index vždycky porazí každého jednotlivého investora",
+   "Obchody kamaráda nikdy nejsou skutečné ani poctivé",
+   "Index ukazuje, jak si vedlo jednoduché rozložení akcií",
+   "Indexy v každém jednotlivém roce jen rostou"
+  ],
+  "explanation": "Index je férové měřítko: ukazuje, kolik jsi mohl vydělat prostým držením širokého rozložení za stejnou dobu. Jeden šťastný obchod férové srovnání není."
+ },
+ "d_mindset_35": {
+  "q": "Co znamená rčení 'čas na trhu poráží časování trhu'?",
+  "options": [
+   "Zůstat investovaný roky je důležitější než trefit dokonalý den",
+   "Měl bys obchodovat jen v jeden přesný čas každý den",
+   "Trhy jsou otevřené déle, než si většina lidí myslí",
+   "Rychlý prodej je vždycky lepší než držení po dlouhé roky"
+  ],
+  "explanation": "Nikdo spolehlivě netrefuje nejlepší dny k nákupu a prodeji. Investoři, kteří zůstanou na trhu přes vzestupy i pády, si obvykle vedou líp než ti, kdo skáčou dovnitř a ven."
+ },
+ "d_mindset_36": {
+  "q": "Vydělal jsi na obchodu, kterému jsi pořádně nerozuměl. Jaké je nejlepší ponaučení?",
+  "options": [
+   "Zjevně máš talent vybírat vítěze",
+   "Dobrý výsledek nedokazuje, že rozhodnutí bylo dobré",
+   "Měl bys udělat totéž znovu, jen ve větším",
+   "Rozumět obchodu vlastně nikdy není potřeba"
+  ],
+  "explanation": "Štěstí může špatnou volbu otočit k dobrému a smůla může pokazit dobrou. Hodnoť rozhodnutí podle důvodů za nimi, ne jen podle toho, jak skončila."
+ },
+ "d_mindset_37": {
+  "q": "Proč může být riskantní hnát se za akciemi na vrcholu dnešního seznamu největších pohybů?",
+  "options": [
+   "Akcie z toho seznamu se zítra nesmí obchodovat",
+   "Seznamy pohybů ukazují jen akcie, které klesly",
+   "Velké skoky můžou přinášet velká rizika a otočit se",
+   "Aplikace ty akcie vybírá, abys prodělal"
+  ],
+  "explanation": "Akcie, která dnes vyskočila o 20%, už se pohnula, často kvůli zprávám nebo humbuku. Ceny, které rostou velmi rychle, můžou stejně rychle spadnout, takže velký pohyb je důvod podívat se blíž, ne spěchat."
+ },
+ "d_mindset_38": {
+  "q": "Dáš si cíl naučit se každý týden jednu novou věc, místo abys chtěl vyhrát každý obchod. Proč je to dobrý cíl?",
+  "options": [
+   "Cíle v učení udělají z každého obchodu výhru",
+   "Na výherních obchodech vůbec nezáleží",
+   "Trh odměňuje lidi, kteří víc čtou",
+   "Své učení ovládáš ty, trh ne"
+  ],
+  "explanation": "Nikdo neovládá, co ceny udělají dál. Cíle týkající se tvých vlastních návyků a učení jsou ty, které můžeš opravdu splnit, a časem z tebe udělají lepšího investora."
+ },
+ "d_mindset_39": {
+  "q": "Proč zkontrolovat víc než jeden zdroj, než uvěříš příběhu o akcii?",
+  "options": [
+   "Jeden zdroj se může mýlit, být zaujatý nebo zastaralý",
+   "Zprávy o akciích jsou vždycky nepravdivé",
+   "První zdroj, který uvidíš, je vždycky placený",
+   "Víc zdrojů znamená, že ceny porostou"
+  ],
+  "explanation": "I poctivé zdroje dělají chyby a některé příspěvky jsou psané tak, aby pohnuly cenou. Kontrola druhého nebo třetího spolehlivého zdroje ti pomůže odhalit chyby a manipulaci."
+ },
+ "d_mindset_40": {
+  "q": "Co je přeobchodování (overtrading)?",
+  "options": [
+   "Koupit akcii za vyšší cenu, než jsi chtěl",
+   "Držet akcii déle než jeden rok",
+   "Obchodovat víc než jeden druh investice",
+   "Obchodovat mnohem častěji, než plán vyžaduje"
+  ],
+  "explanation": "Přeobchodování často vychází z nudy nebo vzrušení, ne z důvodu. Každý obchod přidá náklady a šance na chybu, takže víc obchodů málokdy znamená lepší výsledky."
+ },
+ "d_mindset_41": {
+  "q": "Někdo říká 'tentokrát je to jiné' o trhu, který vyletěl nahoru. Proč jsou zkušení investoři k té větě nedůvěřiví?",
+  "options": [
+   "Je to právní varování, že ceny klesnou",
+   "Často zazní blízko vrcholu bubliny",
+   "Znamená to, že trh se chystá zavřít",
+   "Říkají ji jen regulátoři"
+  ],
+  "explanation": "Když ceny vyrostou daleko nad to, co podniky vydělávají, lidé často tvrdí, že stará pravidla už neplatí. Historie ukazuje, že tohle přesvědčení předcházelo mnoha prudkým pádům."
+ },
+ "d_orders_32": {
+  "q": "Co je nabídková cena (bid) akcie?",
+  "options": [
+   "Nejvyšší cena, kterou kupující právě teď nabízí",
+   "Cena, kterou firma zaplatila, když se poprvé dostala na burzu",
+   "Nejnižší cena, kterou prodávající právě teď přijme",
+   "Cena, na které akcie včera zavřela"
+  ],
+  "explanation": "Bid je to, co jsou kupující ochotní zaplatit, a ask je to, co chtějí prodávající. Když prodáš hned tržním příkazem, obvykle dostaneš zhruba bid."
+ },
+ "d_orders_33": {
+  "q": "Zadáš limitní prodej za 30 NT, zatímco se akcie obchoduje za 33 NT. Co se obvykle stane?",
+  "options": [
+   "Počká, až cena klesne na 30 NT",
+   "Aplikace ho odmítne jako chybu",
+   "Prodá hned, zhruba za 33 NT",
+   "Prodá hned přesně za 30 NT"
+  ],
+  "explanation": "Limitní prodej znamená prodej za 30 NT nebo lepší cenu. Kupující už platí asi 33 NT, což je lepší než tvůj limit, takže se příkaz hned vyplní blízko té ceny."
+ },
+ "d_orders_34": {
+  "q": "Co je trailing stop (posuvný stop)?",
+  "options": [
+   "Stop, který klesá, kdykoli klesne cena akcie",
+   "Příkaz, který přikoupí akcie pokaždé, když cena klesne",
+   "Stop, který funguje jen po zavření trhu",
+   "Stop, který roste s cenou a drží si stálý odstup"
+  ],
+  "explanation": "Trailing stop jde s cenou nahoru, ale nikdy neklesá. Snaží se zamknout část zisku: když cena spadne zpátky o nastavený odstup, stop prodá."
+ },
+ "d_orders_35": {
+  "q": "Tvůj trailing stop leží 10% pod nejvyšší dosaženou cenou. Akcie vystoupá z 50 NT na 70 NT. Kde je teď stop?",
+  "options": [
+   "63 NT",
+   "45 NT",
+   "60 NT",
+   "70 NT"
+  ],
+  "explanation": "Nejvyšší cena je teď 70 NT. 10% ze 70 NT je 7 NT, takže stop leží na 70 - 7 = 63 NT."
+ },
+ "d_orders_36": {
+  "q": "Co znamená, když je příkaz vyplněný jen částečně?",
+  "options": [
+   "Příkaz byl v půlce zrušen",
+   "Zatím se zobchodovala jen část akcií",
+   "Zaplatil jsi jen část poplatku za příkaz",
+   "Aplikace poslala příkaz na dvě burzy"
+  ],
+  "explanation": "Když chceš 100 akcií a za tvou cenu je k dispozici jen 60, zobchoduje se 60 a zbylých 40 čeká. Velké příkazy u málo obchodovaných akcií se často vyplňují po kouscích."
+ },
+ "d_orders_37": {
+  "q": "Koupíš 20 akcií za 15 NT a později dalších 20 za 25 NT. Jaká je tvoje průměrná cena za akcii?",
+  "options": [
+   "15 NT",
+   "25 NT",
+   "20 NT",
+   "40 NT"
+  ],
+  "explanation": "Zaplatil jsi 300 NT plus 500 NT, tedy 800 NT za 40 akcií. 800 děleno 40 je 20 NT za akcii."
+ },
+ "d_orders_38": {
+  "q": "Zrušíš limitní příkaz, který se ještě nevyplnil. Co se stane?",
+  "options": [
+   "Hned se vyplní za aktuální tržní cenu",
+   "Změní se na příkaz typu stop-loss",
+   "Zůstane otevřený do dalšího dne",
+   "Zmizí dřív, než se zobchoduje jediná akcie"
+  ],
+  "explanation": "Otevřený příkaz se dá zrušit kdykoli předtím, než proběhne. Akcie, které už se u částečně vyplněného příkazu zobchodovaly, se nevrací."
+ },
+ "d_orders_39": {
+  "q": "Bid akcie je 9.95 NT a ask je 10.05 NT. Zadáš tržní nákup. Za jakou cenu zhruba se vyplní?",
+  "options": [
+   "9.95 NT",
+   "10.05 NT",
+   "10.00 NT",
+   "9.90 NT"
+  ],
+  "explanation": "Tržní nákup bere nejlepší cenu, kterou chtějí prodávající, tedy ask 10.05 NT. Tržní prodej by naopak dostal bid 9.95 NT."
+ },
+ "d_orders_40": {
+  "q": "Prodáš 30 akcií po 12 NT. Kolik dostaneš, bez poplatků?",
+  "options": [
+   "360 NT",
+   "42 NT",
+   "300 NT",
+   "400 NT"
+  ],
+  "explanation": "Vynásob počet akcií cenou: 30 krát 12 NT je 360 NT. Případný poplatek by se pak strhl z této částky."
+ },
+ "d_orders_41": {
+  "q": "Denní příkaz se do zavření trhu nevyplnil. Co se s ním stane?",
+  "options": [
+   "Stejně se vyplní za zavírací cenu",
+   "Další den se změní na tržní příkaz",
+   "Na konci dne se zruší",
+   "Zůstane otevřený, dokud ho nezrušíš"
+  ],
+  "explanation": "Denní příkaz žije jen ten obchodní den. Příkaz, který má zůstat otevřený déle, musí být místo toho příkaz platný do zrušení."
+ },
+ "d_orders_42": {
+  "q": "Nastavíš stop-loss na 45 NT u akcie, kterou jsi koupil za 50 NT. Když se ceny hýbou plynule, kolik nejvíc plánuješ ztratit na akcii?",
+  "options": [
+   "Asi 45 NT",
+   "Asi 50 NT",
+   "Asi 10 NT",
+   "Asi 5 NT"
+  ],
+  "explanation": "Rozdíl mezi nákupní cenou a stopem je 50 - 45 = 5 NT. Když cena přeskočí přes stop, prodej se může vyplnit níž, takže je to plán, ne slib."
+ },
+ "d_risk_32": {
+  "q": "Držíš čtyři akcie, každá tvoří 25% tvého portfolia. Jedna se zdvojnásobí a ostatní tři se nehnou. O kolik vzroste celé portfolio?",
+  "options": [
+   "100%",
+   "50%",
+   "25%",
+   "4%"
+  ],
+  "explanation": "Akcie, která se zdvojnásobila, získala 100% na čtvrtině tvých peněz. 100% z 25% je 25% celého portfolia."
+ },
+ "d_risk_33": {
+  "q": "Co je drawdown (propad)?",
+  "options": [
+   "Pokles z vrcholu na pozdější minimum",
+   "Peníze, které vybereš z účtu",
+   "Poplatek účtovaný při prodeji",
+   "První den, kdy je akcie na burze"
+  ],
+  "explanation": "Když portfolio vystoupá na 1,000 NT a pak klesne na 800 NT, drawdown je 20%. Měří, jak hluboké byly poklesy cestou."
+ },
+ "d_risk_34": {
+  "q": "Dvě portfolia začala každé s 1,000 NT. Jedno kleslo o 10%, druhé o 100 NT. Které ztratilo víc?",
+  "options": [
+   "To, které kleslo o 10%",
+   "Žádné, obě ztratila 100 NT",
+   "To, které kleslo o 100 NT",
+   "Z toho se to nedá poznat"
+  ],
+  "explanation": "10% z 1,000 NT je 100 NT, takže obě ztratila stejnou částku. Procenta a NT jsou dva způsoby, jak popsat stejný pohyb."
+ },
+ "d_risk_35": {
+  "q": "Proč může být vlastnictví firmy s velmi velkými dluhy riskantnější?",
+  "options": [
+   "Splátky dluhu jsou splatné, i když tržby klesají",
+   "Dluh vždycky tlačí cenu jejích akcií výš",
+   "Věřitelé dostávají peníze až po akcionářích",
+   "Velké dluhy jsou pro kotované firmy zakázané"
+  ],
+  "explanation": "Úroky a splátky se musí platit v dobrých i špatných letech. Když tržby klesnou, peníze, které zbudou pro akcionáře, se můžou rychle zmenšit a v nejhorším případě firma zkrachuje."
+ },
+ "d_risk_36": {
+  "q": "Koupíš akcie kotované v jiné zemi. Co je měnové riziko?",
+  "options": [
+   "Ta druhá země ti může zakázat akcie prodat",
+   "Zahraniční akcie mají vždycky vyšší poplatky než domácí",
+   "Tvoje banka ti může odmítnout držet cizí měnu",
+   "Pohyby směnného kurzu můžou změnit, jakou mají pro tebe hodnotu"
+  ],
+  "explanation": "I když cena akcie stojí, změna směnného kurzu změní její hodnotu ve tvé vlastní měně. To může pomoct, nebo uškodit."
+ },
+ "d_risk_37": {
+  "q": "Co znamená rebalancovat portfolio?",
+  "options": [
+   "Prodat všechny akcie a držet hotovost",
+   "Obchodovat zpátky k poměru, který jsi plánoval",
+   "Přesunout všechny peníze do jedné akcie",
+   "Kontrolovat ceny jednou denně"
+  ],
+  "explanation": "Jak se ceny hýbou, tvůj poměr se vzdaluje od plánu. Rebalancování znamená prodat část toho, co vyrostlo, a koupit část toho, co se zmenšilo, abys se vrátil ke zvolenému poměru."
+ },
+ "d_risk_38": {
+  "q": "Tvůj plán je napůl akcie a napůl hotovost, po 500 NT. Akcie vzrostou na 700 NT. Co by obnášelo rebalancování na půl a půl?",
+  "options": [
+   "Prodat akcie za 200 NT, aby v každé části zbylo 500 NT",
+   "Koupit za část hotovosti akcie za dalších 200 NT",
+   "Prodat akcie za 100 NT, aby v každé části bylo 600 NT",
+   "Prodat všechny akcie a nechat si všech 1,200 NT v hotovosti"
+  ],
+  "explanation": "Celkem je teď 700 + 500 = 1,200 NT, takže polovina je 600 NT. Prodej akcií za 100 NT nechá 600 NT v akciích a 600 NT v hotovosti."
+ },
+ "d_risk_39": {
+  "q": "Co je určování velikosti pozice?",
+  "options": [
+   "Rozhodnutí, kolik peněz dát do každého obchodu",
+   "Rozhodnutí, kolik firem je na burze",
+   "Měření, jak vysoká je svíčka v grafu",
+   "Výpočet, jak dlouho bys měl akcii držet"
+  ],
+  "explanation": "Určování velikosti pozice je o tom nesázet příliš na jeden nápad. Když má každá pozice rozumnou velikost, jeden špatný obchod nezničí celé portfolio."
+ },
+ "d_risk_40": {
+  "q": "Pravidlo říká nikdy neriskovat víc než 2% účtu na jeden obchod. S 5,000 NT, kolik nejvíc bys riskoval?",
+  "options": [
+   "250 NT",
+   "100 NT",
+   "50 NT",
+   "1,000 NT"
+  ],
+  "explanation": "2% z 5,000 NT je 100 NT. Pravidla jako tohle drží každou jednotlivou ztrátu dost malou, aby se z ní dalo vzpamatovat."
+ },
+ "d_risk_41": {
+  "q": "Kterému dlužníkovi je obvykle bezpečnější půjčit peníze?",
+  "options": [
+   "Úplně nové malé firmě",
+   "Firmě s obrovskými dluhy",
+   "Velkému, stabilnímu státu",
+   "Minci, která vznikla minulý týden"
+  ],
+  "explanation": "Velké, stabilní státy můžou zvýšit daně a mají dlouhou historii splácení věřitelům, takže jejich dluhopisy obvykle nesou menší riziko. Menší riziko obvykle znamená i nižší úrok."
+ },
+ "d_risk_42": {
+  "q": "Akcie A se obvykle pohne o 1% denně a akcie B o 5%. Od každé držíš za 100 NT. Která za běžný den pohne tvými penězi víc?",
+  "options": [
+   "Akcie A, protože je to stálejší akcie",
+   "Obě pohnou tvými penězi stejně",
+   "Žádná, protože denní pohyby dají v průměru nulu",
+   "Akcie B, asi 5 NT oproti 1 NT"
+  ],
+  "explanation": "1% ze 100 NT je 1 NT a 5% ze 100 NT je 5 NT. Čím víc akcie kolísá, tím větší jsou denní výkyvy tvých peněz."
+ },
+ "d_scams_32": {
+  "q": "Co je rug pull?",
+  "options": [
+   "Náhlý pád všech trhů ve stejné ráno",
+   "Poplatek za přesun mincí do nové peněženky",
+   "Pravidlo, které pozastaví obchodování po velkém skoku ceny",
+   "Tvůrci mince seberou peníze kupujících a zmizí"
+  ],
+  "explanation": "Při rug pullu lidé za novou mincí rozjedou humbuk, vyberou peníze kupujících, pak všechno prodají nebo vysají prostředky a zmizí. Nové mince s anonymními týmy tohle riziko nesou."
+ },
+ "d_scams_33": {
+  "q": "Co je Ponziho schéma?",
+  "options": [
+   "Fond, který sleduje top 40 akcií na burze",
+   "Spořicí plán, který ti pojišťuje stát",
+   "Prvním investorům se platí penězi pozdějších investorů",
+   "Způsob, jak kupovat akcie po malých měsíčních částkách"
+  ],
+  "explanation": "Ponziho schéma předstírá, že vydělává, ale jen vyplácí staré investory novými penězi. Zhroutí se, jakmile nové peníze přestanou přicházet, a většina lidí přijde o peníze."
+ },
+ "d_scams_34": {
+  "q": "Co je SIM swapping?",
+  "options": [
+   "Podvodník převede tvoje číslo na svou vlastní SIM",
+   "Přechod na levnější telefonní tarif každý rok",
+   "Sdílení SIM karty s někým z rodiny",
+   "Výměna mincí mezi dvěma tvými peněženkami"
+  ],
+  "explanation": "Když podvodník přesvědčí operátora, aby převedl tvoje číslo na jeho SIM, dostává tvoje SMS, včetně přihlašovacích kódů. PIN k účtu u operátora a kódy z aplikace tě pomáhají chránit."
+ },
+ "d_scams_35": {
+  "q": "Proč je autentizační aplikace pro dvoufázové ověření obvykle bezpečnější než kódy v SMS?",
+  "options": [
+   "Znamená to, že vůbec nikdy nepotřebuješ heslo",
+   "Kódy zůstávají v tvém zařízení, ne na tvém čísle",
+   "Kódy v SMS chodí vždycky na špatné číslo",
+   "Autentizační aplikace smí kódy sdílet"
+  ],
+  "explanation": "Kódy poslané v SMS se dají ukrást, když někdo převezme tvoje telefonní číslo. Autentizační aplikace vytváří kódy přímo v tvém zařízení, takže je SIM swap neprozradí."
+ },
+ "d_scams_36": {
+  "q": "Video ukazuje slavného miliardáře, jak propaguje obchodní aplikaci, ale pohyb rtů úplně nesedí se slovy. Co to může být?",
+  "options": [
+   "Normální reklama při pomalém internetu",
+   "Deepfake vyrobený, aby oklamal diváky",
+   "Důkaz, že aplikace je oficiálně schválená",
+   "Živý rozhovor, kterému se dá věřit"
+  ],
+  "explanation": "Podvodníci pomocí AI falšují videa slavných lidí, kteří jako by podporovali jejich podvody. Než takovému doporučení uvěříš, podívej se na oficiální kanály toho člověka."
+ },
+ "d_scams_37": {
+  "q": "Aplikace, která jen ukazuje ceny akcií, chce číst všechny tvoje zprávy a kontakty. Co si o tom myslet?",
+  "options": [
+   "Každá aplikace takový přístup potřebuje, aby fungovala",
+   "Musí být bezpečná, protože je v obchodě s aplikacemi",
+   "Je to v pořádku, pokud je aplikace zdarma",
+   "Chce mnohem víc, než potřebuje, takže buď opatrný"
+  ],
+  "explanation": "Aplikace by měly chtít jen přístup, který potřebují. Cenová aplikace nemá důvod číst tvoje zprávy, a v nich můžou být i přihlašovací kódy."
+ },
+ "d_scams_38": {
+  "q": "Proč je riskantní přihlašovat se k účtu s penězi na veřejné Wi-Fi zdarma, třeba v kavárně?",
+  "options": [
+   "Ostatní v té síti tě můžou šmírovat",
+   "Veřejná Wi-Fi účtuje poplatek za každé přihlášení",
+   "Peněžní aplikace jsou na všech veřejných Wi-Fi blokované",
+   "Zůstatek na účtu se pak ukazuje špatně"
+  ],
+  "explanation": "V otevřené síti může podvodník nastavit falešný hotspot nebo sledovat provoz. Na všechno, co se týká peněz nebo hesel, používej mobilní data nebo důvěryhodnou síť."
+ },
+ "d_scams_39": {
+  "q": "Webová adresa začíná na https a ukazuje zámek. Co ti to říká?",
+  "options": [
+   "Web zkontroloval a schválil stát",
+   "Web nemůže být podvod, protože podvody zámek nemají",
+   "Spojení je šifrované, ne že je web poctivý",
+   "Web patří bance nebo jiné oficiální instituci"
+  ],
+  "explanation": "Zámek znamená, že data mezi tebou a webem jsou zašifrovaná. Zámek můžou mít i podvodné weby, takže pořád zkontroluj, že adresa je přesně správně."
+ },
+ "d_scams_40": {
+  "q": "Cizí člověk ti pošle QR kód a říká, že když ho naskenuješ, dostaneš platbu. Co bys měl vědět?",
+  "options": [
+   "Naskenovat jakýkoli QR kód je na novém telefonu bezpečné",
+   "Naskenování může otevřít falešnou stránku nebo tě přimět platit",
+   "Takhle lidé normálně dostávají platby",
+   "QR kódy můžou otevřít jen skutečné weby bank"
+  ],
+  "explanation": "QR kód je jen skrytý odkaz. Podvodníci je používají, aby lidi poslali na falešné přihlašovací stránky nebo na platební obrazovky, které peníze berou, místo aby je dávaly."
+ },
+ "d_scams_41": {
+  "q": "Proč bys měl mít telefon a aplikace aktualizované?",
+  "options": [
+   "Aktualizace opravují bezpečnostní díry, které útočníci využívají",
+   "Aktualizace zvyšují hodnotu tvých akcií",
+   "Staré aplikace neukážou vůbec žádné ceny",
+   "Aktualizace za tebe smažou každou podvodnou zprávu"
+  ],
+  "explanation": "Hodně aktualizací záplatuje slabiny, které zločinci našli. Do neaktualizovaného telefonu nebo aplikace se dá dostat snáz."
+ },
+ "d_scams_42": {
+  "q": "Co je krádež identity?",
+  "options": [
+   "Ztratit telefon cestou ze školy domů",
+   "Zapomenout heslo k jednomu ze svých účtů",
+   "Používat na internetu přezdívku místo skutečného jména",
+   "Někdo použije tvoje osobní údaje, aby se za tebe vydával"
+  ],
+  "explanation": "S tvým jménem, číslem dokladu a dalšími údaji může zločinec na tvoje jméno založit účty nebo si vzít půjčky. Osobní údaje si nech pro sebe a staré dokumenty skartuj nebo smaž."
+ },
+ "d_scams_43": {
+  "q": "Přijde ti nečekaný e-mail s přílohou invoice.exe. Co bys měl udělat?",
+  "options": [
+   "Otevřít ji a podívat se, kolik dlužíš",
+   "Přeposlat ji kamarádům ke kontrole",
+   "Neotevírat ji a smazat ji",
+   "Odpovědět a zeptat se, kdo ji poslal"
+  ],
+  "explanation": "Soubor s koncovkou .exe je program, ne faktura, a jeho otevření by mohlo nainstalovat malware. Nečekané přílohy jsou klasický způsob, jak se dostat do zařízení."
+ },
+ "d_basics_43": {
+  "q": "Co je CFD?",
+  "options": [
+   "Akcie, která navíc vyplácí měsíční dividendu",
+   "Půjčka od burzy na nákup dalších akcií",
+   "Smlouva, která ti vyplatí změnu ceny",
+   "Mince, která sleduje cenu zlata"
+  ],
+  "explanation": "CFD znamená contract for difference, tedy smlouva o rozdílu. Akcii nikdy nevlastníš: ty a poskytovatel vyrovnáte rozdíl mezi cenou při otevření a cenou při zavření. V CFD Hubu jsou to všechno virtuální NT."
+ },
+ "d_basics_44": {
+  "q": "V CFD Hubu zvolíš Klesne. Kdy vyděláš?",
+  "options": [
+   "Když cena po otevření půjde dolů",
+   "Když cena po otevření půjde nahoru",
+   "Jen když cena zůstane přesně stejná",
+   "Když firma vyplatí dividendu"
+  ],
+  "explanation": "Klesne je short obchod: vyděláš, když cena po otevření klesne, a proděláš, když stoupne. Stoupne je opak."
+ },
+ "d_basics_45": {
+  "q": "S normální akcií vyděláš, jen když cena roste. Co přidává CFD?",
+  "options": [
+   "Slib, že nemůžeš prodělat",
+   "Spoluvlastnictví celé firmy",
+   "Hlas na výroční schůzi firmy",
+   "Možnost zisku při poklesu ceny"
+  ],
+  "explanation": "CFD ti umožní vsadit na kteroukoli stranu ceny, Stoupne, nebo Klesne. Nedává ti žádnou část firmy, žádný hlas ani žádnou ochranu: CFD může prodělat stejně snadno, jako vydělat."
+ },
+ "d_risk_43": {
+  "q": "Co udělá páka s obchodem?",
+  "options": [
+   "Zvětší jen zisky, nikdy ztráty",
+   "Zvětší zisky i ztráty",
+   "Odstraní šanci na ztrátu",
+   "Sníží cenu akcie"
+  ],
+  "explanation": "Páka umožní malému vkladu ovládat větší obchod. Každý pohyb se násobí, ty špatné stejně jako ty dobré."
+ },
+ "d_risk_44": {
+  "q": "Použiješ páku 4x a cena se pohne o 5% proti tobě. Co se zhruba stane s tvým vkladem?",
+  "options": [
+   "Klesne asi o 5%",
+   "Klesne asi o 1%",
+   "Vzroste asi o 20%",
+   "Klesne asi o 20%"
+  ],
+  "explanation": "S pákou 4x je tvůj obchod čtyřikrát větší než vklad, takže pohyb o 5% proti tobě stojí asi 4 x 5% = 20% vkladu."
+ },
+ "d_risk_45": {
+  "q": "Jak velký pohyb proti tobě smaže s pákou 10x celý vklad (před náklady)?",
+  "options": [
+   "10%",
+   "1%",
+   "50%",
+   "100%"
+  ],
+  "explanation": "Při 10x je obchod desetkrát větší než vklad, takže pohyb o 10% proti tobě z něj ztratí 10 x 10% = 100%. V praxi se obchod uzavře dřív, než to dojde tak daleko."
+ },
+ "d_risk_46": {
+  "q": "Co je marže u CFD?",
+  "options": [
+   "Poplatek za otevření akciového účtu",
+   "Mezera mezi dvěma svíčkami v grafu",
+   "Vklad, který drží obchod s pákou otevřený",
+   "Nejvyšší cena, které akcie dnes dosáhla"
+  ],
+  "explanation": "Marže jsou peníze, které složíš, abys mohl držet obchod s pákou. Když ji ztráty zmenší příliš, obchod nemůže zůstat otevřený."
+ },
+ "d_risk_47": {
+  "q": "Ztráty na tvém CFD snědly většinu vkladu. Co se může stát dál?",
+  "options": [
+   "Ztráta se zruší",
+   "Obchod ti uzavřou",
+   "Páka se ti zvýší, abys to vyhrál zpátky",
+   "Obchod počká, až se cena vrátí"
+  ],
+  "explanation": "Když zbývající marže klesne moc nízko, obchod se automaticky uzavře za aktuální cenu. Ztráta je zamčená, i kdyby se cena později otočila."
+ },
+ "d_risk_48": {
+  "q": "Proč si hodně obchodníků vybírá menší páku, než je nejvyšší nabízená?",
+  "options": [
+   "Aby je běžný pokles nevyřadil z obchodu",
+   "Protože malá páka vyplácí bonus",
+   "Protože malá páka nemá vůbec žádné náklady",
+   "Protože velká páka funguje jen u kryptoměn"
+  ],
+  "explanation": "Ceny se hýbou každý den. S velkou pákou může i normální pokles sníst marži a obchod uzavřít. Menší páka nechává ceně prostor k pohybu."
+ },
+ "d_orders_43": {
+  "q": "Co je take-profit příkaz?",
+  "options": [
+   "Příkaz, který každý měsíc přikoupí",
+   "Příkaz, který zavře, když cena klesne na čáru",
+   "Příkaz, který po jednom dni zruší obchod",
+   "Příkaz, který zavře na cíli zisku, který sis zvolil"
+  ],
+  "explanation": "Take-profit automaticky zavře tvůj obchod, když cena dosáhne cíle, který sis nastavil, takže zisk máš v kapse, i když se nedíváš. Zavření na čáře pod cenou je stop-loss."
+ },
+ "d_orders_44": {
+  "q": "Otevřeš Stoupne na 50 a nastavíš take-profit na 55. Kdy se zavře?",
+  "options": [
+   "Když cena klesne na 45",
+   "Když cena vzroste na 55",
+   "Když cena klesne zpátky na 50",
+   "Na konci dne, ať je cena jakákoli"
+  ],
+  "explanation": "Obchod Stoupne vydělává, když cena roste, takže jeho take-profit leží nad otevírací cenou. Když cena dojde na 55, obchod se zavře se ziskem."
+ },
+ "d_orders_45": {
+  "q": "Otevřeš Klesne na 200. Kam patří take-profit?",
+  "options": [
+   "Nad 200",
+   "Přesně na 200",
+   "Pod 200",
+   "Kamkoli, na směru nezáleží"
+  ],
+  "explanation": "Obchod Klesne vydělává, když cena padá, takže jeho cíl zisku leží pod otevírací cenou, třeba na 180."
+ },
+ "d_orders_46": {
+  "q": "Otevřeš Klesne na 200. Kam patří tvůj stop-loss?",
+  "options": [
+   "Nad 200",
+   "Pod 200",
+   "Přesně na 200",
+   "U obchodu Klesne se nastavit nedá"
+  ],
+  "explanation": "U obchodu Klesne je ztrátou rostoucí cena, takže stop-loss leží nad otevírací cenou, třeba na 210. Je to zrcadlo obchodu Stoupne."
+ },
+ "d_orders_47": {
+  "q": "Obchod má stop-loss na 90 a take-profit na 120. Cena nejdřív dojde na 120. Co se stane?",
+  "options": [
+   "Zavře se na 90 se ztrátou",
+   "Spustí se oba a navzájem se zruší",
+   "Zavře se na 120 se ziskem",
+   "Nic, dokud se nedotkne i 90"
+  ],
+  "explanation": "Obchod zavře ta čára, které se cena dotkne první. Jakmile se zavře na 120, stop-loss na 90 už nemá co chránit."
+ },
+ "d_orders_48": {
+  "q": "Proč dát stop-loss na obchod s pákou?",
+  "options": [
+   "Aby byla páka u dalšího obchodu větší",
+   "Aby omezil ztrátu dřív, než zmizí vklad",
+   "Aby zastavil pohyb ceny",
+   "Aby vybral dividendu"
+  ],
+  "explanation": "Páka nechá ztráty růst rychle. Stop-loss zavře obchod na úrovni, kterou sis zvolil, takže jeden špatný pohyb ti nevezme celý vklad."
+ }
+}

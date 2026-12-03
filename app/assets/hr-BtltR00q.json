@@ -1,0 +1,3912 @@
+{
+ "d_basics_01": {
+  "q": "Imaš 3 dionice lanca kafića. Uđeš u jedan njihov kafić i tražiš da odneseš aparat za kavu kući, jer si suvlasnik. Što tu ne valja?",
+  "options": [
+   "Sve je u redu, suvlasnici smiju uzeti imovinu tvrtke",
+   "Dionice se računaju kao vlasništvo tek nakon godinu dana",
+   "Posjeduješ dio tvrtke, a ne izravno njezinu opremu",
+   "Trebalo bi ti barem 100 dionica da bi to smio učiniti"
+  ],
+  "explanation": "Tvrtka posjeduje svoje aparate, kafiće i zalihe, a dionica ti daje pravo na tvrtku kao cjelinu: glas i dio dobiti koju odluči isplatiti. Ne daje ti pravo da odneseš njezine stvari."
+ },
+ "d_basics_02": {
+  "q": "Lanac pekarnica treba 40 milijuna NT za nove poslovnice. Novac skuplja izdavanjem novih dionica ulagačima umjesto zaduživanja u banci. Koja je cijena toga za pekarnicu?",
+  "options": [
+   "Novac nikad ne treba vratiti, ali vlasništvo se dijeli",
+   "Novac se mora vraćati svaki mjesec, uz kamate povrh toga",
+   "Pekarnica zadržava puno vlasništvo i ne vraća ništa",
+   "Pekarnica mora otkupiti dionice u roku od dvanaest mjeseci"
+  ],
+  "explanation": "Izdavanjem dionica tvrtka dobiva novac koji, za razliku od kredita, nikad ne mora vratiti. Cijena toga je razvodnjavanje: prvotni vlasnici sada imaju manji dio istog posla."
+ },
+ "d_basics_03": {
+  "q": "Kupiš dionice proizvođača automobila za 200 NT, a tvrtka je na burzi već godinama. Tko zapravo dobije tvojih 200 NT?",
+  "options": [
+   "Proizvođač automobila, koji novcem gradi još automobila",
+   "Drugi ulagač koji je prodavao baš te dionice",
+   "Burza, koja ga zadrži kao vlastitu naknadu",
+   "Država, koja ga čuva dok ponovno ne prodaš"
+  ],
+  "explanation": "Tvrtka dobiva novac samo kad sama izdaje dionice, a kod tvrtke koja je dugo na burzi to je bilo prije mnogo godina. Nakon toga iste dionice prelaze s ulagača na ulagača, pa tvoj novac ide onome tko ti ih je prodao."
+ },
+ "d_basics_04": {
+  "q": "Netko ti kaže da burza svako jutro odlučuje koliko će koja dionica toga dana koštati. Zašto to nije točno?",
+  "options": [
+   "Burza određuje cijene jednom tjedno, a ne svako jutro",
+   "Šefovi svake tvrtke sami određuju cijenu svoje dionice",
+   "Država određuje cijenu svake tvrtke na burzi",
+   "Cijene nastaju kad se kupci i prodavatelji dogovore"
+  ],
+  "explanation": "Burza je mjesto gdje se spajaju nalozi za kupnju i prodaju, a ne odbor koji određuje cijene. Cijena koju vidiš jednostavno je ono oko čega su se dogovorili zadnji kupac i prodavatelj."
+ },
+ "d_basics_05": {
+  "q": "Dionica tvrtke A vrijedi 800 NT, a dionica tvrtke B 20 NT. Koja tvrtka ukupno vrijedi više?",
+  "options": [
+   "Tvrtka A, jer joj je cijena dionice puno viša",
+   "Tvrtka B, jer se jeftinije dionice uvijek više prodaju",
+   "Ne znaš dok ne saznaš koliko dionica svaka ima",
+   "Moraju vrijediti isto ako su obje na burzi"
+  ],
+  "explanation": "Ukupna vrijednost tvrtke jednaka je cijeni dionice pomnoženoj s brojem izdanih dionica, pa sama cijena ništa ne govori. Visoka cijena po dionici može samo značiti da je tvrtka podijeljena na manje, ali veće dijelove."
+ },
+ "d_basics_06": {
+  "q": "Dionice tvrtke vrijede 60 NT. Tvrtka napravi podjelu dva za jedan, pa svaki vlasnik ima dvostruko više dionica po 30 NT. Što se dogodilo s vrijednošću tvog udjela?",
+  "options": [
+   "Udvostručila se, jer sad imaš dvostruko više dionica",
+   "Nije se promijenila, ista vrijednost je izrezana na više dijelova",
+   "Prepolovila se, jer svaka dionica sad vrijedi manje",
+   "Mijenja se samo ako tvrtka iduće godine više zaradi"
+  ],
+  "explanation": "Podjela mijenja na koliko je komada torta izrezana, a ne veličinu torte. Dvostruko više dionica po upola nižoj cijeni isti je udio u istoj tvrtki."
+ },
+ "d_basics_07": {
+  "q": "Imaš 50 redovnih dionica jednog lanca supermarketa. Što ti one stvarno daju?",
+  "options": [
+   "Glas o pitanjima o kojima dioničari odlučuju na skupštinama",
+   "Zajamčenu isplatu iz dobiti svakog tromjesečja",
+   "Zakonsko pravo na popust na blagajnama tog supermarketa",
+   "Pravo da odlučuješ što tvoja najbliža trgovina stavlja na police"
+  ],
+  "explanation": "Redovne dionice obično nose glas na skupštinama tvrtke, o pitanjima poput toga tko sjedi u upravi. Ne obećavaju nikakvu isplatu i ne daju kontrolu nad svakodnevnim vođenjem posla."
+ },
+ "d_basics_08": {
+  "q": "Imaš dionice za 100 NT u tvrtki koja propadne i dobavljačima duguje velike iznose. Koliko najviše možeš izgubiti?",
+  "options": [
+   "Dio dugova, podijeljen među svim dioničarima",
+   "Tih 100 NT, plus sve dividende koje ti je već isplatila",
+   "Ništa, jer dioničari dobiju novac prije vjerovnika",
+   "Tih 100 NT koje si uložio, i ništa više od toga"
+  ],
+  "explanation": "Dioničari imaju ograničenu odgovornost, pa udio može pasti na nulu, ali dugovi tvrtke nikad ne prelaze na njih osobno. Druga strana te pogodbe je da su dioničari zadnji u redu, iza vjerovnika i dobavljača."
+ },
+ "d_basics_09": {
+  "q": "Tvrtka na burzi danas nije ništa objavila ni promijenila u poslovanju, a ipak je njezina dionica zatvorila 3% niže. Kako je to moguće?",
+  "options": [
+   "Burza je spustila cijenu da privuče nove kupce",
+   "Više ljudi htjelo je prodati nego kupiti po staroj cijeni",
+   "Dionica svaki dan sama od sebe izgubi malo vrijednosti",
+   "Cijene na zatvaranju uvijek padnu za određeni iznos"
+  ],
+  "explanation": "Cijene se kreću prema onome što kupci i prodavatelji stvarno rade, a ne samo prema vijestima o tvrtki. Ako nitko ne želi platiti staru cijenu, prodavatelj koji želi izaći mora prihvatiti nižu."
+ },
+ "d_basics_10": {
+  "q": "Svaka trgovina ima kupca i prodavatelja. Dionica promijeni vlasnika po 45 NT. Što ti ta cijena govori o te dvije osobe?",
+  "options": [
+   "Oboje očekuju da će cijena odavde rasti",
+   "Oboje se slažu da tvrtka vrijedi točno toliko po dionici",
+   "Samo to da je svatko bio spreman trgovati po toj cijeni",
+   "Prodavatelja su pravila burze natjerala da proda"
+  ],
+  "explanation": "Za trgovinu je potreban dogovor oko cijene i ništa drugo: jedna strana možda kupuje po osjećaju, a druga samo skuplja gotovinu. Zato je cijena mjesto susreta dvoje ljudi, a ne presuda o tome koliko tvrtka vrijedi."
+ },
+ "d_charts_01": {
+  "q": "Dnevna svijeća otvori na NT 40, zatvori na NT 43, s najvišom cijenom NT 45 i najnižom NT 39. Koje cijene pokriva puno tijelo svijeće?",
+  "options": [
+   "Od NT 39 do NT 45, cijeli raspon dana",
+   "Od NT 40 do NT 43, otvaranje i zatvaranje",
+   "Od NT 43 do NT 45, gornji dio dana",
+   "Od NT 39 do NT 40, donji dio dana"
+  ],
+  "explanation": "Tijelo ide od otvaranja do zatvaranja, pa pokriva NT 40 do NT 43. Tanki fitilji pokazuju ostatak, gore do najviših NT 45 i dolje do najnižih NT 39."
+ },
+ "d_charts_02": {
+  "q": "Stupac volumena ispod današnje svijeće najviši je na cijelom mjesečnom grafikonu. Što ti sam taj visoki stupac govori?",
+  "options": [
+   "Cijena dionice danas je sigurno porasla",
+   "Cijena dionice danas je sigurno pala",
+   "Kupaca je bilo daleko više nego prodavatelja",
+   "Tijekom dana promijenilo je vlasnika puno dionica"
+  ],
+  "explanation": "Volumen broji dionice koje su promijenile vlasnika, a ne smjer kretanja. Svaka trgovina ima kupca i prodavatelja, pa visok stupac znači užurban dan, a ne pobjednički."
+ },
+ "d_charts_03": {
+  "q": "Dvije dionice završile su 1% u plusu. Dionica A ima sićušno tijelo s dugim gornjim fitiljem, a dionica B puno tijelo gotovo bez fitilja. Što ta razlika pokazuje?",
+  "options": [
+   "Dionica A tijekom dana je išla puno više, a onda je potisnuta natrag",
+   "Dionica A isplatila je dividendu usred dana",
+   "Dionicom A trgovalo se puno češće nego dionicom B",
+   "Cijena zatvaranja dionice A sigurno je krivo zabilježena"
+  ],
+  "explanation": "Dugi gornji fitilj označava vrh koji je cijena dosegla, ali ga nije zadržala. Isti dobitak na zatvaranju, potpuno drukčiji dan, a upravo to fitilji i pokazuju."
+ },
+ "d_charts_04": {
+  "q": "Dionica je u šest mjeseci narasla s NT 20 na NT 30, uz njihanje gore-dolje većinu tjedana. Danas je skliznula za NT 0.40. Kako je pošteno to protumačiti?",
+  "options": [
+   "Uzlazni trend je gotov, smjer se okrenuo",
+   "Jedan mali dan pada uklapa se u uobičajeno njihanje",
+   "Dionica je cijelo vrijeme bila u silaznom trendu",
+   "Loše vijesti u tvrtki uzrokovale su današnji pad"
+  ],
+  "explanation": "Trend je oblik kroz mnogo dana trgovanja, a šum je malo njihanje unutar njega. Pad od NT 0.40 na dionici koja je dobila NT 10 je šum, a ne preokret."
+ },
+ "d_charts_05": {
+  "q": "Dionica otvori 12% iznad jučerašnjeg zatvaranja i ostavi veliki jaz na grafikonu. Što ti sam grafikon govori o razlogu?",
+  "options": [
+   "Tvrtka je sigurno objavila jako dobru dobit",
+   "Neki veliki ulagač sigurno je kupio velik udio",
+   "Jaz te veličine uvijek znači ponudu za preuzimanje",
+   "Ništa, grafikon pokazuje što se dogodilo, a ne zašto"
+  ],
+  "explanation": "Grafikon je zapis cijene i volumena, pa pokazuje pomak, ali nikad uzrok. Za odgovor na pitanje zašto moraš pogledati vijesti, rezultate ili objavu."
+ },
+ "d_charts_06": {
+  "q": "Danas se trgovalo s 200,000 dionica male rudarske tvrtke i s 3 milijuna dionica velike banke. Kako procijeniti je li volumen ijedne od njih bio neobičan?",
+  "options": [
+   "Usporedi svaku s njezinim vlastitim uobičajenim dnevnim volumenom",
+   "Ona kojom se trgovalo više imala je neobičniji dan",
+   "Usporedi obje s volumenom cijelog tržišta",
+   "Volumen je važan samo za dionice skuplje od NT 100"
+  ],
+  "explanation": "Volumen ima smisla samo u usporedbi s uobičajenom razinom te dionice. 200,000 može biti golem dan za malu dionicu, a jako miran za diva."
+ },
+ "d_charts_07": {
+  "q": "Dionica se tri puta odbila od NT 12. Koje je najbolje objašnjenje zašto se ta razina stalno drži?",
+  "options": [
+   "Burza blokira svaku trgovinu ispod te cijene",
+   "Dovoljno trgovaca prati NT 12 i kupuje čim se dosegne",
+   "Tvrtka mora otkupljivati svoje dionice po toj cijeni",
+   "Cijena ne smije padati tri dana zaredom"
+  ],
+  "explanation": "Podrška se drži jer ljudi djeluju prema njoj, a ne zato što joj se tržište mora pokoravati. Zato i pukne čim se dovoljno tih kupaca predomisli."
+ },
+ "d_charts_08": {
+  "q": "Na jednogodišnjem grafikonu dionica izgleda kao stalan rast. Na petominutnom ista dionica izgleda kao zbrka uspona i padova. Koji je grafikon točan?",
+  "options": [
+   "Petominutni, pogled izbliza je onaj pravi",
+   "Jednogodišnji, širok pogled jedini je pravi",
+   "Oba, pokazuju iste cijene kroz različita razdoblja",
+   "Nijedan, grafikoni koji se ne slažu znače da su podaci krivi"
+  ],
+  "explanation": "Iste cijene, drukčiji zum. Razdoblje koje odabereš određuje što izgleda kao trend, a što kao šum, pa odaberi ono koje odgovara tome koliko dugo planiraš držati."
+ },
+ "d_charts_09": {
+  "q": "Dionica se popne iznad prethodnog vrha, ali dno neposredno prije tog uspona bilo je niže od dna prije njega. Što je pošteno reći o trendu?",
+  "options": [
+   "To je jasan uzlazni trend, novi vrh to potvrđuje",
+   "To je jasan silazni trend, niže dno to potvrđuje",
+   "Slika je mješovita, pa se ne vidi čist trend",
+   "Cijena se sad mora vratiti na sredinu svog raspona"
+  ],
+  "explanation": "Uzlazni trend traži i više vrhove i viša dna zajedno. Jedna polovica bez druge znači da se grafikon još nije odlučio, a bolje je to reći nego mu nasilu prilijepiti etiketu."
+ },
+ "d_charts_10": {
+  "q": "Dok listaš stari grafikon, savršen uzorak glava i ramena, klasični vrh s tri vrška, stoji točno gdje je cijena dosegla vrhunac. Zašto je to manje impresivno nego što izgleda?",
+  "options": [
+   "Gledano unatrag oblik je očit, a uživo je bio nedovršen",
+   "Taj uzorak vrijedi samo na grafikonima od godinu dana ili duljim",
+   "Uzorak vrijedi tek kad tvrtka potvrdi vijest",
+   "Uzorci uočeni nakon događaja najpouzdaniji su"
+  ],
+  "explanation": "Na gotovim grafikonima uzorci izgledaju neizbježno. Uživo je isti napola nacrtan oblik samo jedna od nekoliko mogućnosti, a mnogi se nikad ne dovrše."
+ },
+ "d_risk_01": {
+  "q": "Jaden stavi svih 1,000 NT u jednu rudarsku dionicu. Kea stavi po 200 NT u pet dionica, a jedna od njih je ta ista rudarska. Rudarska dionica padne 60%, a njezine ostale četiri stoje mirno. Što se dogodi?",
+  "options": [
+   "Oboje izgube 600 NT, jer su imali istu dionicu kad je pala",
+   "Nitko ništa ne gubi, jer se pad računa tek kad prodaš",
+   "Jaden izgubi 600 NT, a Kea 120 NT, petinu toga",
+   "Kea izgubi više, jer pet udjela košta više u naknadama"
+  ],
+  "explanation": "Isti pad od 60% Jadena košta 600 NT, a Keu 120 NT, jer veličina pozicije određuje veličinu štete. Raspoređivanje novca ne sprječava pad dionice, ali sprječava da jedan pad odluči o svemu."
+ },
+ "d_risk_02": {
+  "q": "Thandi ima osam dionica iz bankarstva, rudarstva, maloprodaje, tehnologije i zdravstva, plus široki indeksni ETF. Svjetska panika obori gotovo sva tržišta odjednom i njezin portfelj padne 22%. Što to pokazuje?",
+  "options": [
+   "Ublažava loše vijesti jedne tvrtke, ali ne može zaustaviti pad cijelog tržišta",
+   "Njezino raspoređivanje nije bilo pravo, jer prava diverzifikacija sprječava svaki gubitak",
+   "Diverzifikacija štiti portfelj samo kad tržišta padaju polako",
+   "Trebala je dvostruko više udjela, i portfelj bi ostao na istom"
+  ],
+  "explanation": "Diverzifikacija rješava rizik tvrtke, loše vijesti koje pogode jedan posao. Ne može riješiti tržišni rizik, dane kad gotovo sve pada zajedno, pa širok slom i dalje boli."
+ },
+ "d_risk_03": {
+  "q": "Dionica se u jednom mjesecu nekoliko puta zaljulja između 40 NT i 60 NT i završi na 50 NT, točno koliko si platio. Prijatelj kaže da je to jako volatilna dionica. Što ta riječ opisuje?",
+  "options": [
+   "Da je svatko tko ju je držao kroz mjesec sada u minusu",
+   "Da je to slaba tvrtka, jer se jake kreću samo polako",
+   "Da dolazi pad, jer velike oscilacije stižu prije sloma",
+   "Da su joj oscilacije velike, što ništa ne govori o smjeru"
+  ],
+  "explanation": "Volatilnost opisuje koliko se cijena njiše, i gore i dolje. Dionica se može snažno njihati cijeli mjesec i završiti točno gdje je počela, pa velika oscilacija nije isto što i gubitak."
+ },
+ "d_risk_04": {
+  "q": "Sipho ima dionice pet različitih banaka i kaže da mu je portfelj diverzificiran. Onda nova pravila smanje zaradu od kredita u cijelom bankarstvu. Što se dogodi s njegovim portfeljem?",
+  "options": [
+   "Padne samo jedna od pet, jer svaka banka ima druge klijente",
+   "Svih pet stoji na putu istog događaja, pa raspoređivanje malo pomaže",
+   "Pet dionica se međusobno poništi i vrijednost portfelja ostane ista",
+   "Zaštićen je, jer pet različitih dionica jest diverzifikacija"
+  ],
+  "explanation": "Pet udjela koji svi ovise o jednoj industriji obično rastu i padaju zajedno. Prava diverzifikacija znači držati stvari koje ista vijest teško može sve pogoditi."
+ },
+ "d_risk_05": {
+  "q": "Ayanda i Rui imaju po deset različitih dionica. Ayanda ima 10% novca u svakoj. Rui ima 70% u svojoj omiljenoj, a ostatak dijeli na ostalih devet. Tko je više izložen lošim vijestima jedne tvrtke?",
+  "options": [
+   "Ayanda, jer pad bilo koje od njezinih deset pogađa cijeli portfelj",
+   "Nitko, jer oboje drže točno deset različitih tvrtki",
+   "Rui, jer mu je većina novca u jednoj tvrtki, bez obzira na broj",
+   "Oboje jednako, jer loše vijesti u jednoj tvrtki pomiču sve dionice isto"
+  ],
+  "explanation": "Diverzifikacija se tiče toga kako je novac podijeljen, a ne koliko je imena na popisu. Sedamdeset posto u jednoj tvrtki je koncentriran portfelj, bilo da popis ima deset imena ili sto."
+ },
+ "d_risk_06": {
+  "q": "Lerato kupi široki indeksni ETF, a onda još 40% svog novca stavi u tri najveće tvrtke iz tog istog indeksa. Je li se dodatno diverzificirala?",
+  "options": [
+   "Ne, sad te tri ima dvaput, pa je novac koncentriraniji",
+   "Da, izravna kupnja dionica uvijek dodaje zaštitu povrh ETF-a",
+   "Da, jer tri nova udjela znače tri tvrtke više nego prije",
+   "Ne, jer ETF i pojedine dionice ne mogu biti u istom portfelju"
+  ],
+  "explanation": "Indeksni ETF već posjeduje te tvrtke, pa ih ponovna kupnja sa strane udvostručuje na ista imena. Time raste koliko ovisi o nekoliko tvrtki, umjesto da pada."
+ },
+ "d_risk_07": {
+  "q": "Jedan udio čini 8% tvog portfelja od 5,000 NT. Tvrtka iza njega propadne i dionica postane bezvrijedna. Koliko je portfelja nestalo?",
+  "options": [
+   "Gotovo sve, jer jedan slom povuče i ostale udjele dolje",
+   "Oko 1,250 NT, jer propali udio košta otprilike četvrtinu",
+   "Ništa, jer se novac jednostavno prelije u ostale udjele",
+   "Oko 400 NT, što je 8% uloženih u tu tvrtku"
+  ],
+  "explanation": "Udio te može koštati samo onoliko koliko si u njega stavio, pa je 8% od 5,000 NT u najgorem slučaju 400 NT. Veličina pozicije, a ne samopouzdanje, određuje koliko loš može biti tvoj najgori dan."
+ },
+ "d_risk_08": {
+  "q": "Želiš držati jednu malu, divlje volatilnu tvrtku koja se može udvostručiti ili potpuno propasti. Što tu odluku čini obranjivom, a ne nepromišljenom?",
+  "options": [
+   "Kupiti je tek nakon velikog rasta, što dokazuje da tvrtka radi",
+   "Mala veličina pozicije, pa gubitak svega jedva mijenja portfelj",
+   "Čitati o njoj dok nisi siguran da će se cijena udvostručiti",
+   "Pričekati da cijena nekoliko tjedana bude mirna, pa onda kupiti"
+  ],
+  "explanation": "Rizično nije isto što i loše. Udio koji može potpuno propasti obranjiv je kad je dovoljno malen da se propast preživi, a nepromišljen kad je dovoljno velik da povuče cijeli portfelj sa sobom."
+ },
+ "d_risk_09": {
+  "q": "Prijelaz s jednog udjela na deset snažno smanjuje utjecaj bilo koje pojedine tvrtke. Prijelaz s pedeset udjela na petsto gotovo ništa ne mijenja. Zašto se korist izravna?",
+  "options": [
+   "Naknade za svaki novi udio rastu i poništavaju dodatno raspoređivanje",
+   "Nijedan portfelj ne smije imati više od pedesetak tvrtki",
+   "Ostaje tržišni rizik, koji svaki udio nosi jednako",
+   "Prvi odabrani udjeli već su bili najsigurniji na tržištu"
+  ],
+  "explanation": "Dodavanje udjela brzo uklanja rizik vezan uz pojedine tvrtke, a onda se dobitak izravna. Ostaje tržišni rizik, zajednički svemu odjednom, i nikakav broj udjela ga ne uklanja."
+ },
+ "d_risk_10": {
+  "q": "Prijatelj kaže da je svaka dionica čija se cijena u danu pomakne više od nekoliko posto loša dionica. Što ne valja u tom razmišljanju?",
+  "options": [
+   "Kretanje mjeri veličinu oscilacija, a ne kvalitetu tvrtke",
+   "Sve je u redu, jer se cijene dobro vođenih tvrtki jedva miču",
+   "Krivo je, jer dionice koje se jako njišu uvijek isplaćuju veće dividende",
+   "Krivo je, jer cijenu dionice jednom dnevno određuje tvrtka"
+  ],
+  "explanation": "Veličina pomaka cijene govori ti koliko se cijena kreće i ništa više. Jake tvrtke mogu se naglo kretati, a slabe tiho plutati, pa su kretanje i kvaliteta odvojena mjerenja."
+ },
+ "d_crypto_01": {
+  "q": "Greškom pošalješ kripto vrijedan 50 NT na krivu adresu novčanika, a mreža potvrdi prijenos. Što se dalje događa?",
+  "options": [
+   "Mreža ga poništi kad nitko ne zatraži kovanice",
+   "Tvoja aplikacija novčanika može ga otkazati unutar prvog sata",
+   "Ništa ga ne može poništiti, jer je potvrđen prijenos konačan",
+   "Burza ti vrati novac kad prijaviš grešku"
+  ],
+  "explanation": "Potvrđeni prijenos na blockchainu nema gumb za poništavanje, a iznad mreže ne sjedi nikakva korisnička podrška. Provjera adrese prije slanja jedina je zaštita koju imaš."
+ },
+ "d_crypto_02": {
+  "q": "U subotu poslijepodne izađe velika vijest koja pogađa i kovanicu koju imaš i tvrtku čije dionice posjeduješ. Koja cijena prva reagira?",
+  "options": [
+   "Kovanica se pomakne odmah, a dionica čeka ponedjeljak",
+   "Obje se pomaknu zajedno, jer tržišta čitaju iste vijesti",
+   "Dionica se pomakne prva, jer se vijesti o tvrtkama brže uračunaju",
+   "Nijedna se ne pomakne, jer tržišta ignoriraju vijesti s vikenda"
+  ],
+  "explanation": "Kriptom se trguje svaki dan u tjednu, pa se vijest odmah uračuna u cijenu. Burze dionica imaju radno vrijeme, pa reakcija čeka i često se pokaže kao jaz na idućem otvaranju."
+ },
+ "d_crypto_03": {
+  "q": "Nagrada za rudarenje neke kovanice prepolovi se u trenutku koji je godinama unaprijed zapisan u njezinom kodu. Što se tada stvarno promijeni?",
+  "options": [
+   "Pravila mreže svakom vlasniku prepolove stanje",
+   "Nove kovanice stižu upola sporije, a stanja ostaju netaknuta",
+   "Gornja granica ukupne ponude smanji se na pola prijašnje",
+   "Cijena se automatski udvostruči da ponuda zadrži vrijednost"
+  ],
+  "explanation": "Prepolovljenje mijenja samo brzinu kojom nastaju nove kovanice. Kovanice koje ljudi već imaju ostaju točno kakve jesu, a ništa u kodu ne obećava pomak cijene."
+ },
+ "d_crypto_04": {
+  "q": "Imaš token izdan na mreži drugog blockchaina, a nemaš ništa vlastite kovanice te mreže. Što se dogodi kad pokušaš poslati token?",
+  "options": [
+   "Pošalje se normalno, jer tokeni nikad ne plaćaju mrežnu naknadu",
+   "Pošalje se, a naknada se uvijek uzima od iznosa tokena",
+   "Pošalje se ovaj put, a kasniji prijenosi počnu naplaćivati naknadu",
+   "Ne uspije, jer se naknada plaća u vlastitoj kovanici mreže"
+  ],
+  "explanation": "Kovanica je izvorni novac svog blockchaina, a token se izdaje na tuđem. Slanje tokena i dalje košta mrežnu naknadu, a ona se naplaćuje u kovanici mreže domaćina."
+ },
+ "d_crypto_05": {
+  "q": "Stablecoin koji bi trebao vrijediti 1 NT trguje se po 0.93 NT. Kako je to razumno protumačiti?",
+  "options": [
+   "Na sniženju je, pa je kupnja besplatan novac kad se oporavi",
+   "Tržište sumnja da se zaista može zamijeniti natrag za 1 NT",
+   "Stablecoini se svaki običan dan njišu otprilike ovoliko",
+   "Burza ima grešku u prikazu, jer je cijena fiksna"
+  ],
+  "explanation": "Vezanje traje samo dok ljudi vjeruju da se kovanica može zamijeniti za ono što bi je trebalo pokrivati. Cijena ispod vezanja je ta sumnja uračunata u cijenu, a neke su kovanice izgubile vezanje i nikad ga nisu vratile."
+ },
+ "d_crypto_06": {
+  "q": "Prijatelj ti želi poslati malo kripta i traži podatak iz tvog novčanika. Koji je sigurno dati?",
+  "options": [
+   "Tvoju javnu adresu novčanika, na koju stiže novac",
+   "Tvojih dvanaest tajnih riječi za oporavak, da se prijenos obavi",
+   "Tvoj privatni ključ, da dokažeš da je novčanik stvarno tvoj",
+   "Tvoju prijavu i lozinku za burzu, da ti mogu uplatiti"
+  ],
+  "explanation": "Adresa za primanje napravljena je da se dijeli, iako svatko pomoću nje može vidjeti stanje tog novčanika. Privatni ključ i riječi za oporavak upravljaju samim novčanikom, pa ga onaj tko ih ima može isprazniti."
+ },
+ "d_crypto_07": {
+  "q": "Zašto se kovanica u danu može njihati puno jače od dionica velike, profitabilne tvrtke?",
+  "options": [
+   "Kovanice se uvijek kupuju posuđenim novcem, a dionice nikad",
+   "Kripto burze koriste veće korake cijene, pa svaki pomak vrijedi više",
+   "Dionica je pravo na posao, čija se vrijednost mjeri prema zaradi",
+   "Zakon drži cijene dionica kad pad dosegne određenu veličinu"
+  ],
+  "explanation": "Dobit, imovina i dividende kupcima dionica daju grubo uporište za to koliko tvrtka vrijedi. Kovanica nema zaradu na koju se može pokazati, pa njezina cijena gotovo potpuno ovisi o tome koliko će platiti idući kupac."
+ },
+ "d_crypto_08": {
+  "q": "Netko tvrdi da kovanica s vremenom mora rasti jer joj je ponuda zauvijek ograničena. Gdje je greška u tom argumentu?",
+  "options": [
+   "Nema greške, jer fiksna ponuda tjera cijenu gore",
+   "Granice se uvijek kasnije podignu, kad kovanica počne nedostajati",
+   "Granica vrijedi samo kad se kovanice rudare, a ne izdaju",
+   "Granica fiksira ponudu, ali cijeni treba potražnja, a ona može pasti"
+  ],
+  "explanation": "Rijetkost je važna samo ako ljudi tu stvar stvarno žele. Granica uklanja jedan izvor razvodnjavanja, ali ne stvara kupce, pa kovanica čija potražnja pada pada i u cijeni, što god piše u njezinoj granici."
+ },
+ "d_crypto_09": {
+  "q": "Tisuće zasebnih računala čuvaju identičnu kopiju zapisa nekog blockchaina. Što se zapravo dobiva svim tim kopiranjem?",
+  "options": [
+   "Posao se dijeli, pa svako računalo čuva drugi dio",
+   "Ne postoji jedna kopija koju bi netko isključio ili tiho prepravio",
+   "Lozinka svakog korisnika čuva se kao sigurnosna kopija na više mjesta",
+   "Jedan vlasnik može ispravljati greške u cijeloj mreži"
+  ],
+  "explanation": "Mnogo istih kopija znači da nijedno računalo ni tvrtka nemaju jedinu istinu. Prepravljanje zapisa značilo bi nagovoriti većinu mreže da prihvati promjenu, i zato ju je teško napasti."
+ },
+ "d_crypto_10": {
+  "q": "Web stranica novog tokena kaže da će ih ikad postojati samo milijun, pa mora biti rijedak. Što trebaš prvo provjeriti?",
+  "options": [
+   "Blokira li kod nove tokene i tko taj kod može promijeniti",
+   "Odgovara li logo tokena onom prikazanom na burzi",
+   "Jesu li osnivači pismeno obećali da neće ništa prodati",
+   "Trguje li se token trenutno iznad ili ispod 1 NT"
+  ],
+  "explanation": "Svatko može napraviti token i na web stranicu napisati bilo koju brojku ponude. Mnogi ugovori tokena dopuštaju onome tko ih kontrolira da kasnije izda još, pa tvrdnja o ponudi vrijedi samo onoliko koliko je kod provodi."
+ },
+ "d_costs_01": {
+  "q": "Kupiš globalnu dionicu za 1,000 NT, gdje aplikacija naplaćuje 0.50% po trgovini, i tjedan dana kasnije sve prodaš. Cijena se nije pomaknula. Koliko su te naknade ukupno koštale?",
+  "options": [
+   "5 NT, naknada se naplaćuje na kupnju, a ne na prodaju",
+   "50 NT, jer naknada iznosi 5% po trgovini",
+   "10 NT, jedna naknada na ulazu i druga na izlazu",
+   "Ništa, naknada se plaća samo kad ostvariš dobit"
+  ],
+  "explanation": "Naknada se plaća na svaku trgovinu, pa je u krugu ulaz-izlaz platiš dvaput. Uz cijenu na istom mjestu, ulazak i odmah izlazak i dalje te ostave 10 NT u minusu."
+ },
+ "d_costs_02": {
+  "q": "Imaš 1,000 NT za ulaganje i biraš između ETF-a, s naknadom 0.30% po trgovini, i kovanice, s naknadom 0.60%. Koliko košta kupnja u svakom slučaju?",
+  "options": [
+   "5 NT za oboje, jer jedna stopa vrijedi za sva tržišta ovdje",
+   "Ništa ni za jedno, naknada se plaća tek kad prodaš",
+   "6 NT za ETF i 3 NT za kovanicu, košarice koštaju više",
+   "3 NT za ETF i 6 NT za kovanicu, dvostruka stopa"
+  ],
+  "explanation": "Naknada je postotak onoga čime trguješ, a stopa nije ista na svakom tržištu: uz dvostruku stopu, kupnja kovanice košta dvaput više od kupnje ETF-a. Provjeri stopu za tržište prije nego se odlučiš."
+ },
+ "d_costs_03": {
+  "q": "Dionica ima cijenu 49.90 NT ako prodaješ i 50.10 NT ako kupuješ. Kupiš 100 dionica i minutu kasnije ih prodaš, bez ikakve naknade. Gdje si?",
+  "options": [
+   "Na nuli, jer se sama cijena uopće nije pomaknula",
+   "U minusu 20 NT, što je razlika između te dvije cijene",
+   "U plusu 20 NT, jer si prodao po navedenoj prodajnoj cijeni",
+   "U minusu 2 NT, jer razlika iznosi dva centa po dionici"
+  ],
+  "explanation": "Kupuješ po višoj od dvije cijene, a prodaješ po nižoj, pa krug ulaz-izlaz plaća razliku od 0.20 NT na svih 100 dionica. Ta razlika je spread i košta te iako se nikad ne pojavi kao naknada."
+ },
+ "d_costs_04": {
+  "q": "Aplikacija se reklamira s 'nula provizije, trguj besplatno'. Koja je najvjerojatnija istina iza te tvrdnje?",
+  "options": [
+   "Zarađuje na razlici između svoje kupovne i prodajne cijene",
+   "Obrada trgovine ništa je ne košta, pa ništa ni ne naplaćuje",
+   "Trgovine su stvarno besplatne, regulatori su ukinuli naknadu",
+   "Naknade ti se vraćaju na račun svakog tromjesečja"
+  ],
+  "explanation": "Posao koji upravlja tvojim novcem nekako mora biti plaćen. Kad je provizija nula, trošak se obično preseli negdje gdje se manje vidi: u spread, konverziju valute ili kamate zarađene na gotovini koja stoji na računu."
+ },
+ "d_costs_05": {
+  "q": "Imaš globalne dionice za 10,000 NT, s naknadom 0.50% po trgovini, i dvaput mjesečno sve prodaš i odmah kupiš natrag. Ako udio ostane oko 10,000 NT, koliko naknade iznose kroz godinu?",
+  "options": [
+   "Oko 1,200 NT, jedan krug ulaz-izlaz naplaćen svaki mjesec",
+   "Oko 100 NT, jer se naknada primjenjuje jednom godišnje",
+   "Oko 50 NT, što je jednokratnih 0.50% udjela",
+   "Oko 2,400 NT, blizu četvrtine udjela"
+  ],
+  "explanation": "Svaki krug ulaz-izlaz naplaćuje se dvaput, otprilike 100 NT na udio od 10,000 NT, a 24 takva kroz godinu daju oko 2,400 NT. Dionice moraju porasti za otprilike četvrtinu samo da budeš na nuli."
+ },
+ "d_costs_06": {
+  "q": "Platforma A naplaćuje 0.60% na svaku trgovinu i ima jednu cijenu za kupce i prodavatelje. Platforma B ne naplaćuje naknadu, ali joj je kupovna cijena 2% iznad prodajne. Koja je jeftinija za kupnju i kasniju prodaju?",
+  "options": [
+   "Platforma B, jer bez naknade ništa se ne odbija",
+   "Koštaju isto, jedna samo otvoreno navodi naknadu",
+   "Platforma A, jer je 1.2% za ulaz i izlaz manje od 2% kod B",
+   "Platforma B, jer se razlika plaća jednom, a naknada dvaput"
+  ],
+  "explanation": "A naplaćuje 0.60% na ulazu i 0.60% na izlazu, što je 1.2% za cijeli krug, dok prelazak razlike kod B košta gotovo punih 2%. Gledaj koliko trošak iznosi, a ne kako se zove, jer je ovdje jeftinija platforma koja svoj trošak navodi."
+ },
+ "d_costs_07": {
+  "q": "Želiš smanjiti koliko te trgovanje košta iduće godine, a sve ostalo ostaje isto. Koji izbor to stvarno postiže?",
+  "options": [
+   "Češće provjeravati cijene da uhvatiš bolje trenutke",
+   "Donositi manje odluka i dulje držati one koje doneseš",
+   "Isti novac češće ubacivati i izvlačiti nego prije",
+   "Svaku kupnju podijeliti na deset manjih umjesto jedne"
+  ],
+  "explanation": "Postotna naknada naplaćuje se na svaku trgovinu, pa ono što plaćaš prati koliko često trguješ, a ne koliko pomno gledaš. Ni dijeljenje jedne kupnje na deset ništa ne mijenja, jer ista stopa vrijedi za isti ukupni iznos."
+ },
+ "d_costs_08": {
+  "q": "U aplikaciji kupiš kripto za 500 NT, uz naknadu 0.60% u svakom smjeru. Ako zanemariš spread, koliko cijena mora porasti da ti prodaja vrati novac?",
+  "options": [
+   "Oko 1.2%, što pokriva naknadu u oba smjera",
+   "Oko 0.6%, jer je dosad naplaćena samo kupnja",
+   "Uopće ne mora rasti, naknada ide iz eventualne dobiti",
+   "Oko 6%, što je deset puta više od stope po trgovini"
+  ],
+  "explanation": "0.60% se naplaćuje na ulazu i ponovno na izlazu, pa krug ulaz-izlaz košta oko 1.2% prije nego se cijena išta pomakne. Prodaš li ispod toga, i dalje si u minusu, koliko god ideja izgledala dobro."
+ },
+ "d_costs_09": {
+  "q": "Dvije aplikacije reklamiraju trgovanje bez provizije. Što trebaš usporediti da otkriješ koja te stvarno košta manje?",
+  "options": [
+   "Ništa, jer nula provizije znači da su troškovi isti",
+   "Razliku između njihove kupovne i prodajne cijene, plus ostale naknade",
+   "Broj tržišta i kovanica kojima ti svaka dopušta trgovati",
+   "Veličinu bonusa za registraciju koji svaka daje novim korisnicima"
+  ],
+  "explanation": "Naslov o nultoj proviziji ništa ne govori o razlici između dviju cijena, a ta se razlika plaća na svakoj trgovini, imenovana ili ne. Trošak koji ne vidiš je onaj koji vrijedi tražiti."
+ },
+ "d_income_01": {
+  "q": "Dvije osobe imaju dionice iste tvrtke. Jedna ima 30 dionica, druga 90. Tvrtka objavi dividendu od 0.50 NT po dionici. Što stigne na njihove račune?",
+  "options": [
+   "Svakome po 15 NT, jer se isplata dijeli jednako",
+   "Svakome po 45 NT, jer se dividende isplaćuju po vlasniku",
+   "15 NT i 45 NT, jer se isplaćuje po dionici koju imaš",
+   "Još ništa, dividende se isplaćuju tek kad prodaš"
+  ],
+  "explanation": "Dividenda je određeni iznos po dionici, pa 30 dionica donosi 15 NT, a 90 dionica 45 NT. Novac stiže, a nijedno od njih nije ništa prodalo."
+ },
+ "d_income_02": {
+  "q": "Brzorastuća softverska tvrtka tri je godine zaredom u dobiti i nikad nije isplatila dividendu. Koji je najvjerojatniji razlog?",
+  "options": [
+   "Dobit ponovno ulaže u posao kako bi brže rasla",
+   "Pravila burze zabranjuju tehnološkim tvrtkama isplatu",
+   "Tvrtka mora otplatiti sve dugove prije nego išta isplati",
+   "Dobit se računa kao stvarna tek kad se isplati dividenda"
+  ],
+  "explanation": "Ista dobit može se isplatiti ili vratiti u posao, ali ne oboje. Mlađe tvrtke koje brže rastu često procijene da ulaganje u posao stvara više vrijednosti od isplate."
+ },
+ "d_income_03": {
+  "q": "Tvrtka jedanaest godina svako tromjesečje isplaćuje istu dividendu. Posao krene loše i ponestane gotovine. Što može učiniti s idućom isplatom?",
+  "options": [
+   "Ništa, jedanaestogodišnji niz zakonski zaključava isplatu",
+   "Samo sud može odobriti smanjenje, i to jednom godišnje",
+   "Mora je isplatiti, a onda posuditi gotovinu koja joj treba",
+   "Može smanjiti isplatu ili je potpuno prestati isplaćivati"
+  ],
+  "explanation": "O dividendi uprava svaki put odlučuje iznova, pa je dug niz navika, a nikad obećanje. Smanjenja obično stižu baš kad si tvrtka najmanje može priuštiti gotovinu."
+ },
+ "d_income_04": {
+  "q": "Pet godina ponovno ulažeš svaku dividendu od jednog udjela i ne uplaćuješ novi novac. Što se zapravo promijenilo u tvojoj poziciji?",
+  "options": [
+   "Broj dionica je isti, samo svaka vrijedi više",
+   "Sad imaš više dionica, a nisi uplatio novi novac",
+   "Broker ti je povisio dividendu po dionici",
+   "Tvoje dionice sad sigurno isplaćuju svake godine"
+  ],
+  "explanation": "Ponovnim ulaganjem prihod trošiš na dodatne dionice, pa broj dionica raste bez ikakvog novog novca. Te dodatne dionice onda zarađuju vlastite dividende."
+ },
+ "d_income_05": {
+  "q": "Dva računa plaćaju po 10% godišnje na 1,000 NT. Jedan ti kamate isplaćuje svake godine, drugi ih ostavlja na stanju. Nakon deset godina, na kojem je ukupno više novca?",
+  "options": [
+   "Na onom koji isplaćuje, jer gotovina u ruci izbjegava rizik",
+   "Ni na jednom, oba primjenjuju 10% na istih početnih 1,000 NT",
+   "Na onom koji isplaćuje, jer stanje ostaje stabilno",
+   "Na onom koji ih ostavlja, jer tada kamate zarađuju kamate"
+  ],
+  "explanation": "Uz isplatu završiš sa stanjem od 1,000 NT plus deset puta po 100 NT, dakle 2,000 NT. Ako ih ostaviš, kamate svake godine ulaze u stanje i same zarađuju kamate, pa dosegnu oko 2,594 NT."
+ },
+ "d_income_06": {
+  "q": "Dva prijatelja uplate ukupno po 12,000 NT u isti fond, koji u prosjeku donosi 8% godišnje, a sav prihod ostaje u njemu i raste. Jedan uplaćuje 1,000 NT godišnje od 1. do 12. godine pa stane. Drugi uplaćuje 1,000 NT godišnje od 13. do 24. godine. Oboje sve ostave do 40. godine. Tko završi s više?",
+  "options": [
+   "Onaj koji je rano uplaćivao, otprilike dva i pol puta",
+   "Onaj koji je kasnije uplaćivao, jer noviji novac najbrže raste",
+   "Završe jednako, oboje su ukupno uplatili 12,000 NT",
+   "Onaj koji je rano uplaćivao, ali samo za nekoliko stotina NT"
+  ],
+  "explanation": "Oboje su uplatili 12,000 NT, ali svaka uplata ranijeg uplatitelja stajala je u fondu dvanaest godina dulje, a dvanaest godina po 8% pomnoži ono što je unutra otprilike dva i pol puta. Kada novac uđe može biti važnije od toga koliko ga uđe."
+ },
+ "d_income_07": {
+  "q": "Dionica vrijedi 50 NT i uskoro isplaćuje dividendu od 1 NT. Prvog dana kad se dionicom trguje bez prava na tu isplatu, što se obično dogodi s njezinom cijenom?",
+  "options": [
+   "Poraste za oko 1 NT, jer isplata dokazuje dobit",
+   "Padne za oko 1 NT, jer je taj novac sad izašao",
+   "Zamrzne se na dan dok se isplata obavlja",
+   "Njiše se dvostruko jače nego inače u oba smjera"
+  ],
+  "explanation": "Taj prvi dan zove se dan bez dividende (ex-dividend), a kupac od tada nadalje ne dobiva isplatu. Novac izlazi iz tvrtke, pa dionica vrijedi otprilike za iznos dividende manje nego dan prije."
+ },
+ "d_income_08": {
+  "q": "Dionica je koštala 40 NT i isplaćivala 2 NT godišnje, prinos od 5%. Loše vijesti prepolove cijenu na 20 NT, a dividenda ostane ista. Koliki je prinos sada?",
+  "options": [
+   "2.5%, jer prinos pada s cijenom dionice",
+   "5%, jer se prinos zaključa kad kupiš",
+   "10%, jer ista isplata sad košta upola manje",
+   "0%, jer pad cijene poništava iduću isplatu"
+  ],
+  "explanation": "Prinos je godišnja dividenda podijeljena s trenutnom cijenom, pa je 2 NT na dionici od 20 NT 10%. Prinos koji skoči samo zato što se cijena srušila često je upozorenje da je sama isplata u opasnosti."
+ },
+ "d_income_09": {
+  "q": "Prijatelj kaže da nema smisla sada stavljati 20 NT na račun s kamatama, jer je 20 NT premalo da bi bilo važno, pa će ozbiljno početi za deset godina. Zašto je to razmišljanje slabo?",
+  "options": [
+   "Mali iznosi dobivaju višu kamatu od velikih",
+   "Na iznos manji od 1,000 NT padovi tržišta ne utječu",
+   "Kasniji početak znači porez na cijelo konačno stanje",
+   "Tih deset godina rasta kasnije se ne može kupiti natrag"
+  ],
+  "explanation": "Veću uplatu možeš naći kasnije, ali izgubljene godine ne. Složene kamate plaćaju vrijeme koje novac provede uložen, i zato mali rani početak vrijedi više nego što izgleda."
+ },
+ "d_orders_01": {
+  "q": "Dodirneš Kupi na dionici koja pokazuje 42.10 NT, a aplikacija potvrdi izvršenje po 42.16 NT. Koje je najvjerojatnije objašnjenje?",
+  "options": [
+   "Tržišni nalog uvijek se izvršava samo iznad cijene na ekranu.",
+   "Tvoj nalog je bez upozorenja prebačen u limitirani nalog.",
+   "Tržišni nalog izvršava se po cijeni koju tržište tada nudi.",
+   "Cijene u aplikaciji uvijek su prikazane malo ispod stvarne cijene."
+  ],
+  "explanation": "Tržišni nalog kupuje sigurnost izvršenja, a ne sigurnost cijene. Broj na ekranu je zadnja cijena trgovanja, a dok tvoj nalog stigne na tržište, dobiješ ono što se stvarno nudi."
+ },
+ "d_orders_02": {
+  "q": "U ponedjeljak postaviš limitirani nalog za kupnju na 30 NT. Cijeli tjedan najniža cijena dionice je 31.20 NT. Što ti je taj nalog kupio do petka?",
+  "options": [
+   "Ništa, jer nalog i dalje čeka 30 NT.",
+   "Dionice, po 31.20 NT kao najbližoj dostupnoj cijeni.",
+   "Pola dionica, jer je cijena došla na nekoliko NT.",
+   "Dionice, jer se neizvršeni limitirani nalozi izvrše na zatvaranju."
+  ],
+  "explanation": "Limitirani nalog navodi najgoru cijenu koju ćeš prihvatiti i onda čeka. Tu kontrolu plaćaš stvarnom mogućnošću da se trgovina nikad ne dogodi."
+ },
+ "d_orders_03": {
+  "q": "Imaš dionicu koja vrijedi 60 NT i pokušaš postaviti stop-loss na 75 NT. Aplikacija odbije nalog. Zašto je to ispravno?",
+  "options": [
+   "Stop-loss nalozi dopušteni su samo za dionice skuplje od 100 NT.",
+   "Burza nikad ne prihvaća nalog s cijenom iznad tržišne.",
+   "Stop-loss se može postaviti samo na dan kupnje dionice.",
+   "Okidač je već ispunjen, pa bi prodao po današnjoj cijeni."
+  ],
+  "explanation": "Stop-loss se aktivira kad cijena padne na tvoju razinu, pa razina mora biti ispod trenutne cijene. Postavljen iznad, uvjet je ispunjen čim ga postaviš, a to je obična prodaja, a ne sigurnosna mreža."
+ },
+ "d_orders_04": {
+  "q": "Postaviš limitirani nalog za prodaju, zatvoriš aplikaciju i cijeli dan ne diraš mobitel. Što se događa s tim nalogom?",
+  "options": [
+   "Pauzira dok ponovno ne otvoriš aplikaciju i potvrdiš ga.",
+   "Čeka na tržištu i može se izvršiti dok te nema.",
+   "Obriše se čim mobitel izgubi vezu.",
+   "Provjeri se samo jednom, na početku trgovanja."
+  ],
+  "explanation": "Nalog na čekanju je uputa ostavljena brokeru, a ne nešto što tvoj mobitel prati umjesto tebe. Kad je prihvaćen, radi cijeli dan trgovanja, gledao ti ili ne."
+ },
+ "d_orders_05": {
+  "q": "Burza je zatvorena za taj dan, a ti u 21:00 postaviš tržišni nalog za kupnju. Što se dalje događa?",
+  "options": [
+   "Odmah se izvrši po cijeni prikazanoj na zatvaranju tržišta.",
+   "Izvrši se po prosjeku cijena kojima se trgovalo tog dana.",
+   "Čeka i obradi se kad se burza iduće otvori.",
+   "Izvrši se preko noći, jer računala za spajanje nikad ne staju."
+  ],
+  "explanation": "Svaka trgovina treba nekoga na drugoj strani, a dok je burza zatvorena, tamo nema nikoga. Nalozi postavljeni izvan radnog vremena čekaju iduće trgovanje, a cijena otvaranja može biti daleko od zadnje koju si vidio."
+ },
+ "d_orders_06": {
+  "q": "Tvoj prijatelj u Cape Townu želi kupiti dionicu s burze u New Yorku čim se otvori. Zašto otvaranje u New Yorku kod njega pada poslijepodne?",
+  "options": [
+   "Burze se otvaraju po svom lokalnom satu, a Južna Afrika je ispred.",
+   "Burze se izmjenjuju, pa je u svakom trenutku otvorena samo jedna.",
+   "New York se otvara kasno da europski trgovci prvi završe.",
+   "Vrijeme otvaranja određuje zemlja koja posjeduje najviše dionica."
+  ],
+  "explanation": "Burza ima uobičajeno radno vrijeme u svom gradu. Sat u Južnoj Africi nekoliko je sati ispred New Yorka, pa jutro u New Yorku pada u južnoafričko poslijepodne."
+ },
+ "d_orders_07": {
+  "q": "Zašto burza dionica ima određeno vrijeme otvaranja i zatvaranja umjesto da radi bez prestanka?",
+  "options": [
+   "Da se cijene dionica preko noći oporave od loših vijesti.",
+   "Jer zakon zabranjuje trgovanje dionicama nakon mraka.",
+   "Da tvrtke mogu podesiti cijenu svojih dionica dok nitko ne gleda.",
+   "Određeno vrijeme okuplja kupce i prodavatelje u isto vrijeme."
+  ],
+  "explanation": "Kad se svi nalozi zbiju u isti prozor, više je kupaca i prodavatelja prisutno zajedno, pa se nalozi lakše spajaju, a cijena je pouzdanija. Zatvoreni sati daju i burzama i brokerima vrijeme da obrade dnevne trgovine."
+ },
+ "d_orders_08": {
+  "q": "Šokantna objava pošalje dionicu koju imaš u brz pad. Tvoj stop-loss na 40 NT se aktivira, a prodaja se obavi po 37.30 NT. Što se dogodilo?",
+  "options": [
+   "Broker je pogriješio i duguje ti razliku od 2.70 NT.",
+   "Stop je postavio okidač, a prodaja se izvršila gdje su bili kupci.",
+   "Stop-loss nije uspio, pa ga treba postaviti niže.",
+   "Stop-loss nalozi uvijek se izvrše nekoliko NT ispod tvoje razine."
+  ],
+  "explanation": "Stop-loss kaže izađi, a ne kaže izađi točno na ovom broju. Kad cijena brzo pada, na tvojoj razini možda više nema kupca, pa se prodaja obavi po najboljoj cijeni koja je stvarno dostupna."
+ },
+ "d_orders_09": {
+  "q": "Dionica u petak zatvori na 52 NT, a tvoj stop-loss stoji na 48 NT. U subotu izađu loše vijesti. Što taj stop-loss može učiniti preko vikenda?",
+  "options": [
+   "Ništa, jer dok je burza zatvorena nema trgovanja.",
+   "Prodati točno po 48 NT čim vijest postane javna.",
+   "Sam se otkazati kad se procijeni da su vijesti dovoljno loše.",
+   "Prodati po petkovoj cijeni zatvaranja od 52 NT da budeš siguran."
+  ],
+  "explanation": "Nalog se može izvršiti samo dok se trguje na tržištu kojem pripada. Vijesti koje stignu dok je zatvoreno pokažu se u prvim cijenama idućeg trgovanja, koje već mogu biti daleko ispod tvoje razine."
+ },
+ "d_orders_10": {
+  "q": "Preko noći ostaviš limitirani nalog za kupnju na 50 NT. Dionica iduće jutro otvori na 47 NT. Koju cijenu trebaš očekivati platiti?",
+  "options": [
+   "Točno 50 NT, jer je to broj koji si upisao.",
+   "Sredinu od 48.50 NT, na pola puta između dviju cijena.",
+   "Oko 47 NT: limitirani nalog ide po tvojoj ili boljoj cijeni.",
+   "Ništa, jer jaz preko noći potpuno otkazuje nalog."
+  ],
+  "explanation": "Limitirani nalog određuje najgoru cijenu koju ćeš prihvatiti, a ne fiksnu. Ako tržište otvori ispod tvoje granice za kupnju, nalog se može izvršiti po boljoj cijeni koju tržište stvarno nudi."
+ },
+ "d_mindset_01": {
+  "q": "U ponedjeljak ti portfelj dobije 200 NT. U utorak izgubi 200 NT, pa si opet na početku. Utorkov pad smetao ti je puno više nego što te ponedjeljkov rast razveselio. Što ti to govori?",
+  "options": [
+   "Gubitak se obično čini većim od dobitka iste veličine",
+   "Tvoj portfelj vrijedi manje nego u ponedjeljak ujutro",
+   "Utorkova cijena bila je točnija od ponedjeljkove",
+   "Dobitak i gubitak iste veličine emocionalno se poništavaju"
+  ],
+  "explanation": "Većina ljudi gubitak osjeća jače od jednako velikog dobitka, čak i kad je matematika ista. Kad uočiš tu razliku, lakše primijetiš kad te na djelovanje gura osjećaj, a ne broj."
+ },
+ "d_mindset_02": {
+  "q": "Imaš dvije dionice. Jedna je u plusu 40 NT, druga u minusu 40 NT, a treba ti gotovina pa jedna mora otići. Većina ljudi u toj situaciji proda dobitnicu. Zašto?",
+  "options": [
+   "Dionica koja je narasla ne može pasti natrag na početak",
+   "Prodaja gubitnice učinila bi gubitak konačnim",
+   "Dionica koja pada uvijek se oporavi ako pričekaš",
+   "Brokeri naplaćuju kaznu za prodaju s gubitkom"
+  ],
+  "explanation": "Dok dionicu koja pada još držiš, gubitak ostaje na papiru i čini se neodlučenim, pa ga ljudi izbjegavaju zatvoriti. Ono što zadržiš treba ovisiti o tome koliko svaka dionica vrijedi odavde, a ne o tome koja bi prodaja više boljela."
+ },
+ "d_mindset_03": {
+  "q": "Dionica skoči 25% u jednom jutru nakon jakih rezultata, a ti odmah kupiš jer leti. Što si zapravo napravio?",
+  "options": [
+   "Zaključao si rast od 25% za sebe",
+   "Osigurao si da će cijena nastaviti rasti",
+   "Platio si cijenu koja već uključuje dobre vijesti",
+   "Kupio si prije nego je tržište stiglo reagirati na vijest"
+  ],
+  "explanation": "Rast se dogodio prije tvog naloga, pa dionicu imaš po novoj, višoj cijeni, a ne po staroj. Pomak koji si jurio pripada onima koji su je već držali."
+ },
+ "d_mindset_04": {
+  "q": "Profil s ogromnim brojem pratitelja objavi da će mala tvrtka eksplodirati, uz snimku zaslona vlastite dobiti. Što je najvažnije primijetiti?",
+  "options": [
+   "Snimka zaslona s dobiti dokazuje da je savjet točan",
+   "Velik broj pratitelja znači da je savjet provjeren",
+   "Besplatna objava znači da autor od tebe ništa ne želi",
+   "Autor zarađuje ako kupiš, a gubici se ne objavljuju"
+  ],
+  "explanation": "Svatko tko već drži dionicu zarađuje kad drugi nagrnu, a nitko ne objavljuje snimke trgovina koje su pošle po zlu. Savjet tretiraj kao reklamu dok sam ne provjeriš tvrtku."
+ },
+ "d_mindset_05": {
+  "q": "Prije kupnje zapisao si cijenu po kojoj ćeš prodati ako padne. Cijena je dosegne, a ti si siguran da će se odbiti. Zašto je broj zapisan unaprijed?",
+  "options": [
+   "Odabrao si ga mirno, prije nego su te strah i nada počeli vući",
+   "Zapisana cijena u bilješkama obvezuje tvog brokera",
+   "Zapisana razina sprječava da cijena padne ispod nje",
+   "Zapisane razine su one koje tržište obično poštuje"
+  ],
+  "explanation": "Smisao ranog odlučivanja je da mirna verzija tebe postavi pravilo, a uznemirena ga samo mora slijediti. Pomicanje razine dok cijena pada upravo je odluka koju je plan trebao spriječiti."
+ },
+ "d_mindset_06": {
+  "q": "Nakon kupnje dionice tražiš vijesti o njoj, pročitaš tri objave koje kažu da će rasti i preskočiš dugo izvješće koje tvrdi suprotno. Što ne valja s tim istraživanjem?",
+  "options": [
+   "Čitanje više mišljenja uvijek poboljšava odluku",
+   "Skupljao si slaganje umjesto da provjeriš ideju",
+   "Tri izvora najmanje su što svaka odluka treba",
+   "Duga izvješća manje su pouzdana od kratkih objava"
+  ],
+  "explanation": "Skupljanje samo onih mišljenja koja se slažu s tvojim izgleda kao istraživanje, ali ti ne može promijeniti mišljenje, a upravo tome istraživanje služi. Koristan potez je potražiti najjači argument protiv sebe i vidjeti preživljava li ga tvoja ideja."
+ },
+ "d_mindset_07": {
+  "q": "Portfelj ti je pao i odlučiš pričekati i vidjeti, umjesto da išta kupiš ili prodaš. Koja je tvrdnja o tom izboru točna?",
+  "options": [
+   "Čekanje znači da nisi zauzeo poziciju ni na jednu stranu",
+   "Čekanje uklanja tvoj rizik dok ponovno ne odlučiš djelovati",
+   "Držanje je izbor da ostaneš uložen po današnjoj cijeni",
+   "Čekanje pauzira i daljnje dobitke i daljnje gubitke"
+  ],
+  "explanation": "Odluka da držiš ista je kao odluka da poziciju ponovno kupiš po današnjoj cijeni. Ništa nije pauzirano: tvoj novac ostaje potpuno izložen onome što slijedi, pa je i nečinjenje odluka kao i svaka druga."
+ },
+ "d_mindset_08": {
+  "q": "Sat vremena gledaš tržište i ništa ne odgovara tvom planu, ali osjećaš da bi trebao trgovati jer si se potrudio otvoriti aplikaciju. Koji je najjači razlog da miruješ?",
+  "options": [
+   "Tržište nakon prvog sata prestaje primati naloge",
+   "Trgovine kasnije tijekom dana uvijek koštaju više",
+   "Cijene se pomiču tek kad je dan trgovanja pri kraju",
+   "Trgovina kojom utažuješ poriv nije u tvom planu"
+  ],
+  "explanation": "Nijedna trgovina potpuno je valjan ishod, i to ispravan kad ništa ne zadovoljava tvoja pravila. Trgovanje jer osjećaš da bi trebao način je na koji plan tiho zamijeni raspoloženje."
+ },
+ "d_mindset_09": {
+  "q": "Udio kupljen za 100 NT sad vrijedi 50 NT. Prijatelj kaže da mu treba samo 50% rasta da se vrati na nulu. Koliki rast zapravo treba?",
+  "options": [
+   "50%",
+   "75%",
+   "100%",
+   "200%"
+  ],
+  "explanation": "Pad sa 100 NT na 50 NT je pad od 50%, ali rast s 50 NT natrag na 100 NT je rast od 100%. Gubitak uvijek treba veći postotak da se poništi nego što ga je trebalo da nastane, i zato je izbjegavanje velikog gubitka važnije od vraćanja novca."
+ },
+ "d_scams_01": {
+  "q": "Objava u grupnom chatu kaže: pretvori 500 NT u 5,000 NT do petka, zajamčeno, nula rizika. Koji je najveći problem s tom ponudom?",
+  "options": [
+   "Rok je kratak, pa bi naknade pojele dobitke",
+   "Petak je miran dan trgovanja, pa su dobici obično manji",
+   "Nitko ne može jamčiti povrat, a veći dobici znače rizik",
+   "Početni iznos je premalen da toliko naraste"
+  ],
+  "explanation": "Povrat i rizik putuju zajedno, pa velik dobitak bez ikakvog rizika nije nešto što itko može pošteno prodati. Riječ zajamčeno je upozorenje, a ne utjeha."
+ },
+ "d_scams_02": {
+  "q": "Chat kanal kaže svojim 2,000 članova da svi kupe istu malu kovanicu točno u 9 navečer da cijena skoči. Tko najvjerojatnije završi s novcem?",
+  "options": [
+   "Organizatori, koji prodaju u kupnju koju su sami stvorili",
+   "Svi jednako, jer cijena raste za sve vlasnike",
+   "Zadnji kupci, jer zamah drži cijene visoko",
+   "Nitko, jer usklađena kupnja ne može pomaknuti cijenu"
+  ],
+  "explanation": "To je pump and dump (napuhaj i prodaj). Oni koji su organizirali kupnju već drže kovanicu i prodaju u navalu, pa onaj tko je kupio tijekom skoka ostane s njom na putu dolje."
+ },
+ "d_scams_03": {
+  "q": "Kreator s velikim brojem pratitelja tjedan dana svaki dan objavljuje o istoj potpuno novoj kovanici i kaže da će poletjeti. Što je najvažnije prije nego to shvatiš ozbiljno?",
+  "options": [
+   "Koliko je pratitelja kreator dobio ovaj mjesec",
+   "Je li kovanica već pet dana zaredom rasla",
+   "Koliko samouvjereno i detaljno kreator zvuči na videu",
+   "Je li plaćen za objavu ili je kupio rano"
+  ],
+  "explanation": "Netko tko je plaćen da promovira kovanicu, ili je već drži hrpu, zarađuje u trenutku kad ti kupiš. To objavu čini reklamom, a reklama nije savjet."
+ },
+ "d_scams_04": {
+  "q": "Profil koji kopira ime poznate osobe odgovori ispod njezine objave: pošalji 100 NT na ovu adresu i odmah ti vraćamo 200 NT, samo za prvih 500 ljudi. Zašto ovo nikad ne može uspjeti?",
+  "options": [
+   "Zato što bi mrežna naknada poništila dobit",
+   "Zato što uplata ide u jednom smjeru, a ništa se ne vraća",
+   "Zato što darivanja moraju biti registrirana kod burze",
+   "Zato što bi dugovao porez na sve što ti se vrati"
+  ],
+  "explanation": "Profil je kopija poznatog imena, a novac poslan neznancu koji je obećao da će ga udvostručiti jednostavno ostaje kod njega. Pravo darivanje nikad ne traži da prvo ti platiš."
+ },
+ "d_scams_05": {
+  "q": "E-mail koji tvrdi da je od sigurnosnog tima aplikacije kaže da je tvoj račun meta napada i traži da odgovoriš lozinkom kako bi ga zaključali. Što trebaš učiniti?",
+  "options": [
+   "Odgovoriti lozinkom, pa je odmah nakon toga promijeniti",
+   "Poslati samo pola lozinke, da se ne može sama iskoristiti",
+   "Nikad je ne slati, pravo osoblje može zaključati račun i bez nje",
+   "Poslati je samo ako adresa pošiljatelja izgleda otprilike točno"
+  ],
+  "explanation": "Pravi sigurnosni tim može zaključati ili resetirati račun sa svoje strane, pa je zahtjev za lozinkom sam napad, a ne rješenje. Imena i adrese pošiljatelja lako se lažiraju, pa sam otvori aplikaciju i ondje promijeni lozinku."
+ },
+ "d_scams_06": {
+  "q": "Neznanac ti pošalje ponudu i doda da se prilika zatvara za deset minuta i da o njoj još nikome ne govoriš. Zašto prevaranti dodaju takav rok?",
+  "options": [
+   "Da te spriječe da je provjeriš ili nekoga pitaš prije nego djeluješ",
+   "Jer dobre prilike stvarno isteknu za nekoliko minuta",
+   "Jer se sustavi za trgovanje svake večeri zatvaraju u isto vrijeme",
+   "Da svi pozvani dobiju poštenu i jednaku priliku"
+  ],
+  "explanation": "Rok postoji da ti oduzme vrijeme za razmišljanje, a tajnost da ti oduzme drugo mišljenje. Pritisak da djeluješ brzo sam je po sebi znak upozorenja."
+ },
+ "d_scams_07": {
+  "q": "Kovanicom se obično trguje za nekoliko stotina NT dnevno. Jedne večeri chat grupa zajedno nagrne, cijena u sat vremena naraste 400%, a do ponoći sve vrati. Što najbolje objašnjava taj oblik?",
+  "options": [
+   "Projekt je lansirao proizvod, a onda ga povukao",
+   "Velika burza uvrstila je kovanicu, a onda je opet uklonila",
+   "Naknade za trgovanje kovanicom naglo su porasle, a onda pale",
+   "Tržište je plitko, pa ga je nalet kupnje pomaknuo daleko"
+  ],
+  "explanation": "Gdje vrlo malo ljudi nečim trguje, kratak nalet kupnje pomakne cijenu daleko, jer gotovo da nema prodavatelja koji bi ga upili. Kad nalet stane i rani vlasnici prodaju u njega, ništa ne drži cijenu gore i ona padne natrag."
+ },
+ "d_scams_08": {
+  "q": "Vidiš dvije reklame za ulaganja. Koji detalj upućuje na čistu prijevaru, a ne na obično rizično ulaganje?",
+  "options": [
+   "Reklama upozorava da vrijednost može i pasti i rasti",
+   "Reklama obećava fiksnu dobit od 3% svaki tjedan",
+   "Tvrtka zadnjih pet godina nije isplatila dividendu",
+   "Cijena dionice naglo se kretala zadnjih mjesec dana"
+  ],
+  "explanation": "Rizično i nepošteno nije isto, a poštena reklama priznaje da vrijednost može pasti. Ništa stvarno ne isplaćuje fiksnu dobit svaki tjedan, što god tržište radilo, pa sav isplaćeni novac dolazi iz tuđih uplata, a ne iz dobiti."
+ },
+ "d_scams_09": {
+  "q": "Prijatelj ti proslijedi poveznicu s besplatnim kovanicama, a stranica izgleda točno kao aplikacija koju koristiš i traži da se prijaviš da ih preuzmeš. Što je to?",
+  "options": [
+   "Stranica za preporuke, kojoj treba prijava da ti pripiše nagradu",
+   "Spremljena kopija aplikacije, pa se možeš prijaviti kao inače",
+   "Rana testna verzija aplikacije, vrijedi je pogledati prije drugih",
+   "Kopija napravljena da uhvati podatke za prijavu koje upišeš"
+  ],
+  "explanation": "Stranica koja oponaša aplikaciju i traži prijavu je phishing (krađa podataka), a jedno krivo slovo u web adresi lako se previdi. Otvori aplikaciju koju već imaš umjesto da slijediš poveznicu koju ti je netko poslao."
+ },
+ "d_basics_11": {
+  "q": "Tvrtka u kojoj imaš dionice otkupi dio vlastitih dionica i poništi ih. Ti ne prodaš nijednu svoju. Što se dogodi s tvojim dijelom tvrtke?",
+  "options": [
+   "Raste, jer sad manje dionica dijeli istu tvrtku",
+   "Smanjuje se, jer je tvrtka potrošila vlastitu gotovinu",
+   "Ostaje potpuno isti, jer nisi ništa prodao",
+   "I on se poništi, zajedno s otkupljenim dionicama"
+  ],
+  "explanation": "Poništavanjem dionica isti posao dijeli se na manje dionica, pa je svaka preostala dionica veći dio. Imaš isti broj dionica, ali veći postotak tvrtke."
+ },
+ "d_basics_12": {
+  "q": "Što je indeks, poput JSE Top 40?",
+  "options": [
+   "Tvrtka koja posjeduje četrdeset najvećih tvrtki na burzi",
+   "Fond kojim upravlja država da zaštiti štednju ljudi",
+   "Mjera koja prati cijene određene skupine dionica",
+   "Popis četrdeset najsigurnijih dionica za kupnju ove godine"
+  ],
+  "explanation": "Indeks je semafor: spaja cijene određene skupine dionica, ovdje 40 najvećih na JSE-u, u jedan broj. Sam indeks ne možeš kupiti, ali postoje fondovi koji ga kopiraju."
+ },
+ "d_basics_13": {
+  "q": "ETF drži 100 tvrtki slične veličine. Jedna od njih ima užasnu godinu i vrijednost joj se prepolovi, dok se ostale jedva pomaknu. Što se otprilike dogodi s ETF-om?",
+  "options": [
+   "Malo padne, jer je ta tvrtka mali dio",
+   "I on se prepolovi, jer se jedan njegov udio prepolovio",
+   "Zatvori se i svima vrati novac",
+   "Ostane na istom, jer su ETF-ovi zaštićeni od svih gubitaka"
+  ],
+  "explanation": "ETF raspoređuje tvoj novac na sve što drži. Ako se jedan od sto udjela slične veličine prepolovi, fond padne za otprilike pola posto, a ne za pola."
+ },
+ "d_basics_14": {
+  "q": "Dobit tvrtke ove godine snažno raste, a ipak joj cijena dionice padne kad izađu rezultati. Koje je objašnjenje najvjerojatnije?",
+  "options": [
+   "Veća dobit u pravilu gura cijene dionica dolje",
+   "Burza spušta cijene nakon neobično dobrih rezultata",
+   "Jaka dobit prisiljava tvrtku da prestane isplaćivati dividende",
+   "Ulagači su se nadali još većem rastu od ostvarenog"
+  ],
+  "explanation": "Cijene se kreću na iznenađenja, a ne samo na vijesti. Ako su kupci već uračunali veći rast, rezultati koji su dobri, ali ispod nada, i dalje mogu spustiti cijenu."
+ },
+ "d_basics_15": {
+  "q": "Što znači kad se za tvrtku kaže da je uvrštena na burzu?",
+  "options": [
+   "Država ju je odobrila kao sigurno ulaganje",
+   "Nalazi se na popisu tvrtki koje isplaćuju dividende",
+   "Njezine dionice mogu se kupovati i prodavati na burzi",
+   "Ima više od tisuću zaposlenih"
+  ],
+  "explanation": "Uvrštena tvrtka ima dionice primljene u trgovanje na burzi, pa ih svatko s računom za trgovanje može kupiti ili prodati. Uvrštenje ništa ne govori o tome je li to dobro ulaganje."
+ },
+ "d_basics_16": {
+  "q": "Tvoje dionice vrijede 18 NT. Veći konkurent pristane kupiti cijelu tvrtku za 25 NT po dionici u gotovini. Što se obično dogodi s tvojim udjelom?",
+  "options": [
+   "Dobiješ 25 NT za svaku dionicu kad se posao završi",
+   "Dobiješ dionice konkurenta po staroj cijeni od 18 NT",
+   "Tvoje dionice se ponište i ne dobiješ ništa natrag",
+   "Moraš prodati prije posla ili gubiš dodatnih 7 NT"
+  ],
+  "explanation": "Kod preuzimanja za gotovinu kupac svakom dioničaru plati dogovorenu cijenu po dionici kad se posao završi. Zato dionica često skoči prema cijeni ponude čim se ponuda objavi."
+ },
+ "d_basics_17": {
+  "q": "Dvije dionice ove su godine narasle 10%. Jedna tvrtka godišnje proda robe za 1 milijardu NT, druga još nema prodaje. Što ti govori tih istih 10%?",
+  "options": [
+   "Da su jednako dobri poslovi s jednakom budućnošću",
+   "Da je ona bez prodaje preuzela manji rizik da dođe tamo",
+   "Da će veća tvrtka iduće godine narasti još 10%",
+   "Kako su se kretale njihove cijene, a ne kako je išao posao"
+  ],
+  "explanation": "Promjena cijene bilježi što su kupci platili, a ne presudu o poslu. Dvije vrlo različite tvrtke mogu imati isti povrat iz potpuno različitih razloga."
+ },
+ "d_basics_18": {
+  "q": "Tvrtka ima 10 milijuna izdanih dionica, a svaka vrijedi 15 NT. Kolika je ukupna tržišna vrijednost tvrtke?",
+  "options": [
+   "15 milijuna NT",
+   "25 milijuna NT",
+   "150 milijuna NT",
+   "1.5 milijardi NT"
+  ],
+  "explanation": "Tržišna vrijednost, ili tržišna kapitalizacija, je cijena dionice pomnožena s brojem dionica: 15 NT puta 10 milijuna dionica je 150 milijuna NT."
+ },
+ "d_basics_19": {
+  "q": "Što ljudi misle kad kažu bikovsko tržište?",
+  "options": [
+   "Tržište na kojem se kupuju i prodaju poljoprivredne tvrtke",
+   "Jedan dan u kojem cijene padnu više od 10%",
+   "Tržište koje smije kontrolirati nekoliko velikih ulagača",
+   "Dugo razdoblje u kojem cijene uglavnom rastu"
+  ],
+  "explanation": "Bikovsko tržište je dugo razdoblje rasta cijena, a medvjeđe tržište dug pad, često računan kao 20% ili više od nedavnog vrha. Nijedna od tih oznaka ne govori ti što slijedi."
+ },
+ "d_basics_20": {
+  "q": "Prijatelj kaže da dionica koja je pala s 90 NT na 30 NT sad sigurno mora biti jeftina. Što nedostaje u tom razmišljanju?",
+  "options": [
+   "Vrijedi li posao više ili manje od 30 NT po dionici",
+   "Je li se dionicom ikad prije trgovalo iznad 90 NT",
+   "Je li se pad dogodio radnim danom ili vikendom",
+   "Je li dionica uvrštena na više od jedne burze"
+  ],
+  "explanation": "Niža cijena nije isto što i dobra vrijednost. Ako su izgledi tvrtke pali još više od cijene, 30 NT i dalje može biti skupo; važno je koliko posao vrijedi."
+ },
+ "d_charts_11": {
+  "q": "Linijski grafikon spaja po jednu cijenu za svaki dan. Koju cijenu obično koristi?",
+  "options": [
+   "Najvišu cijenu dosegnutu tog dana",
+   "Cijenu zatvaranja svakog dana",
+   "Cijenu otvaranja svakog dana",
+   "Prosječnu cijenu tijekom tjedna"
+  ],
+  "explanation": "Većina linijskih grafikona crta cijenu zatvaranja svakog dana i spaja točke. To skriva koliko je cijena putovala tijekom dana, a to pokazuju svijeće."
+ },
+ "d_charts_12": {
+  "q": "Os cijene na grafikonu ide od 98 NT do 102 NT, pa mali pomak ispuni cijeli ekran. Zašto provjeriti os prije nego reagiraš?",
+  "options": [
+   "Uska os čini da njihanje od 2% izgleda kao slom",
+   "Os pokazuje cijenu koju tvrtka očekuje iduće godine",
+   "Uska os znači da je trgovanje dionicom obustavljeno",
+   "Tvrtka postavlja os tako da njezina dionica izgleda bolje"
+  ],
+  "explanation": "Aplikacije s grafikonima zumiraju os da stane podacima, pa isti mali pomak može izgledati dramatično ili ravno. Čitaj brojeve na osi, a ne nagib na ekranu."
+ },
+ "d_charts_13": {
+  "q": "Dionica naraste s 10 NT na 20 NT, a zatim s 20 NT na 30 NT. Koji je uspon bio veći u postotku?",
+  "options": [
+   "Drugi, jer je završio na višoj cijeni",
+   "Jednaki su, jer su oba narasla za točno 10 NT",
+   "Prvi, koji je bio 100% naspram 50%",
+   "Ne možeš uspoređivati uspone iz različitih razdoblja"
+  ],
+  "explanation": "Prvi pomak udvostručio je cijenu, dobitak od 100%, dok je drugi dodao istih 10 NT na veću početnu točku, dobitak od 50%. Jednaki koraci u NT nisu jednaki koraci u postotku."
+ },
+ "d_charts_14": {
+  "q": "Na grafikonu je nacrtana linija 50-dnevnog pomičnog prosjeka. Što pokazuje svaka točka te linije?",
+  "options": [
+   "Cijenu koju bi dionica trebala dosegnuti za 50 dana",
+   "Najvišu cijenu u prethodnih 50 dana",
+   "Prosječnu cijenu zatvaranja u prethodnih 50 dana",
+   "Broj dionica kojima se trgovalo u prethodnih 50 dana"
+  ],
+  "explanation": "Pomični prosjek izglađuje cijenu tako da u svakoj točki uprosječi zadnjih 50 zatvaranja. Namjerno zaostaje za cijenom, pa opisuje nedavnu prošlost, a ne predviđa budućnost."
+ },
+ "d_charts_15": {
+  "q": "Cijena dionice prijeđe iznad svog 50-dnevnog pomičnog prosjeka. Kako je to pošteno protumačiti?",
+  "options": [
+   "Dionica će sad sigurno nastaviti rasti",
+   "Zadnja cijena je iznad svog nedavnog prosjeka",
+   "Tvrtka je upravo objavila rekordnu dobit",
+   "Prodavatelji više ne mogu gurnuti cijenu dolje"
+  ],
+  "explanation": "Prelazak pomičnog prosjeka činjenica je o nedavnim cijenama, ništa više. Neki trgovci to smatraju signalom, ali se često preokrene i ništa sigurno ne govori o tome što slijedi."
+ },
+ "d_charts_16": {
+  "q": "Što na većini grafikona znači crvena svijeća?",
+  "options": [
+   "Tvrtka je u tom razdoblju imala gubitak",
+   "Trgovanje dionicom tog je dana zaustavljeno",
+   "Dionica je pala ispod svoje najniže cijene ikad",
+   "Dionica je zatvorila niže nego što je otvorila"
+  ],
+  "explanation": "Na većini grafikona crvena svijeća znači da je cijena zatvaranja bila ispod cijene otvaranja za to razdoblje. Neke aplikacije koriste druge boje, pa provjeri legendu grafikona."
+ },
+ "d_charts_17": {
+  "q": "Dionica se nekoliko puta okrenula dolje kod 80 NT dok je rasla prema toj razini. Kako trgovci zovu takvu razinu?",
+  "options": [
+   "Podrška",
+   "Otpor",
+   "Volumen",
+   "Jaz"
+  ],
+  "explanation": "Razina na kojoj je rast cijena više puta zastao zove se otpor, jer se ondje obično pojavljuju prodavatelji. Suprotno, pod na kojem kupci stalno uskaču, zove se podrška."
+ },
+ "d_charts_18": {
+  "q": "Desetogodišnji grafikon cijene neke dionice gotovo je ravan. Koji važan dio povrata grafikon možda izostavlja?",
+  "options": [
+   "Isplaćene dividende, koje su možda donijele stvarni povrat",
+   "Radno vrijeme trgovanja dionicom, koje objašnjava ravnu liniju",
+   "Broj zaposlenih, koji pokreće cijenu",
+   "Ništa, jer ravna cijena znači nulti povrat"
+  ],
+  "explanation": "Grafikon cijene pokazuje samo cijenu. Dionica koja je deset godina isplaćivala stalnu dividendu možda je donijela pristojan povrat uz ravnu cijenu; grafikon ukupnog povrata dodaje te isplate."
+ },
+ "d_charts_19": {
+  "q": "Dionica padne 50%, a onda naraste 50%. Gdje je u odnosu na početak?",
+  "options": [
+   "Natrag na početku",
+   "25% niže nego na početku",
+   "25% više nego na početku",
+   "50% niže nego na početku"
+  ],
+  "explanation": "Od 100 NT pad od 50% ostavlja 50 NT, a rast od 50% s 50 NT dosegne samo 75 NT. Dobitak se mjeri na manjem iznosu, pa vrati manje nego što je pad odnio."
+ },
+ "d_charts_20": {
+  "q": "Stupci na dnu grafikona cijene pokazuju volumen. Što mjeri svaki stupac?",
+  "options": [
+   "Koliko je cijena porasla ili pala u tom razdoblju",
+   "Koliko ljudi u tom trenutku posjeduje dionicu",
+   "Koliko je dionica promijenilo vlasnika u tom razdoblju",
+   "Koliko snažno analitičari preporučuju dionicu"
+  ],
+  "explanation": "Volumen broji dionice kojima se trgovalo u svakom razdoblju. Pokazuje koliko je tržište bilo užurbano, a ne kamo je cijena išla ni zašto."
+ },
+ "d_risk_11": {
+  "q": "Uložiš 1,000 NT u dionicu i ona padne 30%. Koliko tvoj udio sada vrijedi?",
+  "options": [
+   "300 NT",
+   "700 NT",
+   "970 NT",
+   "1,300 NT"
+  ],
+  "explanation": "Pad od 30% odnosi 30% od 1,000 NT, što je 300 NT, pa ostaje 700 NT."
+ },
+ "d_risk_12": {
+  "q": "Zašto mnogi drže dio ušteđevine u gotovini, iako gotovina malo zarađuje?",
+  "options": [
+   "Jer gotovina dugoročno raste brže od dionica",
+   "Jer gotovina čuva kupovnu moć dok cijene rastu",
+   "Jer zakon kaže da svaki ulagač mora imati nešto gotovine",
+   "Da se hitni troškovi mogu platiti bez prodaje u padu"
+  ],
+  "explanation": "Gotovina je jastuk: ako ti treba novac dok su tržišta dolje, možeš je iskoristiti umjesto da prodaješ dionice s gubitkom. Njezina slabost je što joj rast cijena polako jede kupovnu moć."
+ },
+ "d_risk_13": {
+  "q": "Dionica je rasla svaki mjesec cijelu godinu. Što ti to govori o idućem mjesecu?",
+  "options": [
+   "Vrlo malo, jer prošli rast ništa ne jamči",
+   "Mora opet narasti, jer je trend sad fiksiran",
+   "Mora pasti, jer pad već dugo kasni",
+   "Pomaknut će se točno za svoj prosječni mjesečni dobitak"
+  ],
+  "explanation": "Niz rasta opisuje prošlost. Cijene reagiraju na nove informacije, i nijedan niz ne obvezuje idući mjesec da ga slijedi, ni u jednom smjeru."
+ },
+ "d_risk_14": {
+  "q": "Tvoj portfelj od 2,000 NT je pola dionice, a pola gotovina. Dionice padnu 20%. Koliko je pao cijeli portfelj?",
+  "options": [
+   "20%",
+   "40%",
+   "10%",
+   "5%"
+  ],
+  "explanation": "Pao je samo 1,000 NT u dionicama, izgubivši 200 NT. To je 200 NT od 2,000 NT, pa je cijeli portfelj u minusu 10%."
+ },
+ "d_risk_15": {
+  "q": "Cijene u trgovinama rastu 6% godišnje, a tvoja ušteđevina zarađuje 2% godišnje. Što se događa s onim što možeš kupiti svojim novcem?",
+  "options": [
+   "Raste za oko 2% godišnje",
+   "Ostaje potpuno isto",
+   "Raste za oko 8% godišnje",
+   "Pada za oko 4% godišnje"
+  ],
+  "explanation": "Tvoje stanje raste 2%, a cijene 6%, pa svake godine tvojim novcem kupiš otprilike 4% manje. Kamata ispod stope rasta cijena i dalje je stvarni gubitak."
+ },
+ "d_risk_16": {
+  "q": "Općenito, kako su povezani mogući povrat i rizik ulaganja?",
+  "options": [
+   "Veći povrati obično dolaze uz manji rizik",
+   "Rizik i povrat nemaju nikakve veze jedno s drugim",
+   "Veći mogući povrati obično dolaze uz veći rizik",
+   "Ulaganja niskog rizika obično donose najviše"
+  ],
+  "explanation": "Ulagači traže veću moguću nagradu za veću neizvjesnost, pa šansa za velik dobitak gotovo uvijek dolazi sa šansom za velik gubitak. Sve što obećava visoke povrate bez rizika zaslužuje sumnju."
+ },
+ "d_risk_17": {
+  "q": "Štediš za nešto što moraš platiti za šest mjeseci. Zašto su dionice rizično mjesto za taj novac?",
+  "options": [
+   "Dionice se ne mogu prodati dok ih ne držiš godinu dana",
+   "Pad u idućih nekoliko mjeseci možda se ne oporavi na vrijeme",
+   "Dionice se mogu prodati samo jednom mjesečno, zadnji dan",
+   "Dionice gube vrijednost svaki mjesec dok ih držiš kraće od godinu"
+  ],
+  "explanation": "Kroz nekoliko mjeseci dionice mogu naglo pasti, a možda neće biti vremena da se oporave prije nego ti novac zatreba. Dionice su za novac koji možeš ostaviti uložen godinama."
+ },
+ "d_risk_18": {
+  "q": "Dvije dionice imaju isti prosječni godišnji povrat, ali se jedna iz godine u godinu puno više njiše. Koja je rizičnija u uobičajenom smislu?",
+  "options": [
+   "Ona koja se manje njiše",
+   "Nose potpuno isti rizik",
+   "Nijedna, jer se računa samo prosjek",
+   "Ona koja se više njiše"
+  ],
+  "explanation": "Volatilnost, koliko široko se povrati njišu oko prosjeka, uobičajena je mjera rizika. Veće oscilacije znače širi raspon ishoda, uključujući loše baš u trenutku kad moraš prodati."
+ },
+ "d_risk_19": {
+  "q": "Sve su ti dionice od tvrtki iz jedne zemlje, a recesija pogodi samo tu zemlju. Što bi dodalo raspoređivanje po zemljama?",
+  "options": [
+   "Uklonilo bi svaku šansu za gubitak novca",
+   "Strane dionice jamče njihove vlade",
+   "Dionice u inozemstvu ne mogu pasti kad padaju domaća tržišta",
+   "Druga tržišta mogla bi ublažiti gubitke kod kuće"
+  ],
+  "explanation": "Različita gospodarstva ne usporavaju sva odjednom, pa držanje tvrtki u nekoliko zemalja može ublažiti pad u jednoj. Smanjuje štetu; ne uklanja rizik."
+ },
+ "d_risk_20": {
+  "q": "Jedne godine izgubiš 10%, a iduće dobiješ 10%. Gdje si ukupno?",
+  "options": [
+   "1% u minusu",
+   "Točno na nuli",
+   "1% u plusu",
+   "10% u plusu"
+  ],
+  "explanation": "100 NT padne na 90 NT, a onda dobitak od 10% doda 9 NT i dosegne 99 NT. Jednaki postotni gubici i dobici ne poništavaju se."
+ },
+ "d_crypto_11": {
+  "q": "Što je seed fraza, ili privatni ključ, kripto novčanika?",
+  "options": [
+   "Javna adresa koju ljudi koriste da ti pošalju kovanice",
+   "Lozinka koju ti burza može resetirati ako je zaboraviš",
+   "Tajna koja upravlja kovanicama i mora ostati privatna",
+   "Kod koji pokazuje koliko kovanica ukupno postoji"
+  ],
+  "explanation": "Tko ima seed frazu, upravlja kovanicama, a nema korisničke podrške koja bi poništila krađu. Nikad je ne upisuj na web stranicu i ne dijeli ni s kim, koliko god službeno izgledali."
+ },
+ "d_crypto_12": {
+  "q": "Kovanice držiš na burzi, a ne u novčaniku kojim sam upravljaš. Koji dodatni rizik preuzimaš?",
+  "options": [
+   "Ako burza propadne ili je hakirana, možeš izgubiti pristup",
+   "Kovanice se prestaju brojati u ukupnu ponudu",
+   "Kovanicama ne može rasti cijena dok su na burzi",
+   "Burza može stvoriti nove kovanice u tvoje ime"
+  ],
+  "explanation": "Kovanice ostavljene na burzi burza drži u tvoje ime. Ako propadne, zamrzne isplate ili bude hakirana, vraćanje može biti sporo ili nemoguće."
+ },
+ "d_crypto_13": {
+  "q": "Cijena kovanice padne 30% u jednom danu. Prijatelj kaže da je sam blockchain sigurno pokvaren. Što je vjerojatnije?",
+  "options": [
+   "Mreža je prestala bilježiti ijednu svoju transakciju",
+   "Kod kovanice sam je obrisao 30% svih kovanica",
+   "Burza je uzela 30% kovanica od svih vlasnika",
+   "Kupci i prodavatelji drukčije cijene njezinu vrijednost"
+  ],
+  "explanation": "Blockchain može savršeno raditi dok se cijena njiše. Cijenu određuje koliko su ljudi spremni platiti, a kripto cijene mogu se u danu pomaknuti jako daleko."
+ },
+ "d_crypto_14": {
+  "q": "Što obično plaća naknada za kripto transakciju?",
+  "options": [
+   "Rad na obradi i bilježenju transakcije",
+   "Osiguranje od pada cijene kovanice",
+   "Porez koji ide ravno državi",
+   "Jamstvo da se prijenos može poništiti bilo kada"
+  ],
+  "explanation": "Naknade nagrađuju računala koja obrađuju i bilježe transakcije na mreži. Ne osiguravaju te, a potvrđeni prijenos i dalje se ne može poništiti."
+ },
+ "d_crypto_15": {
+  "q": "Kovanica koju imaš uvrsti se na veliku novu burzu i cijena joj skoči. Što se promijenilo na samoj kovanici?",
+  "options": [
+   "Njezin kod sad brže stvara nove kovanice",
+   "Njezina ukupna ponuda prepolovljena je",
+   "Ništa, njome sad može trgovati više ljudi",
+   "Sada je postala službena valuta"
+  ],
+  "explanation": "Uvrštenje olakšava kupnju kovanice, što neko vrijeme može podići potražnju i cijenu. Dizajn i ponuda kovanice potpuno su isti kao prije."
+ },
+ "d_crypto_16": {
+  "q": "Kripto tržišta trguju svaki sat svakog dana, uključujući vikende. Što to znači za nekoga tko drži kovanice?",
+  "options": [
+   "Veliki pomaci mogu se dogoditi dok spavaš ili vikendom",
+   "Cijene se kreću sporo jer je trgovanje rašireno",
+   "Gubici su preko noći pauzirani dok se trgovanje ne nastavi",
+   "Vikend trgovine poništavaju se svakog ponedjeljka ujutro"
+  ],
+  "explanation": "U kriptu nema zatvaranja tržišta, pa se velik pomak može dogoditi u 3 ujutro u nedjelju. Vlasnicima treba plan koji ne ovisi o gledanju u ekran."
+ },
+ "d_crypto_17": {
+  "q": "Koja je glavna svrha stablecoina pokrivenog gotovinskim rezervama?",
+  "options": [
+   "Da s vremenom raste brže od običnih kovanica",
+   "Da svakome tko ga drži plaća zajamčenu visoku kamatu",
+   "Da vlasniku omogući besplatno rudarenje novih kovanica",
+   "Da drži stabilnu vrijednost, obično vezanu uz valutu"
+  ],
+  "explanation": "Stablecoin nastoji ostati jednak nekoj valuti kako bi ljudi mogli prenositi vrijednost na blockchainu bez oscilacija cijene. Stabilan je samo onoliko koliko su to rezerve i tvrtka iza njega."
+ },
+ "d_crypto_18": {
+  "q": "Što znači tržišna kapitalizacija kovanice?",
+  "options": [
+   "Najviša cijena koju je kovanica ikad dosegnula",
+   "Broj ljudi koji drže kovanicu",
+   "Cijena po kovanici puta broj kovanica u optjecaju",
+   "Ukupan iznos koji su tvorci kovanice skupili na lansiranju"
+  ],
+  "explanation": "Tržišna kapitalizacija je cijena jedne kovanice pomnožena s brojem kovanica u optjecaju. Kovanica s cijenom od djelića 1 NT i dalje može imati golemu tržišnu vrijednost ako ih postoje milijarde."
+ },
+ "d_crypto_19": {
+  "q": "Zašto ista kovanica ponekad ima malo drukčiju cijenu na dvije burze?",
+  "options": [
+   "Svaka burza ima vlastite kupce i prodavatelje",
+   "Jedna od te dvije burze sigurno je prijevara",
+   "Kovanice na različitim burzama različite su kovanice",
+   "Vlasnik svake burze ručno određuje cijenu"
+  ],
+  "explanation": "Svaka burza vodi vlastito tržište, pa njezina cijena ovisi o njezinim nalozima. Trgovci koji kupuju na jednoj i prodaju na drugoj obično održavaju razliku malom."
+ },
+ "d_crypto_20": {
+  "q": "Tvorci kovanice drže polovicu svih njezinih kovanica i mogu ih prodati kad god žele. Zašto je to važno kupcu?",
+  "options": [
+   "Jamči da će tvorci podržavati cijenu",
+   "Znači da se ponuda kovanice nikad ne može promijeniti",
+   "Njihove velike prodaje mogle bi naglo srušiti cijenu",
+   "Čini kovanicu sigurnijom od one s raširenim vlasništvom"
+  ],
+  "explanation": "Kad nekoliko vlasnika posjeduje velik dio kovanice, njihova prodaja može preplaviti tržište. Provjera tko drži ponudu jedna je od prvih stvari prije kupnje nove kovanice."
+ },
+ "d_costs_10": {
+  "q": "Aplikacija naplaćuje 0.25% na svaku trgovinu. Kupiš dionice za 2,000 NT. Kolika je naknada?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "25 NT",
+   "50 NT"
+  ],
+  "explanation": "0.25% je četvrtina jednog posto. Jedan posto od 2,000 NT je 20 NT, a četvrtina toga je 5 NT."
+ },
+ "d_costs_11": {
+  "q": "Fond naplaćuje 1% godišnje za upravljanje tvojim novcem. Na 10,000 NT, otprilike koliko uzme godišnje?",
+  "options": [
+   "1 NT",
+   "10 NT",
+   "100 NT",
+   "1,000 NT"
+  ],
+  "explanation": "Jedan posto od 10,000 NT je 100 NT, a uzima se svake godine, raste li fond ili pada."
+ },
+ "d_costs_12": {
+  "q": "Fond A naplaćuje 0.2% godišnje, a fond B 2% godišnje. Oba prate isti indeks. Što se obično dogodi kroz mnogo godina?",
+  "options": [
+   "Fond B završi ispred, jer veće plaćanje kupuje bolje rezultate",
+   "Oba završe jednako, jer su godišnje naknade premale da bi bile važne",
+   "Fond B završi ispred, jer češće trguje indeksom",
+   "Fond A završi ispred, jer niže naknade ostavljaju više uloženo"
+  ],
+  "explanation": "Kad dva fonda drže iste dionice, jeftiniji zadrži više od svakogodišnjeg povrata, a ta se razlika slaže. Kroz desetljeća razlika od 1.8% godišnje naraste u velik iznos."
+ },
+ "d_costs_13": {
+  "q": "Aplikacija naplaćuje fiksnih 5 NT za svaku trgovinu. Zašto je to grubo za trgovinu od 50 NT?",
+  "options": [
+   "Košta 10% trgovine prije nego se cijena pomakne",
+   "Košta 0.1% trgovine, što je jako malo",
+   "Fiksne naknade vraćaju se za male trgovine",
+   "Zbog nje cijena dionice padne za 5 NT"
+  ],
+  "explanation": "5 NT od 50 NT je 10%, pa cijena mora porasti 10% samo da pokrije naknadu za kupnju. Fiksne naknade puno više štete malim trgovinama nego velikima."
+ },
+ "d_costs_14": {
+  "q": "Trguješ 20 puta mjesečno i svaka trgovina košta 2 NT. Koliko te naknade koštaju kroz godinu?",
+  "options": [
+   "24 NT",
+   "40 NT",
+   "480 NT",
+   "240 NT"
+  ],
+  "explanation": "20 trgovina po 2 NT je 40 NT mjesečno, a 12 mjeseci toga je 480 NT."
+ },
+ "d_costs_15": {
+  "q": "Zašto trgovanje više puta dnevno može naštetiti malom računu čak i kad je pola trgovina dobitno?",
+  "options": [
+   "Naknade i spreadovi plaćaju se na svaku trgovinu, dobitnu ili ne",
+   "Dobitne trgovine oporezuju se višom stopom od gubitaka",
+   "Aplikacija blokira dobit na računima koji često trguju",
+   "Svaka trgovina snižava cijenu dionice svima ostalima"
+  ],
+  "explanation": "Svaka trgovina plaća naknadu i prelazi razliku između kupovne i prodajne cijene. Ako se dobici i gubici otprilike ponište, ostaju ti troškovi, a rastu sa svakom trgovinom."
+ },
+ "d_costs_16": {
+  "q": "Kupnja dionice s cijenom u drugoj valuti košta 1% naknade za konverziju. Kupiš u vrijednosti od 500 NT. Koliko košta konverzija?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "50 NT",
+   "1 NT"
+  ],
+  "explanation": "Jedan posto od 500 NT je 5 NT. Naknade za konverziju lako je previdjeti jer se kriju u tečaju, a ne na trgovini."
+ },
+ "d_costs_17": {
+  "q": "Dva fonda donijela su po 8% prije naknada. Jedan naplaćuje 0.5% godišnje, a drugi 1.5%. Otprilike koliko je zadržao svaki ulagač?",
+  "options": [
+   "8% i 8%",
+   "8.5% i 9.5%",
+   "7.5% i 6.5%",
+   "0.5% i 1.5%"
+  ],
+  "explanation": "Naknade se uzimaju iz povrata, pa 8% manje 0.5% ostavlja 7.5%, a 8% manje 1.5% ostavlja 6.5%."
+ },
+ "d_costs_18": {
+  "q": "Zašto su naknade važnije kroz 30 godina nego kroz jednu godinu?",
+  "options": [
+   "Naknade po zakonu rastu svake godine dok si uložen",
+   "Novac izgubljen na naknade gubi i sav budući rast",
+   "Naknade se prvi put naplaćuju tek nakon deset godina držanja",
+   "Troškovi se plaćaju jednom, u komadu na samom kraju"
+  ],
+  "explanation": "Svaki NT plaćen u naknadama je NT koji više ne može rasti. Kroz desetljeća izgubljeni rast na tim naknadama može biti puno veći od samih naknada."
+ },
+ "d_costs_19": {
+  "q": "Dionica košta 100 NT. Potrošiš 1,000 NT i dobiješ 9.95 dionica. Što ti to govori?",
+  "options": [
+   "Cijena dionice porasla je 5% dok si kupovao",
+   "Aplikacija je zaokružila tvoj nalog prema dolje da uštedi",
+   "Na trgovini ti je naplaćeno 50 NT naknada",
+   "Naknada od oko 5 NT otišla je iz tvog novca"
+  ],
+  "explanation": "1,000 NT kupilo bi 10 dionica po 100 NT. Dobiti 9.95 znači da je oko 995 NT kupilo dionice, pa je otprilike 5 NT, ili 0.5%, otišlo na naknadu."
+ },
+ "d_income_10": {
+  "q": "Štedni račun plaća 6% godišnje. Uplatiš 1,000 NT i ostaviš kamate na računu. Koliko ima nakon točno dvije godine?",
+  "options": [
+   "1,060.00 NT",
+   "1,120.00 NT",
+   "1,123.60 NT",
+   "1,200.00 NT"
+  ],
+  "explanation": "Prva godina dodaje 6% od 1,000 NT i dosegne 1,060 NT. Druga godina dodaje 6% od 1,060 NT, što je 63.60 NT, pa je stanje 1,123.60 NT."
+ },
+ "d_income_11": {
+  "q": "Što je dividendni prinos dionice?",
+  "options": [
+   "Ukupna dobit koju je tvrtka ostvarila prošle godine",
+   "Godišnja dividenda kao postotak cijene",
+   "Broj novih dionica koje dobiješ svake godine",
+   "Rast cijene koji možeš očekivati iduće godine"
+  ],
+  "explanation": "Dividendni prinos dijeli godišnje dividende s cijenom dionice. Dividenda od 2 NT na dionici od 40 NT prinos je od 5%, a prinos se mijenja kad god se mijenja cijena."
+ },
+ "d_income_12": {
+  "q": "Pravilo palca kaže da se novac udvostruči za otprilike 72 podijeljeno s godišnjom stopom rasta. Uz 8% godišnje, koliko otprilike traje udvostručenje?",
+  "options": [
+   "Oko 9 godina",
+   "Oko 6 godina",
+   "Oko 12 godina",
+   "Oko 72 godine"
+  ],
+  "explanation": "72 podijeljeno s 8 je 9, pa se uz 8% godišnje novac otprilike udvostruči za devet godina. To je prečac, a ne točan odgovor."
+ },
+ "d_income_13": {
+  "q": "Tvrtka godinu za godinom isplaćuje više dividendi nego što zarađuje. Koji je rizik?",
+  "options": [
+   "Cijena dionice sigurno će nastaviti rasti",
+   "Od dioničara će se tražiti da vrate dividende",
+   "Dividenda bi mogla biti smanjena, jer je dobit ne pokriva",
+   "Tvrtka mora iduće godine udvostručiti dividendu"
+  ],
+  "explanation": "Tvrtka može isplaćivati više nego što zarađuje samo neko vrijeme, trošenjem ušteđevine ili zaduživanjem. Prije ili kasnije dividenda obično mora pasti na ono što si posao može priuštiti."
+ },
+ "d_income_14": {
+  "q": "Iz perspektive štediše, što je kamata?",
+  "options": [
+   "Naknada koju plaćaš banci da ti čuva novac",
+   "Porez na novac koji držiš u banci",
+   "Novac koji ti banka posudi bez naknade",
+   "Ono što ti banka plaća za korištenje tvog novca"
+  ],
+  "explanation": "Kad uplatiš novac, banka ga posuđuje dalje drugima. Kamata je njezina isplata tebi za korištenje tog novca, obično kao godišnji postotak."
+ },
+ "d_income_15": {
+  "q": "Što obveznica obično isplaćuje onome tko je drži?",
+  "options": [
+   "Redovitu kamatu, a na kraju vraćen izvorni iznos",
+   "Dio dobiti tvrtke plus glas na skupštinama",
+   "Fiksni rast cijene za svaku godinu držanja",
+   "Ništa, osim ako izdavatelj ne propadne"
+  ],
+  "explanation": "Obveznica je zajam tvrtki ili državi. Zajmoprimac plaća kamatu na određene datume i vraća izvorni iznos kad obveznica istekne, osim ako ne može platiti."
+ },
+ "d_income_16": {
+  "q": "Tvrtka ove godine nije isplatila dividendu, ali si ipak zaradio na njezinim dionicama. Kako?",
+  "options": [
+   "Cijena dionice je porasla, pa tvoje dionice vrijede više",
+   "Platila ti je kamatu na dionice koje si držao",
+   "Vratila ti je uloženi novac na kraju godine",
+   "Svakom vlasniku poslala je gotovinski bonus uz rezultate"
+  ],
+  "explanation": "Dionice ti mogu donijeti novac na dva načina: dividendama i rastom cijene. Tvrtka koja zadržava dobit da bi rasla i dalje može nagraditi vlasnike kroz cijenu dionice."
+ },
+ "d_income_17": {
+  "q": "Jednostavna kamata plaća se samo na izvorni iznos, a složena i na kamatu. Na 1,000 NT uz 10% kroz 3 godine, koliko više donosi složena?",
+  "options": [
+   "0 NT",
+   "10 NT",
+   "31 NT",
+   "100 NT"
+  ],
+  "explanation": "Jednostavna kamata plaća 100 NT godišnje, ukupno 300 NT. Složena daje 100 NT, pa 110 NT, pa 121 NT, što je 331 NT, dakle 31 NT više."
+ },
+ "d_income_18": {
+  "q": "Koja je glavna opasnost kupnje dionice s najvišim dividendnim prinosom?",
+  "options": [
+   "Dionice s visokim prinosom zaštićene su od pada cijene",
+   "Dividende iznad 5% zabranjene su u većini zemalja",
+   "Visoki prinosi isplaćuju se u kovanicama, a ne u gotovini",
+   "Vrlo visok prinos može biti znak da će isplata biti smanjena"
+  ],
+  "explanation": "Prinos često izgleda visoko jer je cijena dionice pala zbog loših vijesti. Ako tvrtka onda smanji dividendu, vlasnik gubi prihod, a često i još dio cijene."
+ },
+ "d_income_19": {
+  "q": "Ponovno ulaganje dividendi znači da svakom isplatom kupuješ još istih dionica. Zašto to može ubrzati rast?",
+  "options": [
+   "Ponovno uložene dividende oslobođene su svakog poreza, sada i zauvijek",
+   "Nove dionice idući put zarađuju vlastite dividende",
+   "Tvrtka plaća dvostruko vlasnicima koji ponovno ulažu",
+   "Zaključava cijenu dionice tako da ne može pasti"
+  ],
+  "explanation": "Svaka ponovno uložena isplata kupuje dodatne dionice, a te dionice zarađuju vlastite dividende. S vremenom rast gradi sam na sebi, isto kao složena kamata."
+ },
+ "d_orders_11": {
+  "q": "Što je tržišni nalog?",
+  "options": [
+   "Kupnja ili prodaja po cijeni koju unaprijed odabereš",
+   "Kupnja ili prodaja nakon što se tržište zatvori",
+   "Kupnja ili prodaja odmah po najboljoj dostupnoj cijeni",
+   "Kupnja ili prodaja cijelog tržišnog indeksa odjednom"
+  ],
+  "explanation": "Tržišni nalog izvršava se odmah po najboljoj cijeni dostupnoj u tom trenutku. Brz je, ali ne biraš točnu cijenu."
+ },
+ "d_orders_12": {
+  "q": "Želiš kupiti dionicu, ali samo ako padne na 25 NT. Koji nalog odgovara?",
+  "options": [
+   "Tržišni nalog za kupnju",
+   "Limitirani nalog za kupnju na 25 NT",
+   "Stop-loss na 25 NT",
+   "Tržišni nalog za prodaju"
+  ],
+  "explanation": "Limitirani nalog za kupnju čeka dok cijena ne dosegne 25 NT ili niže, pa onda kupi. Tržišni nalog za kupnju izvršio bi se odmah po današnjoj cijeni."
+ },
+ "d_orders_13": {
+  "q": "Imaš dionicu kupljenu za 60 NT i želiš je automatski prodati ako dosegne 80 NT. Koji nalog odgovara?",
+  "options": [
+   "Stop-loss na 80 NT",
+   "Tržišni nalog za kupnju na 80 NT",
+   "Limitirani nalog za kupnju na 80 NT",
+   "Limitirani nalog za prodaju na 80 NT"
+  ],
+  "explanation": "Limitirani nalog za prodaju stoji iznad trenutne cijene i prodaje kad se ona dosegne, pa zaključa dobitak. Stop-loss stoji ispod cijene i štiti od pada."
+ },
+ "d_orders_14": {
+  "q": "Zašto se limitirani nalog možda nikad neće izvršiti?",
+  "options": [
+   "Cijena nikad nije dosegnula tvoju granicu",
+   "Aplikacija zaboravlja naloge nakon minute",
+   "Limitirani nalozi rade jednom godišnje",
+   "Burza odbija svaki limitirani nalog"
+  ],
+  "explanation": "Limitirani nalog trguje samo po tvojoj ili boljoj cijeni. Ako tržište nikad ne dođe tamo, ništa se ne dogodi, a to je upravo zaštita koju si tražio."
+ },
+ "d_orders_15": {
+  "q": "Što znači kad je nalog izvršen?",
+  "options": [
+   "Trgovina je prošla po nekoj cijeni",
+   "Nalog čeka u redu",
+   "Aplikacija je otkazala nalog",
+   "Dionica je dosegnula najvišu cijenu"
+  ],
+  "explanation": "Izvršen znači da se trgovina dogodila: sad posjeduješ dionice, ili si ih prodao, po cijeni prikazanoj u tvojoj povijesti."
+ },
+ "d_orders_16": {
+  "q": "Pokušaš kupiti 10 dionica, ali imaš novca samo za 8. Što bi dobro napravljena aplikacija trebala učiniti?",
+  "options": [
+   "Kupiti 10 i ostaviti ti stanje ispod nule",
+   "Posuditi ostatak od drugih korisnika",
+   "Odbiti nalog ili ti dopustiti da ga promijeniš",
+   "Kupiti 10 i naplatiti ti idući mjesec"
+  ],
+  "explanation": "Aplikacija za trgovanje nikad ne bi smjela dopustiti da stanje ode u minus. Odbije nalog ili ti dopusti da ga smanjiš na ono što si možeš priuštiti."
+ },
+ "d_orders_17": {
+  "q": "Zašto se cijene često naglo kreću u prvim minutama nakon otvaranja tržišta?",
+  "options": [
+   "Cijene se svako jutro resetiraju na nulu",
+   "Burza svaki dan dodaje fiksan skok",
+   "Profesionalci smiju trgovati prvi",
+   "Nalozi nakupljeni preko noći susretnu se odjednom"
+  ],
+  "explanation": "Vijesti koje su stigle preko noći odraze se u naletu naloga na otvaranju. Mnogi trgovci pričekaju nekoliko minuta da se cijene smire."
+ },
+ "d_orders_18": {
+  "q": "Postaviš običan stop-loss 10% ispod kupovne cijene, a onda dionica jako naraste. Što radi stop-loss?",
+  "options": [
+   "Sam raste s cijenom dionice",
+   "Ostaje gdje si ga postavio dok ga ne pomakneš",
+   "Sam se otkaže kad si u dobiti",
+   "Sam se pretvori u nalog za kupnju"
+  ],
+  "explanation": "Običan stop-loss ostaje na razini koju si odabrao. Ako želiš da prati cijenu gore i štiti tvoje dobitke, moraš ga sam pomaknuti."
+ },
+ "d_orders_19": {
+  "q": "Želiš prodati 5,000 dionica tvrtke kojom se dnevno trguje samo s nekoliko stotina dionica. Koji je rizik tržišnog naloga za prodaju?",
+  "options": [
+   "Aplikacija odbija prodati više od 100 dionica",
+   "Tvoja prodaja može srušiti cijenu dok se izvršava",
+   "Cijena se drži fiksnom dok se ne proda svih 5,000",
+   "Dobiješ najvišu cijenu tog dana"
+  ],
+  "explanation": "Kod dionice kojom se slabo trguje možda nema dovoljno kupaca po trenutnoj cijeni. Velik tržišni nalog za prodaju pojede ponude kupaca koje čekaju, svaku po nižoj cijeni."
+ },
+ "d_orders_20": {
+  "q": "Što je nalog vrijedi do opoziva (good till cancelled)?",
+  "options": [
+   "Nalog koji se sam otkaže na kraju dana",
+   "Nalog koji se sigurno izvrši točno po cijeni koju si postavio",
+   "Nalog koji ostaje otvoren dok se ne izvrši ili ga ne otkažeš",
+   "Nalog postavljen vikendom za otvaranje u ponedjeljak"
+  ],
+  "explanation": "Nalog vrijedi do opoziva ostaje aktivan dan za danom dok se ne izvrši ili ga ne otkažeš. Dnevni nalog, nasuprot tome, prestaje kad se tržište zatvori."
+ },
+ "d_mindset_10": {
+  "q": "Tvoje prve tri trgovine sve su zaradile, i sad osjećaš da ne možeš izgubiti. Koja je opasnost?",
+  "options": [
+   "Tri pobjede zaredom dokazuju da strategija stvarno radi",
+   "Previše samopouzdanja može voditi do većih, rizičnijih oklada",
+   "Niz pobjeda sigurno će se nastaviti",
+   "Osjećaj samopouzdanja smanjuje naknade koje plaćaš"
+  ],
+  "explanation": "Tri trgovine su premalo da pokažu vještinu, a ne sreću. Osjećaj nepobjedivosti mami ljude u veće, rizičnije oklade baš kad najmanje znaju."
+ },
+ "d_mindset_11": {
+  "q": "Pola tvog razreda kupuje istu dionicu. Što bi trebalo biti najvažnije za tvoju vlastitu odluku?",
+  "options": [
+   "Koliko ju je prijatelja već kupilo",
+   "Je li ovaj tjedan narasla više od 10%",
+   "Koji ju je od tvojih prijatelja prvi kupio",
+   "Uklapa li se u tvoj vlastiti plan i istraživanje"
+  ],
+  "explanation": "Popularnost nije razlog za kupnju: kad mnogo ljudi nagrne, cijena može otići iznad onoga što posao vrijedi. Odluči prema vlastitim razlozima i vlastitom planu."
+ },
+ "d_mindset_12": {
+  "q": "Zašto mnogi iskusni ulagači zapišu plan prije nego trguju?",
+  "options": [
+   "Da djeluju prema razlozima, a ne prema trenutnim osjećajima",
+   "Zapisivanje jamči da će trgovina uspjeti",
+   "Burza traži pisani plan za svaku trgovinu",
+   "Znači da više uopće ne moraju plaćati naknade za trgovanje"
+  ],
+  "explanation": "U trenutku su strah i uzbuđenje glasni. Plan mirno zapisan unaprijed, s razlozima i točkama izlaza, daje ti nešto bolje za slijediti."
+ },
+ "d_mindset_13": {
+  "q": "Cijeli dan provjeravaš portfelj svakih nekoliko minuta. Koji je vjerojatan učinak?",
+  "options": [
+   "Povrati ti rastu što češće gledaš",
+   "Česta provjera smanjuje rizik gubitka",
+   "Male oscilacije čine se većima i guraju te da više trguješ",
+   "Cijene se obično kreću u tvoju korist dok ih gledaš"
+  ],
+  "explanation": "Kratkoročne cijene stalno skaču gore-dolje. Gledanje svakog trzaja čini da običan šum izgleda kao kriza i mami te u trgovine koje nisi planirao."
+ },
+ "d_mindset_14": {
+  "q": "Nakon velikog gubitka želiš sve brzo vratiti jednom rizičnom okladom. Kako se taj poriv često zove?",
+  "options": [
+   "Osvetničko trgovanje",
+   "Diverzifikacija",
+   "Rebalansiranje",
+   "Postupno ulaganje"
+  ],
+  "explanation": "Osvetničko trgovanje je jurenje gubitka većim, ishitrenim okladama. Obično jedan gubitak pretvori u veći; bolji potez je odmaknuti se i sve pregledati."
+ },
+ "d_mindset_15": {
+  "q": "Dionica se prošle godine udvostručila, a ti misliš da si to znao. Zašto je taj osjećaj varljiv?",
+  "options": [
+   "Dokazuje da trebaš vjerovati osjećaju u svakoj trgovini",
+   "Znači da će se dionica ove godine opet udvostručiti",
+   "Pokazuje da tržište svaki put nagrađuje samopouzdanje",
+   "Nakon događaja ishodi se čine očitijima nego što su bili"
+  ],
+  "explanation": "Gledanje unatrag čini da prošlost izgleda predvidljivo jer pamtimo ishod. U tom trenutku bilo je mnogo mogućih budućnosti, a većina takvih predosjećaja je pogrešna."
+ },
+ "d_mindset_16": {
+  "q": "Zašto je rizično kopirati trgovine poznatog ulagača tjedan dana nakon što ih je napravio?",
+  "options": [
+   "Poznati ulagači ne smiju dijeliti svoje trgovine",
+   "Kopiranje tuđih trgovina nezakonito je u većini zemalja",
+   "Cijena se možda već pomaknula dok ti kupiš",
+   "Njihove trgovine obično gube novac nakon prvog tjedna"
+  ],
+  "explanation": "Dok trgovina postane javna, drugi su često već kupili i cijena se pomaknula. Ne znaš ni njihov cijeli plan, njihov tajming ni kada će prodati."
+ },
+ "d_mindset_17": {
+  "q": "Što je zamka nepovratnog troška u ulaganju?",
+  "options": [
+   "Držanje gubitničke dionice zbog onoga što si već platio",
+   "Prodaja dionice čim donese i najmanju dobit",
+   "Trošenje više na naknade nego što sama trgovina zaradi",
+   "Kupnja dionica tvrtki koje ne isplaćuju dividendu"
+  ],
+  "explanation": "Cijena koju si platio ne može se promijeniti, pa ne bi trebala odlučivati što radiš dalje. Korisno pitanje je bi li danas kupio tu dionicu po današnjoj cijeni."
+ },
+ "d_mindset_18": {
+  "q": "Dionica koju si prodao nastavlja rasti. Koja je najkorisnija reakcija?",
+  "options": [
+   "Provjeriti je li tvoj razlog za prodaju bio dobar",
+   "Odmah je kupiti natrag da ispraviš grešku",
+   "Od sada potpuno prestati prodavati dionice",
+   "Okriviti aplikaciju za trenutak prodaje"
+  ],
+  "explanation": "I dobru odluku može pratiti loš ishod. Provjeri svoje razmišljanje: ako je bilo dobro, rast nije greška koju treba juriti; ako nije, nešto si naučio."
+ },
+ "d_mindset_19": {
+  "q": "Na trgovini si izgubio 50 NT virtualnog novca i loše se osjećaš zbog toga. Koji je zdrav način da to vidiš?",
+  "options": [
+   "Dokaz da ulaganje jednostavno nije za tebe",
+   "Znak da je tržište namješteno protiv tebe",
+   "Cijena učenja, ako shvatiš što je pošlo po zlu",
+   "Razlog da prestaneš učiti o novcu"
+  ],
+  "explanation": "Gubici se događaju svakom ulagaču. Vrijednost je u razumijevanju zašto se dogodio, a vježbanje s virtualnim novcem znači da je lekcija jeftina."
+ },
+ "d_scams_10": {
+  "q": "Netko na internetu nudi da ti vrati kripto koji si izgubio u prijevari, uz naknadu unaprijed. Što je to najvjerojatnije?",
+  "options": [
+   "Državna služba osnovana za pomoć žrtvama prijevara",
+   "Druga prijevara usmjerena na ljude koji su već prevareni",
+   "Uobičajena naknada koju naplaćuje svaka burza",
+   "Povrat koji je burza dužna platiti"
+  ],
+  "explanation": "Prijevare s povratom ciljaju ljude koji su upravo izgubili novac, jer su očajni. Prava pomoć, poput policije ili tvoje banke, ne traži naknadu unaprijed."
+ },
+ "d_scams_11": {
+  "q": "Poruka kaže da si osvojio nagradu, ali moraš platiti malu naknadu da je preuzmeš. Što trebaš pretpostaviti?",
+  "options": [
+   "Prava je ako je naknada manja od 50 NT",
+   "Prava je jer koristi baš tvoje ime",
+   "Sigurna je ako poruka na sebi ima logo",
+   "Prijevara je, prave nagrade nemaju naknadu"
+  ],
+  "explanation": "Prava nagrada nikad ne traži da platiš kako bi je dobio. Mala naknada je sama prijevara, a njezino plaćanje obično vodi do novih zahtjeva."
+ },
+ "d_scams_12": {
+  "q": "Koji je od ovih znak upozorenja da je aplikacija ili web stranica možda lažna?",
+  "options": [
+   "Ima stranicu s pravilima privatnosti",
+   "Traži da postaviš jaku lozinku",
+   "Web adresa joj je malo krivo napisana",
+   "Cijene joj se mijenjaju tijekom dana"
+  ],
+  "explanation": "Lažne stranice kopiraju prave i koriste adrese s promijenjenim ili dodanim slovom. Pažljivo provjeri adresu ili sam otvori pravu aplikaciju umjesto da slijediš poveznicu."
+ },
+ "d_scams_13": {
+  "q": "Zašto bi trebao uključiti provjeru u dva koraka na svojim računima?",
+  "options": [
+   "Ukradena lozinka tada sama nije dovoljna za ulazak",
+   "Račun ti se tako brže učitava pri svakom posjetu",
+   "Sprječava da se cijene kreću protiv tvojih udjela",
+   "Prijateljima omogućuje prijavu bez lozinke"
+  ],
+  "explanation": "Provjera u dva koraka traži drugi dokaz, poput koda na tvom mobitelu. Čak i ako ti netko ukrade lozinku, bez njega ne može ući."
+ },
+ "d_scams_14": {
+  "q": "Prijatelj ti piše s novog broja i traži da hitno pošalješ novac. Što trebaš prvo učiniti?",
+  "options": [
+   "Provjeriti s njim na drugi način, recimo pozivom",
+   "Brzo poslati, jer kaže da je hitno",
+   "Poslati pola sad, a drugu polovicu kasnije",
+   "Odgovoriti svojim bankovnim podacima da ti može vratiti"
+  ],
+  "explanation": "Prevaranti se s novih brojeva predstavljaju kao prijatelji i obitelj. Brz poziv ili pitanje na koje samo prava osoba zna odgovor razotkrije većinu takvih poruka."
+ },
+ "d_scams_15": {
+  "q": "Tečaj trgovanja obećava da ćeš za 30 dana biti bogat ako platiš 2,000 NT za upis. Koji je najjasniji znak upozorenja?",
+  "options": [
+   "To što naplaćuje upis",
+   "To što se nudi na internetu",
+   "Obećanje brzog i sigurnog bogatstva",
+   "To što govori o dionicama"
+  ],
+  "explanation": "Mnogo poštenih tečajeva naplaćuje upis i održava se na internetu. Ovaj odaje obećanje: nitko ne može jamčiti brzo bogatstvo od trgovanja."
+ },
+ "d_scams_16": {
+  "q": "Što je phishing?",
+  "options": [
+   "Kupnja dionice neposredno prije nego naraste",
+   "Zakonit način da smanjiš naknade za trgovanje",
+   "Način rudarenja novih kripto kovanica",
+   "Prevara kojom te navedu da odaš podatke za prijavu"
+  ],
+  "explanation": "Phishing koristi lažne poruke, stranice ili pozive koji izgledaju službeno kako bi došao do tvojih lozinki ili kodova. Najsigurnija navika je nikad se ne prijavljivati preko poveznice koju ti je netko poslao."
+ },
+ "d_scams_17": {
+  "q": "Netko koga si upoznao na internetu nudi da te nauči trgovati i traži da uplatiš novac na stranicu koju preporučuje. Što se često dogodi dalje?",
+  "options": [
+   "Stranica je lažna i novac se ne može podići",
+   "Stranica se pokaže kao banka, pa je novac siguran",
+   "Stranice koje preporučuju prijatelji donose veće povrate",
+   "Novi prijatelj mora vratiti svaki tvoj gubitak"
+  ],
+  "explanation": "U ovoj čestoj prijevari stranica prikazuje velike izmišljene dobiti da potakne veće uplate, a onda blokira isplate. Ljubazni neznanac dio je plana."
+ },
+ "d_scams_18": {
+  "q": "Zašto je rizično objaviti snimku zaslona svog novčanika ili računa za trgovanje?",
+  "options": [
+   "Snimke zaslona smanjuju vrijednost prikazanih kovanica",
+   "Može otkriti podatke koje prevaranti koriste da te ciljaju",
+   "Aplikacija ti briše račun ako to učiniš",
+   "Objava se računa kao trgovina na tvom računu"
+  ],
+  "explanation": "Stanja, adrese i podaci računa govore prevarantima koga ciljati i kako. Drži ih privatnima i zamuti sve što ipak dijeliš."
+ },
+ "d_scams_19": {
+  "q": "Objava kaže da poznata slavna osoba podržava novu kovanicu i prikazuje njezinu fotografiju. Što trebaš učiniti?",
+  "options": [
+   "Brzo kupiti prije nego cijena počne rasti",
+   "Podijeliti je da i prijatelji mogu kupiti",
+   "Smatrati je nedokazanom i provjeriti službene izvore",
+   "Vjerovati joj, jer fotografija izgleda pravo"
+  ],
+  "explanation": "Fotografije slavnih i lažne preporuke lako je napraviti. Provjeri službene kanale te osobe i zapamti da ni prava preporuka ne čini ulaganje sigurnim."
+ },
+ "d_basics_21": {
+  "q": "Što posjeduješ kad kupiš dionicu?",
+  "options": [
+   "Zajam koji si dao banci",
+   "Ulaznicu za događaje tvrtke",
+   "Mali dio tvrtke",
+   "Obećanje fiksne tjedne isplate"
+  ],
+  "explanation": "Dionica je djelić vlasništva u tvrtki. Ako tvrtki ide dobro, tvoj djelić može vrijediti više."
+ },
+ "d_basics_22": {
+  "q": "Što je burza dionica?",
+  "options": [
+   "Banka koja posuđuje novac potpuno novim tvrtkama da rastu",
+   "Trgovina koja prodaje proizvode tvrtki",
+   "Tržnica na kojoj se kupuju i prodaju dionice",
+   "Ured koji određuje dobit svake tvrtke"
+  ],
+  "explanation": "Burza dionica, poput JSE-a, mjesto je gdje se spajaju kupci i prodavatelji dionica."
+ },
+ "d_basics_23": {
+  "q": "Što znači kratica JSE?",
+  "options": [
+   "Joint Savings Enterprise",
+   "Junior Share Exchange",
+   "Johannesburg Savings Estate",
+   "Johannesburg Stock Exchange"
+  ],
+  "explanation": "JSE je Johannesburg Stock Exchange (Johannesburška burza), najveća burza dionica u Africi."
+ },
+ "d_basics_24": {
+  "q": "Cijena dionice naraste s 10 NT na 12 NT. Za koliko je narasla u NT?",
+  "options": [
+   "12 NT",
+   "20 NT",
+   "2 NT",
+   "1.2 NT"
+  ],
+  "explanation": "12 NT manje 10 NT je rast od 2 NT, što je dobitak od 20% na početnu cijenu od 10 NT."
+ },
+ "d_basics_25": {
+  "q": "Tko je dioničar?",
+  "options": [
+   "Netko tko radi na burzi",
+   "Netko tko posuđuje novac banci",
+   "Netko tko određuje cijene tvrtke",
+   "Netko tko posjeduje dionice tvrtke"
+  ],
+  "explanation": "Svatko tko posjeduje barem jednu dionicu tvrtke je dioničar, suvlasnik te tvrtke."
+ },
+ "d_basics_26": {
+  "q": "Što je ETF?",
+  "options": [
+   "Vrsta bankovnog računa koja plaća fiksnu kamatu",
+   "Fond koji drži mnogo dionica, a trguje se njime kao jednom dionicom",
+   "Vrsta bankovnog računa koja svake godine plaća fiksnu kamatnu stopu",
+   "Porez koji se naplaćuje svaki put kad prodaš dionicu"
+  ],
+  "explanation": "Fond kojim se trguje na burzi spaja mnogo dionica, pa jedna kupnja raspoređuje tvoj novac na sve njih."
+ },
+ "d_basics_27": {
+  "q": "Zašto tvrtke prodaju dionice javnosti?",
+  "options": [
+   "Da isplate mjesečne plaće zaposlenima",
+   "Da snize cijene svojih proizvoda",
+   "Da ne moraju ostvariti nikakvu dobit",
+   "Da skupe novac za rast posla"
+  ],
+  "explanation": "Prodaja dionica donosi novac kojim tvrtka može graditi, zapošljavati i širiti se, a zauzvrat kupcima daje djelić vlasništva."
+ },
+ "d_basics_28": {
+  "q": "Kupiš 4 dionice po 25 NT. Koliko potrošiš, prije ikakve naknade?",
+  "options": [
+   "29 NT",
+   "25 NT",
+   "125 NT",
+   "100 NT"
+  ],
+  "explanation": "4 dionice puta 25 NT je 100 NT."
+ },
+ "d_basics_29": {
+  "q": "Što je medvjeđe tržište?",
+  "options": [
+   "Dugo razdoblje pada cijena",
+   "Tržište za zoološke vrtove i tvrtke sa životinjama",
+   "Dan kad se cijene jedva pomiču",
+   "Tržište otvoreno samo noću"
+  ],
+  "explanation": "Medvjeđe tržište je dug pad cijena, često 20% ili više od nedavnog vrha. Bikovsko tržište je suprotno."
+ },
+ "d_basics_30": {
+  "q": "Što je portfelj?",
+  "options": [
+   "Jedna dionica kupljena prošli tjedan",
+   "Sva ulaganja koja osoba drži",
+   "Naknade koje aplikacija naplaćuje svaki mjesec",
+   "Izvješće koje tvrtka piše svake godine"
+  ],
+  "explanation": "Tvoj portfelj je cijela zbirka onoga što posjeduješ, poput dionica, fondova, kovanica i gotovine."
+ },
+ "d_basics_31": {
+  "q": "Dionica je bila 50 NT, a sad je 40 NT. Je li porasla ili pala, i za koliko?",
+  "options": [
+   "Porasla za 10 NT",
+   "Pala za 40 NT",
+   "Pala za 10 NT",
+   "Porasla za 90 NT"
+  ],
+  "explanation": "Pala je s 50 NT na 40 NT, za 10 NT, što je 20% početne cijene."
+ },
+ "d_charts_21": {
+  "q": "Što na grafikonu cijene obično pokazuje linija koja ide gore slijeva nadesno?",
+  "options": [
+   "Cijena je s vremenom pala",
+   "Tvrtka je zaposlila više ljudi",
+   "Trgovanje dionicom je prestalo",
+   "Cijena je s vremenom porasla"
+  ],
+  "explanation": "Grafikoni idu od starijeg lijevo prema novijem desno, pa linija koja raste udesno znači da je cijena išla gore."
+ },
+ "d_charts_22": {
+  "q": "Što na većini grafikona cijene pokazuje donja os?",
+  "options": [
+   "Vrijeme, poput dana ili mjeseci",
+   "Broj zaposlenih u tvrtki",
+   "Cijene drugih dionica",
+   "Broj ljudi koji gledaju"
+  ],
+  "explanation": "Vodoravna os je vrijeme, a okomita cijena, pa svaka točka pokazuje cijenu u nekom trenutku."
+ },
+ "d_charts_23": {
+  "q": "Što na većini grafikona znači zelena svijeća?",
+  "options": [
+   "Cijena je zatvorila više nego što je otvorila",
+   "Tvrtka je jako ekološki osviještena",
+   "Trgovanje je tog dana zaustavljeno",
+   "Cijena je pala više od 10%"
+  ],
+  "explanation": "Zelena svijeća pokazuje da je cijena zatvaranja bila iznad cijene otvaranja za to razdoblje. Crvena znači da je zatvorila niže."
+ },
+ "d_charts_24": {
+  "q": "Što pokazuje vrh tankog fitilja svijeće?",
+  "options": [
+   "Cijenu otvaranja tog razdoblja",
+   "Prosječnu cijenu godine",
+   "Cijenu koja se očekuje sutra",
+   "Najvišu cijenu u tom razdoblju"
+  ],
+  "explanation": "Tanka linija iznad tijela pokazuje koliko je visoko cijena dosegla, čak i ako se tamo nije zadržala."
+ },
+ "d_charts_25": {
+  "q": "Grafikon pokazuje godinu dana cijena. Koji dio pokazuje najnoviju cijenu?",
+  "options": [
+   "Krajnji lijevi kraj",
+   "Sama sredina",
+   "Krajnji desni kraj",
+   "Donji rub grafikona"
+  ],
+  "explanation": "Vrijeme ide slijeva nadesno, pa je najnovija cijena na desnom kraju linije."
+ },
+ "d_charts_26": {
+  "q": "Grafikon dionice mjesecima ide postrance, bez većeg rasta ili pada. Što ti to govori?",
+  "options": [
+   "Cijena joj je ostala prilično stabilna",
+   "Sigurno će idući tjedan naglo skočiti",
+   "Tvrtka se zatvorila",
+   "Grafikon je prestao raditi"
+  ],
+  "explanation": "Ravna linija znači da su se kupci i prodavatelji stalno dogovarali oko sličnih cijena. Ništa sigurno ne govori o tome što slijedi."
+ },
+ "d_charts_27": {
+  "q": "Što pokazuje grafikon 1D, odnosno 1 dan?",
+  "options": [
+   "Kako se cijena kretala kroz jednu godinu",
+   "Cijenu prvog dana trgovanja",
+   "Vijesti o tvrtki za jedan dan",
+   "Kako se cijena kretala tijekom jednog dana"
+  ],
+  "explanation": "Gumbi na grafikonu poput 1D, 1M i 1Y biraju prikazano razdoblje, od jednog dana do godine ili više."
+ },
+ "d_charts_28": {
+  "q": "Grafikon dionice ima velik skok gore i odmah natrag dolje u jednom danu. Koji je razuman prvi korak?",
+  "options": [
+   "Potražiti vijesti koje bi to mogle objasniti",
+   "Odmah kupiti koliko god možeš",
+   "Pretpostaviti da je grafikon pokvaren",
+   "Odjednom prodati sve što imaš"
+  ],
+  "explanation": "Nagli skok obično ima uzrok, poput vijesti ili naleta trgovanja. Saznaj zašto prije nego išta odlučiš."
+ },
+ "d_charts_29": {
+  "q": "Može li ti grafikon cijene sa sigurnošću reći kamo će dionica ići dalje?",
+  "options": [
+   "Da, ako linija ide gore",
+   "Ne, pokazuje samo gdje je cijena bila",
+   "Da, ako gledaš unatrag dovoljno dugo razdoblje",
+   "Da, ako je grafikon zelen"
+  ],
+  "explanation": "Grafikoni bilježe prošlost. Uzorci ti mogu pomoći da razmišljaš, ali nijedan grafikon ne može obećati budućnost."
+ },
+ "d_charts_30": {
+  "q": "Dionica je otišla s 20 NT na 30 NT. Koliki je to postotni dobitak?",
+  "options": [
+   "10%",
+   "50%",
+   "30%",
+   "150%"
+  ],
+  "explanation": "Rast je 10 NT, a 10 NT je pola početne cijene od 20 NT, pa je to dobitak od 50%."
+ },
+ "d_charts_31": {
+  "q": "Zašto ljudi uspoređuju grafikon od 1 tjedna s grafikonom od 1 godine iste dionice?",
+  "options": [
+   "Jer je grafikon od 1 tjedna uvijek kriv",
+   "Da vide kratkoročne pomake u odnosu na širu sliku",
+   "Da saznaju dobit tvrtke",
+   "Jer se jednogodišnji grafikon osvježava češće od ostalih"
+  ],
+  "explanation": "Kratki grafikon pokazuje nedavne trzaje, a dugi ukupni smjer. Gledanje oba sprječava da jedan loš tjedan izgleda kao katastrofa."
+ },
+ "d_risk_21": {
+  "q": "Što znači diverzificirati ulaganja?",
+  "options": [
+   "Staviti sav novac u svoju omiljenu dionicu",
+   "Ulagati samo u tvrtke iz jedne zemlje",
+   "Rasporediti novac na različita ulaganja",
+   "Svaki dan iznova kupovati i prodavati istu dionicu"
+  ],
+  "explanation": "Diverzifikacija znači ne stavljati sva jaja u jednu košaru, pa jedno loše ulaganje ne može potopiti sve."
+ },
+ "d_risk_22": {
+  "q": "Može li cijena dionice i pasti, a ne samo rasti?",
+  "options": [
+   "Ne, dionice s vremenom uvijek samo rastu",
+   "Ne, burza uskoči i spriječi pad cijena",
+   "Da, cijene dionica mogu i pasti i rasti",
+   "Samo vikendom kad su tržišta zatvorena"
+  ],
+  "explanation": "Cijene dionica kreću se u oba smjera. Svatko tko ulaže treba biti spreman i na padove i na rast."
+ },
+ "d_risk_23": {
+  "q": "Staviš 100 NT u jednu dionicu i ona padne na nulu. Koliko izgubiš?",
+  "options": [
+   "50 NT",
+   "0 NT",
+   "200 NT",
+   "100 NT"
+  ],
+  "explanation": "Ako dionica postane bezvrijedna, izgubiš ono što si uložio, ovdje 100 NT, ali ne više od toga."
+ },
+ "d_risk_24": {
+  "q": "Što je obično rizičnije držati: jednu malu tvrtku ili fond od 100 velikih tvrtki?",
+  "options": [
+   "Fond od 100 velikih tvrtki",
+   "Uvijek su potpuno jednako rizični",
+   "Jednu malu tvrtku",
+   "Nijedno ne nosi nikakav rizik"
+  ],
+  "explanation": "Jedna mala tvrtka može potpuno propasti. Fond raspoređuje tvoj novac na mnogo tvrtki, pa jedna propast boli puno manje."
+ },
+ "d_risk_25": {
+  "q": "Koje je razumno pravilo za novac koji ulažeš u dionice?",
+  "options": [
+   "Svaki put uložiti svu ušteđevinu",
+   "Posuditi novac da možeš uložiti više",
+   "Uložiti novac odvojen za plaćanje računa",
+   "Ulagati samo novac koji ti uskoro neće trebati"
+  ],
+  "explanation": "Dionice mogu neko vrijeme padati, pa koristi novac koji možeš ostaviti uložen i koji ti ne treba za svakodnevne troškove."
+ },
+ "d_risk_26": {
+  "q": "Čemu ti pomaže stop-loss nalog?",
+  "options": [
+   "Da dionica koju držiš uvijek raste u cijeni",
+   "Da izbjegneš sve naknade za trgovanje",
+   "Da kupiš dionice prije svih ostalih",
+   "Da ograničiš koliko gubiš ako cijena padne"
+  ],
+  "explanation": "Stop-loss automatski prodaje ako cijena padne na razinu koju si odabrao, što pomaže ograničiti gubitak."
+ },
+ "d_risk_27": {
+  "q": "Portfelj ti padne 5% u jednom danu. Koji je najmirniji prvi korak?",
+  "options": [
+   "Odmah sve prodati da budeš siguran",
+   "Odmah posuditi novac da možeš kupiti puno više",
+   "Obrisati aplikaciju i nikad više ne pogledati",
+   "Provjeriti je li se tvoj plan stvarno promijenio"
+  ],
+  "explanation": "Dnevni padovi su normalni. Zapitaj se je li se promijenilo išta važno prije nego djeluješ prema osjećaju."
+ },
+ "d_risk_28": {
+  "q": "Prijatelj kaže da ulaganje ne može izgubiti novac. Što trebaš misliti?",
+  "options": [
+   "Mora biti istina ako prijatelj tako kaže",
+   "Gubiti mogu samo skupa ulaganja",
+   "Svako ulaganje nosi neki rizik",
+   "Gubici se događaju samo početnicima"
+  ],
+  "explanation": "Nijedno stvarno ulaganje nije bez rizika. Tvrdnja da ne možeš izgubiti razlog je da budeš oprezniji, a ne manje oprezan."
+ },
+ "d_risk_29": {
+  "q": "Zašto bi netko držao i dionice i gotovinu?",
+  "options": [
+   "Da pad dionica ne pogodi sve",
+   "Jer gotovina uvijek zarađuje više od dionica",
+   "Jer se dionice ne mogu prodati za gotovinu",
+   "Jer zakon traži oboje"
+  ],
+  "explanation": "Kombinacija dionica i gotovine znači da pad tržišta dionica pogađa samo dio tvog novca."
+ },
+ "d_risk_30": {
+  "q": "Imaš 5 dionica vrijednih po 100 NT. Jedna padne na 50 NT. Koliko sada imaš ukupno?",
+  "options": [
+   "500 NT",
+   "250 NT",
+   "400 NT",
+   "450 NT"
+  ],
+  "explanation": "Četiri dionice i dalje vrijede po 100 NT, to je 400 NT, plus 50 NT za onu koja je pala, ukupno 450 NT."
+ },
+ "d_risk_31": {
+  "q": "Što znači volatilna kad ljudi govore o dionici?",
+  "options": [
+   "Cijena joj se nikad ne mijenja",
+   "Cijena joj se puno kreće gore-dolje",
+   "Sigurno će rasti",
+   "Isplaćuje veliku dividendu"
+  ],
+  "explanation": "Volatilna dionica jako se njiše u cijeni. To može donijeti veće dobitke, ali i veće gubitke."
+ },
+ "d_crypto_21": {
+  "q": "Što je Bitcoin?",
+  "options": [
+   "Zlatnik čuvan u bankovnom trezoru",
+   "Dionica jedne od velikih američkih tehnoloških tvrtki",
+   "Digitalna valuta koja radi na blockchainu",
+   "Vrsta kreditne kartice od banke"
+  ],
+  "explanation": "Bitcoin je prva i najpoznatija kriptovaluta, zabilježena na javnom blockchainu, a ne u banci."
+ },
+ "d_crypto_22": {
+  "q": "Za što se koristi kripto novčanik?",
+  "options": [
+   "Za čuvanje ključeva koji upravljaju tvojim kovanicama",
+   "Za sigurno čuvanje papirnatog novca kod kuće",
+   "Za plaćanje dionica na JSE-u",
+   "Za čuvanje podataka bankovne kartice za online kupnju"
+  ],
+  "explanation": "Novčanik čuva ključeve koji ti omogućuju slanje i primanje kovanica. Tko drži ključeve, upravlja kovanicama."
+ },
+ "d_crypto_23": {
+  "q": "Tko određuje cijenu Bitcoina?",
+  "options": [
+   "Vlada samo jedne zemlje",
+   "Jedna tvrtka koja ga posjeduje",
+   "Kupci i prodavatelji koji trguju",
+   "Banka koja ga je izvorno stvorila"
+  ],
+  "explanation": "Kao i kod dionice, cijenu kovanice određuje ono što će kupci platiti i prodavatelji prihvatiti."
+ },
+ "d_crypto_24": {
+  "q": "U usporedbi s dionicama velikih tvrtki, kako se obično kreću kripto cijene?",
+  "options": [
+   "Njišu se gore-dolje puno više",
+   "Gotovo se uopće ne pomiču",
+   "Kreću se potpuno isto",
+   "Pomiču se samo jednom mjesečno"
+  ],
+  "explanation": "Kripto cijene mogu u jednom danu jako porasti ili pasti, što ih čini rizičnijima."
+ },
+ "d_crypto_25": {
+  "q": "Može li se potvrđeni kripto prijenos obično otkazati?",
+  "options": [
+   "Da, pozivom korisničke podrške mreže",
+   "Da, ako se javiš mreži unutar 30 dana od slanja",
+   "Da, ako lijepo zamoliš tu osobu",
+   "Ne, kad je potvrđen, ne može se poništiti"
+  ],
+  "explanation": "Kripto nema središnju banku koja bi poništila plaćanje, pa uvijek dvaput provjeri adresu prije slanja."
+ },
+ "d_crypto_26": {
+  "q": "Što je blockchain?",
+  "options": [
+   "Lanac koji zaključava bankovni sef",
+   "Popis zabranjenih kripto kovanica",
+   "Zajednički zapis transakcija koji čuva mnogo računala",
+   "Vrsta stroja koji se koristi za rudarenje novih kripto kovanica"
+  ],
+  "explanation": "Blockchain je zapis kopiran na mnogo računala, zbog čega je bilo kome jako teško promijeniti prošle unose."
+ },
+ "d_crypto_27": {
+  "q": "Netko traži tajnu seed frazu tvog novčanika kako bi ti pomogao. Što trebaš učiniti?",
+  "options": [
+   "Poslati je, ako djeluje ljubazno",
+   "Poslati pola, za svaki slučaj",
+   "Odbiti i nikad je ne dijeliti",
+   "Javno je objaviti da je drugi provjere"
+  ],
+  "explanation": "Svatko tko ima tvoju seed frazu može uzeti tvoje kovanice. Nijednom pravom pomagaču ona nikad ne treba."
+ },
+ "d_crypto_28": {
+  "q": "Bitcoin naraste sa 100,000 NT na 110,000 NT. Koliki je to postotni rast?",
+  "options": [
+   "1%",
+   "11%",
+   "10%",
+   "110%"
+  ],
+  "explanation": "Rast je 10,000 NT, što je desetina od 100,000 NT, dakle 10%."
+ },
+ "d_crypto_29": {
+  "q": "Što je Ethereum?",
+  "options": [
+   "Blockchain mreža s vlastitom kovanicom, Etherom",
+   "Banka koja čuva samo Bitcoin",
+   "Dionica uvrštena na JSE",
+   "Pravilo koje ograničava kripto cijene"
+  ],
+  "explanation": "Ethereum je blockchain na kojem se mogu pokretati programi, a Ether je kovanica koja se na njemu koristi."
+ },
+ "d_crypto_30": {
+  "q": "Jesu li kripto kovanice pokrivene državom kao obična valuta?",
+  "options": [
+   "Da, svaka je kovanica pokrivena zlatom u trezoru",
+   "Većina nije pokrivena nikakvom državom",
+   "Da, pokrivaju ih Ujedinjeni narodi",
+   "Da, svaka zemlja pokriva svoju kovanicu"
+  ],
+  "explanation": "Većinu kriptovaluta ne izdaje niti štiti država, i to je dio razloga zašto im se cijene toliko njišu."
+ },
+ "d_crypto_31": {
+  "q": "Čime u aplikaciji možeš trgovati svojim virtualnim NT?",
+  "options": [
+   "Pravim kovanicama koje možeš podići",
+   "Poklon karticama iz kripto trgovina",
+   "Vježbovnim trgovinama kovanicama i dionicama, bez pravog novca",
+   "Dionicama same aplikacije NoobTrader"
+  ],
+  "explanation": "NT je virtualni novac za učenje. Trgovine ovdje vježbaju prave odluke bez riskiranja pravog novca."
+ },
+ "d_costs_20": {
+  "q": "Što je naknada za trgovanje?",
+  "options": [
+   "Novac koji ti tvrtka plaća svake godine",
+   "Iznos koji plaćaš svaki put kad kupiš ili prodaš",
+   "Kamata koju tvoja ušteđevina zaradi svaki mjesec",
+   "Nagrada koju ti aplikacija daje za dugo držanje dionica"
+  ],
+  "explanation": "Većina platformi naplaćuje naknadu na svaku trgovinu. To je trošak povrh cijene dionica."
+ },
+ "d_costs_21": {
+  "q": "Trgovina košta 1 NT naknade, a ti napraviš 10 trgovina. Koliko platiš naknada?",
+  "options": [
+   "1 NT",
+   "10 NT",
+   "11 NT",
+   "100 NT"
+  ],
+  "explanation": "10 trgovina po 1 NT je 10 NT naknada."
+ },
+ "d_costs_22": {
+  "q": "Zašto mnogo malih trgovina može biti skupo?",
+  "options": [
+   "Male trgovine oporezuju se dvostrukom stopom",
+   "Aplikacija blokira dobit na malim trgovinama",
+   "Cijene rastu svaki put kad trguješ",
+   "Naknade se zbrajaju na svakoj pojedinoj trgovini"
+  ],
+  "explanation": "Svaka trgovina nešto košta, pa često trgovanje može pojesti tvoj novac čak i ako se cijene ne pomaknu."
+ },
+ "d_costs_23": {
+  "q": "Naknada je 1% trgovine. Kupiš dionice za 300 NT. Kolika je naknada?",
+  "options": [
+   "1 NT",
+   "3 NT",
+   "30 NT",
+   "0.30 NT"
+  ],
+  "explanation": "Jedan posto od 300 NT je 3 NT."
+ },
+ "d_costs_24": {
+  "q": "Kupiš dionicu i odmah je prodaš po istoj cijeni. Zašto završiš s manje novca?",
+  "options": [
+   "Platio si naknade i na kupnju i na prodaju",
+   "Cijena dionice uvijek padne nakon što kupiš",
+   "Aplikacija zadrži pola svake prodaje",
+   "Dionice gube vrijednost dok ih držiš"
+  ],
+  "explanation": "I kupnja i prodaja koštaju naknadu, pa te krug ulaz-izlaz po istoj cijeni ostavi malo u minusu."
+ },
+ "d_costs_25": {
+  "q": "Što u trgovanju znači spread?",
+  "options": [
+   "Ukupan broj dionica koje je tvrtka izdala javnosti",
+   "Naknada koja se jednom godišnje naplaćuje na ušteđevinu",
+   "Razlika između kupovne i prodajne cijene",
+   "Koliko se cijena pomaknula u mjesec dana"
+  ],
+  "explanation": "Obično kupuješ malo iznad, a prodaješ malo ispod srednje cijene. Ta razlika, spread, skriveni je trošak."
+ },
+ "d_costs_26": {
+  "q": "Dvije aplikacije nude iste dionice. Jedna naplaćuje 0.1% po trgovini, a druga 1%. Koja je jeftinija?",
+  "options": [
+   "Ona koja naplaćuje 0.1%",
+   "Ona koja naplaćuje 1%",
+   "Koštaju potpuno isto",
+   "Iz naknada se to ne može reći"
+  ],
+  "explanation": "0.1% je desetina od 1%, pa za istu trgovinu prva aplikacija uzme puno manje."
+ },
+ "d_costs_27": {
+  "q": "Platiš 2 NT da kupiš dionicu i 2 NT da je prodaš. Koliko cijena mora porasti samo da budeš na nuli?",
+  "options": [
+   "Ništa, naknade nisu važne",
+   "Dovoljno da pokrije 4 NT naknada",
+   "Točno 2 NT",
+   "Dovoljno da ti udvostruči novac"
+  ],
+  "explanation": "Zajedno dvije naknade koštaju 4 NT, pa dionica mora dobiti barem 4 NT na vrijednosti prije nego išta zaradiš."
+ },
+ "d_costs_28": {
+  "q": "Zašto se isplati provjeriti naknade prije nego odabereš gdje ćeš trgovati?",
+  "options": [
+   "Veće naknade uvijek znače bolje dionice",
+   "Niže naknade ostavljaju više tvog novca uloženo",
+   "Naknade su važne samo jako bogatim ljudima",
+   "Naknade su potpuno iste u svakoj aplikaciji za trgovanje"
+  ],
+  "explanation": "Naknade idu ravno iz tvog novca. Kroz mnogo trgovina i godina niži troškovi čine stvarnu razliku."
+ },
+ "d_costs_29": {
+  "q": "Fond naplaćuje 0.5% godišnje. U njemu imaš 1,000 NT. Otprilike koliko je to godišnje?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "50 NT",
+   "500 NT"
+  ],
+  "explanation": "Pola posto od 1,000 NT je 5 NT godišnje."
+ },
+ "d_costs_30": {
+  "q": "Košta li dugo držanje dionice obično više u naknadama za trgovanje nego svakodnevno trgovanje njome?",
+  "options": [
+   "Ne, trgovanje svaki dan nosi puno više naknada",
+   "Da, dugo držanje uvijek je skuplje",
+   "Da, naknade rastu što dulje držiš",
+   "Oba koštaju potpuno isto"
+  ],
+  "explanation": "Naknade za trgovanje plaćaš kad kupuješ i prodaješ. Svakodnevno trgovanje znači plaćati ih iznova i iznova."
+ },
+ "d_income_20": {
+  "q": "Što je dividenda?",
+  "options": [
+   "Naknada koju plaćaš da kupiš dionicu",
+   "Dio dobiti koji tvrtka isplaćuje dioničarima",
+   "Zajam koji banka daje tvrtki da joj pomogne narasti",
+   "Rast cijene dionice"
+  ],
+  "explanation": "Kad tvrtka ostvari dobit, dio može isplatiti dioničarima kao dividendu."
+ },
+ "d_income_21": {
+  "q": "Tvrtka isplaćuje dividendu od 2 NT po dionici. Imaš 10 dionica. Koliko dobiješ?",
+  "options": [
+   "20 NT",
+   "2 NT",
+   "12 NT",
+   "200 NT"
+  ],
+  "explanation": "2 NT za svaku od tvojih 10 dionica je 20 NT."
+ },
+ "d_income_22": {
+  "q": "Što je složena kamata?",
+  "options": [
+   "Zarada kamata i na svoje kamate",
+   "Kamata koja se isplaćuje samo jednom u životu",
+   "Naknada za raniji izlaz novca",
+   "Kamata koja je svake godine manja"
+  ],
+  "explanation": "Kod složene kamate kamata koju zaradiš dodaje se tvom stanju i onda i sama zarađuje kamate."
+ },
+ "d_income_23": {
+  "q": "Uštediš 100 NT uz 10% godišnje kamate. Koliko kamata zaradiš u prvoj godini?",
+  "options": [
+   "10 NT",
+   "1 NT",
+   "100 NT",
+   "110 NT"
+  ],
+  "explanation": "10% od 100 NT je 10 NT, pa bi nakon godine imao 110 NT."
+ },
+ "d_income_24": {
+  "q": "Zašto rani početak štednje toliko pomaže?",
+  "options": [
+   "Banke plaćaju više mlađim ljudima",
+   "Tvoj novac ima više godina za rast",
+   "Cijene su niže za mlade štediše",
+   "Ušteđevina prestaje rasti nakon 30. godine života"
+  ],
+  "explanation": "Složenoj kamati treba vrijeme. Što ranije počneš, to tvoj novac ima više godina da gradi sam na sebi."
+ },
+ "d_income_25": {
+  "q": "Isplaćuju li sve tvrtke dividende?",
+  "options": [
+   "Ne, mnoge zadržavaju dobit da bi rasle",
+   "Da, zakon ih sve tjera da plaćaju",
+   "Da, svaki mjesec bez iznimke",
+   "Samo tvrtke koje gube novac"
+  ],
+  "explanation": "Neke tvrtke isplaćuju dividende, druge ponovno ulažu dobit da bi rasle. Nijedan izbor nije uvijek bolji."
+ },
+ "d_income_26": {
+  "q": "Što je štedni račun?",
+  "options": [
+   "Račun za kupnju dionica na JSE-u",
+   "Zajam koji vraćaš svaki mjesec",
+   "Novčanik koji služi za sigurno čuvanje kripto kovanica",
+   "Bankovni račun koji ti plaća kamatu na novac"
+  ],
+  "explanation": "Štedni račun čuva tvoj novac u banci i plaća kamatu, obično uz vrlo nizak rizik."
+ },
+ "d_income_27": {
+  "q": "Štediš 50 NT svaki mjesec godinu dana. Koliko si uštedio, prije kamata?",
+  "options": [
+   "50 NT",
+   "500 NT",
+   "600 NT",
+   "650 NT"
+  ],
+  "explanation": "50 NT puta 12 mjeseci je 600 NT."
+ },
+ "d_income_28": {
+  "q": "Što se obično dogodi s cijenom dionice na dan kad prestane nositi pravo na dividendu?",
+  "options": [
+   "Odmah se udvostruči",
+   "Ostane potpuno ista",
+   "Često padne otprilike za iznos dividende",
+   "Trgovanje njome se zaustavi"
+  ],
+  "explanation": "Novi kupac više ne dobiva tu isplatu, pa cijena obično padne otprilike za veličinu dividende."
+ },
+ "d_income_29": {
+  "q": "Što kroz mnogo godina brže uvećava novac, uz sve ostalo isto: 5% godišnje ili 8% godišnje?",
+  "options": [
+   "5% godišnje",
+   "Rastu jednako",
+   "Ovisi o danu kad počneš",
+   "8% godišnje"
+  ],
+  "explanation": "Viša godišnja stopa rasta brže se slaže, a razlika je svake godine veća."
+ },
+ "d_income_30": {
+  "q": "Što znači ponovno uložiti dividendu?",
+  "options": [
+   "Potrošiti je na nešto što već neko vrijeme želiš",
+   "Vratiti je tvrtki",
+   "Ne staviti je na svoj račun",
+   "Iskoristiti je za kupnju još istih dionica"
+  ],
+  "explanation": "Ponovno ulaganje pretvara svaku dividendu u više dionica, koje onda mogu isplaćivati vlastite dividende."
+ },
+ "d_orders_21": {
+  "q": "Što znači kupiti dionicu?",
+  "options": [
+   "Posuditi novac burzi",
+   "Platiti novac da posjeduješ dio tvrtke",
+   "Prodati dio tvrtke koju posjeduješ",
+   "Platiti tvrtki da prestane trgovati"
+  ],
+  "explanation": "Kupnja dionice mijenja tvoj novac za djelić vlasništva u toj tvrtki."
+ },
+ "d_orders_22": {
+  "q": "Što znači prodati dionicu?",
+  "options": [
+   "Kupiti još dionica iste tvrtke",
+   "Posuditi svoju dionicu banci",
+   "Besplatno vratiti svoju dionicu",
+   "Zamijeniti svoju dionicu za novac"
+  ],
+  "explanation": "Prodajom predaješ svoju dionicu kupcu u zamjenu za novac po dogovorenoj cijeni."
+ },
+ "d_orders_23": {
+  "q": "Kada je JSE obično otvoren za trgovanje?",
+  "options": [
+   "Radnim danima tijekom dana",
+   "Svaki dan u godini, cijelu noć",
+   "Samo vikendom",
+   "Samo na državne praznike"
+  ],
+  "explanation": "Na JSE-u se trguje od ponedjeljka do petka tijekom južnoafričkog radnog vremena, a zatvoren je vikendom i na državne praznike."
+ },
+ "d_orders_24": {
+  "q": "Postaviš nalog dok je tržište zatvoreno. Kada se može izvršiti?",
+  "options": [
+   "Odmah, još iste noći",
+   "Nikad, nalog se obriše",
+   "Tek idućeg vikenda",
+   "Kad se tržište opet otvori"
+  ],
+  "explanation": "Nalozi postavljeni izvan vremena trgovanja čekaju da se tržište ponovno otvori prije nego se mogu izvršiti."
+ },
+ "d_orders_25": {
+  "q": "Što je limitirani nalog?",
+  "options": [
+   "Nalog koji ograničava koliko dionica postoji",
+   "Nalog za trgovanje samo po tvojoj odabranoj ili boljoj cijeni",
+   "Nalog koji se mora izvršiti odmah, po bilo kojoj cijeni",
+   "Nalog koji možeš postaviti jednom godišnje"
+  ],
+  "explanation": "Limitirani nalog određuje najgoru cijenu koju ćeš prihvatiti. Trguje samo ako tržište dosegne tu cijenu."
+ },
+ "d_orders_26": {
+  "q": "Koja se vrsta naloga najbrže izvršava?",
+  "options": [
+   "Limitirani nalog daleko od cijene",
+   "Tržišni nalog",
+   "Stop-loss koji se nije aktivirao",
+   "Nalog postavljen vikendom"
+  ],
+  "explanation": "Tržišni nalog trguje odmah po najboljoj dostupnoj cijeni, pa se najbrže izvrši."
+ },
+ "d_orders_27": {
+  "q": "Imaš 10 dionica i želiš prodati 4. Koliko će ti ostati?",
+  "options": [
+   "4 dionice",
+   "6 dionica",
+   "14 dionica",
+   "10 dionica"
+  ],
+  "explanation": "10 dionica manje 4 koje prodaš ostavlja 6."
+ },
+ "d_orders_28": {
+  "q": "Možeš li u običnom trgovanju u aplikaciji prodati dionicu koju ne posjeduješ?",
+  "options": [
+   "Da, koliko god želiš",
+   "Ne, možeš prodati samo dionice koje držiš",
+   "Da, ali samo petkom",
+   "Da, ali samo ako cijena dionice u tom trenutku pada"
+  ],
+  "explanation": "U običnom trgovanju možeš prodati samo ono što posjeduješ. Aplikacija odbija prodaju veću od tvog udjela."
+ },
+ "d_orders_29": {
+  "q": "Što je tvoja povijest naloga?",
+  "options": [
+   "Cijela povijest cijena svake dionice uvrštene na JSE",
+   "Popis tvrtki na JSE-u",
+   "Popis trgovina i naloga koje si napravio",
+   "Vijesti o dionici koju posjeduješ"
+  ],
+  "explanation": "Tvoja povijest pokazuje svaku kupnju i prodaju, s cijenom i naknadom, pa možeš provjeriti što si radio."
+ },
+ "d_orders_30": {
+  "q": "Želiš kupiti dionicu sada, bez obzira na točnu cijenu. Koji nalog odgovara?",
+  "options": [
+   "Limitirani nalog",
+   "Tržišni nalog",
+   "Stop-loss nalog",
+   "Nikakav nalog nije potreban"
+  ],
+  "explanation": "Tržišni nalog kupuje odmah po trenutno najboljoj cijeni, što ti odgovara ako ti je brzina važnija od točne cijene."
+ },
+ "d_orders_31": {
+  "q": "Zašto trebaš provjeriti cijenu i broj dionica prije nego potvrdiš trgovinu?",
+  "options": [
+   "Jer se trgovine mogu poništiti bilo kada",
+   "Jer ih aplikacija kasnije mijenja",
+   "Da budeš siguran da trguješ ono što si htio",
+   "Jer se cijene nikad ne mijenjaju"
+  ],
+  "explanation": "Brza provjera uhvati greške poput viška nule prije nego te koštaju."
+ },
+ "d_mindset_20": {
+  "q": "Koji je dobar razlog za kupnju dionice?",
+  "options": [
+   "Netko koga pratiš na internetu rekao je da će uskoro rasti",
+   "Razumiješ tvrtku i ona se uklapa u tvoj plan",
+   "Ima najkul logo",
+   "Prijatelj ju je kupio jučer"
+  ],
+  "explanation": "Dobre odluke dolaze iz tvojih vlastitih razloga i plana, a ne iz hypea ili onoga što drugi rade."
+ },
+ "d_mindset_21": {
+  "q": "Zašto je strpljenje korisno u ulaganju?",
+  "options": [
+   "Dobrim ulaganjima mogu trebati godine da narastu",
+   "Cijene se pomiču samo jednom godišnje",
+   "Strpljivi ljudi ne plaćaju naknade",
+   "Aplikacija nagrađuje čekanje besplatnim dionicama"
+  ],
+  "explanation": "Cijene dionica kratkoročno skaču gore-dolje. Ulagači koji mogu čekati često daju svojim ulaganjima vremena da narastu."
+ },
+ "d_mindset_22": {
+  "q": "Jako si uzbuđen i želiš odmah staviti sav svoj NT u jednu dionicu. Što trebaš učiniti?",
+  "options": [
+   "Brzo djelovati prije nego osjećaj prođe",
+   "Posuditi još NT da dodaš",
+   "Zastati i razmisliti prije nego djeluješ",
+   "Reći svima da učine isto"
+  ],
+  "explanation": "Jako uzbuđenje je znak da usporiš, a ne da žuriš. Odluke donesene mirno obično su bolje."
+ },
+ "d_mindset_23": {
+  "q": "Što je FOMO u ulaganju?",
+  "options": [
+   "Strah od propuštanja, uletjeti jer drugi ulijeću",
+   "Vrsta naloga koji odmah prodaje",
+   "Naknada koja se naplaćuje na brze trgovine",
+   "Način mjerenja dobiti tvrtke"
+  ],
+  "explanation": "FOMO tjera ljude da kupuju samo zato što cijena raste i drugi se pridružuju, često blizu vrha."
+ },
+ "d_mindset_24": {
+  "q": "Je li normalno imati neke gubitničke trgovine?",
+  "options": [
+   "Ne, dobri ulagači nikad ne gube",
+   "Ne, gubici znače da je nešto u aplikaciji pokvareno",
+   "Novac ikad gube samo početnici",
+   "Da, svaki ulagač ima gubitničke trgovine"
+  ],
+  "explanation": "Čak i najbolji ulagači gube na nekim trgovinama. Važno je kako upravljaš gubicima i učiš iz njih."
+ },
+ "d_mindset_25": {
+  "q": "Zašto je korisno zapisati kratku bilješku o tome zašto si napravio svaku trgovinu?",
+  "options": [
+   "Jer aplikacija briše trgovine bez nje",
+   "Jer bilješke tjeraju dionice da rastu",
+   "Jer to zakon traži",
+   "Da možeš učiti iz onoga što je uspjelo i što nije"
+  ],
+  "explanation": "Zapisivanje razloga omogućuje ti da se osvrneš i vidiš koje su ideje uspjele, pa s vremenom napreduješ."
+ },
+ "d_mindset_26": {
+  "q": "Dionica koju imaš danas padne 3%. Koja je obično najrazumnija reakcija?",
+  "options": [
+   "Paničariti i prodati sve što imaš",
+   "Kupiti koliko god možeš posuđenim novcem",
+   "Ostati miran, mali dnevni padovi su normalni",
+   "Zauvijek prestati ulagati"
+  ],
+  "explanation": "Cijene se kreću svaki dan. Mali pad rijetko je razlog za promjenu razumnog plana."
+ },
+ "d_mindset_27": {
+  "q": "Zašto je vježbanje s virtualnim novcem korisno?",
+  "options": [
+   "Virtualna dobit može se iz aplikacije podići kao pravi novac",
+   "Možeš učiti na greškama bez gubitka pravog novca",
+   "Virtualne trgovine uvijek zarađuju",
+   "Omogućuje ti da preskočiš učenje osnova"
+  ],
+  "explanation": "Vježba ti omogućuje da sigurno isprobavaš ideje i griješiš, pa si bolje pripremljen ako ikad budeš ulagao stvarno."
+ },
+ "d_mindset_28": {
+  "q": "Prijatelj je ostvario veliku dobit na nekoj kovanici. Znači li to da hoćeš i ti ako je sad kupiš?",
+  "options": [
+   "Da, nastavit će rasti za sve",
+   "Da, ako kupiš više nego on",
+   "Ne, prošli dobici ne obećavaju buduće",
+   "Da, jer prijatelji dijele sreću"
+  ],
+  "explanation": "Dok čuješ za velik dobitak, cijena je možda već visoka. Ono što se dogodilo prije nije obećanje onoga što slijedi."
+ },
+ "d_mindset_29": {
+  "q": "Što znači imati dugoročan pogled?",
+  "options": [
+   "Provjeravati cijene svakih nekoliko minuta",
+   "Prodati čim postoji ikakva dobit",
+   "Kupovati samo dionice koje su danas najviše narasle",
+   "Razmišljati o tome kako ulaganju ide kroz godine"
+  ],
+  "explanation": "Dugoročan pogled gleda dalje od dnevnog šuma, prema tome kako bi ulaganje moglo rasti kroz mnogo godina."
+ },
+ "d_mindset_30": {
+  "q": "Ne razumiješ kako tvrtka zarađuje novac. Koji je razuman izbor?",
+  "options": [
+   "Ipak je kupiti jer je popularna",
+   "Saznati više prije nego uložiš u nju",
+   "Odjednom staviti sav novac u nju",
+   "Vjerovati prvom komentaru koji pročitaš"
+  ],
+  "explanation": "Ako ne možeš objasniti kako posao zarađuje novac, teško je procijeniti ima li njegova cijena smisla."
+ },
+ "d_scams_20": {
+  "q": "Što trebaš učiniti ako netko traži tvoju lozinku, čak i ako kaže da je iz aplikacije?",
+  "options": [
+   "Dati je ako zvuči službeno",
+   "Dati je samo e-mailom",
+   "Dati je ako zna tvoje ime",
+   "Nikad je nikome ne davati"
+  ],
+  "explanation": "Pravom osoblju tvoja lozinka nikad ne treba. Svatko tko je traži pokušava ući u tvoj račun."
+ },
+ "d_scams_21": {
+  "q": "Što čini jaku lozinku?",
+  "options": [
+   "Tvoje ime i datum rođenja",
+   "Riječ lozinka s 1 na kraju",
+   "Duga mješavina riječi, brojeva i simbola",
+   "Ista lozinka koju već koristiš na svim drugim računima"
+  ],
+  "explanation": "Duge, neobične lozinke teško je pogoditi. Za svaki račun koristi drugu."
+ },
+ "d_scams_22": {
+  "q": "Ponuda obećava da će ti udvostručiti novac za tjedan dana bez rizika. Što je to najvjerojatnije?",
+  "options": [
+   "Odlična ponuda bankovne štednje",
+   "Uobičajen povrat na burzi",
+   "Državni program štednje",
+   "Prijevara"
+  ],
+  "explanation": "Nijedno pošteno ulaganje ne može obećati brzo udvostručenje novca bez rizika. To obećanje je znak upozorenja."
+ },
+ "d_scams_23": {
+  "q": "Neznanac na internetu želi biti tvoj trener trgovanja i traži da mu prvo pošalješ novac. Što trebaš učiniti?",
+  "options": [
+   "Poslati mali iznos da ga testiraš",
+   "Reći ne i prestati se dopisivati s njim",
+   "Poslati novac ako djeluje ljubazno",
+   "Umjesto toga mu dati prijavu za svoj račun"
+  ],
+  "explanation": "Neznanac koji unaprijed traži novac klasična je prijevara. Pravo učenje ne počinje plaćanjem nekome koga si tek upoznao."
+ },
+ "d_scams_24": {
+  "q": "Dobiješ SMS s poveznicom u kojem piše da ti je račun zaključan. Koji je najsigurniji potez?",
+  "options": [
+   "Sam otvoriti aplikaciju umjesto poveznice",
+   "Odmah dodirnuti poveznicu",
+   "Odgovoriti svojom lozinkom",
+   "Proslijediti poveznicu prijateljima"
+  ],
+  "explanation": "Lažni SMS-ovi kopiraju prave tvrtke. Izravan odlazak u aplikaciju zaobilazi lažne stranice za prijavu."
+ },
+ "d_scams_25": {
+  "q": "Zašto nije pametno koristiti istu lozinku na svakoj stranici?",
+  "options": [
+   "Jedno curenje otključalo bi sve tvoje račune",
+   "Stranice odbijaju lozinke koje si koristio na drugim stranicama",
+   "Zbog toga ti lozinke brže istječu",
+   "Usporava ti mobitel"
+  ],
+  "explanation": "Ako je jedna stranica hakirana, kriminalci isprobaju istu lozinku posvuda. Različite lozinke drže štetu na jednom računu."
+ },
+ "d_scams_26": {
+  "q": "Netko podijeli 'tajni savjet' da će dionica poletjeti i kaže ti da kupiš odmah. Što trebaš misliti?",
+  "options": [
+   "Budi sumnjičav, to može biti trik za napuhavanje cijene",
+   "Brzo kupiti prije nego drugi čuju",
+   "Posuditi novac da kupiš još više",
+   "Podijeliti savjet sa svima koje poznaješ"
+  ],
+  "explanation": "Tajni savjeti često služe da se cijena gurne gore kako bi ljudi iza njih mogli prodati. Pristupaj im oprezno."
+ },
+ "d_scams_27": {
+  "q": "Poruka kaže da moraš platiti naknadu da otključaš svoj dobitak. Što je to?",
+  "options": [
+   "Prijevara, pravi dobici ne traže naknadu",
+   "Uobičajen porez koji moraš prvo platiti",
+   "Standardna bankovna naknada",
+   "Znak da si stvarno osvojio"
+  ],
+  "explanation": "Traženje plaćanja da bi dobio nagradu česta je prijevara. Prave nagrade ne traže plaćanje unaprijed."
+ },
+ "d_scams_28": {
+  "q": "S kim trebaš razgovarati ako misliš da si prevaren?",
+  "options": [
+   "S odraslom osobom od povjerenja, i prijaviti to",
+   "Ni s kim, drži to u tajnosti",
+   "S prevarantom, da ga zamoliš da vrati novac",
+   "Samo s ljudima na internetu koje ne poznaješ"
+  ],
+  "explanation": "Ako brzo kažeš odrasloj osobi od povjerenja i prijaviš to, imaš najbolju šansu da ograničiš štetu."
+ },
+ "d_scams_29": {
+  "q": "Što je lažna aplikacija?",
+  "options": [
+   "Aplikacija koja kopira pravu da ukrade tvoje podatke",
+   "Aplikacija bez ikakvih reklama",
+   "Aplikacija koja se još testira prije punog izdanja",
+   "Aplikacija koja radi samo bez interneta"
+  ],
+  "explanation": "Lažne aplikacije izgledaju kao prave, ali su napravljene da uhvate prijave ili novac. Aplikacije preuzimaj samo iz službenih trgovina."
+ },
+ "d_scams_30": {
+  "q": "Zašto trebaš paziti kad na internetu dijeliš osobne podatke poput škole ili adrese?",
+  "options": [
+   "Brže ti se prazni baterija mobitela",
+   "Aplikacije prestanu raditi ako ih podijeliš",
+   "Prevaranti ih mogu iskoristiti da te prevare ili ciljaju",
+   "Smanjuje ti naknade za trgovanje"
+  ],
+  "explanation": "Što neznanac više zna o tebi, to njegovi trikovi mogu biti uvjerljiviji. Osobne podatke drži privatnima."
+ },
+ "d_scams_31": {
+  "q": "Web stranica izgleda kao tvoja banka, ali adresa ima pravopisnu grešku. Što trebaš učiniti?",
+  "options": [
+   "Brzo se prijaviti da provjeriš novac",
+   "Upisati svoje podatke da ispraviš grešku",
+   "Podijeliti poveznicu da upozoriš banku",
+   "Napustiti je i sam otići na pravu stranicu"
+  ],
+  "explanation": "Krivo napisana adresa znak je lažne stranice. Zatvori je i upiši pravu adresu ili koristi službenu aplikaciju."
+ },
+ "d_basics_32": {
+  "q": "Što je godišnje izvješće tvrtke?",
+  "options": [
+   "Godišnji prikaz kako je posao išao",
+   "Popis svake trgovine koju su dioničari napravili te godine",
+   "Prognoza cijene dionice za iduću godinu koju određuje burza",
+   "Porezni račun koji tvrtka šalje svakom dioničaru"
+  ],
+  "explanation": "Uvrštene tvrtke svake godine objavljuju godišnje izvješće. Ono pokazuje prodaju, troškove, dobit i dugove, a uprava objašnjava kako je godina prošla, kako bi vlasnici mogli procijeniti posao."
+ },
+ "d_basics_33": {
+  "q": "Što je IPO?",
+  "options": [
+   "Naknada koja se naplaćuje kad prodaš dionice s gubitkom",
+   "Pravilo koje zaustavlja trgovanje dionicom nakon velikog pada",
+   "Prva prodaja dionica tvrtke javnosti",
+   "Godišnja skupština na kojoj glasaju svi dioničari"
+  ],
+  "explanation": "IPO znači inicijalna javna ponuda (initial public offering). To je trenutak kad privatna tvrtka prvi put nudi svoje dionice vanjskim ulagačima i uvrsti se na burzu."
+ },
+ "d_basics_34": {
+  "q": "Naspers se na JSE-u trguje pod oznakom NPN. Kako se zove takva oznaka?",
+  "options": [
+   "Dionička potvrda",
+   "Ticker simbol",
+   "Broj dividende",
+   "Tržišni indeks"
+  ],
+  "explanation": "Ticker simbol je kratka oznaka koja identificira dionicu na burzi, pa je brzo možeš pronaći. Ništa ne govori o cijeni ni kvaliteti tvrtke."
+ },
+ "d_basics_35": {
+  "q": "Dionica počne tjedan na 50 NT. U ponedjeljak naraste 10 NT, a u utorak padne 4 NT. Koliko sad vrijedi?",
+  "options": [
+   "54 NT",
+   "60 NT",
+   "46 NT",
+   "56 NT"
+  ],
+  "explanation": "Dodaj rast i oduzmi pad: 50 + 10 = 60, pa 60 - 4 = 56 NT."
+ },
+ "d_basics_36": {
+  "q": "Što ljudi misle kad kažu blue chip tvrtka?",
+  "options": [
+   "Nova tvrtka koja je tek ove godine uvrštena na burzu",
+   "Velika, dobro etablirana tvrtka s dugom poviješću",
+   "Tvrtka čije dionice koštaju manje od 1 NT",
+   "Tvrtka koju država posjeduje i sama vodi"
+  ],
+  "explanation": "Blue chip tvrtke su veliki, dugovječni poslovi sa solidnom poviješću, poput velikih banaka ili proizvođača hrane. I njima cijena može pasti; naziv opisuje njihovu veličinu i povijest, a ne obećanje."
+ },
+ "d_basics_37": {
+  "q": "Dionice istog sektora često se kreću zajedno. Što je sektor?",
+  "options": [
+   "Skupina tvrtki iz iste djelatnosti",
+   "Dio zgrade burze gdje se trguje",
+   "Doba dana kad se dionicom najviše trguje",
+   "Skup dionica koje sve koštaju otprilike isto"
+  ],
+  "explanation": "Bankarstvo, rudarstvo i maloprodaja primjeri su sektora. Tvrtke u jednom sektoru suočavaju se sa sličnim uvjetima, pa vijesti o toj industriji mogu pomaknuti sve njih odjednom."
+ },
+ "d_basics_38": {
+  "q": "Cijene dionica na JSE-u obično se navode u centima. Dionica pokazuje 1,250 centi. Koliko je to u randima?",
+  "options": [
+   "R1,250",
+   "R125",
+   "R12.50",
+   "R1.25"
+  ],
+  "explanation": "Rand ima 100 centi, pa je 1,250 centi podijeljeno sa 100 jednako R12.50."
+ },
+ "d_basics_39": {
+  "q": "Koji je glavni posao brokera ili aplikacije za trgovanje?",
+  "options": [
+   "Odlučiti koje bi dionice trebao imati ove godine",
+   "Odrediti cijenu po kojoj se trguje svakom dionicom",
+   "Osigurati da svaka trgovina završi dobitkom",
+   "Prenijeti tvoje naloge za kupnju i prodaju na tržište"
+  ],
+  "explanation": "Broker te povezuje s tržištem i izvršava tvoje naloge. Odluke su tvoje, cijene dolaze od kupaca i prodavatelja, a nijedan broker ne može obećati dobit."
+ },
+ "d_basics_40": {
+  "q": "Posjeduješ 1% tvrtke. Njezina ukupna vrijednost naraste s 200 milijuna NT na 220 milijuna NT. Koliko sad vrijedi tvoj udio?",
+  "options": [
+   "2 milijuna NT",
+   "2.2 milijuna NT",
+   "2.02 milijuna NT",
+   "20 milijuna NT"
+  ],
+  "explanation": "Tvoj udio je 1% cijele tvrtke. 1% od 220 milijuna NT je 2.2 milijuna NT, više nego prijašnjih 2 milijuna NT."
+ },
+ "d_basics_41": {
+  "q": "Što je 52-tjedni maksimum dionice?",
+  "options": [
+   "Najviša cijena koju će joj burza dopustiti",
+   "Cijena koju mora dosegnuti prije nego može isplaćivati dividende",
+   "Najviša cijena koju je dosegnula tijekom protekle godine",
+   "Najviša cijena koju stručnjaci očekuju za iduću godinu"
+  ],
+  "explanation": "Godina ima 52 tjedna, pa je 52-tjedni maksimum najviša cijena u zadnjih dvanaest mjeseci. To je činjenica o prošlosti, a ne granica ni cilj."
+ },
+ "d_basics_42": {
+  "q": "Što je dobit tvrtke?",
+  "options": [
+   "Sav novac koji dolazi od njezine prodaje",
+   "Ukupna vrijednost svih njezinih dionica na burzi",
+   "Gotovina koju je skupila prodajom novih dionica",
+   "Ono što ostane od prodaje nakon plaćanja troškova"
+  ],
+  "explanation": "Prodaja, koja se zove i prihod, sve je što dolazi. Dobit je ono što ostane kad se plate plaće, najam, materijali, kamate i porez. Tvrtka može imati veliku prodaju i ipak biti u gubitku."
+ },
+ "d_charts_32": {
+  "q": "Dionica je prije tjedan dana bila 40 NT, a sad je 38 NT. Što pokazuje njezin tjedni grafikon?",
+  "options": [
+   "Pad od 2 NT, što je 5%",
+   "Rast od 2 NT, što je 5%",
+   "Pad od 2 NT, što je 2%",
+   "Pad od 5 NT, što je 2%"
+  ],
+  "explanation": "Cijena je pala s 40 NT na 38 NT, pad od 2 NT. Kao postotak početne cijene, 2 podijeljeno s 40 je 5%."
+ },
+ "d_charts_33": {
+  "q": "Svijeća na grafikonu ima tijelo, ali uopće nema fitilja. Što ti to govori?",
+  "options": [
+   "Nitko nije trgovao dionicom tijekom cijelog tog razdoblja",
+   "Otvorila je i zatvorila na najvišoj i najnižoj cijeni tog razdoblja",
+   "Cijena se uopće nije pomaknula tijekom tog razdoblja",
+   "Grafikonu nedostaju podaci za to razdoblje"
+  ],
+  "explanation": "Fitilji pokazuju cijene dosegnute izvan otvaranja i zatvaranja. Bez fitilja, otvaranje i zatvaranje bili su krajnje točke: cijena nikad nije otišla dalje od njih."
+ },
+ "d_charts_34": {
+  "q": "Aplikacija pokazuje dionicu s +3.2% danas. S čime se ta promjena obično uspoređuje?",
+  "options": [
+   "S jučerašnjom cijenom zatvaranja",
+   "S cijenom koju si ti platio",
+   "S njezinom najvišom cijenom ikad",
+   "S njezinom prosječnom cijenom ove godine"
+  ],
+  "explanation": "Dnevna promjena uspoređuje zadnju cijenu sa zatvaranjem prethodnog dana. Tvoj vlastiti dobitak ili gubitak mjeri se prema onome što si platio, a to je drugi broj."
+ },
+ "d_charts_35": {
+  "q": "Tvoj udio pokazuje -8%, a ista dionica danas pokazuje +2%. Kako oboje može biti točno?",
+  "options": [
+   "Aplikacija je sigurno pogriješila s jednim od ta dva broja",
+   "Tvoj udio danas je izgubio 8%, a sama dionica narasla 2%",
+   "Udio uvijek kasni nekoliko dana za stvarnom cijenom dionice",
+   "Jedan je prema tvojoj kupovnoj cijeni, drugi prema jučerašnjoj"
+  ],
+  "explanation": "Tvojih -8% uspoređuje današnju cijenu s onim što si platio. +2% uspoređuje današnju cijenu s jučerašnjim zatvaranjem. Dionica može biti u plusu za taj dan, a i dalje ispod tvoje kupovne cijene."
+ },
+ "d_charts_36": {
+  "q": "Kako trgovci zovu grafikon koji stalno radi niže vrhove i niža dna?",
+  "options": [
+   "Uzlazni trend",
+   "Proboj",
+   "Silazni trend",
+   "Bočni raspon"
+  ],
+  "explanation": "U silaznom trendu svaki odboj stane niže od prethodnog, a i svaki pad ide niže. To opisuje prošlost i ne obećava idući pomak."
+ },
+ "d_charts_37": {
+  "q": "Dionica je mjesecima zaglavljena ispod 50 NT. Napokon zatvori na 53 NT uz velik volumen. Kako trgovci zovu taj pomak?",
+  "options": [
+   "Podjela dionica",
+   "Dividenda",
+   "Jaz prema dolje",
+   "Proboj"
+  ],
+  "explanation": "Proboj je pomak kroz razinu koju cijena nije uspijevala prijeći. Velik volumen pokazuje da je njome trgovalo mnogo ljudi, ali i proboji mogu propasti i pasti natrag."
+ },
+ "d_charts_38": {
+  "q": "Na grafikonu s logaritamskom skalom rast s 10 NT na 20 NT izgleda jednako visok kao rast sa 100 NT na 200 NT. Zašto?",
+  "options": [
+   "Grafikon je krivo nacrtan",
+   "Oba su rast od 10 NT",
+   "Oba su rast od 100%",
+   "Logaritamski grafikoni ignoriraju velike cijene"
+  ],
+  "explanation": "Logaritamska skala razmiče cijene po postotku, a ne po NT. Svaki od tih pomaka udvostručio je cijenu, pa svaki dobiva istu visinu."
+ },
+ "d_charts_39": {
+  "q": "Kako 200-dnevni pomični prosjek obično izgleda pokraj 20-dnevnog?",
+  "options": [
+   "Skokovitije, reagira na svaki pomak",
+   "Glađe, pokazuje dulji trend",
+   "Potpuno ista linija kao 20-dnevni",
+   "Uvijek iznad cijene dionice"
+  ],
+  "explanation": "Uprosječivanje 200 dana cijena izglađuje kratke oscilacije, pa se linija kreće polako i pokazuje veći trend. 20-dnevni prosjek bliže prati nedavne pomake."
+ },
+ "d_charts_40": {
+  "q": "Dionica je u siječnju dosegnula 120 NT, a sad je 90 NT. Koliko je ispod tog vrha, u postotku?",
+  "options": [
+   "25%",
+   "30%",
+   "33%",
+   "75%"
+  ],
+  "explanation": "Pala je 30 NT od 120 NT. 30 podijeljeno sa 120 je 0.25, pa je 25% ispod vrha."
+ },
+ "d_charts_41": {
+  "q": "Dvije dionice prikazane su na jednom grafikonu kao postotna promjena od istog početnog datuma. Zašto je to korisno?",
+  "options": [
+   "Pokazuje koja tvrtka ima veću ukupnu vrijednost",
+   "Pošteno uspoređuje njihove pomake, bez obzira na cijene",
+   "Pokazuje koja će dionica odsad više rasti",
+   "Zbraja njihove cijene u jednu liniju"
+  ],
+  "explanation": "Dionicu od 1,000 NT i dionicu od 10 NT teško je dobro usporediti u NT. Prikaz obje kao postotne promjene od istog dana stavlja ih u jednak položaj."
+ },
+ "d_charts_42": {
+  "q": "Kako izgleda doji svijeća?",
+  "options": [
+   "Vrlo visoko tijelo bez fitilja na ijednom kraju",
+   "Jaz između ove svijeće i one prije nje",
+   "Vrlo tanko tijelo: otvaranje i zatvaranje gotovo su isti",
+   "Svijeća obojena napola zeleno, napola crveno"
+  ],
+  "explanation": "Doji nastaje kad dionica zatvori otprilike na cijeni na kojoj je otvorila. Tijelo je samo crta, često s fitiljima, što pokazuje da su kupci i prodavatelji završili razdoblje otprilike izjednačeno."
+ },
+ "d_costs_31": {
+  "q": "Što je ukupni omjer troškova fonda, ili TER?",
+  "options": [
+   "Njegov godišnji trošak, kao postotak tvog novca u njemu",
+   "Naknada koju plaćaš samo jednom, i to na dan ulaska",
+   "Dio dobiti koji isplaćuje kao dividende",
+   "Postotak svojih dionica koji proda svake godine"
+  ],
+  "explanation": "TER spaja godišnje naknade fonda u jedan postotak. TER od 0.5% uzima oko 5 NT godišnje od svakih uloženih 1,000 NT, raste li fond ili pada."
+ },
+ "d_costs_32": {
+  "q": "Trgovina zaradi 2 NT jer se cijena kretala u tvoju korist, ali naknade za kupnju i prodaju zajedno iznose 3 NT. Koji je tvoj rezultat?",
+  "options": [
+   "Dobit od 1 NT",
+   "Dobit od 5 NT",
+   "Dobit od 2 NT",
+   "Gubitak od 1 NT"
+  ],
+  "explanation": "Oduzmi troškove od dobitka: 2 NT manje 3 NT ostavlja -1 NT. Pobjednički pomak cijene i dalje može završiti gubitkom nakon naknada."
+ },
+ "d_costs_33": {
+  "q": "Zašto kovanice ili dionice kojima gotovo nitko ne trguje često imaju širok spread?",
+  "options": [
+   "Burze namjerno naplaćuju više za rijetke dionice",
+   "Tvrtka iza njih postavlja širok spread da skupi novac",
+   "Spreadovi su uvijek najširi kod najjeftinijih kovanica i dionica",
+   "S malo kupaca i prodavatelja, njihove cijene stoje dalje jedna od druge"
+  ],
+  "explanation": "Spread je razlika između najbolje ponuđene kupovne i prodajne cijene. Kad malo ljudi trguje, manje je konkurencije koja bi suzila tu razliku, pa više gubiš kad je prelaziš."
+ },
+ "d_costs_34": {
+  "q": "Aplikacija naplaćuje 0.25% po trgovini, uz minimalnu naknadu od 2 NT. Kolika je naknada na trgovinu od 400 NT?",
+  "options": [
+   "1 NT",
+   "0.25 NT",
+   "2 NT",
+   "3 NT"
+  ],
+  "explanation": "0.25% od 400 NT je samo 1 NT, što je ispod minimuma, pa aplikacija naplati svoj minimum od 2 NT. Minimalne naknade najjače grizu male trgovine."
+ },
+ "d_costs_35": {
+  "q": "Račun naplaćuje 10 NT mjesečno samo da ostane otvoren. Na njemu imaš 200 NT. Zašto je to problem?",
+  "options": [
+   "Uzima 120 NT godišnje, što je 60% novca",
+   "Važno je samo ako uz to puno trguješ",
+   "Plaćaju je dionice koje držiš, a ne ti",
+   "Mala je, jer je 10 NT samo 5% računa"
+  ],
+  "explanation": "10 NT puta 12 mjeseci je 120 NT godišnje. Na računu od 200 NT to je 60%, pa bi naknada pojela većinu novca čak i da se cijene nikad ne pomaknu."
+ },
+ "d_costs_36": {
+  "q": "Fond A zaradio je 7% i naplaćuje 1% godišnje. Fond B zaradio je 6.5% i naplaćuje 0.2% godišnje. Koji je ulagačima ostavio više?",
+  "options": [
+   "Fond A, sa 7% naspram 6.5%",
+   "Fond B, sa 6.3% naspram 6%",
+   "Fond A, sa 6% naspram 5.3%",
+   "Oba su ostavila potpuno isto"
+  ],
+  "explanation": "Oduzmi svaku naknadu od povrata: 7% - 1% = 6% za A, a 6.5% - 0.2% = 6.3% za B. Fond s nižim istaknutim povratom ulagačima je ostavio više."
+ },
+ "d_costs_37": {
+  "q": "Neke zemlje naplaćuju mali porez na trgovanje dionicama, poput stamp duty u UK-u. Kada se naplaćuje britanski stamp duty?",
+  "options": [
+   "Samo kad prodaš s dobiti",
+   "Svaki mjesec dok ih držiš",
+   "Samo na dividende koje primiš",
+   "Kad kupuješ dionice"
+  ],
+  "explanation": "Britanski stamp duty na dionice naplaćuje se na kupnje, po stopi od 0.5% kupljene vrijednosti. Kao i naknada, to je trošak koji dionica mora porasti da bi ga pokrila."
+ },
+ "d_costs_38": {
+  "q": "Zašto neki ulagači naknade zovu jedinim sigurnim gubitkom u trgovanju?",
+  "options": [
+   "Naknade se vraćaju ako trgovina donese dobit",
+   "Plaćaš ih bez obzira na to što cijena dalje radi",
+   "Naknade vrijede samo kad trgovina završi gubitkom",
+   "Burza ih zadržava samo na dionicama koje padaju"
+  ],
+  "explanation": "Pomaci cijene su neizvjesni, ali naknada se naplaćuje na svaku trgovinu, dobitnu ili ne. Zato je smanjenje troškova jedan od rijetkih sigurnih načina da zadržiš više svog povrata."
+ },
+ "d_costs_39": {
+  "q": "Fond A naplaćuje 0.5% godišnje, a fond B 0.1% godišnje. Na 2,000 NT, koliko fond A košta više svake godine?",
+  "options": [
+   "8 NT",
+   "4 NT",
+   "10 NT",
+   "0.4 NT"
+  ],
+  "explanation": "Fond A uzima 0.5% od 2,000 NT, što je 10 NT. Fond B uzima 0.1%, što je 2 NT. Razlika je 10 - 2 = 8 NT godišnje."
+ },
+ "d_costs_40": {
+  "q": "Što je naknada za neaktivnost?",
+  "options": [
+   "Naknada za trgovanje u mirnim satima prije otvaranja tržišta",
+   "Naknada za svaku dionicu kojoj se cijena cijeli dan ne pomakne",
+   "Naknada koju neke platforme naplaćuju ako neko vrijeme ne trguješ",
+   "Povrat koji se isplaćuje ljudima koji trguju samo jednom ili dvaput godišnje"
+  ],
+  "explanation": "Neki brokeri naplaćuju naknadu kad račun mjesecima stoji nekorišten. Isplati se pročitati popis naknada, jer se i miran račun može smanjivati."
+ },
+ "d_costs_41": {
+  "q": "Napraviš 10 trgovina. Svaka košta 0.5 NT naknade i gubi oko 0.3 NT na spreadu. Koliko ukupno koštaju?",
+  "options": [
+   "5 NT",
+   "3 NT",
+   "0.8 NT",
+   "8 NT"
+  ],
+  "explanation": "Svaka trgovina košta 0.5 + 0.3 = 0.8 NT. Deset trgovina košta 10 puta 0.8, što je 8 NT."
+ },
+ "d_crypto_32": {
+  "q": "Što je kripto burza?",
+  "options": [
+   "Banka koja jamči vrijednost tvojih kovanica",
+   "Platforma na kojoj ljudi kupuju i prodaju kovanice",
+   "Računalo koje stvara nove kovanice ni iz čega",
+   "Državni ured koji određuje cijenu kovanica"
+  ],
+  "explanation": "Kripto burza spaja kupce i prodavatelje kovanica, slično kao što burza dionica to radi za dionice. Ne jamči cijene, a neke su burze propale."
+ },
+ "d_crypto_33": {
+  "q": "Prema svom kodu, otprilike koliko će bitcoina ikad postojati?",
+  "options": [
+   "Oko 1 milijun",
+   "Oko 100 milijuna",
+   "Oko 21 milijun",
+   "Nema ograničenja"
+  ],
+  "explanation": "Pravila Bitcoina ograničavaju ponudu na nešto manje od 21 milijun kovanica, koje se s vremenom polako puštaju. Sama granica ne određuje cijenu; to radi potražnja."
+ },
+ "d_crypto_34": {
+  "q": "Što je altcoin?",
+  "options": [
+   "Bilo koja kovanica osim Bitcoina",
+   "Kovanica koja radi samo bez interneta",
+   "Kovanica koju izdaje središnja banka",
+   "Kovanica koja nikad ne može izgubiti vrijednost"
+  ],
+  "explanation": "Altcoin je skraćeno od alternative coin (alternativna kovanica). Ether i tisuće manjih kovanica su altcoini; mnoge od manjih vrlo su rizične."
+ },
+ "d_crypto_35": {
+  "q": "Kovanica padne s 2 NT na 0.50 NT. Za koliko je posto pala?",
+  "options": [
+   "25%",
+   "50%",
+   "75%",
+   "150%"
+  ],
+  "explanation": "Izgubila je 1.50 NT od svoje cijene od 2 NT. 1.50 podijeljeno s 2 je 0.75, pa je pala 75%."
+ },
+ "d_crypto_36": {
+  "q": "Koja je glavna razlika između vrućeg i hladnog novčanika?",
+  "options": [
+   "Vrući novčanik drži samo Bitcoin, a hladni bilo koju kovanicu",
+   "Vrući novčanik je besplatan, a hladni naplaćuje godišnje",
+   "Vrući novčanik zarađuje kamatu, a hladni ne",
+   "Vrući novčanik je na internetu, a hladni se drži izvan mreže"
+  ],
+  "explanation": "Vrući novčanik spojen je na internet, što je zgodno za trošenje, ali ga je lakše napasti. Hladni novčanik drži ključeve izvan mreže, što je sigurnije za kovanice koje ne koristiš."
+ },
+ "d_crypto_37": {
+  "q": "Što je meme coin?",
+  "options": [
+   "Kovanica nastala oko šale ili internetskog trenda",
+   "Kovanica pokrivena zlatom u trezoru",
+   "Kovanica koju izdaje središnja banka neke zemlje",
+   "Kovanica koja vlasnicima plaća fiksnu kamatu"
+  ],
+  "explanation": "Meme coinovi obično nemaju gotovo nikakvu svrhu osim šale iza njih, pa im cijene ovise o hypeu. Mogu brzo rasti i još brže pasti."
+ },
+ "d_crypto_38": {
+  "q": "Kovanica koju imaš povučena je s burze (delisting). Što to znači?",
+  "options": [
+   "Kovanica se briše iz svakog novčanika koji je drži",
+   "Ta burza prestaje dopuštati trgovanje njome",
+   "Blockchain kovanice zauvijek je isključen",
+   "Cijena joj je fiksirana na nulu na svakoj burzi"
+  ],
+  "explanation": "Povlačenje uklanja kovanicu s tržišta jedne burze. Kovanica možda i dalje postoji i trguje se drugdje, ali ju je često teže prodati, a cijena može pasti."
+ },
+ "d_crypto_39": {
+  "q": "Što u kripto slengu znači HODL?",
+  "options": [
+   "Kupnja kovanice u trenutku lansiranja",
+   "Slanje kovanice na drugi novčanik",
+   "Dijeljenje kovanice na manje dijelove",
+   "Držanje kovanice umjesto prodaje"
+  ],
+  "explanation": "HODL je nastao kao tipfeler riječi hold (držati) u jednoj internetskoj objavi i postao sleng za držanje kovanica kroz uspone i padove. Držanje je izbor, a ne jamstvo dobiti."
+ },
+ "d_crypto_40": {
+  "q": "Jedna kovanica košta 50,000 NT. Kupiš 0.01 kovanice. Koliko platiš, prije naknada?",
+  "options": [
+   "500 NT",
+   "5,000 NT",
+   "50 NT",
+   "5 NT"
+  ],
+  "explanation": "Kovanice se mogu kupiti u dijelovima. 0.01 puta 50,000 NT je 500 NT."
+ },
+ "d_crypto_41": {
+  "q": "Kako se zove najmanja jedinica Bitcoina?",
+  "options": [
+   "Jedan wei",
+   "Jedan cent",
+   "Jedan satoshi",
+   "Jedan blok"
+  ],
+  "explanation": "Jedan satoshi je stomilijunti dio bitcoina, nazvan po tvorcu Bitcoina, Satoshiju Nakamotu. Wei je najmanja jedinica Ethera, a ne Bitcoina."
+ },
+ "d_crypto_42": {
+  "q": "Što je kripto airdrop?",
+  "options": [
+   "Naknada za premještanje kovanica s jednog novčanika na drugi",
+   "Besplatni tokeni poslani na mnogo novčanika, često radi promocije kovanice",
+   "Nagli pad cijene svih kovanica odjednom",
+   "Način čuvanja kovanica izvan mreže na papirnatoj kartici"
+  ],
+  "explanation": "Projekti ponekad dijele besplatne tokene da se pročuje. Pazi: lažni airdropovi čest su trik kojim se ljude navodi da spoje novčanik s lažnom stranicom."
+ },
+ "d_income_31": {
+  "q": "Što je inflacija?",
+  "options": [
+   "Opći rast cijena s vremenom",
+   "Rast cijene jedne dionice",
+   "Kamata koju banka plaća na štednju",
+   "Porez na kupnje u trgovinama"
+  ],
+  "explanation": "Inflacija znači da isti novac svake godine kupuje malo manje. Ako cijene rastu 5% godišnje, nešto što sad košta 100 NT za godinu dana košta oko 105 NT."
+ },
+ "d_income_32": {
+  "q": "Što je oročeni depozit u banci?",
+  "options": [
+   "Račun s kojeg možeš podići novac u bilo kojem trenutku",
+   "Naknada koju banka naplaćuje svaki mjesec za čuvanje novca",
+   "Zajam koji ti banka daje za kupnju dionica na tržištu",
+   "Novac zaključan na određeno vrijeme uz određenu kamatu"
+  ],
+  "explanation": "Kod oročenog depozita pristaješ ostaviti novac, recimo, godinu dana i zauzvrat dobiješ poznatu kamatnu stopu. Raniji izlaz može te stajati dijela kamate."
+ },
+ "d_income_33": {
+  "q": "Dionica kroz godinu naraste s 50 NT na 54 NT i uz to isplati dividendu od 1 NT. Koliki je tvoj ukupni povrat?",
+  "options": [
+   "8%",
+   "2%",
+   "10%",
+   "5%"
+  ],
+  "explanation": "Ukupni povrat računa i rast cijene i prihod. 4 NT rasta cijene plus 1 NT dividende je 5 NT, a 5 podijeljeno s 50 je 10%."
+ },
+ "d_income_34": {
+  "q": "Kako se često zove redovita isplata kamate na obveznicu?",
+  "options": [
+   "Dividenda",
+   "Kupon",
+   "Premija",
+   "Spread"
+  ],
+  "explanation": "Stare papirnate obveznice imale su kupone koje si odrezao i predao da naplatiš svaku isplatu, i naziv se zadržao. Dividende se isplaćuju na dionice, a ne na obveznice."
+ },
+ "d_income_35": {
+  "q": "Što se obično dogodi s cijenom postojećih obveznica kad kamatne stope porastu?",
+  "options": [
+   "Obično poraste",
+   "Uvijek ostane ista",
+   "Odmah se udvostruči",
+   "Obično padne"
+  ],
+  "explanation": "Nove obveznice sad plaćaju više, pa su starije s nižom kamatom manje privlačne. Cijene im padaju dok im povrat otprilike ne odgovara novim stopama."
+ },
+ "d_income_36": {
+  "q": "Tvrtka dvaput godišnje isplaćuje dividendu od 1.50 NT po dionici. Imaš 40 dionica. Koliko dobiješ u godini?",
+  "options": [
+   "60 NT",
+   "120 NT",
+   "80 NT",
+   "150 NT"
+  ],
+  "explanation": "Svaka isplata je 1.50 NT puta 40 dionica, što je 60 NT. Dvije isplate godišnje daju 120 NT."
+ },
+ "d_income_37": {
+  "q": "Što se misli pod pasivnim prihodom?",
+  "options": [
+   "Novac koji zarađuješ honorarnim poslom nakon škole",
+   "Novac koji gubi vrijednost jer ga nitko ne koristi",
+   "Novac koji stiže bez svakodnevnog rada, poput kamata",
+   "Novac koji ti tvrtka duguje, a još ga nije platila"
+  ],
+  "explanation": "Kamate, dividende i najamnina primjeri su pasivnog prihoda. Obično traži da najprije uložiš novac ili trud, a rijetko je bez rizika."
+ },
+ "d_income_38": {
+  "q": "Što je posebna dividenda?",
+  "options": [
+   "Jednokratna dodatna isplata, povrh uobičajenih",
+   "Dividenda koja se isplaćuje samo šefovima tvrtke",
+   "Dividenda za koju je obećano da će rasti svake godine",
+   "Isplata koju dioničari daju tvrtki"
+  ],
+  "explanation": "Tvrtka s viškom gotovine, možda nakon prodaje dijela posla, može isplatiti jednokratnu posebnu dividendu. Dioničari ne bi trebali očekivati da se ponovi."
+ },
+ "d_income_39": {
+  "q": "Tvrtka ima omjer isplate od 40%. Što to znači?",
+  "options": [
+   "Cijena dionice ove je godine narasla 40%",
+   "Isplaćuje 40% svoje dobiti kao dividende",
+   "Zadržava 40% dobiti, a ostatak isplaćuje",
+   "40% njezinih dioničara dobiva dividendu"
+  ],
+  "explanation": "Omjer isplate je dio dobiti koji se predaje dioničarima kao dividende. Uz 40%, tvrtka zadržava ostalih 60% za vođenje i rast posla."
+ },
+ "d_income_40": {
+  "q": "Središnje banke, poput Južnoafričke središnje banke (South African Reserve Bank) sa svojom repo stopom, određuju ključnu kamatnu stopu. Za što se ona uglavnom koristi?",
+  "options": [
+   "Za određivanje cijene svake dionice na burzi",
+   "Za odluku koliko svaka tvrtka isplaćuje u dividendama",
+   "Za usmjeravanje troškova zaduživanja i držanje inflacije pod kontrolom",
+   "Za fiksiranje vrijednosti svake kovanice na kripto burzama"
+  ],
+  "explanation": "Podizanje stope čini zaduživanje skupljim, što obično hladi potrošnju i usporava rast cijena. Smanjenje radi suprotno. Utječe na kredite, štednju i tržišta, ali ne određuje cijenu nijedne dionice."
+ },
+ "d_income_41": {
+  "q": "Posudiš 1,000 NT uz kamatu od 20% godišnje i ništa ne vraćaš. Koliko kamata duguješ nakon jedne godine?",
+  "options": [
+   "200 NT",
+   "20 NT",
+   "120 NT",
+   "1,200 NT"
+  ],
+  "explanation": "20% od 1,000 NT je 200 NT. Kamata radi protiv tebe kad posuđuješ, i zato skupi dug može brzo rasti."
+ },
+ "d_mindset_31": {
+  "q": "Što je u ulaganju sidrenje?",
+  "options": [
+   "Kupnja još dionica svaki put kad joj cijena padne",
+   "Držanje istih dionica mnogo godina",
+   "Kopiranje trgovina poznatog ulagača",
+   "Fiksiranje na jedan broj, poput cijene koju si platio"
+  ],
+  "explanation": "Sidrenje je kad ti jedan broj, poput kupovne cijene ili starog vrha, zapne u glavi i upravlja tvojim izborom. Tržište ne zna i nije ga briga koliko si platio."
+ },
+ "d_mindset_32": {
+  "q": "Zašto postaviti cilj prije ulaganja, poput štednje 2,000 NT za laptop do iduće godine?",
+  "options": [
+   "Jamči da će tržište na vrijeme porasti",
+   "Znači da nikad ne moraš provjeravati svoje udjele",
+   "Omogućuje ti da ne plaćaš naknade na trgovine",
+   "Pomaže ti odabrati koliko rizika i vremena odgovara"
+  ],
+  "explanation": "Novac koji ti treba uskoro ne bi trebao stajati u nečemu što bi moglo pasti u krivo vrijeme. Jasan cilj i datum pomažu ti odabrati razumna ulaganja za taj novac."
+ },
+ "d_mindset_33": {
+  "q": "Naslov viče da su se tržišta srušila. Provjeriš, a indeks je danas pao 1.5%. Kako to mirno protumačiti?",
+  "options": [
+   "Pad od 1.5% znači da je dug pad sigurno počeo",
+   "Pad od 1.5% prilično je normalan dnevni pomak",
+   "Trebaš sve prodati prije nego padne još",
+   "Naslovi su uvijek potpuno točni o veličini"
+  ],
+  "explanation": "Tržišta se često pomaknu 1% ili 2% u danu. Dramatični naslovi privlače pažnju; provjera stvarnih brojeva pomaže ti da reagiraš na činjenice, a ne na buku."
+ },
+ "d_mindset_34": {
+  "q": "Zašto svoje rezultate uspoređivati s indeksom, a ne s najboljom trgovinom prijatelja?",
+  "options": [
+   "Indeks uvijek pobijedi svakog pojedinog ulagača",
+   "Trgovine prijatelja nikad nisu stvarne ni poštene",
+   "Indeks pokazuje kako je prošao jednostavan raspored dionica",
+   "Indeksi uvijek samo rastu u bilo kojoj godini trgovanja"
+  ],
+  "explanation": "Indeks je pošteno mjerilo: pokazuje koliko si mogao zaraditi jednostavnim držanjem širokog rasporeda kroz isto vrijeme. Jedna sretna trgovina nije poštena usporedba."
+ },
+ "d_mindset_35": {
+  "q": "Što znači izreka 'vrijeme na tržištu pobjeđuje tempiranje tržišta'?",
+  "options": [
+   "Ostati uložen godinama važnije je od savršenog dana",
+   "Trebaš trgovati samo u jedno točno vrijeme svaki dan",
+   "Tržišta su otvorena dulje nego što većina misli",
+   "Brza prodaja uvijek je bolja od držanja godinama i godinama"
+  ],
+  "explanation": "Nitko pouzdano ne bira najbolje dane za kupnju i prodaju. Ulagači koji ostanu kroz uspone i padove obično prođu bolje od onih koji uskaču i iskaču."
+ },
+ "d_mindset_36": {
+  "q": "Ostvario si dobit na trgovini koju zapravo nisi razumio. Koja je najbolja pouka?",
+  "options": [
+   "Očito imaš dar za biranje pobjednika",
+   "Dobar rezultat ne dokazuje da je odluka bila dobra",
+   "Trebaš ponoviti isto, ali u većem iznosu",
+   "Razumijevanje trgovine zapravo nikad nije potrebno"
+  ],
+  "explanation": "Sreća može učiniti da loš izbor ispadne dobro, a loša sreća može pokvariti dobar. Odluke procjenjuj prema razlozima iza njih, a ne samo prema tome kako su završile."
+ },
+ "d_mindset_37": {
+  "q": "Zašto može biti rizično juriti dionice na vrhu današnjeg popisa najvećih pomaka?",
+  "options": [
+   "Dionicama s tog popisa sutra je zabranjeno trgovanje",
+   "Popisi pomaka uvijek pokazuju samo dionice koje su pale",
+   "Veliki skokovi mogu nositi velike rizike i preokrenuti se",
+   "Aplikacija bira te dionice da izgubiš novac"
+  ],
+  "explanation": "Dionica koja je danas skočila 20% već se pomaknula, često zbog vijesti ili hypea. Cijene koje jako brzo rastu mogu jednako brzo pasti, pa je velik pomak razlog da pogledaš pobliže, a ne da žuriš."
+ },
+ "d_mindset_38": {
+  "q": "Postaviš si cilj da naučiš jednu novu ideju tjedno umjesto da pokušaš pobijediti u svakoj trgovini. Zašto je to dobar cilj?",
+  "options": [
+   "Ciljevi učenja čine svaku trgovinu dobitnom",
+   "Dobitne trgovine uopće nisu važne",
+   "Tržište nagrađuje ljude koji više čitaju",
+   "Ti upravljaš svojim učenjem, a ne tržištem"
+  ],
+  "explanation": "Nitko ne upravlja onim što će cijene dalje raditi. Ciljeve o vlastitim navikama i učenju možeš stvarno ostvariti, a s vremenom te čine boljim ulagačem."
+ },
+ "d_mindset_39": {
+  "q": "Zašto provjeriti više od jednog izvora prije nego povjeruješ priči o dionici?",
+  "options": [
+   "Jedan izvor može biti netočan, pristran ili zastario",
+   "Vijesti o dionicama uvijek su lažne",
+   "Prvi izvor koji vidiš uvijek je plaćen",
+   "Više izvora znači da će cijene rasti"
+  ],
+  "explanation": "I pošteni izvori griješe, a neke su objave napisane da pomaknu cijenu. Provjera drugog ili trećeg pouzdanog izvora pomaže ti uočiti greške i manipulaciju."
+ },
+ "d_mindset_40": {
+  "q": "Što je pretjerano trgovanje?",
+  "options": [
+   "Kupnja dionice po višoj cijeni nego što si htio",
+   "Držanje dionice dulje od godinu dana",
+   "Trgovanje više od jedne vrste ulaganja",
+   "Trgovanje puno češće nego što tvoj plan traži"
+  ],
+  "explanation": "Pretjerano trgovanje često dolazi iz dosade ili uzbuđenja, a ne iz razloga. Svaka trgovina dodaje troškove i prilike za greške, pa više trgovina rijetko znači bolje rezultate."
+ },
+ "d_mindset_41": {
+  "q": "Netko kaže 'ovaj put je drukčije' o tržištu koje je vrtoglavo naraslo. Zašto su iskusni ulagači oprezni s tom rečenicom?",
+  "options": [
+   "To je zakonsko upozorenje da će cijene pasti",
+   "Često se čuje blizu vrha mjehura",
+   "Znači da se tržište uskoro zatvara",
+   "Izgovaraju je samo regulatori"
+  ],
+  "explanation": "Kad cijene narastu daleko iznad onoga što poslovi zarađuju, ljudi često tvrde da stara pravila više ne vrijede. Povijest pokazuje da je to uvjerenje prethodilo mnogim naglim padovima."
+ },
+ "d_orders_32": {
+  "q": "Što je kupovna ponuda (bid) za dionicu?",
+  "options": [
+   "Najviša cijena koju kupac trenutno nudi",
+   "Cijena koju je tvrtka platila kad je prvi put uvrštena",
+   "Najniža cijena koju će prodavatelj trenutno prihvatiti",
+   "Cijena po kojoj je dionica jučer zatvorila"
+  ],
+  "explanation": "Bid je ono što su kupci spremni platiti, a ask ono što prodavatelji traže. Ako odmah prodaš tržišnim nalogom, obično dobiješ otprilike bid."
+ },
+ "d_orders_33": {
+  "q": "Postaviš limitirani nalog za prodaju na 30 NT dok se dionicom trguje po 33 NT. Što se obično dogodi?",
+  "options": [
+   "Čeka dok cijena ne padne na 30 NT",
+   "Aplikacija ga odbije kao grešku",
+   "Odmah proda, po otprilike 33 NT",
+   "Odmah proda po točno 30 NT"
+  ],
+  "explanation": "Limitirani nalog za prodaju znači prodaj po 30 NT ili bolje. Kupci već plaćaju oko 33 NT, što je bolje od tvoje granice, pa se nalog odmah izvrši blizu te cijene."
+ },
+ "d_orders_34": {
+  "q": "Što je pomični stop (trailing stop)?",
+  "options": [
+   "Stop koji pada kad god padne cijena dionice",
+   "Nalog koji kupuje još dionica svaki put kad cijena padne",
+   "Stop koji radi samo nakon zatvaranja tržišta",
+   "Stop koji raste kako raste cijena, držeći zadani razmak"
+  ],
+  "explanation": "Pomični stop prati cijenu gore, ali se nikad ne pomiče dolje. Cilj mu je zaključati dio dobitka: ako se cijena vrati za zadani razmak, stop prodaje."
+ },
+ "d_orders_35": {
+  "q": "Tvoj pomični stop stoji 10% ispod najviše dosegnute cijene. Dionica naraste s 50 NT na 70 NT. Gdje je sad stop?",
+  "options": [
+   "63 NT",
+   "45 NT",
+   "60 NT",
+   "70 NT"
+  ],
+  "explanation": "Najviša cijena sad je 70 NT. 10% od 70 NT je 7 NT, pa stop stoji na 70 - 7 = 63 NT."
+ },
+ "d_orders_36": {
+  "q": "Što znači kad je nalog djelomično izvršen?",
+  "options": [
+   "Nalog je otkazan na pola puta",
+   "Dosad se trgovalo samo s dijelom dionica",
+   "Platio si samo dio naknade za nalog",
+   "Aplikacija je poslala nalog na dvije burze"
+  ],
+  "explanation": "Ako tražiš 100 dionica, a po tvojoj cijeni dostupno je samo 60, trguje se s 60, a ostalih 40 čeka. Veliki nalozi za mirne dionice često se izvršavaju u dijelovima."
+ },
+ "d_orders_37": {
+  "q": "Kupiš 20 dionica po 15 NT, a kasnije još 20 po 25 NT. Kolika je tvoja prosječna cijena po dionici?",
+  "options": [
+   "15 NT",
+   "25 NT",
+   "20 NT",
+   "40 NT"
+  ],
+  "explanation": "Platio si 300 NT plus 500 NT, što je 800 NT za 40 dionica. 800 podijeljeno s 40 je 20 NT po dionici."
+ },
+ "d_orders_38": {
+  "q": "Otkažeš limitirani nalog koji se još nije izvršio. Što se dogodi?",
+  "options": [
+   "Odmah se izvrši po tržišnoj cijeni",
+   "Automatski se pretvori u stop-loss nalog",
+   "Ostane otvoren sve do idućeg dana",
+   "Ukloni se prije ikakvog trgovanja"
+  ],
+  "explanation": "Otvoreni nalog može se otkazati bilo kada prije nego se izvrši. Dionice s kojima se već trgovalo u djelomično izvršenom nalogu ne poništavaju se."
+ },
+ "d_orders_39": {
+  "q": "Bid dionice je 9.95 NT, a ask 10.05 NT. Postaviš tržišni nalog za kupnju. Oko koje cijene će se izvršiti?",
+  "options": [
+   "9.95 NT",
+   "10.05 NT",
+   "10.00 NT",
+   "9.90 NT"
+  ],
+  "explanation": "Tržišni nalog za kupnju uzima najbolju cijenu koju prodavatelji traže, a to je ask od 10.05 NT. Prodaja po tržišnoj cijeni dobila bi umjesto toga bid od 9.95 NT."
+ },
+ "d_orders_40": {
+  "q": "Prodaš 30 dionica po 12 NT. Koliko dobiješ, prije naknada?",
+  "options": [
+   "360 NT",
+   "42 NT",
+   "300 NT",
+   "400 NT"
+  ],
+  "explanation": "Pomnoži dionice s cijenom: 30 puta 12 NT je 360 NT. Eventualna naknada onda bi se uzela od tog iznosa."
+ },
+ "d_orders_41": {
+  "q": "Dnevni nalog nije se izvršio do zatvaranja tržišta. Što se s njim dogodi?",
+  "options": [
+   "Ipak se izvrši po cijeni zatvaranja",
+   "Idući dan se pretvori u tržišni nalog",
+   "Otkaže se na kraju dana",
+   "Ostaje otvoren dok ga ne otkažeš"
+  ],
+  "explanation": "Dnevni nalog živi samo taj dan trgovanja. Nalog koji treba ostati otvoren dulje mora umjesto toga biti nalog vrijedi do opoziva."
+ },
+ "d_orders_42": {
+  "q": "Postaviš stop-loss na 45 NT na dionicu kupljenu za 50 NT. Ako se cijene kreću glatko, koliko najviše planiraš izgubiti po dionici?",
+  "options": [
+   "Oko 45 NT",
+   "Oko 50 NT",
+   "Oko 10 NT",
+   "Oko 5 NT"
+  ],
+  "explanation": "Razlika između tvoje kupovne cijene i stopa je 50 - 45 = 5 NT. Ako cijena preskoči stop, prodaja se može izvršiti niže, pa je ovo plan, a ne obećanje."
+ },
+ "d_risk_32": {
+  "q": "Imaš četiri dionice, svaka je 25% tvog portfelja. Jedna se udvostruči, a ostale tri se ne pomaknu. Koliko naraste cijeli portfelj?",
+  "options": [
+   "100%",
+   "50%",
+   "25%",
+   "4%"
+  ],
+  "explanation": "Dionica koja se udvostručila dobila je 100% na četvrtini tvog novca. 100% od 25% je 25% cijelog portfelja."
+ },
+ "d_risk_33": {
+  "q": "Što je drawdown (pad od vrha)?",
+  "options": [
+   "Pad od vrha do kasnijeg dna",
+   "Novac koji podigneš s računa",
+   "Naknada koja se naplaćuje kad prodaš",
+   "Prvi dan uvrštenja dionice"
+  ],
+  "explanation": "Ako portfelj naraste na 1,000 NT, a zatim padne na 800 NT, drawdown je 20%. Mjeri koliko su duboki bili padovi usput."
+ },
+ "d_risk_34": {
+  "q": "Dva portfelja počela su s po 1,000 NT. Jedan je pao 10%, drugi 100 NT. Koji je izgubio više?",
+  "options": [
+   "Onaj koji je pao 10%",
+   "Nijedan, oba su izgubila 100 NT",
+   "Onaj koji je pao 100 NT",
+   "Iz ovoga se ne može reći"
+  ],
+  "explanation": "10% od 1,000 NT je 100 NT, pa su oba izgubila isti iznos. Postoci i NT dva su načina opisivanja istog pomaka."
+ },
+ "d_risk_35": {
+  "q": "Zašto posjedovanje tvrtke s jako velikim dugovima može biti rizičnije?",
+  "options": [
+   "Otplate duga dospijevaju i kad prodaja padne",
+   "Dug uvijek gura cijenu dionice gore",
+   "Vjerovnici dobivaju novac tek nakon dioničara",
+   "Veliki dugovi zabranjeni su tvrtkama na burzi"
+  ],
+  "explanation": "Kamate i otplate moraju se plaćati i u dobrim i u lošim godinama. Ako prodaja padne, novac koji ostaje dioničarima može se brzo smanjiti, a u najgorem slučaju tvrtka može propasti."
+ },
+ "d_risk_36": {
+  "q": "Kupiš dionice uvrštene u drugoj zemlji. Što je valutni rizik?",
+  "options": [
+   "Druga zemlja mogla bi ti zabraniti prodaju dionica",
+   "Strane dionice uvijek imaju veće naknade od domaćih",
+   "Tvoja banka mogla bi odbiti držati stranu valutu za tebe",
+   "Promjene tečaja mogu promijeniti koliko ti one vrijede"
+  ],
+  "explanation": "Čak i ako cijena dionice ostane ista, promjena tečaja mijenja njezinu vrijednost u tvojoj valuti. To može pomoći ili naštetiti."
+ },
+ "d_risk_37": {
+  "q": "Što znači rebalansirati portfelj?",
+  "options": [
+   "Prodati sve dionice i držati gotovinu",
+   "Trgovati natrag na omjer koji si planirao",
+   "Prebaciti sav novac u jednu dionicu",
+   "Provjeravati cijene jednom svaki dan"
+  ],
+  "explanation": "Kako se cijene kreću, tvoj omjer odluta od plana. Rebalansiranje znači prodati dio onoga što je naraslo i kupiti dio onoga što se smanjilo da se vratiš na odabrani omjer."
+ },
+ "d_risk_38": {
+  "q": "Tvoj plan je pola dionice, pola gotovina, po 500 NT. Dionice narastu na 700 NT. Što bi uključivalo rebalansiranje na pola-pola?",
+  "options": [
+   "Prodaju dionica za 200 NT, pa ostane po 500 NT",
+   "Kupnju još dionica za 200 NT dijelom gotovine",
+   "Prodaju dionica za 100 NT, pa ostane po 600 NT",
+   "Prodaju svih dionica i držanje svih 1,200 NT u gotovini"
+  ],
+  "explanation": "Ukupno je sada 700 + 500 = 1,200 NT, pa je pola 600 NT. Prodaja dionica za 100 NT ostavlja 600 NT u dionicama i 600 NT u gotovini."
+ },
+ "d_risk_39": {
+  "q": "Što je određivanje veličine pozicije?",
+  "options": [
+   "Odluka koliko novca staviti u svaku trgovinu",
+   "Odluka koliko je tvrtki na burzi",
+   "Mjerenje koliko je visoka svijeća na grafikonu",
+   "Procjena koliko dugo trebaš držati dionicu"
+  ],
+  "explanation": "Određivanje veličine pozicije znači ne kladiti se previše na jednu ideju. Ako je svaki udio razumne veličine, jedna loša trgovina ne može uništiti cijeli portfelj."
+ },
+ "d_risk_40": {
+  "q": "Pravilo kaže da nikad ne riskiraš više od 2% računa na jednu trgovinu. S 5,000 NT, koliko bi najviše riskirao?",
+  "options": [
+   "250 NT",
+   "100 NT",
+   "50 NT",
+   "1,000 NT"
+  ],
+  "explanation": "2% od 5,000 NT je 100 NT. Ovakva pravila drže svaki pojedini gubitak dovoljno malim da se od njega oporaviš."
+ },
+ "d_risk_41": {
+  "q": "Kome je obično sigurnije posuditi novac?",
+  "options": [
+   "Potpuno novoj maloj tvrtki",
+   "Tvrtki s golemim dugovima",
+   "Velikoj, stabilnoj državi",
+   "Kovanici lansiranoj prošli tjedan"
+  ],
+  "explanation": "Velike, stabilne države mogu podići poreze i dugo vraćaju dug vjerovnicima, pa njihove obveznice obično nose manji rizik. Manji rizik obično znači i nižu kamatu."
+ },
+ "d_risk_42": {
+  "q": "Dionica A obično se pomakne 1% dnevno, a dionica B 5%. Imaš po 100 NT u svakoj. Koja na tipičan dan više pomiče tvoj novac?",
+  "options": [
+   "Dionica A, jer je mirnija",
+   "Obje pomiču tvoj novac za isti iznos",
+   "Nijedna, jer se dnevni pomaci u prosjeku ponište",
+   "Dionica B, oko 5 NT naspram 1 NT"
+  ],
+  "explanation": "1% od 100 NT je 1 NT, a 5% od 100 NT je 5 NT. Što se dionica više njiše, to su veći dnevni usponi i padovi tvog novca."
+ },
+ "d_scams_32": {
+  "q": "Što je rug pull?",
+  "options": [
+   "Nagli pad svih tržišta istog jutra",
+   "Naknada koja se naplaćuje kad premjestiš kovanice u novi novčanik",
+   "Pravilo koje pauzira trgovanje nakon velikog skoka cijene",
+   "Tvorci kovanice uzmu novac kupaca i nestanu"
+  ],
+  "explanation": "Kod rug pulla ljudi iza nove kovanice napuhaju hype, skupe novac kupaca, a onda prodaju sve ili isprazne sredstva i nestanu. Nove kovanice s anonimnim timovima nose taj rizik."
+ },
+ "d_scams_33": {
+  "q": "Što je Ponzijeva shema?",
+  "options": [
+   "Fond koji prati 40 najvećih dionica na burzi",
+   "Plan štednje koji ti osigurava država",
+   "Ranim ulagačima isplaćuje se novac kasnijih ulagača",
+   "Način kupnje dionica u malim mjesečnim iznosima"
+  ],
+  "explanation": "Ponzijeva shema glumi da ostvaruje povrate, a zapravo samo isplaćuje stare ulagače novim novcem. Sruši se čim novi novac prestane stizati, a većina ljudi izgubi."
+ },
+ "d_scams_34": {
+  "q": "Što je SIM swapping?",
+  "options": [
+   "Prevarant prebaci tvoj broj na svoju SIM karticu",
+   "Prelazak na jeftiniju mobilnu tarifu svake godine",
+   "Dijeljenje SIM kartice s članom obitelji",
+   "Zamjena kovanica između dva tvoja novčanika"
+  ],
+  "explanation": "Ako prevarant nagovori mobilnog operatera da prebaci tvoj broj na njegovu SIM karticu, prima tvoje SMS-ove, uključujući kodove za prijavu. PIN na korisničkom računu kod operatera i kodovi iz aplikacije pomažu te zaštititi."
+ },
+ "d_scams_35": {
+  "q": "Zašto je aplikacija za autentifikaciju obično sigurnija od SMS kodova za provjeru u dva koraka?",
+  "options": [
+   "Znači da ti lozinka uopće nikad ne treba",
+   "Kodovi ostaju na tvom uređaju, a ne na tvom broju",
+   "SMS kodovi uvijek se šalju na krivi broj",
+   "Aplikacije za autentifikaciju smiju dijeliti kodove"
+  ],
+  "explanation": "Kodovi poslani SMS-om mogu se ukrasti ako netko preuzme tvoj broj mobitela. Aplikacija za autentifikaciju stvara kodove na tvom uređaju, pa ih SIM swap ne otkriva."
+ },
+ "d_scams_36": {
+  "q": "Video prikazuje poznatog milijardera kako promovira aplikaciju za trgovanje, ali usne se ne poklapaju sasvim s riječima. Što bi to moglo biti?",
+  "options": [
+   "Obična reklama uz sporu internetsku vezu",
+   "Deepfake napravljen da prevari gledatelje",
+   "Dokaz da je aplikacija službeno odobrena",
+   "Intervju uživo kojem se može vjerovati"
+  ],
+  "explanation": "Prevaranti pomoću umjetne inteligencije lažiraju videe poznatih osoba koje podržavaju njihove sheme. Provjeri službene kanale te osobe prije nego povjeruješ ijednoj takvoj preporuci."
+ },
+ "d_scams_37": {
+  "q": "Aplikacija koja samo prikazuje cijene dionica traži pristup svim tvojim porukama i kontaktima. Što trebaš misliti?",
+  "options": [
+   "Svakoj aplikaciji treba taj pristup da bi dobro radila",
+   "Mora biti sigurna jer je u trgovini aplikacija",
+   "U redu je dok god je aplikacija besplatna",
+   "Traži puno više nego što joj treba, pa budi oprezan"
+  ],
+  "explanation": "Aplikacije bi trebale tražiti samo pristup koji im treba. Aplikacija za cijene nema razloga čitati tvoje poruke, a one mogu sadržavati kodove za prijavu."
+ },
+ "d_scams_38": {
+  "q": "Zašto je rizično prijaviti se na račun s novcem preko besplatnog javnog Wi-Fija, recimo u kafiću?",
+  "options": [
+   "Drugi na toj mreži možda mogu njuškati",
+   "Javni Wi-Fi naplaćuje naknadu za svaku prijavu",
+   "Aplikacije za novac blokirane su na svim javnim Wi-Fi mrežama",
+   "Zbog toga se stanje računa krivo prikazuje"
+  ],
+  "explanation": "Na otvorenoj mreži prevarant može postaviti lažnu pristupnu točku ili pratiti promet. Za sve što ima veze s novcem ili lozinkama koristi mobilne podatke ili mrežu od povjerenja."
+ },
+ "d_scams_39": {
+  "q": "Web adresa počinje s https i prikazuje lokot. Što ti to govori?",
+  "options": [
+   "Stranicu je provjerila i odobrila država",
+   "Stranica ne može biti prijevara, jer prijevare nemaju lokot",
+   "Veza je šifrirana, a ne da je stranica poštena",
+   "Stranica pripada banci ili drugom službenom tijelu"
+  ],
+  "explanation": "Lokot znači da su podaci koji putuju između tebe i stranice šifrirani. I lažne stranice mogu dobiti lokot, pa i dalje provjeri je li adresa potpuno točna."
+ },
+ "d_scams_40": {
+  "q": "Neznanac ti pošalje QR kod i kaže da ćeš skeniranjem primiti uplatu. Što trebaš znati?",
+  "options": [
+   "Skeniranje bilo kojeg QR koda sigurno je na novom mobitelu",
+   "Skeniranje može otvoriti lažnu stranicu ili te natjerati da platiš",
+   "To je uobičajen način na koji ljudi primaju uplate",
+   "QR kodovi mogu otvoriti samo prave stranice banaka"
+  ],
+  "explanation": "QR kod je samo skrivena poveznica. Prevaranti ih koriste da ljude pošalju na lažne stranice za prijavu ili na zaslone za plaćanje koji uzimaju novac umjesto da ga daju."
+ },
+ "d_scams_41": {
+  "q": "Zašto trebaš ažurirati mobitel i aplikacije?",
+  "options": [
+   "Ažuriranja popravljaju sigurnosne rupe koje napadači koriste",
+   "Ažuriranja podižu vrijednost tvojih dionica",
+   "Stare aplikacije uopće ne mogu prikazati cijene",
+   "Ažuriranja umjesto tebe brišu svaku lažnu poruku"
+  ],
+  "explanation": "Mnoga ažuriranja krpaju slabosti koje su kriminalci pronašli. U zastario mobitel ili aplikaciju lakše je provaliti."
+ },
+ "d_scams_42": {
+  "q": "Što je krađa identiteta?",
+  "options": [
+   "Gubitak mobitela na putu kući iz škole",
+   "Zaboravljena lozinka za jedan od tvojih računa",
+   "Korištenje nadimka umjesto pravog imena na internetu",
+   "Netko koristi tvoje osobne podatke da se predstavlja kao ti"
+  ],
+  "explanation": "S tvojim imenom, brojem osobne iskaznice i drugim podacima kriminalac može otvoriti račune ili podići kredite na tvoje ime. Osobne podatke drži privatnima, a stare dokumente izreži ili obriši."
+ },
+ "d_scams_43": {
+  "q": "Dobiješ neočekivani e-mail s privitkom koji se zove invoice.exe. Što trebaš učiniti?",
+  "options": [
+   "Otvoriti ga da vidiš koliko duguješ",
+   "Proslijediti ga prijateljima da provjere",
+   "Ne otvarati ga i obrisati ga",
+   "Odgovoriti i pitati tko ga je poslao"
+  ],
+  "explanation": "Datoteka koja završava na .exe je program, a ne račun, i njezino otvaranje moglo bi instalirati zlonamjerni softver. Neočekivani privici klasičan su način provale u uređaje."
+ },
+ "d_basics_43": {
+  "q": "Što je CFD?",
+  "options": [
+   "Dionica koja uz to isplaćuje mjesečnu dividendu",
+   "Zajam od burze za kupnju još dionica",
+   "Ugovor koji ti isplaćuje promjenu cijene",
+   "Kovanica koja prati cijenu zlata"
+  ],
+  "explanation": "CFD znači ugovor za razliku (contract for difference). Nikad ne posjeduješ dionicu: ti i pružatelj podmirujete razliku između cijene kad otvoriš i cijene kad zatvoriš. U CFD Hubu sve je to virtualni NT."
+ },
+ "d_basics_44": {
+  "q": "U CFD Hubu odabereš Pada. Kada zarađuješ?",
+  "options": [
+   "Kad cijena padne nakon što otvoriš",
+   "Kad cijena naraste nakon što otvoriš",
+   "Samo ako cijena ostane potpuno ista",
+   "Kad tvrtka isplati dividendu"
+  ],
+  "explanation": "Pada je kratka pozicija: dobivaš ako cijena padne nakon što otvoriš, a gubiš ako raste. Raste je suprotno."
+ },
+ "d_basics_45": {
+  "q": "S običnom dionicom dobivaš samo kad cijena raste. Što dodaje CFD?",
+  "options": [
+   "Obećanje da ne možeš izgubiti",
+   "Suvlasništvo u tvrtki",
+   "Glas na godišnjoj skupštini tvrtke",
+   "Način da dobiješ kad cijena pada"
+  ],
+  "explanation": "CFD ti omogućuje da staneš na bilo koju stranu cijene, Raste ili Pada. Ne daje ti nikakav dio tvrtke, nikakav glas ni zaštitu: CFD može izgubiti jednako lako kao što može dobiti."
+ },
+ "d_risk_43": {
+  "q": "Što poluga radi trgovini?",
+  "options": [
+   "Povećava samo dobitke, nikad gubitke",
+   "Povećava i dobitke i gubitke",
+   "Uklanja mogućnost gubitka",
+   "Snižava cijenu dionice"
+  ],
+  "explanation": "Poluga omogućuje da mali depozit upravlja većom trgovinom. Svaki pomak se množi, loši jednako kao i dobri."
+ },
+ "d_risk_44": {
+  "q": "Koristiš polugu 4x i cijena se pomakne 5% protiv tebe. Što se otprilike dogodi s tvojim depozitom?",
+  "options": [
+   "Padne oko 5%",
+   "Padne oko 1%",
+   "Naraste oko 20%",
+   "Padne oko 20%"
+  ],
+  "explanation": "S polugom 4x tvoja trgovina je četiri puta veća od depozita, pa pomak od 5% protiv tebe košta oko 4 x 5% = 20% depozita."
+ },
+ "d_risk_45": {
+  "q": "S polugom 10x, koliko velik pomak protiv tebe briše cijeli depozit (prije troškova)?",
+  "options": [
+   "10%",
+   "1%",
+   "50%",
+   "100%"
+  ],
+  "explanation": "Uz 10x trgovina je deset puta veća od depozita, pa pomak od 10% protiv tebe gubi 10 x 10% = 100% depozita. U praksi se trgovina zatvori prije nego dođe tako daleko."
+ },
+ "d_risk_46": {
+  "q": "Što je marža kod CFD-a?",
+  "options": [
+   "Naknada za otvaranje računa za dionice",
+   "Razmak između dvije svijeće na grafikonu",
+   "Depozit koji drži trgovinu s polugom otvorenom",
+   "Najviša cijena koju je dionica danas dosegnula"
+  ],
+  "explanation": "Marža je novac koji uplatiš da bi držao trgovinu s polugom. Ako je gubici previše smanje, trgovina ne može ostati otvorena."
+ },
+ "d_risk_47": {
+  "q": "Gubici na tvom CFD-u pojeli su većinu depozita. Što se dalje može dogoditi?",
+  "options": [
+   "Gubitak se poništi",
+   "Trgovina ti se zatvori",
+   "Poluga ti se poveća da ga vratiš",
+   "Trgovina čeka dok se cijena ne vrati"
+  ],
+  "explanation": "Kad preostala marža postane premala, trgovina se automatski zatvori po trenutnoj cijeni. Gubitak je zaključan, čak i ako se cijena kasnije okrene."
+ },
+ "d_risk_48": {
+  "q": "Zašto mnogi trgovci biraju manju polugu od najveće ponuđene?",
+  "options": [
+   "Da ih običan pad ne izbaci iz trgovine",
+   "Jer mala poluga donosi bonus",
+   "Jer mala poluga nema nikakvih troškova",
+   "Jer velika poluga radi samo na kriptu"
+  ],
+  "explanation": "Cijene se njišu svaki dan. S velikom polugom i običan pad može pojesti maržu i zatvoriti trgovinu. Manja poluga ostavlja prostora da se cijena pomakne."
+ },
+ "d_orders_43": {
+  "q": "Što je take-profit nalog?",
+  "options": [
+   "Nalog koji svaki mjesec kupuje još",
+   "Nalog koji zatvara kad cijena padne na liniju",
+   "Nalog koji otkazuje trgovinu nakon jednog dana",
+   "Nalog koji zatvara na ciljanoj dobiti koju si odabrao"
+  ],
+  "explanation": "Take-profit automatski zatvara tvoju trgovinu kad cijena dosegne cilj koji si postavio, pa je dobit spremljena čak i ako ne gledaš. Zatvaranje na liniji ispod je stop-loss."
+ },
+ "d_orders_44": {
+  "q": "Otvoriš Raste na 50 i postaviš take-profit na 55. Kada se zatvara?",
+  "options": [
+   "Kad cijena padne na 45",
+   "Kad cijena naraste na 55",
+   "Kad cijena padne natrag na 50",
+   "Na kraju dana, bez obzira na cijenu"
+  ],
+  "explanation": "Trgovina Raste dobiva kako cijena raste, pa njezin take-profit stoji iznad cijene otvaranja. Kad cijena dosegne 55, trgovina se zatvori s dobitkom."
+ },
+ "d_orders_45": {
+  "q": "Otvoriš Pada na 200. Gdje ide take-profit?",
+  "options": [
+   "Iznad 200",
+   "Točno na 200",
+   "Ispod 200",
+   "Bilo gdje, smjer nije važan"
+  ],
+  "explanation": "Trgovina Pada dobiva kako cijena pada, pa njezin cilj dobiti stoji ispod cijene otvaranja, na primjer na 180."
+ },
+ "d_orders_46": {
+  "q": "Otvoriš Pada na 200. Gdje ide tvoj stop-loss?",
+  "options": [
+   "Iznad 200",
+   "Ispod 200",
+   "Točno na 200",
+   "Na trgovini Pada ga ne možeš postaviti"
+  ],
+  "explanation": "Na trgovini Pada rast cijene je gubitak, pa stop-loss stoji iznad cijene otvaranja, na primjer na 210. To je zrcalna slika trgovine Raste."
+ },
+ "d_orders_47": {
+  "q": "Trgovina ima stop-loss na 90 i take-profit na 120. Cijena prvo dosegne 120. Što se dogodi?",
+  "options": [
+   "Zatvori se na 90 s gubitkom",
+   "Oba se aktiviraju i ponište jedan drugog",
+   "Zatvori se na 120 s dobitkom",
+   "Ništa, dok ne dotakne i 90"
+  ],
+  "explanation": "Linija koju cijena prva dotakne zatvara trgovinu. Kad se zatvori na 120, stop-loss na 90 više nema što štititi."
+ },
+ "d_orders_48": {
+  "q": "Zašto staviti stop-loss na trgovinu s polugom?",
+  "options": [
+   "Da poluga bude veća na idućoj trgovini",
+   "Da ograničiš gubitak prije nego depozit nestane",
+   "Da spriječiš kretanje cijene",
+   "Da naplatiš dividendu"
+  ],
+  "explanation": "Poluga čini da gubici brzo rastu. Stop-loss zatvara trgovinu na razini koju si odabrao, pa jedan loš pomak ne može odnijeti cijeli depozit."
+ }
+}

@@ -1,0 +1,3912 @@
+{
+ "d_basics_01": {
+  "q": "Masz 3 akcje sieci kawiarni. Wchodzisz do jednego z jej lokali i prosisz, żeby dali ci zabrać ekspres do kawy do domu, bo przecież jesteś współwłaścicielem. Co jest z tym nie tak?",
+  "options": [
+   "Nic, współwłaściciele mogą zabierać majątek firmy",
+   "Akcje liczą się jako własność dopiero po roku trzymania",
+   "Masz kawałek firmy, a nie bezpośrednio jej sprzęt",
+   "Do tego potrzeba co najmniej 100 akcji"
+  ],
+  "explanation": "Ekspresy, lokale i towar należą do firmy, a akcja daje ci prawo do firmy jako całości: głos i udział w zyskach, które firma zdecyduje się wypłacić. Nie daje ci prawa, żeby wynosić jej rzeczy."
+ },
+ "d_basics_02": {
+  "q": "Sieć piekarni potrzebuje 40 milionów NT na otwarcie nowych punktów. Zdobywa pieniądze, emitując nowe akcje dla inwestorów, zamiast pożyczać z banku. Jaka jest cena tego wyboru dla piekarni?",
+  "options": [
+   "Pieniędzy nigdy nie trzeba oddawać, ale własność jest dzielona",
+   "Pieniądze trzeba spłacać co miesiąc razem z odsetkami",
+   "Piekarnia zachowuje pełną własność i nic nie oddaje",
+   "Piekarnia musi odkupić akcje w ciągu dwunastu miesięcy"
+  ],
+  "explanation": "Emisja akcji daje firmie gotówkę, której w przeciwieństwie do kredytu nigdy nie musi oddawać. Ceną jest rozwodnienie: dotychczasowi właściciele mają teraz mniejszy kawałek tej samej firmy."
+ },
+ "d_basics_03": {
+  "q": "Kupujesz akcje producenta samochodów za 200 NT. Firma jest notowana na giełdzie od lat. Kto tak naprawdę dostaje twoje 200 NT?",
+  "options": [
+   "Producent samochodów, który wyda je na budowę aut",
+   "Inny inwestor, który właśnie sprzedawał te akcje",
+   "Giełda, która zatrzymuje je jako swoją opłatę",
+   "Państwo, które trzyma je, aż znów sprzedasz"
+  ],
+  "explanation": "Firma dostaje pieniądze tylko wtedy, gdy sama emituje akcje, a w przypadku spółki notowanej od dawna było to lata temu. Potem te same akcje przechodzą z rąk do rąk między inwestorami, więc twoje pieniądze trafiają do tego, kto ci je sprzedał."
+ },
+ "d_basics_04": {
+  "q": "Ktoś mówi ci, że giełda co rano ustala, ile tego dnia będzie kosztować każda akcja. Dlaczego to nieprawda?",
+  "options": [
+   "Giełda ustala ceny raz w tygodniu, a nie co rano",
+   "Szefowie każdej firmy sami ustalają cenę jej akcji",
+   "Państwo ustala cenę każdej notowanej firmy",
+   "Ceny biorą się z umów między kupującymi a sprzedającymi"
+  ],
+  "explanation": "Giełda to miejsce, gdzie łączy się zlecenia kupna i sprzedaży, a nie komisja ustalająca ceny. Cena, którą widzisz, to po prostu to, na co zgodzili się ostatni kupujący i sprzedający."
+ },
+ "d_basics_05": {
+  "q": "Akcja firmy A kosztuje 800 NT, a akcja firmy B 20 NT. Która firma jest warta więcej w sumie?",
+  "options": [
+   "Firma A, bo cena jej akcji jest dużo wyższa",
+   "Firma B, bo tańsze akcje zawsze lepiej się sprzedają",
+   "Nie wiadomo, dopóki nie znasz liczby akcji każdej z nich",
+   "Muszą być warte tyle samo, skoro obie są notowane"
+  ],
+  "explanation": "Całkowita wartość firmy to cena akcji pomnożona przez liczbę wyemitowanych akcji, więc sama cena niczego nie przesądza. Wysoka cena za akcję może po prostu znaczyć, że firmę podzielono na mniej, ale większych kawałków."
+ },
+ "d_basics_06": {
+  "q": "Akcje firmy kosztują 60 NT. Firma przeprowadza podział akcji dwa za jeden, więc każdy akcjonariusz ma dwa razy więcej akcji po 30 NT. Co stało się z wartością twojego pakietu?",
+  "options": [
+   "Podwoiła się, bo masz teraz dwa razy więcej akcji",
+   "Się nie zmieniła, ta sama wartość jest w większej liczbie kawałków",
+   "Spadła o połowę, bo każda akcja jest teraz mniej warta",
+   "Zmieni się tylko, jeśli firma zarobi więcej w przyszłym roku"
+  ],
+  "explanation": "Podział zmienia liczbę kawałków, na które pokrojono tort, a nie wielkość tortu. Dwa razy więcej akcji po połowie ceny to ten sam udział w tej samej firmie."
+ },
+ "d_basics_07": {
+  "q": "Masz 50 akcji zwykłych sieci supermarketów. Co naprawdę daje ci ich posiadanie?",
+  "options": [
+   "Głos w sprawach, nad którymi akcjonariusze głosują na zgromadzeniach",
+   "Gwarantowaną wypłatę gotówki z zysków co kwartał",
+   "Prawo do zniżki przy kasach tego supermarketu",
+   "Wpływ na to, co twój najbliższy sklep stawia na półkach"
+  ],
+  "explanation": "Akcje zwykłe zwykle dają głos na zgromadzeniach firmy, na przykład w sprawie składu zarządu. Nie obiecują żadnej wypłaty i nie dają kontroli nad codziennym prowadzeniem firmy."
+ },
+ "d_basics_08": {
+  "q": "Masz akcje za 100 NT w firmie, która bankrutuje z dużymi długami wobec dostawców. Ile najwięcej możesz stracić?",
+  "options": [
+   "Część długów, podzieloną między wszystkich akcjonariuszy",
+   "Te 100 NT plus dywidendy, które już ci wypłacono",
+   "Nic, bo akcjonariusze dostają zwrot przed wierzycielami",
+   "Te 100 NT, które włożyłeś, i nic ponad to"
+  ],
+  "explanation": "Akcjonariusze mają ograniczoną odpowiedzialność, więc pakiet może spaść do zera, ale długi firmy nigdy nie przechodzą na nich osobiście. Druga strona tej umowy jest taka, że akcjonariusze są na końcu kolejki, za wierzycielami i dostawcami."
+ },
+ "d_basics_09": {
+  "q": "Notowana firma niczego dziś nie ogłosiła i nic nie zmieniła w swoim biznesie, a mimo to jej akcje zamknęły dzień 3% niżej. Jak to możliwe?",
+  "options": [
+   "Giełda obniżyła cenę, żeby przyciągnąć kupujących",
+   "Przy starej cenie więcej osób chciało sprzedać niż kupić",
+   "Akcja co dzień automatycznie traci trochę wartości",
+   "Ceny zawsze spadają o stałą kwotę na zamknięciu"
+  ],
+  "explanation": "Ceny zmieniają się przez to, co faktycznie robią kupujący i sprzedający, a nie tylko przez wiadomości o firmie. Jeśli nikt nie chce zapłacić starej ceny, sprzedający, który chce wyjść, musi przyjąć niższą."
+ },
+ "d_basics_10": {
+  "q": "Każda transakcja ma kupującego i sprzedającego. Akcja zmienia właściciela po 45 NT. Co ta cena mówi o tych dwóch osobach?",
+  "options": [
+   "Że obie spodziewają się dalszego wzrostu ceny",
+   "Że obie uważają, że firma jest warta dokładnie tyle za akcję",
+   "Tylko tyle, że każda chciała handlować po tej cenie",
+   "Że zasady giełdy zmusiły sprzedającego do sprzedaży"
+  ],
+  "explanation": "Do transakcji potrzebna jest zgoda co do ceny i nic więcej: jedna strona może kupować z przeczucia, a druga po prostu potrzebuje gotówki. Dlatego cena to punkt spotkania dwóch osób, a nie wyrok w sprawie wartości firmy."
+ },
+ "d_charts_01": {
+  "q": "Dzienna świeca otwiera się na NT 40, zamyka na NT 43, a jej maksimum to NT 45, a minimum NT 39. Jakie ceny obejmuje wypełniony korpus?",
+  "options": [
+   "Od NT 39 do NT 45, cały zakres dnia",
+   "Od NT 40 do NT 43, otwarcie i zamknięcie",
+   "Od NT 43 do NT 45, górną część dnia",
+   "Od NT 39 do NT 40, dolną część dnia"
+  ],
+  "explanation": "Korpus biegnie od otwarcia do zamknięcia, więc obejmuje NT 40 do NT 43. Cienkie knoty pokazują resztę, w górę do maksimum NT 45 i w dół do minimum NT 39."
+ },
+ "d_charts_02": {
+  "q": "Słupek wolumenu pod dzisiejszą świecą jest najwyższy na całym miesięcznym wykresie. Co sam ten wysoki słupek ci mówi?",
+  "options": [
+   "Że cena akcji na pewno dziś wzrosła",
+   "Że cena akcji na pewno dziś spadła",
+   "Że kupujących było dużo więcej niż sprzedających",
+   "Że w ciągu dnia właściciela zmieniło dużo akcji"
+  ],
+  "explanation": "Wolumen liczy akcje, które zmieniły właściciela, a nie kierunek ruchu. Każda transakcja ma kupującego i sprzedającego, więc wysoki słupek oznacza ruchliwy dzień, a nie zwycięski."
+ },
+ "d_charts_03": {
+  "q": "Dwie akcje zakończyły dzień 1% na plusie. Akcja A ma malutki korpus z długim górnym knotem, akcja B pełny korpus prawie bez knota. Co pokazuje ta różnica?",
+  "options": [
+   "Akcja A była w ciągu dnia dużo wyżej, a potem ją zepchnięto",
+   "Akcja A wypłaciła dywidendę w trakcie dnia",
+   "Akcja A zmieniała właściciela dużo częściej niż akcja B",
+   "Cenę zamknięcia akcji A musiano źle zapisać"
+  ],
+  "explanation": "Długi górny knot oznacza maksimum, które cena osiągnęła, ale nie utrzymała. Ten sam zysk na zamknięciu, zupełnie inna sesja, i właśnie to mają pokazywać knoty."
+ },
+ "d_charts_04": {
+  "q": "Akcja wzrosła z NT 20 do NT 30 w ciągu sześciu miesięcy, przez większość tygodni chwiejąc się w obie strony. Dziś spadła o NT 0.40. Jak to uczciwie odczytać?",
+  "options": [
+   "Trend wzrostowy się skończył, kierunek się odwrócił",
+   "Jeden mały spadek mieści się w zwykłym chwianiu",
+   "Akcja przez cały czas była w trendzie spadkowym",
+   "Dzisiejszy spadek wywołały złe wieści z firmy"
+  ],
+  "explanation": "Trend to kształt widoczny przez wiele sesji, szum to małe chwianie w jego środku. Spadek o NT 0.40 przy akcji, która zyskała NT 10, to szum, a nie zwrot."
+ },
+ "d_charts_05": {
+  "q": "Akcja otwiera się 12% powyżej wczorajszego zamknięcia, zostawiając na wykresie dużą lukę. Co sam wykres mówi o przyczynie?",
+  "options": [
+   "Firma musiała pokazać bardzo dobre zyski",
+   "Duży inwestor musiał kupić spory pakiet",
+   "Luka tej wielkości zawsze oznacza ofertę przejęcia",
+   "Nic, wykres pokazuje, co się stało, a nie dlaczego"
+  ],
+  "explanation": "Wykres to zapis ceny i wolumenu, więc pokazuje ruch, ale nigdy przyczynę. Po odpowiedź na pytanie dlaczego musisz sięgnąć do wiadomości, wyników albo komunikatu firmy."
+ },
+ "d_charts_06": {
+  "q": "Dziś handlowano 200,000 akcji małej spółki wydobywczej i 3 milionami akcji ogromnego banku. Jak ocenić, czy wolumen któregoś z tych dni był nietypowy?",
+  "options": [
+   "Porównać każdy z jego własnym zwykłym dziennym wolumenem",
+   "Bardziej nietypowy dzień miała ta, której akcji było więcej",
+   "Porównać oba z wolumenem całego rynku",
+   "Wolumen ma znaczenie tylko dla akcji droższych niż NT 100"
+  ],
+  "explanation": "Wolumen coś znaczy dopiero obok zwykłego poziomu dla danej akcji. 200,000 może być ogromnym dniem dla małej spółki i bardzo spokojnym dla giganta."
+ },
+ "d_charts_07": {
+  "q": "Akcja trzy razy odbiła się od poziomu NT 12. Jakie jest najlepsze wyjaśnienie, dlaczego ten poziom wciąż się trzyma?",
+  "options": [
+   "Giełda blokuje każdą transakcję poniżej tej ceny",
+   "Wielu traderów pilnuje NT 12 i kupuje, gdy cena tam dojdzie",
+   "Firma musi odkupywać swoje akcje po tej cenie",
+   "Cena nie może spadać trzy dni z rzędu"
+  ],
+  "explanation": "Wsparcie trzyma się, bo ludzie na nie reagują, a nie dlatego, że rynek musi go słuchać. Dlatego też pęka w chwili, gdy wystarczająco wielu z tych kupujących zmieni zdanie."
+ },
+ "d_charts_08": {
+  "q": "Na wykresie rocznym akcja wygląda jak równy wzrost. Na wykresie pięciominutowym ta sama akcja to chaos wzlotów i spadków. Który wykres ma rację?",
+  "options": [
+   "Pięciominutowy, zbliżenie jest tym prawdziwym",
+   "Roczny, tylko szeroki widok jest prawdziwy",
+   "Oba, pokazują te same ceny w różnych przedziałach czasu",
+   "Żaden, sprzeczne wykresy oznaczają błędne dane"
+  ],
+  "explanation": "Te same ceny, inne przybliżenie. Wybrany przedział decyduje, co wygląda na trend, a co na szum, więc wybierz taki, który pasuje do tego, jak długo chcesz trzymać akcję."
+ },
+ "d_charts_09": {
+  "q": "Akcja wybija się ponad swój poprzedni szczyt, ale dołek tuż przed tym wzrostem był niżej niż poprzedni dołek. Co można uczciwie powiedzieć o trendzie?",
+  "options": [
+   "To wyraźny trend wzrostowy, nowy szczyt to przesądza",
+   "To wyraźny trend spadkowy, niższy dołek to przesądza",
+   "Obraz jest mieszany, więc nie widać czystego trendu",
+   "Cena musi teraz wrócić do środka swojego zakresu"
+  ],
+  "explanation": "Trend wzrostowy wymaga jednocześnie wyższych szczytów i wyższych dołków. Jedno bez drugiego to wykres, który jeszcze się waha, i lepiej to powiedzieć, niż wciskać mu etykietę na siłę."
+ },
+ "d_charts_10": {
+  "q": "Przewijasz stary wykres i widzisz podręcznikową formację głowy z ramionami, klasyczny szczyt z trzech wierzchołków, dokładnie tam, gdzie cena była najwyżej. Dlaczego to mniej imponujące, niż wygląda?",
+  "options": [
+   "Z perspektywy czasu kształt jest oczywisty, na żywo był niedokończony",
+   "Ta formacja liczy się tylko na wykresach z roku lub dłuższych",
+   "Formacja liczy się dopiero, gdy firma potwierdzi wiadomość",
+   "Formacje dostrzeżone po fakcie są najbardziej wiarygodne"
+  ],
+  "explanation": "Gotowe wykresy sprawiają, że formacje wyglądają na nieuniknione. Na żywo ten sam w połowie narysowany kształt to jedna z kilku możliwości, a wiele z nich nigdy się nie domyka."
+ },
+ "d_risk_01": {
+  "q": "Jaden wkłada całe 1,000 NT w jedną spółkę wydobywczą. Kea wkłada po 200 NT w pięć akcji, w tym tę samą spółkę wydobywczą. Akcje spółki wydobywczej spadają o 60%, a pozostałe cztery Kei stoją w miejscu. Co się dzieje?",
+  "options": [
+   "Oboje tracą 600 NT, bo mieli tę samą akcję, gdy spadła",
+   "Nikt nic nie traci, bo spadek liczy się dopiero po sprzedaży",
+   "Jaden traci 600 NT, a Kea 120 NT, czyli jedną piątą tego",
+   "Kea traci więcej, bo pięć pozycji to wyższe opłaty transakcyjne"
+  ],
+  "explanation": "Ten sam spadek o 60% kosztuje Jadena 600 NT, a Keę 120 NT, bo wielkość pozycji decyduje o wielkości szkody. Rozłożenie pieniędzy nie powstrzyma spadku akcji, ale sprawi, że jeden spadek nie przesądzi o wszystkim."
+ },
+ "d_risk_02": {
+  "q": "Thandi ma osiem akcji z bankowości, górnictwa, handlu, technologii i ochrony zdrowia, plus szeroki indeksowy ETF. Światowa panika ciągnie w dół prawie wszystkie rynki naraz, a jej portfel spada o 22%. Co to pokazuje?",
+  "options": [
+   "Dywersyfikacja łagodzi złe wieści jednej firmy, ale nie zatrzyma spadku całego rynku",
+   "Jej rozproszenie nie było prawdziwe, bo dobra dywersyfikacja chroni przed każdą stratą",
+   "Dywersyfikacja chroni portfel tylko wtedy, gdy rynki spadają powoli",
+   "Potrzebowała dwa razy więcej pozycji, a jej portfel stałby w miejscu"
+  ],
+  "explanation": "Dywersyfikacja radzi sobie z ryzykiem firmy, czyli złymi wieściami dotyczącymi jednego biznesu. Nie radzi sobie z ryzykiem rynkowym, czyli dniami, gdy prawie wszystko spada razem, więc szeroki krach i tak boli."
+ },
+ "d_risk_03": {
+  "q": "Akcja kilka razy w miesiącu waha się między 40 NT a 60 NT i kończy na 50 NT, dokładnie tyle, ile zapłaciłeś. Znajomy mówi, że to bardzo zmienna akcja. Co opisuje to słowo?",
+  "options": [
+   "Że każdy, kto trzymał ją przez ten miesiąc, jest teraz na minusie",
+   "Że to słaba firma, bo silne poruszają się tylko powoli",
+   "Że nadchodzi spadek, bo duże wahania pojawiają się przed krachem",
+   "Że jej wahania są duże, co nic nie mówi o kierunku"
+  ],
+  "explanation": "Zmienność opisuje, jak mocno cena się waha, w górę i w dół. Akcja może mocno skakać przez cały miesiąc i skończyć dokładnie tam, gdzie zaczęła, więc duże wahanie to nie to samo co strata."
+ },
+ "d_risk_04": {
+  "q": "Sipho ma akcje pięciu różnych banków i uważa swój portfel za zdywersyfikowany. Potem nowe przepisy obcinają zyski z kredytów w całej bankowości. Co dzieje się z jego portfelem?",
+  "options": [
+   "Spada tylko jeden z pięciu, bo każdy bank ma innych klientów",
+   "Wszystkie pięć stoi na drodze tego samego zdarzenia, więc rozproszenie mało pomogło",
+   "Te pięć się wzajemnie znosi i wartość portfela się nie zmienia",
+   "Jest chroniony, bo pięć różnych akcji to dywersyfikacja"
+  ],
+  "explanation": "Pięć pozycji zależnych od jednej branży zwykle rośnie i spada razem. Prawdziwa dywersyfikacja to posiadanie rzeczy, których raczej nie uderzy ta sama wiadomość."
+ },
+ "d_risk_05": {
+  "q": "Ayanda i Rui mają po dziesięć różnych akcji. Ayanda ma w każdej 10% swoich pieniędzy. Rui ma 70% w swojej ulubionej, a resztę dzieli między pozostałe dziewięć. Kogo bardziej dotkną złe wieści jednej firmy?",
+  "options": [
+   "Ayandę, bo spadek którejkolwiek z jej dziesięciu uderza w cały portfel",
+   "Nikogo, bo każde z nich ma dokładnie dziesięć różnych firm",
+   "Rui, bo większość jego pieniędzy siedzi w jednej firmie, bez względu na liczbę",
+   "Oboje tak samo, bo złe wieści jednej firmy ruszają każdą akcję jednakowo"
+  ],
+  "explanation": "Dywersyfikacja dotyczy tego, jak podzielone są pieniądze, a nie tego, ile nazw jest na liście. Siedemdziesiąt procent w jednej firmie to skoncentrowany portfel, niezależnie od tego, czy lista ma dziesięć nazw, czy sto."
+ },
+ "d_risk_06": {
+  "q": "Lerato kupuje szeroki indeksowy ETF, a potem wkłada kolejne 40% pieniędzy w trzy największe firmy z tego samego indeksu. Czy bardziej się zdywersyfikowała?",
+  "options": [
+   "Nie, ma teraz te trzy firmy podwójnie, więc pieniądze są bardziej skoncentrowane",
+   "Tak, bezpośredni zakup akcji zawsze dodaje ochronę ponad ETF",
+   "Tak, bo trzy kolejne pozycje to trzy firmy więcej niż wcześniej",
+   "Nie, bo ETF i pojedyncze akcje nie mogą być w jednym portfelu"
+  ],
+  "explanation": "Indeksowy ETF już ma te firmy, więc dokupienie ich osobno dubluje te same nazwy. To zwiększa, a nie zmniejsza to, jak wiele zależy od kilku firm."
+ },
+ "d_risk_07": {
+  "q": "Jedna pozycja to 8% twojego portfela wartego 5,000 NT. Firma za nią upada i akcja staje się bezwartościowa. Ile portfela przepadło?",
+  "options": [
+   "Prawie cały, bo jeden upadek ciągnie w dół pozostałe pozycje",
+   "Około 1,250 NT, bo nieudana pozycja kosztuje mniej więcej ćwierć",
+   "Nic, bo pieniądze po prostu przechodzą do innych pozycji",
+   "Około 400 NT, czyli te 8%, które były w tej firmie"
+  ],
+  "explanation": "Pozycja może cię kosztować najwyżej tyle, ile w nią włożyłeś, więc 8% z 5,000 NT to w najgorszym razie 400 NT. To wielkość pozycji, a nie pewność siebie, decyduje, jak zły może być twój najgorszy dzień."
+ },
+ "d_risk_08": {
+  "q": "Chcesz mieć jedną małą, szalenie zmienną firmę, która może się podwoić albo całkiem upaść. Co sprawia, że to rozsądna decyzja, a nie lekkomyślna?",
+  "options": [
+   "Kupienie jej dopiero po dużym wzroście, który pokazuje, że firma działa",
+   "Mała pozycja, żeby utrata całości niewiele zmieniła w portfelu",
+   "Czytanie o niej, aż będziesz pewien, że cena się podwoi",
+   "Odczekanie, aż cena uspokoi się na kilka tygodni, i dopiero zakup"
+  ],
+  "explanation": "Ryzykowne to nie to samo co złe. Pozycja, która może całkiem upaść, jest rozsądna, gdy jest na tyle mała, że da się przeżyć jej upadek, i lekkomyślna, gdy jest na tyle duża, że pociągnie za sobą cały portfel."
+ },
+ "d_risk_09": {
+  "q": "Przejście z jednej pozycji na dziesięć mocno zmniejsza wpływ pojedynczej firmy. Przejście z pięćdziesięciu pozycji na pięćset prawie nic nie zmienia. Dlaczego korzyść się wypłaszcza?",
+  "options": [
+   "Opłaty za każdą nową pozycję rosną i znoszą dodatkowe rozproszenie",
+   "Żaden portfel nie może mieć więcej niż około pięćdziesięciu firm",
+   "Zostaje ryzyko rynkowe, które każda pozycja niesie tak samo",
+   "Pierwsze wybrane pozycje były już najbezpieczniejsze na rynku"
+  ],
+  "explanation": "Dodawanie pozycji szybko usuwa ryzyko związane z pojedynczymi firmami, a potem zysk się wypłaszcza. Zostaje ryzyko rynkowe, wspólne dla wszystkiego naraz, i żadna liczba pozycji go nie usunie."
+ },
+ "d_risk_10": {
+  "q": "Znajomy mówi, że każda akcja, której cena zmienia się w ciągu dnia o więcej niż kilka procent, to zła akcja. Co jest nie tak z tym rozumowaniem?",
+  "options": [
+   "Ruch mierzy wielkość wahań, a nie jakość firmy",
+   "Nic, bo dobrze zarządzane firmy mają ceny, które prawie się nie ruszają",
+   "To błąd, bo mocno skaczące akcje zawsze płacą wyższe dywidendy",
+   "To błąd, bo cenę akcji ustala firma raz dziennie"
+  ],
+  "explanation": "Wielkość ruchu ceny mówi ci, jak bardzo cena się porusza, i nic więcej. Silne firmy mogą gwałtownie skakać, a słabe spokojnie dryfować, więc ruch i jakość to osobne miary."
+ },
+ "d_crypto_01": {
+  "q": "Przez pomyłkę wysyłasz krypto warte 50 NT na zły adres portfela, a sieć potwierdza przelew. Co dalej?",
+  "options": [
+   "Sieć cofnie go, jeśli nikt nie odbierze monet",
+   "Aplikacja portfela może go anulować w pierwszej godzinie",
+   "Nic go nie cofnie, bo potwierdzony przelew jest ostateczny",
+   "Giełda zwróci ci pieniądze, gdy zgłosisz pomyłkę"
+  ],
+  "explanation": "Potwierdzony przelew w blockchainie nie ma przycisku cofnij i nad siecią nie stoi żadne biuro obsługi. Sprawdzenie adresu przed wysłaniem to jedyna ochrona, jaką masz."
+ },
+ "d_crypto_02": {
+  "q": "W sobotę po południu wybucha ważna wiadomość, która dotyczy zarówno coina, który masz, jak i firmy, której akcje posiadasz. Która cena zareaguje pierwsza?",
+  "options": [
+   "Coin rusza od razu, a akcja czeka do poniedziałku",
+   "Obie ruszają razem, bo rynki czytają te same wiadomości",
+   "Akcja rusza pierwsza, bo wiadomości o firmach wycenia się szybciej",
+   "Żadna, bo rynki ignorują weekendowe wiadomości"
+  ],
+  "explanation": "Krypto handluje się każdego dnia tygodnia, więc wiadomość jest wyceniana od razu. Giełdy akcji mają godziny otwarcia, więc reakcja czeka i często pojawia się jako luka przy następnym otwarciu."
+ },
+ "d_crypto_03": {
+  "q": "Nagroda za wydobycie coina spada o połowę w momencie zapisanym w jego kodzie wiele lat wcześniej. Co tak naprawdę się wtedy zmienia?",
+  "options": [
+   "Saldo każdego posiadacza zostaje przecięte na pół przez zasady sieci",
+   "Nowe monety pojawiają się w połowie dawnego tempa, a salda zostają nietknięte",
+   "Limit całkowitej podaży zostaje obniżony do połowy",
+   "Cena automatycznie się podwaja, żeby podaż zachowała wartość"
+  ],
+  "explanation": "Halving zmienia tylko tempo tworzenia nowych monet. Monety, które ktoś już ma, zostają dokładnie takie same, a w kodzie nic nie obiecuje ruchu ceny."
+ },
+ "d_crypto_04": {
+  "q": "Masz token wydany w sieci innego blockchaina i ani trochę własnego coina tej sieci. Co się stanie, gdy spróbujesz wysłać token?",
+  "options": [
+   "Wyśle się normalnie, bo tokeny nigdy nie mają opłaty sieciowej",
+   "Wyśle się, a opłata zawsze jest pobierana z kwoty tokenów",
+   "Wyśle się tym razem, a późniejsze przelewy zaczną być płatne",
+   "Nie uda się, bo opłatę płaci się we własnym coinie sieci"
+  ],
+  "explanation": "Coin to własny pieniądz swojego blockchaina, a token jest wydany na czyimś blockchainie. Przesłanie tokena i tak kosztuje opłatę sieciową, a ta opłata jest pobierana w coinie sieci, na której działa token."
+ },
+ "d_crypto_05": {
+  "q": "Stablecoin, który ma być wart 1 NT, kosztuje 0.93 NT. Jak rozsądnie to odczytać?",
+  "options": [
+   "Jest na wyprzedaży, więc kupno to darmowe pieniądze, gdy wróci",
+   "Rynek wątpi, czy naprawdę da się go wymienić z powrotem na 1 NT",
+   "Stablecoiny wahają się mniej więcej tyle w zwykły dzień",
+   "Giełda ma błąd w wyświetlaniu, bo cena jest stała"
+  ],
+  "explanation": "Powiązanie z wartością trzyma się tylko, dopóki ludzie wierzą, że coin da się wymienić na to, co ma go zabezpieczać. Cena poniżej tej wartości to wycenione wątpliwości, a niektóre coiny straciły powiązanie i nigdy go nie odzyskały."
+ },
+ "d_crypto_06": {
+  "q": "Znajomy chce wysłać ci trochę krypto i prosi o informację z twojego portfela. Którą bezpiecznie możesz podać?",
+  "options": [
+   "Twój publiczny adres portfela, na który przychodzą środki",
+   "Twoje dwanaście tajnych słów odzyskiwania, żeby przelew doszedł",
+   "Twój klucz prywatny, żeby udowodnić, że portfel jest twój",
+   "Twój login i hasło do giełdy, żeby mógł zrobić wpłatę"
+  ],
+  "explanation": "Adres odbiorczy jest stworzony do udostępniania, choć pozwala każdemu sprawdzić saldo tego portfela. Klucz prywatny i słowa odzyskiwania kontrolują sam portfel, więc kto je ma, może go opróżnić."
+ },
+ "d_crypto_07": {
+  "q": "Dlaczego coin może w ciągu dnia skakać dużo mocniej niż akcje dużej, zyskownej firmy?",
+  "options": [
+   "Coiny zawsze kupuje się za pożyczone pieniądze, a akcji nigdy",
+   "Platformy z coinami mają większe kroki cenowe, więc każdy ruch więcej znaczy",
+   "Akcja to prawo do biznesu, którego zyski pozwalają ją wycenić",
+   "Ceny akcji są prawnie podtrzymywane, gdy spadek osiągnie ustaloną wielkość"
+  ],
+  "explanation": "Zyski, majątek i dywidendy dają kupującym akcje przybliżoną kotwicę wartości firmy. Coin nie ma zysków, na które można wskazać, więc jego cena opiera się prawie wyłącznie na tym, ile zapłaci następny kupujący."
+ },
+ "d_crypto_08": {
+  "q": "Ktoś twierdzi, że coin musi z czasem rosnąć, bo jego podaż jest na zawsze ograniczona. Gdzie jest błąd w tym rozumowaniu?",
+  "options": [
+   "Nie ma błędu, bo stała podaż wymusza wzrost ceny",
+   "Limity zawsze się później podnosi, gdy monet zaczyna brakować",
+   "Limit liczy się tylko wtedy, gdy monety się wydobywa, a nie emituje",
+   "Limit ustala podaż, ale cena potrzebuje popytu, a ten może spaść"
+  ],
+  "explanation": "Rzadkość ma znaczenie tylko wtedy, gdy ludzie naprawdę czegoś chcą. Limit usuwa jedno źródło rozwodnienia, ale nie tworzy kupujących, więc coin z malejącym popytem tanieje bez względu na swój limit."
+ },
+ "d_crypto_09": {
+  "q": "Tysiące osobnych komputerów trzymają identyczną kopię zapisu blockchaina. Co tak naprawdę daje to całe kopiowanie?",
+  "options": [
+   "Dzieli pracę, więc każdy komputer przechowuje inną część",
+   "Nie ma jednej kopii, którą można wyłączyć albo po cichu przepisać",
+   "Przechowuje kopię hasła każdego użytkownika w kilku miejscach",
+   "Pozwala jednemu właścicielowi poprawiać błędy w całej sieci"
+  ],
+  "explanation": "Wiele zgodnych kopii oznacza, że żadna pojedyncza maszyna ani firma nie ma jedynej prawdy. Przepisanie zapisu wymagałoby przekonania większości sieci do zmiany i właśnie dlatego trudno ją zaatakować."
+ },
+ "d_crypto_10": {
+  "q": "Strona nowego tokena twierdzi, że kiedykolwiek powstanie tylko milion sztuk, więc musi być rzadki. Co sprawdzić najpierw?",
+  "options": [
+   "Czy kod blokuje nowe tokeny i kto może ten kod zmienić",
+   "Czy logo tokena zgadza się z tym pokazanym na giełdzie",
+   "Czy założyciele obiecali na piśmie, że nic nie sprzedadzą",
+   "Czy token jest teraz wyceniany powyżej, czy poniżej 1 NT"
+  ],
+  "explanation": "Każdy może stworzyć token i wpisać na stronie dowolną liczbę sztuk. Wiele kontraktów tokenów pozwala temu, kto je kontroluje, później dodrukować więcej, więc deklaracja podaży jest warta tylko tyle, ile wymusza kod."
+ },
+ "d_costs_01": {
+  "q": "Kupujesz globalną akcję za 1,000 NT, a aplikacja pobiera 0.50% od transakcji, i tydzień później sprzedajesz całość. Cena się nie zmieniła. Ile w sumie kosztowały cię opłaty?",
+  "options": [
+   "5 NT, opłata dotyczy kupna, a nie sprzedaży",
+   "50 NT, bo opłata wychodzi 5% od transakcji",
+   "10 NT, jedna opłata przy wejściu i druga przy wyjściu",
+   "Nic, opłata jest pobierana tylko przy zysku"
+  ],
+  "explanation": "Opłata jest pobierana od każdej transakcji, więc przy wejściu i wyjściu płacisz ją dwa razy. Przy niezmienionej cenie wejście i od razu wyjście i tak zostawia cię 10 NT do tyłu."
+ },
+ "d_costs_02": {
+  "q": "Masz 1,000 NT do zainwestowania i wybierasz między ETF-em z opłatą 0.30% od transakcji a coinem z opłatą 0.60%. Ile kosztuje zakup w każdym przypadku?",
+  "options": [
+   "5 NT za oba, bo jedna stawka obejmuje tu każdy rynek",
+   "Nic za żaden, opłata jest pobierana tylko przy sprzedaży",
+   "6 NT za ETF i 3 NT za coina, koszyki kosztują więcej",
+   "3 NT za ETF i 6 NT za coina, podwójna stawka"
+  ],
+  "explanation": "Opłata to procent od kwoty transakcji, a stawka nie jest taka sama na każdym rynku: przy podwójnej stawce zakup coina kosztuje dwa razy więcej niż zakup ETF-u. Sprawdź stawkę na danym rynku, zanim się zdecydujesz."
+ },
+ "d_costs_03": {
+  "q": "Akcja jest notowana po 49.90 NT przy sprzedaży i 50.10 NT przy kupnie. Kupujesz 100 akcji i minutę później je sprzedajesz, bez żadnej opłaty. Na czym stoisz?",
+  "options": [
+   "Na zero, bo sama wycena wcale się nie zmieniła",
+   "20 NT na minusie, czyli różnica między dwiema cenami",
+   "20 NT na plusie, bo sprzedałeś po podanej cenie sprzedaży",
+   "2 NT na minusie, bo różnica to dwa centy na akcji"
+  ],
+  "explanation": "Kupujesz po wyższej z dwóch cen, a sprzedajesz po niższej, więc wejście i wyjście kosztuje różnicę 0.20 NT na każdej ze 100 akcji. Ta różnica to spread i kosztuje cię, mimo że nigdy nie pojawia się jako opłata."
+ },
+ "d_costs_04": {
+  "q": "Aplikacja reklamuje się hasłem „zero prowizji, handluj za darmo”. Jaka jest najbardziej prawdopodobna prawda za tym hasłem?",
+  "options": [
+   "Zarabia na różnicy między swoimi cenami kupna i sprzedaży",
+   "Obsługa transakcji nic jej nie kosztuje, więc nic nie pobiera",
+   "Transakcje naprawdę są darmowe, regulatorzy zlikwidowali opłatę",
+   "Opłaty są co kwartał zwracane na twoje konto"
+  ],
+  "explanation": "Firma, która obsługuje twoje pieniądze, musi jakoś zarabiać. Gdy prowizja wynosi zero, koszt zwykle przenosi się w mniej widoczne miejsce: na spread, przewalutowanie albo odsetki od gotówki leżącej na koncie."
+ },
+ "d_costs_05": {
+  "q": "Masz globalne akcje za 10,000 NT z opłatą 0.50% od transakcji i dwa razy w miesiącu sprzedajesz całość i od razu kupujesz z powrotem. Jeśli pakiet zostaje w okolicach 10,000 NT, ile wyniosą opłaty przez rok?",
+  "options": [
+   "Około 1,200 NT, jedno wejście i wyjście w każdym miesiącu",
+   "Około 100 NT, bo opłata jest pobierana raz w roku",
+   "Około 50 NT, czyli jednorazowo 0.50% wartości pakietu",
+   "Około 2,400 NT, blisko ćwierć wartości pakietu"
+  ],
+  "explanation": "Każde wejście i wyjście jest opłacane dwa razy, czyli mniej więcej 100 NT przy pakiecie 10,000 NT, a 24 takie obroty w roku dają około 2,400 NT. Akcje muszą zyskać mniej więcej ćwierć wartości, żebyś tylko wyszedł na zero."
+ },
+ "d_costs_06": {
+  "q": "Platforma A pobiera 0.60% od każdej transakcji i podaje jedną cenę kupującym i sprzedającym. Platforma B nie pobiera opłaty, ale jej cena kupna jest 2% wyżej niż cena sprzedaży. Która jest tańsza przy zakupie i późniejszej sprzedaży?",
+  "options": [
+   "Platforma B, bo brak opłaty znaczy, że nic nie jest potrącane",
+   "Kosztują tyle samo, jedna po prostu otwarcie nazywa opłatę",
+   "Platforma A, bo jej 1.2% za wejście i wyjście bije 2% różnicy w B",
+   "Platforma B, bo różnicę płaci się raz, a opłatę dwa razy"
+  ],
+  "explanation": "A pobiera 0.60% przy wejściu i 0.60% przy wyjściu, czyli 1.2% za całość, a przejście przez różnicę cen w B kosztuje prawie pełne 2%. Licz koszt, a nie etykietę, bo tu tańsza jest platforma, która podaje swój koszt wprost."
+ },
+ "d_costs_07": {
+  "q": "Chcesz zmniejszyć koszty handlu w przyszłym roku, a wszystko inne zostaje bez zmian. Który wybór naprawdę to robi?",
+  "options": [
+   "Częściej sprawdzać ceny, żeby trafiać w lepsze momenty",
+   "Podejmować mniej decyzji i dłużej trzymać te, które podejmiesz",
+   "Częściej niż dotąd wchodzić i wychodzić tymi samymi pieniędzmi",
+   "Dzielić każdy zakup na dziesięć mniejszych zamiast jednego"
+  ],
+  "explanation": "Opłata procentowa jest pobierana od każdej transakcji, więc to, ile płacisz, zależy od tego, jak często handlujesz, a nie od tego, jak uważnie patrzysz. Podzielenie jednego zakupu na dziesięć też nic nie zmienia, bo ta sama stawka dotyczy tej samej sumy."
+ },
+ "d_costs_08": {
+  "q": "Kupujesz w aplikacji krypto za 500 NT z opłatą 0.60% w każdą stronę. Pomijając spread, o ile musi wzrosnąć cena, żeby sprzedaż oddała ci pieniądze?",
+  "options": [
+   "O około 1.2%, co pokrywa opłatę w obie strony",
+   "O około 0.6%, bo na razie opłacono tylko kupno",
+   "Wcale, opłata jest odejmowana od ewentualnego zysku",
+   "O około 6%, czyli dziesięć razy stawka za transakcję"
+  ],
+  "explanation": "Te 0.60% jest pobierane przy wejściu i jeszcze raz przy wyjściu, więc całość kosztuje około 1.2%, zanim cena w ogóle coś zrobi. Sprzedaj poniżej tego progu i dalej jesteś do tyłu, nieważne, jak dobry wydawał się pomysł."
+ },
+ "d_costs_09": {
+  "q": "Dwie aplikacje reklamują brak prowizji od transakcji. Co porównać, żeby ustalić, która naprawdę kosztuje cię mniej?",
+  "options": [
+   "Nic, bo zero prowizji znaczy, że koszty są takie same",
+   "Różnicę między ich cenami kupna i sprzedaży oraz inne opłaty",
+   "Liczbę rynków i coinów, którymi każda pozwala handlować",
+   "Wielkość bonusu powitalnego dla nowych użytkowników"
+  ],
+  "explanation": "Hasło o zerowej prowizji nic nie mówi o różnicy między dwiema cenami, a tę różnicę płacisz przy każdej transakcji, czy ktoś ją nazywa, czy nie. Warto polować właśnie na koszt, którego nie widać."
+ },
+ "d_income_01": {
+  "q": "Dwie osoby mają akcje tej samej firmy. Jedna ma 30 akcji, druga 90. Firma ogłasza dywidendę 0.50 NT na akcję. Co trafi na ich konta?",
+  "options": [
+   "Po 15 NT, bo wypłatę dzieli się po równo",
+   "Po 45 NT, bo dywidendę płaci się na posiadacza",
+   "15 NT i 45 NT, bo płaci się od każdej posiadanej akcji",
+   "Na razie nic, dywidendy wypłaca się dopiero przy sprzedaży"
+  ],
+  "explanation": "Dywidenda to ustalona kwota na akcję, więc 30 akcji daje 15 NT, a 90 akcji daje 45 NT. Gotówka przychodzi, choć żadne z nich niczego nie sprzedaje."
+ },
+ "d_income_02": {
+  "q": "Szybko rosnąca firma programistyczna od trzech lat z rzędu ma zysk i nigdy nie wypłaciła dywidendy. Jaki jest najbardziej prawdopodobny powód?",
+  "options": [
+   "Reinwestuje zysk w firmę, żeby rosnąć szybciej",
+   "Zasady giełdy zabraniają firmom technologicznym jej wypłacać",
+   "Firma musi spłacić wszystkie długi, zanim ją wypłaci",
+   "Zyski liczą się jako prawdziwe dopiero po wypłacie dywidendy"
+  ],
+  "explanation": "Ten sam zysk można wypłacić albo włożyć z powrotem w firmę, ale nie oba naraz. Młodsze, szybciej rosnące firmy często uznają, że wydatki na rozwój zbudują więcej wartości niż wypłata."
+ },
+ "d_income_03": {
+  "q": "Firma od jedenastu lat co kwartał płaci tę samą dywidendę. Interesy idą coraz gorzej i brakuje gotówki. Co może zrobić z następną wypłatą?",
+  "options": [
+   "Nic, jedenaście lat historii prawnie blokuje wypłatę",
+   "Tylko sąd może zgodzić się na obniżkę, i to raz w roku",
+   "Musi ją wypłacić, a potem pożyczyć brakującą gotówkę",
+   "Może obniżyć wypłatę albo całkiem ją wstrzymać"
+  ],
+  "explanation": "O dywidendzie zarząd decyduje za każdym razem od nowa, więc długa historia to zwyczaj, a nigdy obietnica. Cięcia zwykle przychodzą właśnie wtedy, gdy firmy najmniej stać na wydanie gotówki."
+ },
+ "d_income_04": {
+  "q": "Przez pięć lat reinwestowałeś każdą dywidendę z jednej pozycji i nie dokładałeś nowych pieniędzy. Co tak naprawdę zmieniło się w twojej pozycji?",
+  "options": [
+   "Liczba akcji jest taka sama, każda jest warta więcej",
+   "Masz teraz więcej akcji, choć nie dokładałeś gotówki",
+   "Broker podniósł ci dywidendę na akcję",
+   "Twoje akcje mają teraz gwarantowaną wypłatę co roku"
+  ],
+  "explanation": "Reinwestowanie wydaje dochód na dodatkowe akcje, więc ich liczba rośnie bez nowych pieniędzy. Te dodatkowe akcje same potem zarabiają dywidendy."
+ },
+ "d_income_05": {
+  "q": "Dwa konta płacą po 10% rocznie od 1,000 NT. Jedno co roku wypłaca ci odsetki, drugie zostawia je na saldzie. Które po dziesięciu latach ma w sumie więcej pieniędzy?",
+  "options": [
+   "To, które wypłaca, bo gotówka w ręku unika ryzyka",
+   "Żadne, oba liczą 10% od tego samego startowego 1,000 NT",
+   "To, które wypłaca, bo saldo pozostaje stabilne",
+   "To, które zostawia odsetki, bo wtedy odsetki zarabiają odsetki"
+  ],
+  "explanation": "Przy wypłacaniu kończysz z saldem 1,000 NT plus dziesięcioma wypłatami po 100 NT, czyli 2,000 NT. Przy zostawianiu odsetki z każdego roku dołączają do salda i same zarabiają odsetki, co daje około 2,594 NT."
+ },
+ "d_income_06": {
+  "q": "Dwoje znajomych wpłaca w sumie po 12,000 NT do tego samego funduszu, który średnio daje 8% rocznie, a cały dochód zostaje w środku. Jedno wpłaca 1,000 NT rocznie w latach 1 do 12, a potem przestaje. Drugie wpłaca 1,000 NT rocznie w latach 13 do 24. Oboje zostawiają wszystko do roku 40. Kto skończy z większą kwotą?",
+  "options": [
+   "Ten, kto wpłacał wcześnie, mniej więcej dwa i pół raza więcej",
+   "Ten, kto wpłacał później, bo świeże pieniądze rosną najszybciej",
+   "Skończą na równi, oboje wpłacili w sumie 12,000 NT",
+   "Ten, kto wpłacał wcześnie, ale tylko o kilkaset NT"
+  ],
+  "explanation": "Oboje wpłacili 12,000 NT, ale każda wpłata wczesnego inwestora leżała w funduszu dwanaście lat dłużej, a dwanaście lat przy 8% mnoży to, co tam jest, mniej więcej dwa i pół raza. To, kiedy pieniądze wchodzą, może znaczyć więcej niż to, ile ich wchodzi."
+ },
+ "d_income_07": {
+  "q": "Akcja kosztuje 50 NT i za chwilę wypłaci dywidendę 1 NT. Pierwszego dnia, gdy akcją handluje się już bez prawa do tej wypłaty, co zwykle dzieje się z jej ceną?",
+  "options": [
+   "Rośnie o około 1 NT, bo wypłata dowodzi zysków",
+   "Spada o około 1 NT, bo ta gotówka już wyszła z firmy",
+   "Jest zamrożona na cały dzień, gdy trwa wypłata",
+   "Waha się dwa razy mocniej niż zwykle w obie strony"
+  ],
+  "explanation": "Ten pierwszy dzień to tak zwany dzień ex-dywidenda i kto kupi od tego momentu, nie dostanie wypłaty. Gotówka wychodzi z firmy, więc akcja jest warta mniej więcej o dywidendę mniej niż dzień wcześniej."
+ },
+ "d_income_08": {
+  "q": "Akcja kosztowała 40 NT i płaciła 2 NT rocznie, czyli stopa dywidendy 5%. Złe wieści obniżają cenę o połowę, do 20 NT, a dywidenda się nie zmienia. Ile wynosi teraz stopa dywidendy?",
+  "options": [
+   "2.5%, bo stopa spada razem z ceną akcji",
+   "5%, bo stopa jest ustalona w chwili zakupu",
+   "10%, bo ta sama wypłata kosztuje teraz o połowę mniej",
+   "0%, bo spadek ceny anuluje następną wypłatę"
+  ],
+  "explanation": "Stopa dywidendy to roczna dywidenda podzielona przez obecną cenę, więc 2 NT przy akcji za 20 NT to 10%. Stopa, która skacze tylko dlatego, że cena się załamała, często jest ostrzeżeniem, że sama wypłata jest zagrożona."
+ },
+ "d_income_09": {
+  "q": "Znajomy mówi, że nie ma sensu wkładać teraz 20 NT na oprocentowane konto, bo 20 NT to za mało, żeby miało znaczenie, i zacznie porządnie za dziesięć lat. Dlaczego to słabe rozumowanie?",
+  "options": [
+   "Małe kwoty dostają wyższe oprocentowanie niż duże",
+   "Kwoty poniżej 1,000 NT nie są narażone na spadki rynku",
+   "Późniejszy start oznacza podatek od całego końcowego salda",
+   "Dziesięciu lat wzrostu nie da się później odkupić"
+  ],
+  "explanation": "Większą wpłatę można znaleźć później, ale brakujących lat już nie. Procent składany płaci za czas, przez który pieniądze są zainwestowane, i dlatego mały wczesny start jest wart więcej, niż się wydaje."
+ },
+ "d_orders_01": {
+  "q": "Klikasz Kup przy akcji pokazującej 42.10 NT, a aplikacja potwierdza realizację po 42.16 NT. Jakie jest najbardziej prawdopodobne wyjaśnienie?",
+  "options": [
+   "Zlecenie rynkowe zawsze realizuje się powyżej ceny na ekranie.",
+   "Twoje zlecenie bez pytania zamieniono na zlecenie z limitem.",
+   "Zlecenie rynkowe realizuje się po cenie, jaką akurat oferuje rynek.",
+   "Ceny w aplikacjach są zawsze trochę niższe od prawdziwych."
+  ],
+  "explanation": "Zlecenie rynkowe daje pewność realizacji, a nie pewność ceny. Liczba na ekranie to cena ostatniej transakcji, a gdy twoje zlecenie dotrze na rynek, dostajesz to, co naprawdę jest wtedy w ofercie."
+ },
+ "d_orders_02": {
+  "q": "W poniedziałek ustawiasz zlecenie kupna z limitem 30 NT. Przez cały tydzień najniższa cena akcji to 31.20 NT. Co to zlecenie kupiło ci do piątku?",
+  "options": [
+   "Nic, bo zlecenie wciąż czeka na 30 NT.",
+   "Akcje po 31.20 NT jako najbliższej dostępnej cenie.",
+   "Połowę akcji, bo cena była o kilka NT od limitu.",
+   "Akcje, bo niezrealizowane zlecenia z limitem realizują się na zamknięciu."
+  ],
+  "explanation": "Zlecenie z limitem podaje najgorszą cenę, jaką zaakceptujesz, i czeka. Za tę kontrolę płacisz realną szansą, że transakcja w ogóle nie dojdzie do skutku."
+ },
+ "d_orders_03": {
+  "q": "Masz akcję notowaną po 60 NT i próbujesz ustawić stop-loss na 75 NT. Aplikacja odrzuca zlecenie. Dlaczego słusznie?",
+  "options": [
+   "Zlecenia stop-loss są dozwolone tylko dla akcji droższych niż 100 NT.",
+   "Giełda nigdy nie przyjmuje zlecenia z ceną powyżej rynku.",
+   "Stop-loss można ustawić tylko w dniu zakupu akcji.",
+   "Warunek jest już spełniony, więc sprzedałby po dzisiejszej cenie."
+  ],
+  "explanation": "Stop-loss uruchamia się, gdy cena spadnie do twojego poziomu, więc ten poziom musi leżeć poniżej obecnej ceny. Ustawiony wyżej spełnia warunek w chwili ustawienia, czyli jest zwykłą sprzedażą, a nie siatką bezpieczeństwa."
+ },
+ "d_orders_04": {
+  "q": "Składasz zlecenie sprzedaży z limitem, zamykasz aplikację i przez cały dzień nie dotykasz telefonu. Co dzieje się z tym zleceniem?",
+  "options": [
+   "Czeka wstrzymane, aż znów otworzysz aplikację i je potwierdzisz.",
+   "Czeka na rynku i może się zrealizować, gdy cię nie ma.",
+   "Zostaje usunięte, gdy tylko telefon straci połączenie.",
+   "Jest sprawdzane tylko raz, na początku sesji."
+  ],
+  "explanation": "Zlecenie oczekujące to polecenie zostawione u brokera, a nie coś, czego pilnuje twój telefon. Po przyjęciu działa przez cały dzień handlu, czy patrzysz, czy nie."
+ },
+ "d_orders_05": {
+  "q": "Giełda zakończyła już dzień handlu, a ty o 21:00 składasz zlecenie rynkowe kupna. Co dalej?",
+  "options": [
+   "Realizuje się od razu po cenie z chwili zamknięcia rynku.",
+   "Realizuje się po średniej z cen transakcji z tego dnia.",
+   "Czeka i zostanie obsłużone przy następnym otwarciu giełdy.",
+   "Realizuje się w nocy, bo komputery łączące zlecenia nigdy nie stają."
+  ],
+  "explanation": "Każda transakcja potrzebuje kogoś po drugiej stronie, a gdy giełda jest zamknięta, nikogo tam nie ma. Zlecenia złożone poza godzinami czekają na następną sesję, a cena otwarcia może być daleko od ostatniej, którą widziałeś."
+ },
+ "d_orders_06": {
+  "q": "Twój znajomy z Kapsztadu chce kupić akcję notowaną w Nowym Jorku w chwili otwarcia. Dlaczego otwarcie w Nowym Jorku wypada u niego po południu?",
+  "options": [
+   "Giełdy otwierają się według lokalnego czasu, a RPA jest kilka godzin do przodu.",
+   "Giełdy działają na zmianę, więc otwarta jest zawsze tylko jedna.",
+   "Nowy Jork otwiera się później, żeby traderzy z Europy mogli skończyć.",
+   "Godziny otwarcia ustala kraj, który ma najwięcej akcji."
+  ],
+  "explanation": "Giełda działa w zwykłych godzinach pracy swojego miasta. Zegar w RPA jest kilka godzin przed nowojorskim, więc nowojorski poranek przypada na południowoafrykańskie popołudnie."
+ },
+ "d_orders_07": {
+  "q": "Po co giełda ma ustalone godziny otwarcia i zamknięcia, zamiast działać bez przerwy?",
+  "options": [
+   "Żeby ceny akcji miały w nocy czas odbić się po złych wieściach.",
+   "Bo prawo zabrania handlu akcjami po zmroku.",
+   "Żeby firmy mogły poprawiać cenę swoich akcji, gdy nikt nie patrzy.",
+   "Ustalone godziny zbierają kupujących i sprzedających w tym samym czasie."
+  ],
+  "explanation": "Zebranie zleceń wszystkich w jednym oknie czasowym oznacza, że więcej kupujących i sprzedających jest obecnych naraz, więc zlecenia łatwiej się łączą, a cena jest bardziej wiarygodna. Godziny zamknięcia dają też giełdom i brokerom czas na rozliczenie transakcji z danego dnia."
+ },
+ "d_orders_08": {
+  "q": "Szokujący komunikat sprawia, że twoja akcja szybko leci w dół. Twój stop-loss na 40 NT się uruchamia, a sprzedaż realizuje się po 37.30 NT. Co się stało?",
+  "options": [
+   "Broker popełnił błąd i jest ci winien różnicę 2.70 NT.",
+   "Stop wyznaczył moment, a sprzedaż poszła tam, gdzie byli kupujący.",
+   "Stop-loss zawiódł, więc trzeba go ustawić niżej.",
+   "Zlecenia stop-loss zawsze realizują się kilka NT poniżej twojego poziomu."
+  ],
+  "explanation": "Stop-loss mówi: wychodź, a nie: wychodź dokładnie po tej cenie. Gdy cena szybko spada, na twoim poziomie może nie być już kupującego, więc sprzedaż przechodzi po najlepszej cenie, jaka faktycznie jest dostępna."
+ },
+ "d_orders_09": {
+  "q": "Akcja zamyka się w piątek na 52 NT, a twój stop-loss stoi na 48 NT. W sobotę wychodzą złe wieści. Co ten stop-loss może zrobić przez weekend?",
+  "options": [
+   "Nic, bo gdy giełda jest zamknięta, nie ma handlu.",
+   "Sprzedać dokładnie po 48 NT, gdy tylko wiadomość stanie się publiczna.",
+   "Sam się anulować, gdy wiadomość zostanie uznana za dość złą.",
+   "Sprzedać po piątkowej cenie zamknięcia 52 NT, żeby cię chronić."
+  ],
+  "explanation": "Zlecenie można wykonać tylko wtedy, gdy jego rynek działa. Wiadomości z czasu zamknięcia pojawiają się w pierwszych cenach następnej sesji, które mogą już być dużo poniżej twojego poziomu."
+ },
+ "d_orders_10": {
+  "q": "Zostawiasz na noc zlecenie kupna z limitem 50 NT. Następnego ranka akcja otwiera się na 47 NT. Jakiej ceny się spodziewać?",
+  "options": [
+   "Dokładnie 50 NT, bo tę liczbę wpisałeś.",
+   "Środka, czyli 48.50 NT, w połowie między dwiema cenami.",
+   "Około 47 NT, bo limit realizuje się po twojej cenie lub lepszej.",
+   "Żadnej, bo luka w nocy anuluje zlecenie."
+  ],
+  "explanation": "Zlecenie z limitem ustala najgorszą cenę, jaką zaakceptujesz, a nie stałą cenę. Jeśli rynek otworzy się poniżej twojego limitu kupna, zlecenie może zrealizować się po lepszej cenie, którą rynek naprawdę oferuje."
+ },
+ "d_mindset_01": {
+  "q": "W poniedziałek twój portfel zyskuje 200 NT. We wtorek traci 200 NT, więc jesteś tam, gdzie zacząłeś. Wtorkowy spadek zabolał cię dużo bardziej, niż ucieszył cię poniedziałkowy wzrost. Co to ci mówi?",
+  "options": [
+   "Strata zwykle odczuwa się mocniej niż zysk tej samej wielkości",
+   "Twój portfel jest wart mniej niż w poniedziałek rano",
+   "Wtorkowa cena była dokładniejsza niż poniedziałkowa",
+   "Zysk i strata tej samej wielkości znoszą się emocjonalnie"
+  ],
+  "explanation": "Większość ludzi czuje stratę mocniej niż zysk tej samej wielkości, nawet gdy matematyka jest identyczna. Zauważenie tej różnicy pomaga dostrzec, kiedy do działania pcha cię uczucie, a nie liczba."
+ },
+ "d_mindset_02": {
+  "q": "Masz dwie akcje. Jedna jest 40 NT na plusie, druga 40 NT na minusie, potrzebujesz gotówki, więc jedna musi pójść. Większość ludzi w tej sytuacji sprzedaje tę zyskowną. Dlaczego?",
+  "options": [
+   "Akcja, która wzrosła, nie może spaść tam, gdzie zaczęła",
+   "Sprzedaż tej stratnej sprawiłaby, że strata wydałaby się ostateczna",
+   "Spadająca akcja zawsze odbije, jeśli się przeczeka",
+   "Brokerzy pobierają karę za sprzedaż ze stratą"
+  ],
+  "explanation": "Dopóki spadająca akcja jest w portfelu, strata zostaje na papierze i wydaje się nierozstrzygnięta, więc ludzie unikają jej zamknięcia. To, co zostawiasz, powinno zależeć od tego, ile każda akcja jest warta od teraz, a nie od tego, która sprzedaż bardziej zaboli."
+ },
+ "d_mindset_03": {
+  "q": "Akcja skacze o 25% w jedno przedpołudnie po dobrych wynikach, a ty od razu kupujesz, bo leci w górę. Co tak naprawdę zrobiłeś?",
+  "options": [
+   "Zapewniłeś sobie ten wzrost o 25%",
+   "Zagwarantowałeś, że cena dalej będzie rosła",
+   "Zapłaciłeś cenę, która już uwzględnia dobre wieści",
+   "Kupiłeś, zanim rynek zdążył zareagować na wieści"
+  ],
+  "explanation": "Wzrost nastąpił przed twoim zleceniem, więc masz akcję po nowej, wyższej cenie, a nie po starej. Ruch, za którym goniłeś, należy do tych, którzy już ją mieli."
+ },
+ "d_mindset_04": {
+  "q": "Konto z ogromną liczbą obserwujących publikuje, że malutka firma zaraz wystrzeli, i dodaje zrzut ekranu swojego zysku. Na co najważniejsze zwrócić uwagę?",
+  "options": [
+   "Zrzut ekranu z zyskiem dowodzi, że rada jest trafna",
+   "Duża liczba obserwujących oznacza, że rada została sprawdzona",
+   "Darmowy post znaczy, że autor niczego od ciebie nie chce",
+   "Autor zyskuje, gdy kupisz, a straty nie trafiają do postów"
+  ],
+  "explanation": "Każdy, kto już ma akcję, zyskuje, gdy inni się na nią rzucają, a nikt nie publikuje zrzutów ekranu z transakcji, które poszły źle. Traktuj taką radę jak reklamę, dopóki sam nie sprawdzisz firmy."
+ },
+ "d_mindset_05": {
+  "q": "Przed zakupem zapisałeś cenę, po której sprzedasz, jeśli akcja spadnie. Cena do niej dochodzi, a ty jesteś pewien, że odbije. Po co zapisano tę liczbę z góry?",
+  "options": [
+   "Wybrałeś ją spokojnie, zanim strach i nadzieja zaczęły cię szarpać",
+   "Zapisanie ceny w notatkach zobowiązuje do niej brokera",
+   "Zapisanie poziomu nie pozwala cenie spaść poniżej niego",
+   "Zapisane poziomy to te, które rynek zwykle szanuje"
+  ],
+  "explanation": "Chodzi o to, żeby spokojna wersja ciebie ustaliła zasadę, a zdenerwowana tylko jej przestrzegała. Przesuwanie poziomu, gdy cena spada, to dokładnie ta decyzja, przed którą plan miał chronić."
+ },
+ "d_mindset_06": {
+  "q": "Po zakupie akcji szukasz wiadomości o niej, czytasz trzy posty, że wzrośnie, i pomijasz długi raport, który twierdzi coś przeciwnego. Co jest nie tak z takim researchem?",
+  "options": [
+   "Czytanie większej liczby opinii zawsze poprawia decyzję",
+   "Zbierałeś przytakiwanie, zamiast sprawdzić pomysł",
+   "Trzy źródła to minimum dla każdej decyzji",
+   "Długie raporty są mniej wiarygodne niż krótkie posty"
+  ],
+  "explanation": "Zbieranie tylko opinii zgodnych z twoją wygląda jak research, ale nie może zmienić twojego zdania, a właśnie po to jest research. Przydatniej jest poszukać najmocniejszego argumentu przeciwko sobie i sprawdzić, czy twój pomysł go przetrwa."
+ },
+ "d_mindset_07": {
+  "q": "Twój portfel spadł i postanawiasz poczekać i zobaczyć, zamiast cokolwiek kupować lub sprzedawać. Które zdanie o tym wyborze jest prawdziwe?",
+  "options": [
+   "Czekanie oznacza, że nie zająłeś żadnej pozycji",
+   "Czekanie usuwa ryzyko, dopóki znów nie zaczniesz działać",
+   "Trzymanie to wybór, żeby zostać zainwestowanym po dzisiejszej cenie",
+   "Czekanie wstrzymuje zarówno dalsze zyski, jak i dalsze straty"
+  ],
+  "explanation": "Wybór trzymania to to samo co ponowny zakup pozycji po dzisiejszej cenie. Nic nie jest wstrzymane: twoje pieniądze są w pełni wystawione na to, co stanie się dalej, więc nicnierobienie to decyzja jak każda inna."
+ },
+ "d_mindset_08": {
+  "q": "Przez godzinę obserwujesz rynek i nic nie pasuje do twojego planu, ale czujesz, że powinieneś coś kupić lub sprzedać, skoro już otworzyłeś aplikację. Jaki jest najmocniejszy powód, żeby nic nie robić?",
+  "options": [
+   "Po pierwszej godzinie rynek przestaje przyjmować zlecenia",
+   "Transakcje później w ciągu dnia zawsze kosztują więcej",
+   "Ceny ruszają się dopiero pod koniec dnia handlu",
+   "Transakcja dla zaspokojenia chęci nie jest w twoim planie"
+  ],
+  "explanation": "Brak transakcji to całkowicie poprawny wynik i jedyny słuszny, gdy nic nie spełnia twoich zasad. Handlowanie, bo czujesz, że wypada, to sposób, w jaki plan po cichu zostaje zastąpiony nastrojem."
+ },
+ "d_mindset_09": {
+  "q": "Pozycja kupiona za 100 NT jest teraz warta 50 NT. Znajomy mówi, że wystarczy jej wzrost o 50%, żeby wyjść na zero. Jaki wzrost jest naprawdę potrzebny?",
+  "options": [
+   "50%",
+   "75%",
+   "100%",
+   "200%"
+  ],
+  "explanation": "Spadek ze 100 NT do 50 NT to spadek o 50%, ale powrót z 50 NT do 100 NT to wzrost o 100%. Odrobienie straty zawsze wymaga większego procentu niż ten, który ją spowodował, i dlatego unikanie dużej straty jest ważniejsze niż jej odrabianie."
+ },
+ "d_scams_01": {
+  "q": "Post na czacie grupowym mówi: zamień 500 NT w 5,000 NT do piątku, gwarantowane, zero ryzyka. Jaki jest największy problem z tą ofertą?",
+  "options": [
+   "Czas jest krótki, więc opłaty zjadłyby zyski",
+   "Piątek to spokojny dzień handlu, więc zyski bywają mniejsze",
+   "Nikt nie może zagwarantować zysku, a większe zyski to ryzyko",
+   "Kwota startowa jest za mała, żeby tak urosnąć"
+  ],
+  "explanation": "Zysk i ryzyko chodzą w parze, więc dużego zysku bez żadnego ryzyka nikt nie może uczciwie sprzedać. Słowo gwarantowane to ostrzeżenie, a nie uspokojenie."
+ },
+ "d_scams_02": {
+  "q": "Kanał na czacie każe swoim 2,000 członkom kupić ten sam malutki coin punktualnie o 9 wieczorem, żeby cena podskoczyła. Kto najprawdopodobniej zgarnie pieniądze?",
+  "options": [
+   "Organizatorzy, którzy sprzedają w falę zakupów, którą sami wywołali",
+   "Wszyscy po równo, bo cena rośnie każdemu posiadaczowi",
+   "Ostatni kupujący, bo rozpęd utrzymuje wysokie ceny",
+   "Nikt, bo skoordynowane zakupy nie mogą ruszyć ceny"
+  ],
+  "explanation": "To pump and dump. Ludzie, którzy zorganizowali zakupy, już mają coina i sprzedają go w ten pęd, więc ten, kto kupił w czasie skoku, zostaje z nim, gdy cena leci w dół."
+ },
+ "d_scams_03": {
+  "q": "Twórca z dużą liczbą obserwujących przez tydzień codziennie wrzuca posty o tym samym zupełnie nowym coinie i mówi, że zaraz wystrzeli. Co jest najważniejsze, zanim potraktujesz to poważnie?",
+  "options": [
+   "Ilu obserwujących twórca zyskał w tym miesiącu",
+   "Czy coin rósł już pięć dni z rzędu",
+   "Jak pewnie i szczegółowo twórca brzmi na wideo",
+   "Czy zapłacono mu za post albo czy kupił wcześnie"
+  ],
+  "explanation": "Ktoś, komu zapłacono za promowanie coina albo kto już ma go dużo, zarabia w chwili, gdy ty kupujesz. To sprawia, że post jest reklamą, a reklama to nie porada."
+ },
+ "d_scams_04": {
+  "q": "Konto podszywające się pod nazwisko znanej osoby odpowiada pod jej postem: wyślij 100 NT na ten adres, a od razu odeślemy 200 NT, tylko dla pierwszych 500 osób. Dlaczego to nigdy nie może zadziałać?",
+  "options": [
+   "Bo opłata sieciowa zjadłaby zysk",
+   "Bo płatność idzie w jedną stronę i nic nie wraca",
+   "Bo rozdawnictwa trzeba rejestrować na giełdzie",
+   "Bo od wszystkiego, co odeślą, musiałbyś zapłacić podatek"
+  ],
+  "explanation": "To konto to kopia znanego nazwiska, a pieniądze wysłane obcej osobie, która obiecała je podwoić, po prostu u niej zostają. Prawdziwe rozdawnictwo nigdy nie każe ci najpierw płacić."
+ },
+ "d_scams_05": {
+  "q": "Mail rzekomo od zespołu bezpieczeństwa aplikacji mówi, że twoje konto zostało zaatakowane, i prosi o odesłanie hasła, żeby mogli je zablokować. Co robisz?",
+  "options": [
+   "Odsyłasz hasło, a zaraz potem je zmieniasz",
+   "Odsyłasz tylko połowę, żeby nie dało się jej użyć samej",
+   "Nigdy go nie wysyłasz, prawdziwy zespół zablokuje konto bez niego",
+   "Wysyłasz je tylko, jeśli adres nadawcy wygląda w miarę dobrze"
+  ],
+  "explanation": "Prawdziwy zespół bezpieczeństwa może zablokować lub zresetować konto po swojej stronie, więc prośba o hasło to atak, a nie ratunek. Nazwy i adresy nadawców łatwo podrobić, więc sam otwórz aplikację i tam zmień hasło."
+ },
+ "d_scams_06": {
+  "q": "Obca osoba przysyła ci ofertę i dodaje, że okazja zniknie za dziesięć minut i na razie nie wolno nikomu o niej mówić. Dlaczego oszuści dodają taki termin?",
+  "options": [
+   "Żebyś tego nie sprawdził ani nikogo nie zapytał, zanim zadziałasz",
+   "Bo dobre okazje naprawdę wygasają w ciągu minut",
+   "Bo systemy handlowe wyłączają się co wieczór o stałych porach",
+   "Żeby każdy zaproszony miał uczciwą i równą szansę"
+  ],
+  "explanation": "Termin ma zabrać ci czas na myślenie, a tajemnica ma zabrać ci drugą opinię. Presja na szybkie działanie sama w sobie jest sygnałem ostrzegawczym."
+ },
+ "d_scams_07": {
+  "q": "Coinem zwykle handluje się za kilkaset NT dziennie. Jednego wieczoru grupa z czatu rzuca się na niego naraz, cena rośnie o 400% w godzinę, a do północy oddaje cały wzrost. Co najlepiej wyjaśnia ten kształt?",
+  "options": [
+   "Projekt wypuścił produkt, a potem go wycofał",
+   "Duża giełda dodała coina, a potem go usunęła",
+   "Opłaty za handel coinem mocno wzrosły, a potem spadły",
+   "Rynek jest płytki, więc fala zakupów mocno go poruszyła"
+  ],
+  "explanation": "Gdy czymś handluje bardzo mało osób, krótka fala zakupów mocno przesuwa cenę, bo prawie nie ma sprzedających, którzy by ją przyjęli. Gdy fala się kończy, a pierwsi posiadacze sprzedają, nic już nie podtrzymuje ceny i ta spada z powrotem."
+ },
+ "d_scams_08": {
+  "q": "Widzisz dwie reklamy inwestycji. Który szczegół wskazuje na jawne oszustwo, a nie na zwykłą ryzykowną inwestycję?",
+  "options": [
+   "Reklama ostrzega, że wartość może spaść, a nie tylko wzrosnąć",
+   "Reklama obiecuje stały zysk 3% co tydzień",
+   "Firma nie wypłaciła dywidendy przez ostatnie pięć lat",
+   "Cena akcji mocno się zmieniła w ostatnim miesiącu"
+  ],
+  "explanation": "Ryzykowne i nieuczciwe to nie to samo, a uczciwa reklama przyznaje, że wartość może spaść. Nic prawdziwego nie płaci stałego zysku co tydzień bez względu na rynek, więc wypłacane pieniądze pochodzą z wpłat innych ludzi, a nie z zysków."
+ },
+ "d_scams_09": {
+  "q": "Znajomy przesyła link z darmowymi coinami, a strona wygląda dokładnie jak aplikacja, której używasz, i prosi o zalogowanie się, żeby je odebrać. Co to jest?",
+  "options": [
+   "Strona polecająca, która potrzebuje logowania, żeby ci je przypisać",
+   "Zapisana kopia aplikacji, więc można się normalnie zalogować",
+   "Wczesna wersja testowa aplikacji, warto zajrzeć przed innymi",
+   "Kopia zrobiona, żeby przechwycić dane logowania, które wpiszesz"
+  ],
+  "explanation": "Strona, która udaje aplikację i prosi o logowanie, to phishing, a jedną złą literę w adresie łatwo przeoczyć. Otwórz aplikację, którą już masz, zamiast klikać w link, który ktoś ci wysłał."
+ },
+ "d_basics_11": {
+  "q": "Firma, której akcje masz, odkupuje część własnych akcji i je umarza. Ty nie sprzedajesz żadnej ze swoich. Co dzieje się z twoim kawałkiem firmy?",
+  "options": [
+   "Rośnie, bo teraz mniej akcji dzieli tę samą firmę",
+   "Maleje, bo firma wydała własną gotówkę",
+   "Zostaje dokładnie taki sam, bo nic nie sprzedałeś",
+   "Też zostaje umorzony razem z odkupionymi akcjami"
+  ],
+  "explanation": "Umorzenie akcji dzieli ten sam biznes na mniejszą ich liczbę, więc każda pozostała akcja to większy kawałek. Masz tyle samo akcji, ale większy procent firmy."
+ },
+ "d_basics_12": {
+  "q": "Czym jest indeks, na przykład JSE Top 40?",
+  "options": [
+   "Firmą, do której należy czterdzieści największych spółek giełdy",
+   "Funduszem prowadzonym przez państwo dla ochrony oszczędności",
+   "Miarą, która śledzi ceny ustalonej grupy akcji",
+   "Listą czterdziestu najbezpieczniejszych akcji na ten rok"
+  ],
+  "explanation": "Indeks to tablica wyników: łączy ceny określonej grupy akcji, tutaj 40 największych na JSE, w jedną liczbę. Samego indeksu nie da się kupić, choć istnieją fundusze, które go kopiują."
+ },
+ "d_basics_13": {
+  "q": "ETF ma 100 firm podobnej wielkości. Jedna z nich ma fatalny rok i traci połowę wartości, a reszta prawie się nie rusza. Co mniej więcej dzieje się z ETF-em?",
+  "options": [
+   "Spada trochę, bo ta firma to mały kawałek",
+   "Też traci połowę, bo jedna z jego pozycji straciła połowę",
+   "Zostaje zamknięty i oddaje wszystkim pieniądze",
+   "Stoi w miejscu, bo ETF-y są chronione przed stratami"
+  ],
+  "explanation": "ETF rozkłada twoje pieniądze na wszystko, co ma. Jeśli jedna ze stu podobnych pozycji traci połowę, fundusz spada o mniej więcej pół procenta, a nie o połowę."
+ },
+ "d_basics_14": {
+  "q": "Zyski firmy w tym roku mocno rosną, a mimo to cena jej akcji spada po publikacji wyników. Które wyjaśnienie jest najbardziej prawdopodobne?",
+  "options": [
+   "Wyższe zyski z zasady ciągną ceny akcji w dół",
+   "Giełda obniża ceny po wyjątkowo dobrych wynikach",
+   "Wysokie zyski zmuszają firmę do wstrzymania dywidend",
+   "Inwestorzy liczyli na jeszcze większy wzrost niż ten"
+  ],
+  "explanation": "Ceny ruszają się przez zaskoczenie, a nie przez same wiadomości. Jeśli kupujący już wycenili większy wzrost, wyniki dobre, ale poniżej nadziei, wciąż mogą zepchnąć cenę w dół."
+ },
+ "d_basics_15": {
+  "q": "Co znaczy, że firma jest notowana?",
+  "options": [
+   "Państwo uznało ją za bezpieczną inwestycję",
+   "Jest na liście firm, które wypłacają dywidendy",
+   "Jej akcje można kupować i sprzedawać na giełdzie",
+   "Zatrudnia ponad tysiąc osób"
+  ],
+  "explanation": "Notowana firma ma akcje dopuszczone do obrotu na giełdzie, więc każdy z kontem do handlu może je kupić lub sprzedać. To, że jest notowana, nic nie mówi o tym, czy to dobra inwestycja."
+ },
+ "d_basics_16": {
+  "q": "Twoje akcje kosztują 18 NT. Większy konkurent zgadza się kupić całą firmę za 25 NT za akcję w gotówce. Co zwykle dzieje się z twoim pakietem?",
+  "options": [
+   "Dostajesz 25 NT za każdą akcję, gdy transakcja się zamknie",
+   "Dostajesz akcje konkurenta po starej cenie 18 NT",
+   "Twoje akcje zostają umorzone i nic nie dostajesz",
+   "Musisz sprzedać przed transakcją, inaczej stracisz dodatkowe 7 NT"
+  ],
+  "explanation": "Przy przejęciu za gotówkę kupujący płaci każdemu akcjonariuszowi uzgodnioną cenę za akcję, gdy transakcja się zamknie. Dlatego akcja często podskakuje w stronę ceny z oferty, gdy tylko ogłoszono propozycję kupna."
+ },
+ "d_basics_17": {
+  "q": "Dwie akcje wzrosły w tym roku o 10%. Jedna firma sprzedaje towary za 1 miliard NT rocznie, druga nie ma jeszcze sprzedaży. Co mówi ci te same 10%?",
+  "options": [
+   "Że to równie dobre firmy z równą przyszłością",
+   "Że ta bez sprzedaży podjęła mniejsze ryzyko",
+   "Że większa firma wzrośnie o kolejne 10% w przyszłym roku",
+   "Jak zmieniały się ich ceny, a nie jak radziły sobie firmy"
+  ],
+  "explanation": "Zmiana ceny zapisuje to, ile zapłacili kupujący, a nie wyrok w sprawie firmy. Dwie bardzo różne firmy mogą mieć ten sam wynik z zupełnie różnych powodów."
+ },
+ "d_basics_18": {
+  "q": "Firma ma 10 milionów wyemitowanych akcji, każda po 15 NT. Ile wynosi całkowita wartość rynkowa firmy?",
+  "options": [
+   "15 milionów NT",
+   "25 milionów NT",
+   "150 milionów NT",
+   "1.5 miliarda NT"
+  ],
+  "explanation": "Wartość rynkowa, czyli kapitalizacja rynkowa, to cena akcji pomnożona przez liczbę akcji: 15 NT razy 10 milionów akcji to 150 milionów NT."
+ },
+ "d_basics_19": {
+  "q": "Co ludzie mają na myśli, mówiąc o rynku byka?",
+  "options": [
+   "Rynek, na którym kupuje się i sprzedaje firmy rolnicze",
+   "Jeden dzień, w którym ceny spadają o ponad 10%",
+   "Rynek, który kilku dużych inwestorów może kontrolować",
+   "Długi okres, w którym ceny ogólnie rosną"
+  ],
+  "explanation": "Rynek byka (hossa) to długi okres rosnących cen, a rynek niedźwiedzia (bessa) to długi spadek, często liczony jako 20% lub więcej od niedawnego szczytu. Żadna z tych nazw nie mówi, co stanie się dalej."
+ },
+ "d_basics_20": {
+  "q": "Znajomy mówi, że akcja, która spadła z 90 NT do 30 NT, musi być teraz tania. Czego brakuje w tym rozumowaniu?",
+  "options": [
+   "Czy firma jest warta więcej, czy mniej niż 30 NT na akcję",
+   "Czy akcja kiedykolwiek wcześniej była powyżej 90 NT",
+   "Czy spadek był w dzień roboczy, czy w weekend",
+   "Czy akcja jest notowana na więcej niż jednej giełdzie"
+  ],
+  "explanation": "Niższa cena to nie to samo co dobra okazja. Jeśli perspektywy firmy spadły jeszcze bardziej niż jej cena, 30 NT wciąż może być drogo; liczy się to, ile firma jest warta."
+ },
+ "d_charts_11": {
+  "q": "Wykres liniowy łączy po jednej cenie z każdego dnia. Której ceny zwykle używa?",
+  "options": [
+   "Najwyższej ceny osiągniętej tego dnia",
+   "Ceny zamknięcia z każdego dnia",
+   "Ceny otwarcia z każdego dnia",
+   "Średniej ceny z całego tygodnia"
+  ],
+  "explanation": "Większość wykresów liniowych zaznacza cenę zamknięcia każdego dnia i łączy kropki. To ukrywa, jak daleko cena wędrowała w ciągu dnia, a to właśnie pokazują świece."
+ },
+ "d_charts_12": {
+  "q": "Oś cen na wykresie biegnie od 98 NT do 102 NT, więc mały ruch wypełnia cały ekran. Dlaczego warto sprawdzić oś, zanim zareagujesz?",
+  "options": [
+   "Wąska oś sprawia, że wahanie o 2% wygląda jak krach",
+   "Oś pokazuje cenę, jakiej firma oczekuje w przyszłym roku",
+   "Wąska oś oznacza, że obrót akcją zawieszono",
+   "Firma ustawia oś tak, żeby jej akcja lepiej wyglądała"
+  ],
+  "explanation": "Aplikacje z wykresami przybliżają oś do danych, więc ten sam mały ruch może wyglądać dramatycznie albo płasko. Czytaj liczby na osi, a nie nachylenie na ekranie."
+ },
+ "d_charts_13": {
+  "q": "Akcja rośnie z 10 NT do 20 NT, a potem z 20 NT do 30 NT. Który wzrost był większy procentowo?",
+  "options": [
+   "Drugi, bo skończył się na wyższej cenie",
+   "Są równe, bo oba wyniosły dokładnie 10 NT",
+   "Pierwszy, który wyniósł 100% wobec 50%",
+   "Nie da się porównać wzrostów z różnych okresów"
+  ],
+  "explanation": "Pierwszy ruch podwoił cenę, czyli zysk 100%, a drugi dodał te same 10 NT do wyższego punktu startu, czyli zysk 50%. Równe kroki w NT to nie równe kroki procentowe."
+ },
+ "d_charts_14": {
+  "q": "Na wykresie narysowano linię 50-dniowej średniej kroczącej. Co pokazuje każdy punkt tej linii?",
+  "options": [
+   "Cenę, jaką akcja ma osiągnąć za 50 dni",
+   "Najwyższą cenę z poprzednich 50 dni",
+   "Średnią cenę zamknięcia z poprzednich 50 dni",
+   "Liczbę akcji, którymi handlowano w poprzednich 50 dniach"
+  ],
+  "explanation": "Średnia krocząca wygładza cenę, uśredniając w każdym punkcie ostatnie 50 zamknięć. Z założenia jest opóźniona względem ceny, więc opisuje niedawną przeszłość, a nie przewiduje przyszłość."
+ },
+ "d_charts_15": {
+  "q": "Cena akcji przecina od dołu jej 50-dniową średnią kroczącą. Jak to uczciwie odczytać?",
+  "options": [
+   "Akcja na pewno będzie dalej rosła",
+   "Ostatnia cena jest powyżej niedawnej średniej",
+   "Firma właśnie pokazała rekordowe zyski",
+   "Sprzedający nie mogą już zepchnąć ceny w dół"
+  ],
+  "explanation": "Przecięcie średniej kroczącej to fakt o niedawnych cenach i nic więcej. Niektórzy traderzy traktują to jako sygnał, ale często się odwraca i nie mówi nic pewnego o tym, co będzie dalej."
+ },
+ "d_charts_16": {
+  "q": "Co na większości wykresów oznacza czerwona świeca?",
+  "options": [
+   "Firma miała stratę w tym okresie",
+   "Handel akcją wstrzymano tego dnia",
+   "Akcja spadła poniżej swojej najniższej ceny w historii",
+   "Akcja zamknęła się niżej, niż się otworzyła"
+  ],
+  "explanation": "Na większości wykresów czerwona świeca oznacza, że cena zamknięcia była w danym okresie niższa niż cena otwarcia. Niektóre aplikacje używają innych kolorów, więc sprawdź legendę wykresu."
+ },
+ "d_charts_17": {
+  "q": "Akcja kilka razy zawracała w dół przy 80 NT, gdy do tego poziomu rosła. Jak traderzy nazywają taki poziom?",
+  "options": [
+   "Wsparcie",
+   "Opór",
+   "Wolumen",
+   "Luka"
+  ],
+  "explanation": "Poziom, na którym rosnące ceny wielokrotnie się zatrzymywały, nazywa się oporem, bo zwykle pojawiali się tam sprzedający. Odwrotność, czyli podłoga, na której wciąż wkraczają kupujący, to wsparcie."
+ },
+ "d_charts_18": {
+  "q": "Dziesięcioletni wykres ceny akcji jest prawie płaski. Jaką ważną część zwrotu ten wykres może pomijać?",
+  "options": [
+   "Wypłacone dywidendy, które mogły dać prawdziwy zwrot",
+   "Godziny handlu akcją, które wyjaśniają płaską linię",
+   "Liczbę pracowników, która napędza cenę",
+   "Nic, bo płaska cena oznacza zerowy zwrot"
+  ],
+  "explanation": "Wykres ceny pokazuje tylko cenę. Akcja, która przez dziesięć lat płaciła stałą dywidendę, mogła dać przyzwoity zwrot mimo płaskiej ceny; wykres całkowitego zwrotu dolicza te wypłaty."
+ },
+ "d_charts_19": {
+  "q": "Akcja spada o 50%, a potem rośnie o 50%. Gdzie jest w porównaniu z punktem startu?",
+  "options": [
+   "Tam, gdzie zaczęła",
+   "25% niżej niż na starcie",
+   "25% wyżej niż na starcie",
+   "50% niżej niż na starcie"
+  ],
+  "explanation": "Ze 100 NT spadek o 50% zostawia 50 NT, a wzrost o 50% z 50 NT daje tylko 75 NT. Zysk jest liczony od mniejszej kwoty, więc odrabia mniej, niż zabrał spadek."
+ },
+ "d_charts_20": {
+  "q": "Słupki na dole wykresu ceny pokazują wolumen. Co mierzy każdy słupek?",
+  "options": [
+   "O ile cena wzrosła lub spadła w tym okresie",
+   "Ile osób ma akcję w danym momencie",
+   "Ile akcji zmieniło właściciela w tym okresie",
+   "Jak mocno analitycy polecają akcję"
+  ],
+  "explanation": "Wolumen liczy akcje, którymi handlowano w każdym okresie. Pokazuje, jak ruchliwy był rynek, a nie, w którą stronę poszła cena ani dlaczego."
+ },
+ "d_risk_11": {
+  "q": "Inwestujesz 1,000 NT w akcję, a ona spada o 30%. Ile jest teraz warta twoja pozycja?",
+  "options": [
+   "300 NT",
+   "700 NT",
+   "970 NT",
+   "1,300 NT"
+  ],
+  "explanation": "Spadek o 30% zabiera 30% z 1,000 NT, czyli 300 NT, i zostaje 700 NT."
+ },
+ "d_risk_12": {
+  "q": "Dlaczego wiele osób trzyma część oszczędności w gotówce, choć gotówka mało zarabia?",
+  "options": [
+   "Bo gotówka w długim okresie rośnie szybciej niż akcje",
+   "Bo gotówka zachowuje siłę nabywczą, gdy ceny rosną",
+   "Bo prawo każe każdemu inwestorowi trzymać trochę gotówki",
+   "Żeby opłacić nagłe wydatki bez sprzedawania w czasie spadków"
+  ],
+  "explanation": "Gotówka to bufor: jeśli potrzebujesz pieniędzy, gdy rynki są w dołku, możesz jej użyć zamiast sprzedawać akcje ze stratą. Jej słabość polega na tym, że rosnące ceny powoli zjadają jej siłę nabywczą."
+ },
+ "d_risk_13": {
+  "q": "Akcja rosła co miesiąc przez rok. Co to mówi o następnym miesiącu?",
+  "options": [
+   "Bardzo niewiele, bo dawne wzrosty niczego nie gwarantują",
+   "Musi znów wzrosnąć, bo trend jest już ustalony",
+   "Musi spaść, bo spadek już dawno się należy",
+   "Zmieni się dokładnie o swój średni miesięczny zysk"
+  ],
+  "explanation": "Seria wzrostów opisuje przeszłość. Ceny reagują na nowe informacje, a żadna seria nie zmusza następnego miesiąca, żeby ją powtórzył, w żadną stronę."
+ },
+ "d_risk_14": {
+  "q": "Twój portfel wart 2,000 NT to w połowie akcje, a w połowie gotówka. Akcje spadają o 20%. O ile spadł cały portfel?",
+  "options": [
+   "20%",
+   "40%",
+   "10%",
+   "5%"
+  ],
+  "explanation": "Spadło tylko 1,000 NT w akcjach, tracąc 200 NT. To 200 NT z 2,000 NT, więc cały portfel jest 10% na minusie."
+ },
+ "d_risk_15": {
+  "q": "Ceny w sklepach rosną o 6% rocznie, a twoje oszczędności zarabiają 2% rocznie. Co dzieje się z tym, co możesz kupić za swoje pieniądze?",
+  "options": [
+   "Rośnie o około 2% rocznie",
+   "Zostaje dokładnie takie samo",
+   "Rośnie o około 8% rocznie",
+   "Spada o około 4% rocznie"
+  ],
+  "explanation": "Twoje saldo rośnie o 2%, a ceny o 6%, więc co roku za twoje pieniądze kupisz mniej więcej 4% mniej. Oprocentowanie niższe od tempa wzrostu cen to realnie wciąż strata."
+ },
+ "d_risk_16": {
+  "q": "Jak ogólnie mają się do siebie możliwy zysk i ryzyko inwestycji?",
+  "options": [
+   "Wyższe zyski zwykle idą w parze z niższym ryzykiem",
+   "Ryzyko i zysk nie mają ze sobą nic wspólnego",
+   "Wyższe możliwe zyski zwykle idą w parze z większym ryzykiem",
+   "Inwestycje o niskim ryzyku zwykle płacą najwięcej"
+  ],
+  "explanation": "Inwestorzy chcą wyższej możliwej nagrody za większą niepewność, więc szansa na duży zysk prawie zawsze idzie w parze z szansą na dużą stratę. Wszystko, co obiecuje wysokie zyski bez ryzyka, zasługuje na podejrzliwość."
+ },
+ "d_risk_17": {
+  "q": "Oszczędzasz na coś, za co musisz zapłacić za sześć miesięcy. Dlaczego akcje to ryzykowne miejsce dla tych pieniędzy?",
+  "options": [
+   "Akcji nie można sprzedać, dopóki nie minie rok",
+   "Spadek w najbliższych miesiącach może nie odbić na czas",
+   "Akcje można sprzedawać tylko raz w miesiącu, ostatniego dnia",
+   "Akcje tracą wartość każdego miesiąca przez pierwszy rok"
+  ],
+  "explanation": "W ciągu kilku miesięcy akcje mogą mocno spaść i może nie być czasu, żeby odbiły, zanim będziesz potrzebować pieniędzy. Akcje pasują do pieniędzy, które możesz zostawić zainwestowane na lata."
+ },
+ "d_risk_18": {
+  "q": "Dwie akcje mają ten sam średni roczny zwrot, ale jedna waha się z roku na rok dużo mocniej. Która jest bardziej ryzykowna w zwykłym znaczeniu?",
+  "options": [
+   "Ta, która waha się mniej",
+   "Niosą dokładnie to samo ryzyko",
+   "Żadna, bo liczy się tylko średnia",
+   "Ta, która waha się bardziej"
+  ],
+  "explanation": "Zmienność, czyli to, jak szeroko zwroty wahają się wokół średniej, to zwykła miara ryzyka. Większe wahania oznaczają szerszy zakres wyników, w tym złe wyniki akurat wtedy, gdy musisz sprzedać."
+ },
+ "d_risk_19": {
+  "q": "Wszystkie twoje akcje są z firm z jednego kraju, a recesja uderza tylko w ten kraj. Co dałoby rozłożenie inwestycji na różne kraje?",
+  "options": [
+   "Usunęłoby każdą szansę na stratę pieniędzy",
+   "Zagraniczne akcje są gwarantowane przez swoje rządy",
+   "Akcje za granicą nie mogą spadać, gdy spadają rynki w kraju",
+   "Inne rynki mogłyby złagodzić straty w kraju"
+  ],
+  "explanation": "Różne gospodarki nie zwalniają wszystkie naraz, więc firmy z kilku krajów mogą złagodzić dołek w jednym z nich. To zmniejsza szkody, ale nie usuwa ryzyka."
+ },
+ "d_risk_20": {
+  "q": "Jednego roku tracisz 10%, a następnego zyskujesz 10%. Gdzie jesteś w sumie?",
+  "options": [
+   "1% na minusie",
+   "Dokładnie na zero",
+   "1% na plusie",
+   "10% na plusie"
+  ],
+  "explanation": "100 NT spada do 90 NT, a potem zysk 10% dodaje 9 NT i daje 99 NT. Równe procentowo straty i zyski się nie znoszą."
+ },
+ "d_crypto_11": {
+  "q": "Czym jest fraza seed, czyli klucz prywatny portfela krypto?",
+  "options": [
+   "Publicznym adresem, na który ludzie wysyłają ci coiny",
+   "Hasłem, które giełda może ci zresetować, gdy je zapomnisz",
+   "Sekretem, który kontroluje coiny i musi zostać prywatny",
+   "Kodem, który pokazuje, ile coinów istnieje w sumie"
+  ],
+  "explanation": "Kto ma frazę seed, ten kontroluje coiny, a nie ma biura obsługi, które cofnie kradzież. Nigdy nie wpisuj jej na stronie ani nikomu nie podawaj, nawet jeśli ktoś wygląda bardzo oficjalnie."
+ },
+ "d_crypto_12": {
+  "q": "Trzymasz coiny na giełdzie, a nie w portfelu, który sam kontrolujesz. Jakie dodatkowe ryzyko bierzesz na siebie?",
+  "options": [
+   "Jeśli giełda upadnie lub zostanie zhakowana, możesz stracić dostęp",
+   "Coiny przestają się liczyć do całkowitej podaży",
+   "Coiny nie mogą rosnąć w cenie, gdy są na giełdzie",
+   "Giełda może tworzyć nowe coiny na twoje nazwisko"
+  ],
+  "explanation": "Coiny zostawione na giełdzie są trzymane przez giełdę w twoim imieniu. Jeśli upadnie, zamrozi wypłaty albo zostanie zhakowana, odzyskanie ich może być powolne albo niemożliwe."
+ },
+ "d_crypto_13": {
+  "q": "Cena coina spada o 30% w ciągu dnia. Znajomy mówi, że sam blockchain musi być zepsuty. Co jest bardziej prawdopodobne?",
+  "options": [
+   "Sieć przestała zapisywać jakiekolwiek transakcje",
+   "Kod coina usunął 30% wszystkich coinów",
+   "Giełda zabrała wszystkim 30% coinów",
+   "Kupujący i sprzedający zmienili zdanie o jego wartości"
+  ],
+  "explanation": "Blockchain może działać bez zarzutu, gdy cena skacze. Cenę ustala to, ile ludzie chcą zapłacić, a ceny krypto potrafią w ciągu dnia przejść długą drogę."
+ },
+ "d_crypto_14": {
+  "q": "Za co zwykle płaci opłata za transakcję krypto?",
+  "options": [
+   "Za pracę przetworzenia i zapisania transakcji",
+   "Za ubezpieczenie na wypadek spadku ceny coina",
+   "Za podatek, który idzie prosto do państwa",
+   "Za gwarancję, że przelew da się w każdej chwili cofnąć"
+  ],
+  "explanation": "Opłaty nagradzają komputery, które przetwarzają i zapisują transakcje w sieci. Nie ubezpieczają cię, a potwierdzonego przelewu i tak nie da się cofnąć."
+ },
+ "d_crypto_15": {
+  "q": "Coin, który masz, trafia na dużą nową giełdę, a jego cena skacze. Co zmieniło się w samym coinie?",
+  "options": [
+   "Jego kod tworzy teraz nowe coiny szybciej",
+   "Jego całkowitą podaż obcięto o połowę",
+   "Nic, po prostu więcej osób może nim handlować",
+   "Stał się oficjalną walutą"
+  ],
+  "explanation": "Wejście na giełdę ułatwia kupno coina, co może na jakiś czas podnieść popyt i cenę. Konstrukcja coina i jego podaż są dokładnie takie jak wcześniej."
+ },
+ "d_crypto_16": {
+  "q": "Rynki krypto działają przez każdą godzinę każdego dnia, łącznie z weekendami. Co to oznacza dla kogoś, kto ma coiny?",
+  "options": [
+   "Duże ruchy mogą się zdarzyć, gdy śpisz albo w weekend",
+   "Ceny ruszają się powoli, bo handel jest rozłożony w czasie",
+   "Straty są wstrzymane na noc, aż handel wróci",
+   "Weekendowe transakcje są cofane w każdy poniedziałek rano"
+  ],
+  "explanation": "W krypto nie ma dzwonka na zamknięcie, więc duży ruch może się zdarzyć o 3 w nocy w niedzielę. Posiadacze potrzebują planu, który nie zależy od wpatrywania się w ekran."
+ },
+ "d_crypto_17": {
+  "q": "Jaki jest główny cel stablecoina zabezpieczonego rezerwami gotówki?",
+  "options": [
+   "Rosnąć z czasem szybciej niż zwykłe coiny",
+   "Płacić każdemu posiadaczowi gwarantowane wysokie odsetki",
+   "Pozwalać właścicielowi za darmo wydobywać nowe coiny",
+   "Utrzymywać stałą wartość, zwykle powiązaną z walutą"
+  ],
+  "explanation": "Stablecoin ma trzymać się poziomu waluty, żeby ludzie mogli przenosić wartość w blockchainie bez skoków ceny. Jest stabilny tylko na tyle, na ile pewne są rezerwy i firma, która za nim stoi."
+ },
+ "d_crypto_18": {
+  "q": "Co oznacza kapitalizacja rynkowa coina?",
+  "options": [
+   "Najwyższą cenę, jaką coin kiedykolwiek osiągnął",
+   "Liczbę osób, które mają coina",
+   "Cenę jednego coina razy liczbę coinów w obiegu",
+   "Całą sumę, jaką twórcy coina zebrali przy starcie"
+  ],
+  "explanation": "Kapitalizacja rynkowa to cena jednego coina pomnożona przez liczbę coinów w obiegu. Coin wart ułamek 1 NT wciąż może mieć ogromną wartość rynkową, jeśli istnieją ich miliardy."
+ },
+ "d_crypto_19": {
+  "q": "Dlaczego ten sam coin czasem ma trochę inną cenę na dwóch giełdach?",
+  "options": [
+   "Każda giełda ma swoich kupujących i sprzedających",
+   "Jedna z dwóch giełd musi być oszustwem",
+   "Coiny na różnych giełdach to różne coiny",
+   "Właściciel każdej giełdy ustala cenę ręcznie"
+  ],
+  "explanation": "Każda giełda prowadzi własny rynek, więc jej cena zależy od jej własnych zleceń. Traderzy, którzy kupują na jednej i sprzedają na drugiej, zwykle utrzymują tę różnicę małą."
+ },
+ "d_crypto_20": {
+  "q": "Twórcy coina mają połowę wszystkich jego coinów i mogą je sprzedać, kiedy chcą. Dlaczego to ważne dla kupującego?",
+  "options": [
+   "To gwarantuje, że twórcy będą podtrzymywać cenę",
+   "To znaczy, że podaż coina nigdy się nie zmieni",
+   "Ich duże sprzedaże mogłyby mocno zepchnąć cenę w dół",
+   "To czyni coina bezpieczniejszym niż taki z szerokim gronem właścicieli"
+  ],
+  "explanation": "Gdy kilku posiadaczy ma dużą część coina, ich sprzedaż może zalać rynek. Sprawdzenie, kto trzyma podaż, to jedna z pierwszych rzeczy do zrobienia przed kupnem nowego coina."
+ },
+ "d_costs_10": {
+  "q": "Aplikacja pobiera 0.25% od każdej transakcji. Kupujesz akcje za 2,000 NT. Ile wynosi opłata?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "25 NT",
+   "50 NT"
+  ],
+  "explanation": "0.25% to ćwierć procenta. Jeden procent z 2,000 NT to 20 NT, a ćwierć z tego to 5 NT."
+ },
+ "d_costs_11": {
+  "q": "Fundusz pobiera 1% rocznie za zarządzanie twoimi pieniędzmi. Ile mniej więcej zabiera w roku od 10,000 NT?",
+  "options": [
+   "1 NT",
+   "10 NT",
+   "100 NT",
+   "1,000 NT"
+  ],
+  "explanation": "Jeden procent z 10,000 NT to 100 NT, pobierane co roku, czy fundusz rośnie, czy spada."
+ },
+ "d_costs_12": {
+  "q": "Fundusz A pobiera 0.2% rocznie, a fundusz B 2% rocznie. Oba śledzą ten sam indeks. Co zwykle dzieje się przez wiele lat?",
+  "options": [
+   "Fundusz B wychodzi na prowadzenie, bo wyższa opłata kupuje lepsze wyniki",
+   "Oba kończą na równi, bo roczne opłaty są za małe, żeby się liczyły",
+   "Fundusz B wychodzi na prowadzenie, bo częściej handluje indeksem",
+   "Fundusz A wychodzi na prowadzenie, bo niższe opłaty zostawiają więcej w inwestycji"
+  ],
+  "explanation": "Gdy dwa fundusze mają te same akcje, tańszy zatrzymuje więcej z każdego rocznego zwrotu, a ta różnica się kumuluje. Przez dziesięciolecia różnica 1.8% rocznie składa się na dużą sumę."
+ },
+ "d_costs_13": {
+  "q": "Aplikacja pobiera stałe 5 NT za każdą transakcję. Dlaczego to bolesne przy transakcji za 50 NT?",
+  "options": [
+   "Kosztuje 10% transakcji, zanim cena się ruszy",
+   "Kosztuje 0.1% transakcji, czyli bardzo mało",
+   "Stałe opłaty są zwracane przy małych transakcjach",
+   "Sprawia, że cena akcji spada o 5 NT"
+  ],
+  "explanation": "5 NT z 50 NT to 10%, więc cena musi wzrosnąć o 10%, żeby tylko pokryć opłatę za kupno. Stałe opłaty bolą małe transakcje dużo bardziej niż duże."
+ },
+ "d_costs_14": {
+  "q": "Robisz 20 transakcji miesięcznie, a każda kosztuje 2 NT. Ile kosztują cię opłaty przez rok?",
+  "options": [
+   "24 NT",
+   "40 NT",
+   "480 NT",
+   "240 NT"
+  ],
+  "explanation": "20 transakcji po 2 NT to 40 NT miesięcznie, a 12 miesięcy tego daje 480 NT."
+ },
+ "d_costs_15": {
+  "q": "Dlaczego handlowanie wiele razy dziennie może szkodzić małemu kontu, nawet gdy połowa transakcji jest zyskowna?",
+  "options": [
+   "Opłaty i spready płaci się przy każdej transakcji, zyskownej czy nie",
+   "Zyskowne transakcje są opodatkowane wyżej niż stratne",
+   "Aplikacja blokuje zyski na kontach, które często handlują",
+   "Każda transakcja obniża cenę akcji dla wszystkich innych"
+  ],
+  "explanation": "Każda transakcja płaci opłatę i przechodzi przez różnicę między ceną kupna a sprzedaży. Jeśli zyski i straty mniej więcej się znoszą, zostają właśnie te koszty, a rosną z każdą transakcją."
+ },
+ "d_costs_16": {
+  "q": "Zakup akcji wycenianej w innej walucie kosztuje 1% opłaty za przewalutowanie. Kupujesz akcje za 500 NT. Ile kosztuje przewalutowanie?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "50 NT",
+   "1 NT"
+  ],
+  "explanation": "Jeden procent z 500 NT to 5 NT. Opłaty za przewalutowanie łatwo przeoczyć, bo siedzą w kursie wymiany, a nie przy transakcji."
+ },
+ "d_costs_17": {
+  "q": "Dwa fundusze dały przed opłatami po 8%. Jeden pobiera 0.5% rocznie, drugi 1.5%. Ile mniej więcej zatrzymał każdy inwestor?",
+  "options": [
+   "8% i 8%",
+   "8.5% i 9.5%",
+   "7.5% i 6.5%",
+   "0.5% i 1.5%"
+  ],
+  "explanation": "Opłaty są odejmowane od zwrotu, więc 8% minus 0.5% daje 7.5%, a 8% minus 1.5% daje 6.5%."
+ },
+ "d_costs_18": {
+  "q": "Dlaczego opłaty znaczą więcej przez 30 lat niż przez jeden rok?",
+  "options": [
+   "Opłaty z mocy prawa rosną z każdym rokiem inwestowania",
+   "Pieniądze stracone na opłaty tracą też cały przyszły wzrost",
+   "Opłaty są pobierane dopiero po dziesięciu latach trzymania",
+   "Koszty płaci się raz, w całości na samym końcu"
+  ],
+  "explanation": "Każde NT zapłacone w opłatach to NT, które nie może już rosnąć. Przez dziesięciolecia utracony wzrost tych opłat może być dużo większy niż same opłaty."
+ },
+ "d_costs_19": {
+  "q": "Akcja kosztuje 100 NT. Wydajesz 1,000 NT i dostajesz 9.95 akcji. Co to ci mówi?",
+  "options": [
+   "Cena akcji wzrosła o 5%, gdy kupowałeś",
+   "Aplikacja zaokrągliła zlecenie w dół, żeby zaoszczędzić",
+   "Za transakcję pobrano 50 NT opłat",
+   "Z twoich pieniędzy poszła opłata około 5 NT"
+  ],
+  "explanation": "Za 1,000 NT kupiłbyś 10 akcji po 100 NT. Dostanie 9.95 oznacza, że na akcje poszło około 995 NT, więc mniej więcej 5 NT, czyli 0.5%, poszło na opłatę."
+ },
+ "d_income_10": {
+  "q": "Konto oszczędnościowe płaci 6% rocznie. Wpłacasz 1,000 NT i zostawiasz odsetki na koncie. Ile tam jest po dokładnie dwóch latach?",
+  "options": [
+   "1,060.00 NT",
+   "1,120.00 NT",
+   "1,123.60 NT",
+   "1,200.00 NT"
+  ],
+  "explanation": "Pierwszy rok dodaje 6% z 1,000 NT, co daje 1,060 NT. Drugi rok dodaje 6% z 1,060 NT, czyli 63.60 NT, więc saldo wynosi 1,123.60 NT."
+ },
+ "d_income_11": {
+  "q": "Czym jest stopa dywidendy akcji?",
+  "options": [
+   "Całkowitym zyskiem firmy z ostatniego roku",
+   "Roczną dywidendą jako procentem ceny",
+   "Liczbą nowych akcji, które dostajesz co roku",
+   "Wzrostem ceny, jakiego można się spodziewać w przyszłym roku"
+  ],
+  "explanation": "Stopa dywidendy to roczne dywidendy podzielone przez cenę akcji. Dywidenda 2 NT przy akcji za 40 NT to stopa 5%, a stopa zmienia się za każdym razem, gdy zmienia się cena."
+ },
+ "d_income_12": {
+  "q": "Prosta reguła mówi, że pieniądze podwajają się w mniej więcej 72 podzielone przez roczne tempo wzrostu. Przy 8% rocznie ile mniej więcej trwa podwojenie?",
+  "options": [
+   "Około 9 lat",
+   "Około 6 lat",
+   "Około 12 lat",
+   "Około 72 lat"
+  ],
+  "explanation": "72 podzielone przez 8 to 9, więc przy 8% rocznie pieniądze podwajają się w mniej więcej dziewięć lat. To skrót, a nie dokładna odpowiedź."
+ },
+ "d_income_13": {
+  "q": "Firma rok po roku wypłaca w dywidendach więcej, niż zarabia. Jakie jest ryzyko?",
+  "options": [
+   "Cena akcji ma gwarancję dalszego wzrostu",
+   "Akcjonariusze będą musieli oddać dywidendy",
+   "Dywidenda może zostać obcięta, bo zyski jej nie pokrywają",
+   "Firma musi podwoić dywidendę w przyszłym roku"
+  ],
+  "explanation": "Firma może wypłacać więcej, niż zarabia, tylko przez jakiś czas, wydając oszczędności albo pożyczając. Prędzej czy później dywidenda zwykle musi spaść do poziomu, na który firmę stać."
+ },
+ "d_income_14": {
+  "q": "Czym z punktu widzenia oszczędzającego są odsetki?",
+  "options": [
+   "Opłatą, którą płacisz bankowi za przechowanie pieniędzy",
+   "Podatkiem od pieniędzy trzymanych w banku",
+   "Pieniędzmi, które bank pożycza ci bez opłat",
+   "Tym, co bank płaci ci za korzystanie z twoich pieniędzy"
+  ],
+  "explanation": "Gdy wpłacasz pieniądze, bank pożycza je dalej innym. Odsetki to jego zapłata dla ciebie za korzystanie z tych pieniędzy, zwykle jako procent w skali roku."
+ },
+ "d_income_15": {
+  "q": "Co zwykle płaci obligacja temu, kto ją ma?",
+  "options": [
+   "Regularne odsetki, a na końcu zwrot pierwotnej kwoty",
+   "Udział w zyskach firmy plus głos na zgromadzeniach",
+   "Stały wzrost ceny za każdy rok trzymania",
+   "Zupełnie nic, chyba że emitent zbankrutuje"
+  ],
+  "explanation": "Obligacja to pożyczka dla firmy albo państwa. Pożyczający płaci odsetki w ustalone dni i oddaje pierwotną kwotę, gdy obligacja się kończy, chyba że nie jest w stanie zapłacić."
+ },
+ "d_income_16": {
+  "q": "Firma nie wypłaciła w tym roku dywidendy, a mimo to zarobiłeś na jej akcjach. Jak?",
+  "options": [
+   "Cena jej akcji wzrosła, więc twoje akcje są warte więcej",
+   "Zapłaciła ci odsetki od akcji, które miałeś",
+   "Na koniec roku oddała pieniądze, które zainwestowałeś",
+   "Wysłała każdemu posiadaczowi premię w gotówce razem z wynikami"
+  ],
+  "explanation": "Akcje mogą ci płacić na dwa sposoby: dywidendami i rosnącą ceną. Firma, która zatrzymuje zyski na rozwój, wciąż może nagradzać posiadaczy przez cenę akcji."
+ },
+ "d_income_17": {
+  "q": "Odsetki proste płaci się tylko od pierwotnej kwoty, a składane także od odsetek. Przy 1,000 NT na 10% przez 3 lata o ile więcej dają odsetki składane?",
+  "options": [
+   "0 NT",
+   "10 NT",
+   "31 NT",
+   "100 NT"
+  ],
+  "explanation": "Odsetki proste dają 100 NT rocznie, w sumie 300 NT. Składane dają 100 NT, potem 110 NT, potem 121 NT, czyli 331 NT, a więc o 31 NT więcej."
+ },
+ "d_income_18": {
+  "q": "Jakie jest główne niebezpieczeństwo kupowania akcji, która akurat ma najwyższą stopę dywidendy?",
+  "options": [
+   "Akcje z wysoką stopą są chronione przed spadkami ceny",
+   "Dywidendy powyżej 5% są zakazane w większości krajów",
+   "Wysokie dywidendy wypłaca się w coinach, a nie w gotówce",
+   "Bardzo wysoka stopa może być znakiem, że wypłata zostanie obcięta"
+  ],
+  "explanation": "Stopa często wygląda na wysoką, bo cena akcji spadła po złych wieściach. Jeśli firma potem obetnie dywidendę, posiadacz traci dochód, a często też kolejną część ceny."
+ },
+ "d_income_19": {
+  "q": "Reinwestowanie dywidend oznacza kupowanie za każdą wypłatę kolejnych tych samych akcji. Dlaczego to może przyspieszyć wzrost?",
+  "options": [
+   "Reinwestowane dywidendy są wolne od wszelkich podatków, teraz i na zawsze",
+   "Nowe akcje następnym razem same zarabiają dywidendy",
+   "Firma płaci podwójnie tym, którzy reinwestują",
+   "Blokuje cenę akcji, żeby nie mogła spaść"
+  ],
+  "explanation": "Każda reinwestowana wypłata kupuje dodatkowe akcje, a te akcje zarabiają własne dywidendy. Z czasem wzrost buduje się sam na sobie, tak samo jak przy procencie składanym."
+ },
+ "d_orders_11": {
+  "q": "Czym jest zlecenie rynkowe?",
+  "options": [
+   "Kupnem lub sprzedażą po cenie wybranej z góry",
+   "Kupnem lub sprzedażą po zamknięciu rynku",
+   "Kupnem lub sprzedażą teraz po najlepszej dostępnej cenie",
+   "Kupnem lub sprzedażą całego indeksu rynku naraz"
+  ],
+  "explanation": "Zlecenie rynkowe realizuje się od razu po najlepszej cenie dostępnej w tej chwili. Jest szybkie, ale nie wybierasz dokładnej ceny."
+ },
+ "d_orders_12": {
+  "q": "Chcesz kupić akcję, ale tylko jeśli spadnie do 25 NT. Które zlecenie pasuje?",
+  "options": [
+   "Zlecenie rynkowe kupna",
+   "Zlecenie kupna z limitem 25 NT",
+   "Stop-loss na 25 NT",
+   "Zlecenie rynkowe sprzedaży"
+  ],
+  "explanation": "Zlecenie kupna z limitem czeka, aż cena dojdzie do 25 NT lub niżej, i wtedy kupuje. Zlecenie rynkowe kupna zrealizowałoby się od razu po dzisiejszej cenie."
+ },
+ "d_orders_13": {
+  "q": "Masz akcję kupioną za 60 NT i chcesz ją automatycznie sprzedać, jeśli dojdzie do 80 NT. Które zlecenie pasuje?",
+  "options": [
+   "Stop-loss na 80 NT",
+   "Zlecenie rynkowe kupna na 80 NT",
+   "Zlecenie kupna z limitem 80 NT",
+   "Zlecenie sprzedaży z limitem 80 NT"
+  ],
+  "explanation": "Zlecenie sprzedaży z limitem stoi powyżej obecnej ceny i sprzedaje, gdy cena tam dojdzie, zamykając zysk. Stop-loss stoi poniżej ceny i chroni przed spadkiem."
+ },
+ "d_orders_14": {
+  "q": "Dlaczego zlecenie z limitem może w ogóle się nie zrealizować?",
+  "options": [
+   "Cena nigdy nie doszła do twojego limitu",
+   "Aplikacja zapomina zlecenia po minucie",
+   "Zlecenia z limitem działają raz w roku",
+   "Giełda odrzuca każde zlecenie z limitem"
+  ],
+  "explanation": "Zlecenie z limitem realizuje się tylko po twojej cenie lub lepszej. Jeśli rynek nigdy tam nie dojdzie, nic się nie dzieje, i właśnie o taką ochronę prosiłeś."
+ },
+ "d_orders_15": {
+  "q": "Co oznacza, że zlecenie zostało zrealizowane?",
+  "options": [
+   "Transakcja przeszła po danej cenie",
+   "Zlecenie wciąż czeka w kolejce",
+   "Aplikacja anulowała to zlecenie",
+   "Akcja osiągnęła swoją najwyższą cenę"
+  ],
+  "explanation": "Zrealizowane oznacza, że transakcja się odbyła: masz teraz akcje albo je sprzedałeś, po cenie widocznej w twojej historii."
+ },
+ "d_orders_16": {
+  "q": "Próbujesz kupić 10 akcji, ale masz pieniądze tylko na 8. Co powinna zrobić dobrze zrobiona aplikacja?",
+  "options": [
+   "Kupić 10 i zostawić saldo poniżej zera",
+   "Pożyczyć resztę od innych użytkowników",
+   "Odrzucić zlecenie albo pozwolić ci je zmienić",
+   "Kupić 10 i obciążyć cię w przyszłym miesiącu"
+  ],
+  "explanation": "Aplikacja do handlu nigdy nie powinna pozwolić, żeby saldo spadło poniżej zera. Odrzuca zlecenie albo pozwala zmniejszyć je do kwoty, na którą cię stać."
+ },
+ "d_orders_17": {
+  "q": "Dlaczego ceny często mocno się ruszają w pierwszych minutach po otwarciu rynku?",
+  "options": [
+   "Ceny są co rano zerowane",
+   "Giełda co dzień dodaje stały skok",
+   "Profesjonaliści mogą handlować pierwsi",
+   "Zlecenia zebrane przez noc spotykają się naraz"
+  ],
+  "explanation": "Wiadomości z nocy odbijają się w fali zleceń na otwarciu. Wielu traderów czeka kilka minut, aż ceny się uspokoją."
+ },
+ "d_orders_18": {
+  "q": "Ustawiasz zwykły stop-loss 10% poniżej ceny zakupu, a potem akcja mocno rośnie. Co robi stop-loss?",
+  "options": [
+   "Sam podnosi się razem z ceną akcji",
+   "Zostaje tam, gdzie był, póki go nie przesuniesz",
+   "Sam się anuluje, kiedy jesteś już na plusie",
+   "Sam zamienia się wtedy w zlecenie kupna"
+  ],
+  "explanation": "Zwykły stop-loss zostaje na wybranym przez ciebie poziomie. Jeśli chcesz, żeby szedł za ceną w górę i chronił zyski, musisz go przesunąć sam."
+ },
+ "d_orders_19": {
+  "q": "Chcesz sprzedać 5,000 akcji firmy, której akcjami handluje się zaledwie kilkaset dziennie. Jakie jest ryzyko zlecenia rynkowego sprzedaży?",
+  "options": [
+   "Aplikacja nie sprzeda więcej niż 100 akcji",
+   "Twoja sprzedaż może w trakcie realizacji zepchnąć cenę w dół",
+   "Cena jest zamrożona, aż sprzeda się wszystkie 5,000",
+   "Dostajesz najwyższą cenę z danego dnia"
+  ],
+  "explanation": "Przy akcji z małym obrotem może nie być dość kupujących po obecnej cenie. Duże zlecenie rynkowe sprzedaży zjada czekające oferty kupna, każdą po niższej cenie."
+ },
+ "d_orders_20": {
+  "q": "Czym jest zlecenie ważne do odwołania?",
+  "options": [
+   "Takim, które samo się anuluje na koniec dnia",
+   "Takim, które na pewno zrealizuje się dokładnie po ustawionej cenie",
+   "Takim, które jest aktywne, aż się zrealizuje albo je anulujesz",
+   "Takim, które składa się w weekend na poniedziałkowe otwarcie"
+  ],
+  "explanation": "Zlecenie ważne do odwołania jest aktywne dzień po dniu, aż dojdzie do transakcji albo je anulujesz. Zlecenie dzienne natomiast kończy się, gdy rynek się zamyka."
+ },
+ "d_mindset_10": {
+  "q": "Twoje pierwsze trzy transakcje przyniosły zysk i teraz czujesz, że nie możesz przegrać. Jakie jest niebezpieczeństwo?",
+  "options": [
+   "Trzy wygrane z rzędu dowodzą, że strategia naprawdę działa",
+   "Zbytnia pewność siebie może pchać do większych, ryzykowniejszych zakładów",
+   "Seria wygranych na pewno będzie trwać jeszcze dłużej",
+   "Pewność siebie obniża opłaty, które płacisz za transakcje"
+  ],
+  "explanation": "Trzy transakcje to o wiele za mało, żeby pokazać umiejętności, a nie szczęście. Poczucie niepokonania kusi do większych, bardziej ryzykownych zakładów akurat wtedy, gdy wiesz najmniej."
+ },
+ "d_mindset_11": {
+  "q": "Połowa twojej klasy kupuje tę samą akcję. Co powinno najbardziej liczyć się w twojej decyzji?",
+  "options": [
+   "Ilu znajomych już ją kupiło",
+   "Czy w tym tygodniu wzrosła o ponad 10%",
+   "Kto ze znajomych kupił ją pierwszy",
+   "Czy pasuje do twojego planu i twojego researchu"
+  ],
+  "explanation": "Popularność to nie powód do zakupu: tłum, który się rzuca, może wypchnąć cenę ponad to, ile firma jest warta. Decyduj z własnych powodów i według własnego planu."
+ },
+ "d_mindset_12": {
+  "q": "Dlaczego wielu doświadczonych inwestorów zapisuje plan przed transakcją?",
+  "options": [
+   "Żeby działać z powodów, a nie pod wpływem chwilowych uczuć",
+   "Zapisanie gwarantuje, że transakcja się uda",
+   "Giełda wymaga pisemnego planu do każdej transakcji",
+   "Dzięki temu nie muszą już płacić żadnych opłat transakcyjnych"
+  ],
+  "explanation": "W danej chwili strach i ekscytacja są głośne. Plan spisany na spokojnie wcześniej, z powodami i punktami wyjścia, daje ci coś lepszego do trzymania się."
+ },
+ "d_mindset_13": {
+  "q": "Sprawdzasz portfel co kilka minut przez cały dzień. Jaki jest prawdopodobny skutek?",
+  "options": [
+   "Twoje zyski rosną, im częściej patrzysz",
+   "Częste sprawdzanie zmniejsza ryzyko straty",
+   "Małe wahania wydają się większe i pchają cię do częstszego handlu",
+   "Ceny zwykle idą po twojej myśli, gdy na nie patrzysz"
+  ],
+  "explanation": "Krótkoterminowe ceny ciągle skaczą. Śledzenie każdego drgnięcia sprawia, że zwykły szum wygląda jak kryzys, i kusi do transakcji, których nie planowałeś."
+ },
+ "d_mindset_14": {
+  "q": "Po dużej stracie chcesz szybko odrobić wszystko jednym ryzykownym zakładem. Jak często nazywa się taką pokusę?",
+  "options": [
+   "Handel z zemsty",
+   "Dywersyfikacja",
+   "Rebalansowanie",
+   "Stopniowe dokupowanie"
+  ],
+  "explanation": "Handel z zemsty to gonienie straty większymi, pośpiesznymi zakładami. Zwykle zamienia jedną stratę w większą; lepiej odejść od ekranu i wszystko przejrzeć."
+ },
+ "d_mindset_15": {
+  "q": "Akcja podwoiła się w zeszłym roku, a ty myślisz, że wiedziałeś, że tak będzie. Dlaczego to uczucie wprowadza w błąd?",
+  "options": [
+   "Dowodzi, że przy każdej transakcji warto ufać przeczuciu",
+   "Oznacza, że akcja ma się podwoić także w tym roku",
+   "Pokazuje, że rynek zawsze nagradza pewność siebie",
+   "Po fakcie wyniki wydają się bardziej oczywiste, niż były"
+  ],
+  "explanation": "Z perspektywy czasu przeszłość wygląda na przewidywalną, bo pamiętamy wynik. Wtedy możliwych przyszłości było wiele, a większość takich przeczuć jest błędna."
+ },
+ "d_mindset_16": {
+  "q": "Dlaczego kopiowanie transakcji znanego inwestora tydzień po tym, jak je zrobił, jest ryzykowne?",
+  "options": [
+   "Znani inwestorzy nie mogą udostępniać swoich transakcji",
+   "Kopiowanie cudzych transakcji jest w większości miejsc nielegalne",
+   "Zanim kupisz, cena mogła się już zmienić",
+   "Ich transakcje zwykle tracą po pierwszym tygodniu"
+  ],
+  "explanation": "Zanim transakcja stanie się publiczna, inni często też już kupili, a cena się zmieniła. Nie znasz też ich pełnego planu, wyczucia czasu ani tego, kiedy sprzedadzą."
+ },
+ "d_mindset_17": {
+  "q": "Czym jest pułapka kosztów utopionych w inwestowaniu?",
+  "options": [
+   "Trzymaniem stratnej akcji z powodu tego, ile już za nią zapłaciłeś",
+   "Sprzedawaniem akcji, gdy tylko da choćby najmniejszy zysk",
+   "Wydawaniem na opłaty więcej, niż przynosi sama transakcja",
+   "Kupowaniem akcji firm, które nie płacą dywidendy"
+  ],
+  "explanation": "Ceny, którą zapłaciłeś, nie da się zmienić, więc nie powinna decydować o tym, co zrobisz dalej. Przydatne pytanie brzmi: czy kupiłbyś tę akcję dziś, po dzisiejszej cenie?"
+ },
+ "d_mindset_18": {
+  "q": "Akcja, którą sprzedałeś, dalej rośnie. Jaka reakcja jest najbardziej przydatna?",
+  "options": [
+   "Sprawdzić, czy twój powód sprzedaży był rozsądny",
+   "Od razu ją odkupić, żeby naprawić błąd",
+   "Od teraz w ogóle przestać sprzedawać akcje",
+   "Obwinić aplikację za moment sprzedaży"
+  ],
+  "explanation": "Po dobrej decyzji wciąż może przyjść zły wynik. Sprawdź swoje rozumowanie: jeśli było rozsądne, wzrost nie jest błędem, za którym trzeba gonić; jeśli nie było, czegoś się nauczyłeś."
+ },
+ "d_mindset_19": {
+  "q": "Straciłeś na transakcji 50 NT wirtualnych pieniędzy i źle się z tym czujesz. Jak zdrowo na to spojrzeć?",
+  "options": [
+   "Jako dowód, że inwestowanie po prostu nie jest dla ciebie",
+   "Jako znak, że rynek jest ustawiony przeciwko tobie",
+   "Jako koszt nauki, jeśli ustalisz, co poszło źle",
+   "Jako powód, żeby przestać uczyć się o pieniądzach"
+  ],
+  "explanation": "Straty zdarzają się każdemu inwestorowi. Wartość tkwi w zrozumieniu, dlaczego się zdarzyły, a ćwiczenie na wirtualnych pieniądzach sprawia, że ta lekcja jest tania."
+ },
+ "d_scams_10": {
+  "q": "Ktoś w sieci proponuje odzyskanie krypto, które straciłeś przez oszustwo, za opłatą z góry. Co to najprawdopodobniej jest?",
+  "options": [
+   "Państwowa usługa stworzona, żeby pomagać ofiarom oszustw",
+   "Drugie oszustwo wymierzone w ludzi już oszukanych",
+   "Zwykła opłata, którą pobiera każda giełda",
+   "Zwrot, który giełda musi wypłacić"
+  ],
+  "explanation": "Oszustwa na odzyskanie pieniędzy celują w ludzi, którzy właśnie coś stracili, bo są zdesperowani. Prawdziwa pomoc, na przykład policja albo twój bank, nie prosi o opłatę z góry."
+ },
+ "d_scams_11": {
+  "q": "Wiadomość mówi, że wygrałeś nagrodę, ale musisz zapłacić małą opłatę, żeby ją odebrać. Co zakładasz?",
+  "options": [
+   "Jest prawdziwa, jeśli opłata jest poniżej 50 NT",
+   "Jest prawdziwa, bo użyto twojego imienia",
+   "Jest bezpieczna, jeśli w wiadomości jest logo",
+   "To oszustwo, bo prawdziwe nagrody nie wymagają opłat"
+  ],
+  "explanation": "Prawdziwa nagroda nigdy nie wymaga zapłaty za jej odebranie. Ta mała opłata to właśnie oszustwo, a jej zapłacenie zwykle prowadzi do kolejnych próśb."
+ },
+ "d_scams_12": {
+  "q": "Który z tych znaków ostrzega, że aplikacja albo strona może być fałszywa?",
+  "options": [
+   "Ma stronę z polityką prywatności",
+   "Prosi o ustawienie silnego hasła",
+   "Jej adres internetowy ma drobną literówkę",
+   "Jej ceny zmieniają się w ciągu dnia"
+  ],
+  "explanation": "Fałszywe strony kopiują prawdziwe i używają adresów ze zmienioną albo dodaną literą. Dokładnie sprawdź adres albo sam otwórz prawdziwą aplikację, zamiast klikać w link."
+ },
+ "d_scams_13": {
+  "q": "Dlaczego warto włączyć weryfikację dwuetapową na swoich kontach?",
+  "options": [
+   "Samo skradzione hasło nie wystarczy wtedy, żeby się zalogować",
+   "Konto ładuje się wtedy szybciej przy każdej wizycie",
+   "Powstrzymuje ceny przed ruchem przeciwko twoim pozycjom",
+   "Pozwala znajomym logować się bez hasła"
+  ],
+  "explanation": "Weryfikacja dwuetapowa wymaga drugiego dowodu, na przykład kodu w telefonie. Nawet jeśli ktoś ukradnie ci hasło, bez niego się nie zaloguje."
+ },
+ "d_scams_14": {
+  "q": "Znajomy pisze z nowego numeru i prosi, żebyś pilnie przesłał mu pieniądze. Co robisz najpierw?",
+  "options": [
+   "Sprawdzasz to z nim inną drogą, na przykład dzwoniąc",
+   "Szybko wysyłasz, bo mówi, że to pilne",
+   "Wysyłasz połowę teraz, a drugą połowę później",
+   "Odpisujesz z danymi do konta, żeby mógł oddać"
+  ],
+  "explanation": "Oszuści podszywają się pod znajomych i rodzinę z nowych numerów. Szybki telefon albo pytanie, na które odpowie tylko prawdziwa osoba, demaskuje większość takich wiadomości."
+ },
+ "d_scams_15": {
+  "q": "Kurs tradingu obiecuje, że w 30 dni będziesz bogaty, jeśli zapłacisz 2,000 NT za dołączenie. Jaki jest najwyraźniejszy sygnał ostrzegawczy?",
+  "options": [
+   "To, że pobiera opłatę za dołączenie",
+   "To, że jest oferowany w internecie",
+   "Obietnica szybkiego i pewnego bogactwa",
+   "To, że mówi o akcjach"
+  ],
+  "explanation": "Mnóstwo uczciwych kursów jest płatnych i dostępnych w internecie. Ten zdradza obietnica: nikt nie może zagwarantować szybkiego bogactwa z tradingu."
+ },
+ "d_scams_16": {
+  "q": "Czym jest phishing?",
+  "options": [
+   "Kupnem akcji tuż przed jej wzrostem",
+   "Legalnym sposobem na obniżenie opłat transakcyjnych",
+   "Metodą wydobywania nowych coinów krypto",
+   "Podstępnym wyłudzeniem twoich danych logowania"
+  ],
+  "explanation": "Phishing używa fałszywych wiadomości, stron albo telefonów, które wyglądają oficjalnie, żeby zdobyć twoje hasła albo kody. Najbezpieczniejszy nawyk to nigdy nie logować się przez link, który ktoś ci przysłał."
+ },
+ "d_scams_17": {
+  "q": "Ktoś poznany w sieci proponuje, że nauczy cię tradingu, i prosi, żebyś wpłacił pieniądze na stronę, którą poleca. Co często dzieje się dalej?",
+  "options": [
+   "Strona jest fałszywa i pieniędzy nie da się wypłacić",
+   "Strona okazuje się bankiem, więc pieniądze są bezpieczne",
+   "Strony polecane przez znajomych płacą wyższe zyski",
+   "Nowy znajomy musi oddać każdą twoją stratę"
+  ],
+  "explanation": "W tym częstym oszustwie strona pokazuje duże zmyślone zyski, żeby zachęcić do większych wpłat, a potem blokuje wypłaty. Przyjazny nieznajomy jest częścią tego planu."
+ },
+ "d_scams_18": {
+  "q": "Dlaczego publikowanie zrzutu ekranu portfela albo konta do handlu jest ryzykowne?",
+  "options": [
+   "Zrzuty ekranu obniżają wartość pokazanych coinów",
+   "Może zdradzić szczegóły, których oszuści użyją, by wziąć cię na cel",
+   "Aplikacja usuwa konto, jeśli to zrobisz",
+   "Publikacja liczy się jako transakcja na twoim koncie"
+  ],
+  "explanation": "Salda, adresy i dane konta mówią oszustom, kogo i jak zaatakować. Zachowaj je dla siebie i zamaż wszystko, co jednak udostępniasz."
+ },
+ "d_scams_19": {
+  "q": "Post mówi, że słynny celebryta popiera nowego coina, i pokazuje jego zdjęcie. Co robisz?",
+  "options": [
+   "Szybko kupujesz, zanim cena zacznie rosnąć",
+   "Udostępniasz, żeby znajomi też mogli kupić",
+   "Traktujesz to jako niepotwierdzone i sprawdzasz oficjalne źródła",
+   "Ufasz temu, bo zdjęcie wygląda na prawdziwe"
+  ],
+  "explanation": "Zdjęcia celebrytów i fałszywe poparcie łatwo zrobić. Sprawdź oficjalne kanały tej osoby i pamiętaj, że nawet prawdziwe poparcie nie czyni inwestycji bezpieczną."
+ },
+ "d_basics_21": {
+  "q": "Co masz na własność, gdy kupujesz akcję?",
+  "options": [
+   "Pożyczkę, której udzieliłeś bankowi",
+   "Bilet na wydarzenia firmy",
+   "Małą część firmy",
+   "Obietnicę stałej cotygodniowej wypłaty"
+  ],
+  "explanation": "Akcja to kawałek własności firmy. Jeśli firmie dobrze idzie, twój kawałek może być wart więcej."
+ },
+ "d_basics_22": {
+  "q": "Czym jest giełda papierów wartościowych?",
+  "options": [
+   "Bankiem, który pożycza pieniądze nowym firmom na rozwój",
+   "Sklepem, który sprzedaje produkty firm",
+   "Rynkiem, na którym kupuje się i sprzedaje akcje",
+   "Urzędem, który ustala zyski każdej firmy"
+  ],
+  "explanation": "Giełda, na przykład JSE, to miejsce, gdzie łączy się kupujących i sprzedających akcje."
+ },
+ "d_basics_23": {
+  "q": "Co oznacza skrót JSE?",
+  "options": [
+   "Joint Savings Enterprise",
+   "Junior Share Exchange",
+   "Johannesburg Savings Estate",
+   "Johannesburg Stock Exchange"
+  ],
+  "explanation": "JSE to Johannesburg Stock Exchange, czyli giełda w Johannesburgu, największa giełda w Afryce."
+ },
+ "d_basics_24": {
+  "q": "Cena akcji rośnie z 10 NT do 12 NT. O ile wzrosła w NT?",
+  "options": [
+   "12 NT",
+   "20 NT",
+   "2 NT",
+   "1.2 NT"
+  ],
+  "explanation": "12 NT minus 10 NT to wzrost o 2 NT, czyli zysk 20% od ceny startowej 10 NT."
+ },
+ "d_basics_25": {
+  "q": "Kim jest akcjonariusz?",
+  "options": [
+   "Kimś, kto pracuje na giełdzie",
+   "Kimś, kto pożycza pieniądze bankowi",
+   "Kimś, kto ustala ceny firmy",
+   "Kimś, kto ma akcje firmy"
+  ],
+  "explanation": "Każdy, kto ma choć jedną akcję firmy, jest akcjonariuszem, czyli współwłaścicielem tej firmy."
+ },
+ "d_basics_26": {
+  "q": "Czym jest ETF?",
+  "options": [
+   "Rodzajem konta bankowego ze stałym oprocentowaniem",
+   "Funduszem, który ma wiele akcji i jest notowany jak jedna akcja",
+   "Rodzajem konta bankowego, które co roku płaci stałe odsetki",
+   "Podatkiem pobieranym przy każdej sprzedaży akcji"
+  ],
+  "explanation": "Fundusz notowany na giełdzie łączy wiele akcji w jeden pakiet, więc jeden zakup rozkłada twoje pieniądze na nie wszystkie."
+ },
+ "d_basics_27": {
+  "q": "Dlaczego firmy sprzedają akcje publicznie?",
+  "options": [
+   "Żeby płacić pracownikom miesięczne pensje",
+   "Żeby obniżyć ceny swoich produktów",
+   "Żeby nie musieć osiągać żadnego zysku",
+   "Żeby zebrać pieniądze na rozwój firmy"
+  ],
+  "explanation": "Sprzedaż akcji daje firmie pieniądze na budowę, zatrudnianie i rozwój, w zamian za kawałek własności dla kupujących."
+ },
+ "d_basics_28": {
+  "q": "Kupujesz 4 akcje po 25 NT. Ile wydajesz przed opłatami?",
+  "options": [
+   "29 NT",
+   "25 NT",
+   "125 NT",
+   "100 NT"
+  ],
+  "explanation": "4 akcje razy 25 NT to 100 NT."
+ },
+ "d_basics_29": {
+  "q": "Czym jest rynek niedźwiedzia?",
+  "options": [
+   "Długim okresem spadających cen",
+   "Rynkiem dla firm związanych z zoo i zwierzętami",
+   "Dniem, w którym ceny prawie się nie ruszają",
+   "Rynkiem otwartym tylko w nocy"
+  ],
+  "explanation": "Rynek niedźwiedzia (bessa) to długi spadek cen, często o 20% lub więcej od niedawnego szczytu. Rynek byka jest jego przeciwieństwem."
+ },
+ "d_basics_30": {
+  "q": "Czym jest portfel?",
+  "options": [
+   "Jedną akcją kupioną w zeszłym tygodniu",
+   "Wszystkimi inwestycjami, które ktoś ma",
+   "Opłatami, które aplikacja pobiera co miesiąc",
+   "Raportem, który firma pisze co roku"
+  ],
+  "explanation": "Twój portfel to cały zbiór tego, co masz, na przykład akcji, funduszy, coinów i gotówki."
+ },
+ "d_basics_31": {
+  "q": "Akcja kosztowała 50 NT, a teraz kosztuje 40 NT. Wzrosła czy spadła, i o ile?",
+  "options": [
+   "Wzrosła o 10 NT",
+   "Spadła o 40 NT",
+   "Spadła o 10 NT",
+   "Wzrosła o 90 NT"
+  ],
+  "explanation": "Spadła z 50 NT do 40 NT, czyli o 10 NT, co stanowi 20% ceny startowej."
+ },
+ "d_charts_21": {
+  "q": "Co zwykle pokazuje na wykresie ceny linia idąca w górę od lewej do prawej?",
+  "options": [
+   "Cena z czasem spadła",
+   "Firma zatrudniła więcej ludzi",
+   "Handel akcją się zatrzymał",
+   "Cena z czasem wzrosła"
+  ],
+  "explanation": "Wykresy biegną od starszych danych po lewej do nowszych po prawej, więc linia rosnąca w prawo oznacza, że cena poszła w górę."
+ },
+ "d_charts_22": {
+  "q": "Co pokazuje dolna oś na większości wykresów ceny?",
+  "options": [
+   "Czas, np. dni lub miesiące",
+   "Liczbę pracowników firmy",
+   "Ceny akcji innych firm",
+   "Liczbę osób, które go oglądają"
+  ],
+  "explanation": "Oś pozioma to czas, a pionowa to cena, więc każdy punkt pokazuje cenę w danym momencie."
+ },
+ "d_charts_23": {
+  "q": "Co na większości wykresów oznacza zielona świeca?",
+  "options": [
+   "Cena zamknęła się wyżej, niż się otworzyła",
+   "Firma jest bardzo przyjazna dla środowiska",
+   "Handel wstrzymano tego dnia",
+   "Cena spadła o ponad 10%"
+  ],
+  "explanation": "Zielona świeca pokazuje, że cena zamknięcia była w danym okresie wyższa niż cena otwarcia. Czerwona oznacza, że zamknęła się niżej."
+ },
+ "d_charts_24": {
+  "q": "Co pokazuje górny koniec cienkiego knota świecy?",
+  "options": [
+   "Cenę otwarcia w tym okresie",
+   "Średnią cenę z roku",
+   "Cenę spodziewaną jutro",
+   "Najwyższą cenę w tym okresie"
+  ],
+  "explanation": "Cienka linia nad korpusem pokazuje, jak wysoko doszła cena, nawet jeśli tam nie została."
+ },
+ "d_charts_25": {
+  "q": "Wykres pokazuje ceny z jednego roku. Która część pokazuje najnowszą cenę?",
+  "options": [
+   "Skrajny lewy koniec",
+   "Sam środek",
+   "Skrajny prawy koniec",
+   "Dolna krawędź wykresu"
+  ],
+  "explanation": "Czas biegnie od lewej do prawej, więc najnowsza cena jest na prawym końcu linii."
+ },
+ "d_charts_26": {
+  "q": "Wykres akcji od miesięcy idzie bokiem, ani wyraźnie nie rośnie, ani nie spada. Co to ci mówi?",
+  "options": [
+   "Jej cena była dość stabilna",
+   "Na pewno mocno skoczy w przyszłym tygodniu",
+   "Firma została zamknięta",
+   "Wykres przestał działać"
+  ],
+  "explanation": "Płaska linia oznacza, że kupujący i sprzedający wciąż zgadzali się na podobne ceny. Nie mówi nic pewnego o tym, co będzie dalej."
+ },
+ "d_charts_27": {
+  "q": "Co pokazuje wykres 1D, czyli 1-dniowy?",
+  "options": [
+   "Jak cena zmieniała się przez rok",
+   "Cenę z pierwszego dnia notowań",
+   "Wiadomości o firmie z jednego dnia",
+   "Jak cena zmieniała się w ciągu jednego dnia"
+  ],
+  "explanation": "Przyciski wykresu, takie jak 1D, 1M i 1Y, wybierają pokazywany okres, od jednego dnia do roku lub dłużej."
+ },
+ "d_charts_28": {
+  "q": "Na wykresie akcji jest duży skok w górę i od razu z powrotem w dół w ciągu jednego dnia. Jaki jest rozsądny pierwszy krok?",
+  "options": [
+   "Poszukać wiadomości, które mogą to wyjaśnić",
+   "Od razu kupić tyle, ile tylko się da",
+   "Uznać, że wykres jest zepsuty",
+   "Sprzedać od razu wszystko, co masz"
+  ],
+  "explanation": "Nagły skok zwykle ma przyczynę, na przykład wiadomość albo falę transakcji. Dowiedz się dlaczego, zanim cokolwiek zdecydujesz."
+ },
+ "d_charts_29": {
+  "q": "Czy wykres ceny może ci na pewno powiedzieć, dokąd akcja pójdzie dalej?",
+  "options": [
+   "Tak, jeśli linia idzie w górę",
+   "Nie, pokazuje tylko, gdzie cena była",
+   "Tak, jeśli spojrzysz wystarczająco daleko wstecz",
+   "Tak, jeśli wykres jest zielony"
+  ],
+  "explanation": "Wykresy zapisują przeszłość. Formacje mogą pomóc w myśleniu, ale żaden wykres nie obieca przyszłości."
+ },
+ "d_charts_30": {
+  "q": "Akcja wzrosła z 20 NT do 30 NT. Jaki to zysk procentowy?",
+  "options": [
+   "10%",
+   "50%",
+   "30%",
+   "150%"
+  ],
+  "explanation": "Wzrost to 10 NT, a 10 NT to połowa ceny startowej 20 NT, więc zysk wynosi 50%."
+ },
+ "d_charts_31": {
+  "q": "Dlaczego ludzie porównują wykres z 1 tygodnia z wykresem z 1 roku dla tej samej akcji?",
+  "options": [
+   "Bo wykres z 1 tygodnia zawsze jest błędny",
+   "Żeby zobaczyć krótkie ruchy na tle szerszego obrazu",
+   "Żeby poznać zyski firmy",
+   "Bo wykres roczny odświeża się częściej niż inne"
+  ],
+  "explanation": "Krótki wykres pokazuje niedawne drgania, długi pokazuje ogólny kierunek. Patrzenie na oba sprawia, że jeden zły tydzień nie wygląda jak katastrofa."
+ },
+ "d_risk_21": {
+  "q": "Co oznacza dywersyfikacja inwestycji?",
+  "options": [
+   "Włożenie wszystkich pieniędzy w ulubioną akcję",
+   "Inwestowanie tylko w firmy z jednego kraju",
+   "Rozłożenie pieniędzy na różne inwestycje",
+   "Codzienne kupowanie i sprzedawanie tej samej akcji"
+  ],
+  "explanation": "Dywersyfikacja oznacza, że nie wkładasz wszystkich jajek do jednego koszyka, więc jedna zła inwestycja nie może zatopić wszystkiego."
+ },
+ "d_risk_22": {
+  "q": "Czy cena akcji może spadać, a nie tylko rosnąć?",
+  "options": [
+   "Nie, akcje z czasem zawsze tylko rosną",
+   "Nie, giełda wkracza, żeby ceny nie spadały",
+   "Tak, ceny akcji mogą zarówno spadać, jak i rosnąć",
+   "Tylko w weekendy, gdy rynki są zamknięte"
+  ],
+  "explanation": "Ceny akcji ruszają się w obie strony. Każdy, kto inwestuje, powinien być gotowy zarówno na spadki, jak i na wzrosty."
+ },
+ "d_risk_23": {
+  "q": "Wkładasz 100 NT w jedną akcję, a ona spada do zera. Ile tracisz?",
+  "options": [
+   "50 NT",
+   "0 NT",
+   "200 NT",
+   "100 NT"
+  ],
+  "explanation": "Jeśli akcja staje się bezwartościowa, tracisz to, co włożyłeś, tutaj 100 NT, ale nie więcej."
+ },
+ "d_risk_24": {
+  "q": "Co zwykle jest bardziej ryzykowne: jedna mała firma czy fundusz 100 dużych firm?",
+  "options": [
+   "Fundusz 100 dużych firm",
+   "Zawsze są dokładnie tak samo ryzykowne",
+   "Jedna mała firma",
+   "Żadne nie niesie żadnego ryzyka"
+  ],
+  "explanation": "Jedna mała firma może po prostu upaść. Fundusz rozkłada twoje pieniądze na wiele firm, więc jeden upadek boli dużo mniej."
+ },
+ "d_risk_25": {
+  "q": "Jaka jest rozsądna zasada dla pieniędzy, które inwestujesz w akcje?",
+  "options": [
+   "Za każdym razem inwestować wszystkie oszczędności",
+   "Pożyczać pieniądze, żeby móc inwestować więcej",
+   "Inwestować pieniądze odłożone na opłacenie rachunków",
+   "Inwestować tylko to, czego wkrótce nie będziesz potrzebować"
+  ],
+  "explanation": "Akcje mogą przez jakiś czas spadać, więc używaj pieniędzy, które możesz zostawić w inwestycji i które nie są potrzebne na codzienne wydatki."
+ },
+ "d_risk_26": {
+  "q": "W czym pomaga zlecenie stop-loss?",
+  "options": [
+   "W zapewnieniu, że twoja akcja zawsze rośnie w cenie",
+   "W unikaniu wszelkich opłat transakcyjnych",
+   "W kupowaniu akcji przed wszystkimi innymi",
+   "W ograniczeniu straty, jeśli cena spada"
+  ],
+  "explanation": "Stop-loss sprzedaje automatycznie, jeśli cena spadnie do wybranego przez ciebie poziomu, co pomaga ograniczyć stratę."
+ },
+ "d_risk_27": {
+  "q": "Twój portfel spada o 5% w jeden dzień. Jaki jest najspokojniejszy pierwszy krok?",
+  "options": [
+   "Na wszelki wypadek od razu sprzedać wszystko",
+   "Od razu pożyczyć pieniądze, żeby kupić dużo więcej",
+   "Usunąć aplikację i nigdy więcej nie patrzeć",
+   "Sprawdzić, czy twój plan naprawdę się zmienił"
+  ],
+  "explanation": "Dzienne spadki są normalne. Zapytaj, czy zmieniło się coś ważnego, zanim zadziałasz pod wpływem uczucia."
+ },
+ "d_risk_28": {
+  "q": "Znajomy mówi, że na jakiejś inwestycji nie da się stracić. Co powinieneś pomyśleć?",
+  "options": [
+   "To musi być prawda, skoro mówi to znajomy",
+   "Stracić mogą tylko drogie inwestycje",
+   "Każda inwestycja niesie jakieś ryzyko",
+   "Straty zdarzają się tylko początkującym"
+  ],
+  "explanation": "Żadna prawdziwa inwestycja nie jest wolna od ryzyka. Twierdzenie, że nie możesz stracić, to powód, żeby być bardziej ostrożnym, a nie mniej."
+ },
+ "d_risk_29": {
+  "q": "Dlaczego ktoś może trzymać zarówno akcje, jak i gotówkę?",
+  "options": [
+   "Żeby spadek akcji nie uderzył we wszystko",
+   "Bo gotówka zawsze zarabia więcej niż akcje",
+   "Bo akcji nie da się sprzedać za gotówkę",
+   "Bo prawo wymaga jednego i drugiego"
+  ],
+  "explanation": "Połączenie akcji z gotówką oznacza, że spadek na rynku akcji dotyka tylko części twoich pieniędzy."
+ },
+ "d_risk_30": {
+  "q": "Masz 5 akcji wartych po 100 NT. Jedna spada do 50 NT. Ile masz teraz w sumie?",
+  "options": [
+   "500 NT",
+   "250 NT",
+   "400 NT",
+   "450 NT"
+  ],
+  "explanation": "Cztery akcje wciąż są warte po 100 NT, czyli 400 NT, plus 50 NT za tę, która spadła, co daje 450 NT."
+ },
+ "d_risk_31": {
+  "q": "Co znaczy, że akcja jest zmienna?",
+  "options": [
+   "Jej cena nigdy się nie zmienia",
+   "Jej cena mocno skacze w górę i w dół",
+   "Ma gwarancję wzrostu",
+   "Płaci dużą dywidendę"
+  ],
+  "explanation": "Cena zmiennej akcji mocno się waha. To może dać większe zyski, ale też większe straty."
+ },
+ "d_crypto_21": {
+  "q": "Czym jest Bitcoin?",
+  "options": [
+   "Złotą monetą trzymaną w skarbcu banku",
+   "Akcją jednej z dużych amerykańskich firm technologicznych",
+   "Cyfrową walutą działającą na blockchainie",
+   "Rodzajem karty kredytowej z banku"
+  ],
+  "explanation": "Bitcoin to pierwsza i najbardziej znana kryptowaluta, zapisywana w publicznym blockchainie, a nie przez bank."
+ },
+ "d_crypto_22": {
+  "q": "Do czego służy portfel krypto?",
+  "options": [
+   "Do trzymania kluczy, które kontrolują twoje coiny",
+   "Do bezpiecznego przechowywania banknotów w domu",
+   "Do płacenia za akcje na JSE",
+   "Do bezpiecznego trzymania danych karty do zakupów w sieci"
+  ],
+  "explanation": "Portfel trzyma klucze, które pozwalają wysyłać i odbierać coiny. Kto ma klucze, ten kontroluje coiny."
+ },
+ "d_crypto_23": {
+  "q": "Kto kontroluje cenę Bitcoina?",
+  "options": [
+   "Rząd jednego konkretnego kraju",
+   "Jedna firma, która jest jego właścicielem",
+   "Kupujący i sprzedający, którzy nim handlują",
+   "Bank, który go kiedyś stworzył"
+  ],
+  "explanation": "Tak jak w przypadku akcji, cenę coina ustala to, ile zapłacą kupujący i co zaakceptują sprzedający."
+ },
+ "d_crypto_24": {
+  "q": "Jak zwykle zmieniają się ceny krypto w porównaniu z akcjami dużych firm?",
+  "options": [
+   "Skaczą w górę i w dół dużo mocniej",
+   "Prawie w ogóle się nie ruszają",
+   "Ruszają się dokładnie tak samo",
+   "Ruszają się tylko raz w miesiącu"
+  ],
+  "explanation": "Ceny krypto potrafią w jeden dzień mocno wzrosnąć albo spaść, co czyni je bardziej ryzykownymi."
+ },
+ "d_crypto_25": {
+  "q": "Czy potwierdzony przelew krypto da się zwykle anulować?",
+  "options": [
+   "Tak, dzwoniąc do biura obsługi sieci",
+   "Tak, jeśli skontaktujesz się z siecią w ciągu 30 dni od wysłania",
+   "Tak, jeśli grzecznie poprosisz odbiorcę",
+   "Nie, po potwierdzeniu nie da się go cofnąć"
+  ],
+  "explanation": "W krypto nie ma banku centralnego, który cofnie płatność, więc zawsze dwa razy sprawdź adres przed wysłaniem."
+ },
+ "d_crypto_26": {
+  "q": "Czym jest blockchain?",
+  "options": [
+   "Łańcuchem, który zamyka sejf w banku",
+   "Listą zakazanych coinów krypto",
+   "Wspólnym zapisem transakcji prowadzonym przez wiele komputerów",
+   "Rodzajem maszyny do wydobywania nowych coinów krypto"
+  ],
+  "explanation": "Blockchain to zapis skopiowany na wiele komputerów, przez co bardzo trudno komukolwiek zmienić wcześniejsze wpisy."
+ },
+ "d_crypto_27": {
+  "q": "Ktoś prosi o tajną frazę seed twojego portfela, żeby ci pomóc. Co robisz?",
+  "options": [
+   "Wysyłasz ją, jeśli wydaje się miły",
+   "Na wszelki wypadek wysyłasz połowę",
+   "Odmawiasz i nigdy jej nie udostępniasz",
+   "Publikujesz ją, żeby inni mogli sprawdzić"
+  ],
+  "explanation": "Każdy, kto ma twoją frazę seed, może zabrać twoje coiny. Żaden prawdziwy pomocnik nigdy jej nie potrzebuje."
+ },
+ "d_crypto_28": {
+  "q": "Bitcoin rośnie ze 100,000 NT do 110,000 NT. Jaki to wzrost procentowy?",
+  "options": [
+   "1%",
+   "11%",
+   "10%",
+   "110%"
+  ],
+  "explanation": "Wzrost to 10,000 NT, czyli jedna dziesiąta ze 100,000 NT, więc 10%."
+ },
+ "d_crypto_29": {
+  "q": "Czym jest Ethereum?",
+  "options": [
+   "Siecią blockchain z własnym coinem, Etherem",
+   "Bankiem, który przechowuje tylko Bitcoiny",
+   "Akcją notowaną na JSE",
+   "Zasadą, która ogranicza ceny krypto"
+  ],
+  "explanation": "Ethereum to blockchain, na którym mogą działać programy, a Ether to coin używany w tej sieci."
+ },
+ "d_crypto_30": {
+  "q": "Czy coiny krypto są wspierane przez państwo jak zwykła waluta?",
+  "options": [
+   "Tak, każdy coin jest zabezpieczony złotem w skarbcu",
+   "Większość nie jest wspierana przez żadne państwo",
+   "Tak, wspiera je Organizacja Narodów Zjednoczonych",
+   "Tak, każdy kraj wspiera własnego coina"
+  ],
+  "explanation": "Większość kryptowalut nie jest emitowana ani chroniona przez państwo, i to jeden z powodów, dla których ich ceny tak mocno skaczą."
+ },
+ "d_crypto_31": {
+  "q": "Czym możesz handlować w aplikacji za swoje wirtualne NT?",
+  "options": [
+   "Prawdziwymi coinami, które możesz wypłacić",
+   "Kartami podarunkowymi ze sklepów z krypto",
+   "Ćwiczeniowymi transakcjami na coinach i akcjach, bez prawdziwych pieniędzy",
+   "Akcjami samej aplikacji NoobTrader"
+  ],
+  "explanation": "NT to wirtualne pieniądze do nauki. Transakcje tutaj pozwalają ćwiczyć prawdziwe decyzje bez ryzykowania prawdziwej gotówki."
+ },
+ "d_costs_20": {
+  "q": "Czym jest opłata transakcyjna?",
+  "options": [
+   "Pieniędzmi, które firma płaci ci co roku",
+   "Opłatą, którą płacisz przy każdym kupnie lub sprzedaży",
+   "Odsetkami, które co miesiąc zarabiają twoje oszczędności",
+   "Nagrodą od aplikacji za długie trzymanie akcji"
+  ],
+  "explanation": "Większość platform pobiera opłatę od każdej transakcji. To koszt ponad cenę samych akcji."
+ },
+ "d_costs_21": {
+  "q": "Transakcja kosztuje 1 NT opłaty, a ty robisz 10 transakcji. Ile płacisz w opłatach?",
+  "options": [
+   "1 NT",
+   "10 NT",
+   "11 NT",
+   "100 NT"
+  ],
+  "explanation": "10 transakcji po 1 NT to 10 NT opłat."
+ },
+ "d_costs_22": {
+  "q": "Dlaczego dużo małych transakcji może być drogie?",
+  "options": [
+   "Małe transakcje są opodatkowane podwójnie",
+   "Aplikacja blokuje zyski z małych transakcji",
+   "Ceny rosną za każdym razem, gdy handlujesz",
+   "Opłaty sumują się przy każdej transakcji"
+  ],
+  "explanation": "Każda transakcja coś kosztuje, więc częsty handel może zjadać twoje pieniądze, nawet gdy ceny się nie ruszają."
+ },
+ "d_costs_23": {
+  "q": "Opłata to 1% wartości transakcji. Kupujesz akcje za 300 NT. Ile wynosi opłata?",
+  "options": [
+   "1 NT",
+   "3 NT",
+   "30 NT",
+   "0.30 NT"
+  ],
+  "explanation": "Jeden procent z 300 NT to 3 NT."
+ },
+ "d_costs_24": {
+  "q": "Kupujesz akcję i od razu sprzedajesz ją po tej samej cenie. Dlaczego masz mniej pieniędzy?",
+  "options": [
+   "Zapłaciłeś opłaty i przy kupnie, i przy sprzedaży",
+   "Cena akcji zawsze spada po twoim zakupie",
+   "Aplikacja zatrzymuje połowę każdej sprzedaży",
+   "Akcje tracą wartość, gdy je trzymasz"
+  ],
+  "explanation": "Kupno i sprzedaż kosztują osobną opłatę, więc wejście i wyjście po tej samej cenie zostawia cię trochę do tyłu."
+ },
+ "d_costs_25": {
+  "q": "Co oznacza spread w handlu?",
+  "options": [
+   "Całkowitą liczbę akcji, które firma wyemitowała publicznie",
+   "Opłatę pobieraną raz w roku od oszczędności",
+   "Różnicę między ceną kupna a ceną sprzedaży",
+   "To, o ile cena zmieniła się w ciągu miesiąca"
+  ],
+  "explanation": "Zwykle kupujesz trochę powyżej, a sprzedajesz trochę poniżej ceny środkowej. Ta różnica, spread, to ukryty koszt."
+ },
+ "d_costs_26": {
+  "q": "Dwie aplikacje oferują te same akcje. Jedna pobiera 0.1% od transakcji, druga 1%. Która jest tańsza?",
+  "options": [
+   "Ta, która pobiera 0.1%",
+   "Ta, która pobiera 1%",
+   "Kosztują dokładnie tyle samo",
+   "Z opłat nie da się tego ustalić"
+  ],
+  "explanation": "0.1% to jedna dziesiąta z 1%, więc przy tej samej transakcji pierwsza aplikacja bierze dużo mniej."
+ },
+ "d_costs_27": {
+  "q": "Płacisz 2 NT za kupno akcji i 2 NT za jej sprzedaż. O ile musi wzrosnąć cena, żebyś tylko wyszedł na zero?",
+  "options": [
+   "Wcale, opłaty się nie liczą",
+   "Tyle, żeby pokryć 4 NT opłat",
+   "Dokładnie o 2 NT",
+   "Tyle, żeby podwoić twoje pieniądze"
+  ],
+  "explanation": "Razem obie opłaty kosztują 4 NT, więc akcja musi zyskać co najmniej 4 NT wartości, zanim cokolwiek zarobisz."
+ },
+ "d_costs_28": {
+  "q": "Dlaczego warto sprawdzić opłaty, zanim wybierzesz, gdzie handlować?",
+  "options": [
+   "Wyższe opłaty zawsze oznaczają lepsze akcje",
+   "Niższe opłaty zostawiają więcej twoich pieniędzy w inwestycji",
+   "Opłaty liczą się tylko dla bardzo bogatych",
+   "Opłaty są dokładnie takie same w każdej aplikacji do handlu"
+  ],
+  "explanation": "Opłaty idą prosto z twoich pieniędzy. Przez wiele transakcji i lat niższe koszty robią prawdziwą różnicę."
+ },
+ "d_costs_29": {
+  "q": "Fundusz pobiera 0.5% rocznie. Masz w nim 1,000 NT. Ile to mniej więcej rocznie?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "50 NT",
+   "500 NT"
+  ],
+  "explanation": "Pół procenta z 1,000 NT to 5 NT rocznie."
+ },
+ "d_costs_30": {
+  "q": "Czy długie trzymanie akcji zwykle kosztuje więcej w opłatach transakcyjnych niż codzienny handel nią?",
+  "options": [
+   "Nie, codzienny handel kosztuje dużo więcej w opłatach",
+   "Tak, trzymanie zawsze jest droższe",
+   "Tak, opłaty rosną, im dłużej trzymasz",
+   "Kosztują dokładnie tyle samo"
+  ],
+  "explanation": "Opłaty transakcyjne płacisz przy kupnie i sprzedaży. Codzienny handel oznacza płacenie ich w kółko."
+ },
+ "d_income_20": {
+  "q": "Czym jest dywidenda?",
+  "options": [
+   "Opłatą, którą płacisz za kupno akcji",
+   "Częścią zysków, którą firma wypłaca akcjonariuszom",
+   "Kredytem, który bank daje firmie, żeby mogła urosnąć",
+   "Wzrostem ceny akcji"
+  ],
+  "explanation": "Gdy firma ma zysk, może wypłacić jego część akcjonariuszom jako dywidendę."
+ },
+ "d_income_21": {
+  "q": "Firma wypłaca dywidendę 2 NT na akcję. Masz 10 akcji. Ile dostajesz?",
+  "options": [
+   "20 NT",
+   "2 NT",
+   "12 NT",
+   "200 NT"
+  ],
+  "explanation": "2 NT za każdą z twoich 10 akcji to 20 NT."
+ },
+ "d_income_22": {
+  "q": "Czym jest procent składany?",
+  "options": [
+   "Zarabianiem odsetek także od swoich odsetek",
+   "Odsetkami wypłacanymi raz w życiu",
+   "Opłatą za wcześniejszą wypłatę pieniędzy",
+   "Odsetkami, które co roku są mniejsze"
+  ],
+  "explanation": "Przy procencie składanym odsetki, które zarabiasz, dołączają do salda i potem też zarabiają odsetki."
+ },
+ "d_income_23": {
+  "q": "Oszczędzasz 100 NT na 10% rocznie. Ile odsetek zarobisz w pierwszym roku?",
+  "options": [
+   "10 NT",
+   "1 NT",
+   "100 NT",
+   "110 NT"
+  ],
+  "explanation": "10% ze 100 NT to 10 NT, więc po roku miałbyś 110 NT."
+ },
+ "d_income_24": {
+  "q": "Dlaczego wczesne rozpoczęcie oszczędzania tak bardzo pomaga?",
+  "options": [
+   "Banki płacą więcej młodszym osobom",
+   "Twoje pieniądze mają więcej lat na wzrost",
+   "Ceny są niższe dla młodych oszczędzających",
+   "Oszczędności przestają rosnąć po 30 roku życia"
+  ],
+  "explanation": "Procent składany potrzebuje czasu. Im wcześniej zaczniesz, tym więcej lat twoje pieniądze mają, żeby rosnąć same na sobie."
+ },
+ "d_income_25": {
+  "q": "Czy wszystkie firmy płacą dywidendy?",
+  "options": [
+   "Nie, wiele zatrzymuje zyski na rozwój",
+   "Tak, prawo zmusza wszystkie do płacenia",
+   "Tak, co miesiąc bez wyjątku",
+   "Tylko firmy, które tracą pieniądze"
+  ],
+  "explanation": "Niektóre firmy płacą dywidendy, inne reinwestują zyski, żeby rosnąć. Żaden z tych wyborów nie jest zawsze lepszy."
+ },
+ "d_income_26": {
+  "q": "Czym jest konto oszczędnościowe?",
+  "options": [
+   "Kontem do kupowania akcji na JSE",
+   "Pożyczką, którą spłacasz co miesiąc",
+   "Portfelem do bezpiecznego przechowywania coinów krypto",
+   "Kontem w banku, które płaci ci odsetki od pieniędzy"
+  ],
+  "explanation": "Konto oszczędnościowe trzyma twoje pieniądze w banku i płaci odsetki, zwykle przy bardzo niskim ryzyku."
+ },
+ "d_income_27": {
+  "q": "Przez rok oszczędzasz 50 NT co miesiąc. Ile odłożyłeś przed odsetkami?",
+  "options": [
+   "50 NT",
+   "500 NT",
+   "600 NT",
+   "650 NT"
+  ],
+  "explanation": "50 NT razy 12 miesięcy to 600 NT."
+ },
+ "d_income_28": {
+  "q": "Co zwykle dzieje się z ceną akcji w dniu, w którym przestaje ona dawać prawo do dywidendy?",
+  "options": [
+   "Od razu się podwaja",
+   "Zostaje dokładnie taka sama",
+   "Często spada mniej więcej o wartość dywidendy",
+   "Handel nią zostaje wstrzymany"
+  ],
+  "explanation": "Nowy kupujący nie dostanie już tej wypłaty, więc cena zwykle spada mniej więcej o wielkość dywidendy."
+ },
+ "d_income_29": {
+  "q": "Co szybciej pomnaża pieniądze przez wiele lat, przy pozostałych warunkach bez zmian: 5% rocznie czy 8% rocznie?",
+  "options": [
+   "5% rocznie",
+   "Rosną tak samo",
+   "To zależy od dnia, w którym zaczniesz",
+   "8% rocznie"
+  ],
+  "explanation": "Wyższe roczne tempo wzrostu szybciej się składa, a różnica rośnie z każdym rokiem."
+ },
+ "d_income_30": {
+  "q": "Co oznacza reinwestowanie dywidendy?",
+  "options": [
+   "Wydanie jej na coś, czego od dawna chciałeś",
+   "Oddanie jej z powrotem firmie",
+   "Niewpłacenie jej na swoje konto",
+   "Kupienie za nią więcej tych samych akcji"
+  ],
+  "explanation": "Reinwestowanie zamienia każdą dywidendę w kolejne akcje, które potem mogą płacić własne dywidendy."
+ },
+ "d_orders_21": {
+  "q": "Co oznacza kupno akcji?",
+  "options": [
+   "Pożyczenie pieniędzy giełdzie",
+   "Zapłacenie, żeby mieć część firmy",
+   "Sprzedanie części firmy, którą masz",
+   "Zapłacenie firmie, żeby przestała handlować"
+  ],
+  "explanation": "Kupno akcji zamienia twoje pieniądze na kawałek własności tej firmy."
+ },
+ "d_orders_22": {
+  "q": "Co oznacza sprzedaż akcji?",
+  "options": [
+   "Dokupienie akcji tej samej firmy",
+   "Pożyczenie akcji bankowi",
+   "Oddanie akcji za darmo",
+   "Zamianę twojej akcji na pieniądze"
+  ],
+  "explanation": "Sprzedaż przekazuje twoją akcję kupującemu w zamian za pieniądze po uzgodnionej cenie."
+ },
+ "d_orders_23": {
+  "q": "Kiedy JSE zwykle jest otwarta dla handlu?",
+  "options": [
+   "W dni robocze w ciągu dnia",
+   "Każdego dnia w roku, całą noc",
+   "Tylko w weekendy",
+   "Tylko w święta państwowe"
+  ],
+  "explanation": "Na JSE handluje się od poniedziałku do piątku w godzinach pracy w RPA, a w weekendy i święta państwowe giełda jest zamknięta."
+ },
+ "d_orders_24": {
+  "q": "Składasz zlecenie, gdy rynek jest zamknięty. Kiedy może zostać zrealizowane?",
+  "options": [
+   "Od razu, w nocy",
+   "Nigdy, zostanie usunięte",
+   "Dopiero w następny weekend",
+   "Gdy rynek znów się otworzy"
+  ],
+  "explanation": "Zlecenia złożone poza godzinami handlu czekają na ponowne otwarcie rynku, zanim mogą dojść do skutku."
+ },
+ "d_orders_25": {
+  "q": "Czym jest zlecenie z limitem?",
+  "options": [
+   "Zleceniem, które ogranicza liczbę istniejących akcji",
+   "Zleceniem, które handluje tylko po twojej cenie lub lepszej",
+   "Zleceniem, które musi się zrealizować od razu po dowolnej cenie",
+   "Zleceniem, które możesz złożyć raz w roku"
+  ],
+  "explanation": "Zlecenie z limitem ustala najgorszą cenę, jaką zaakceptujesz. Dochodzi do skutku tylko wtedy, gdy rynek osiągnie tę cenę."
+ },
+ "d_orders_26": {
+  "q": "Który rodzaj zlecenia realizuje się najszybciej?",
+  "options": [
+   "Zlecenie z limitem daleko od ceny",
+   "Zlecenie rynkowe",
+   "Stop-loss, który się nie uruchomił",
+   "Zlecenie złożone w weekend"
+  ],
+  "explanation": "Zlecenie rynkowe handluje od razu po najlepszej dostępnej cenie, więc realizuje się najszybciej."
+ },
+ "d_orders_27": {
+  "q": "Masz 10 akcji i chcesz sprzedać 4. Ile ci zostanie?",
+  "options": [
+   "4 akcje",
+   "6 akcji",
+   "14 akcji",
+   "10 akcji"
+  ],
+  "explanation": "10 akcji minus 4 sprzedane daje 6."
+ },
+ "d_orders_28": {
+  "q": "Czy w zwykłym handlu w aplikacji możesz sprzedać akcję, której nie masz?",
+  "options": [
+   "Tak, tyle, ile tylko chcesz",
+   "Nie, sprzedasz tylko akcje, które masz",
+   "Tak, ale wyłącznie w piątki",
+   "Tak, ale tylko gdy cena akcji akurat spada"
+  ],
+  "explanation": "W zwykłym handlu możesz sprzedać tylko to, co masz. Aplikacja odrzuci sprzedaż większą niż twoja pozycja."
+ },
+ "d_orders_29": {
+  "q": "Czym jest twoja historia zleceń?",
+  "options": [
+   "Pełną historią cen każdej akcji notowanej na JSE",
+   "Listą firm na JSE",
+   "Listą transakcji i zleceń, które zrobiłeś",
+   "Wiadomościami o akcji, którą masz"
+  ],
+  "explanation": "Twoja historia pokazuje każde kupno i sprzedaż razem z ceną i opłatą, więc możesz sprawdzić, co zrobiłeś."
+ },
+ "d_orders_30": {
+  "q": "Chcesz kupić akcję teraz, bez względu na dokładną cenę. Które zlecenie pasuje?",
+  "options": [
+   "Zlecenie z limitem",
+   "Zlecenie rynkowe",
+   "Zlecenie stop-loss",
+   "Żadne zlecenie nie jest potrzebne"
+  ],
+  "explanation": "Zlecenie rynkowe kupuje od razu po obecnej najlepszej cenie, co ci pasuje, jeśli szybkość jest ważniejsza niż dokładna cena."
+ },
+ "d_orders_31": {
+  "q": "Dlaczego warto sprawdzić cenę i liczbę akcji przed potwierdzeniem transakcji?",
+  "options": [
+   "Bo transakcje można cofnąć w każdej chwili",
+   "Bo aplikacja zmienia to później",
+   "Żeby mieć pewność, że handlujesz tym, czym chciałeś",
+   "Bo ceny nigdy się nie zmieniają"
+  ],
+  "explanation": "Szybkie sprawdzenie wyłapuje pomyłki, na przykład dodatkowe zero, zanim będą cię kosztować."
+ },
+ "d_mindset_20": {
+  "q": "Jaki jest dobry powód, żeby kupić akcję?",
+  "options": [
+   "Ktoś, kogo obserwujesz w sieci, mówi, że zaraz wzrośnie",
+   "Rozumiesz firmę i pasuje do twojego planu",
+   "Ma najfajniejsze logo",
+   "Twój znajomy kupił ją wczoraj"
+  ],
+  "explanation": "Dobre decyzje biorą się z twoich własnych powodów i planu, a nie z hype'u albo z tego, co robią inni."
+ },
+ "d_mindset_21": {
+  "q": "Dlaczego cierpliwość przydaje się w inwestowaniu?",
+  "options": [
+   "Dobre inwestycje mogą rosnąć latami",
+   "Ceny ruszają się tylko raz w roku",
+   "Cierpliwi ludzie nie płacą opłat",
+   "Aplikacja nagradza czekanie darmowymi akcjami"
+  ],
+  "explanation": "Ceny akcji w krótkim okresie skaczą. Inwestorzy, którzy potrafią czekać, często dają swoim inwestycjom czas na wzrost."
+ },
+ "d_mindset_22": {
+  "q": "Jesteś bardzo podekscytowany i chcesz od razu włożyć wszystkie swoje NT w jedną akcję. Co robisz?",
+  "options": [
+   "Działasz szybko, zanim uczucie minie",
+   "Pożyczasz więcej NT, żeby dołożyć",
+   "Zatrzymujesz się i myślisz, zanim zadziałasz",
+   "Mówisz wszystkim, żeby zrobili to samo"
+  ],
+  "explanation": "Silna ekscytacja to sygnał, żeby zwolnić, a nie się spieszyć. Decyzje podejmowane na spokojnie są zwykle lepsze."
+ },
+ "d_mindset_23": {
+  "q": "Czym jest FOMO w inwestowaniu?",
+  "options": [
+   "Strachem przed przegapieniem, wskakiwaniem, bo inni wskakują",
+   "Rodzajem zlecenia, które od razu sprzedaje",
+   "Opłatą za szybkie transakcje",
+   "Sposobem mierzenia zysków firmy"
+  ],
+  "explanation": "FOMO pcha ludzi do kupowania tylko dlatego, że cena rośnie, a inni się przyłączają, często blisko szczytu."
+ },
+ "d_mindset_24": {
+  "q": "Czy to normalne, że część transakcji jest stratna?",
+  "options": [
+   "Nie, dobrzy inwestorzy nigdy nie tracą",
+   "Nie, straty znaczą, że coś w aplikacji musi być zepsute",
+   "Tylko początkujący kiedykolwiek tracą pieniądze",
+   "Tak, każdy inwestor ma stratne transakcje"
+  ],
+  "explanation": "Nawet najlepsi inwestorzy tracą na niektórych transakcjach. Liczy się to, jak radzisz sobie ze stratami i czego się z nich uczysz."
+ },
+ "d_mindset_25": {
+  "q": "Dlaczego warto zapisywać krótką notatkę, po co zrobiłeś każdą transakcję?",
+  "options": [
+   "Bo aplikacja usuwa transakcje bez notatki",
+   "Bo notatki sprawiają, że akcje rosną",
+   "Bo wymaga tego prawo",
+   "Żeby uczyć się z tego, co zadziałało, a co nie"
+  ],
+  "explanation": "Zapisywanie powodów pozwala spojrzeć wstecz i zobaczyć, które pomysły zadziałały, więc z czasem robisz postępy."
+ },
+ "d_mindset_26": {
+  "q": "Akcja, którą masz, spada dziś o 3%. Jaka reakcja jest zwykle najrozsądniejsza?",
+  "options": [
+   "Wpaść w panikę i sprzedać wszystko",
+   "Kupić, ile się da, za pożyczone pieniądze",
+   "Zachować spokój, małe dzienne spadki są normalne",
+   "Przestać inwestować na zawsze"
+  ],
+  "explanation": "Ceny zmieniają się codziennie. Mały spadek rzadko jest powodem, żeby zmieniać rozsądny plan."
+ },
+ "d_mindset_27": {
+  "q": "Dlaczego ćwiczenie na wirtualnych pieniądzach jest przydatne?",
+  "options": [
+   "Wirtualne zyski można wypłacić z aplikacji jako prawdziwą gotówkę",
+   "Możesz uczyć się na błędach, nie tracąc prawdziwej gotówki",
+   "Wirtualne transakcje zawsze przynoszą zysk",
+   "Pozwala pominąć naukę podstaw"
+  ],
+  "explanation": "Ćwiczenie pozwala bezpiecznie testować pomysły i popełniać błędy, więc będziesz lepiej przygotowany, jeśli kiedyś zaczniesz inwestować naprawdę."
+ },
+ "d_mindset_28": {
+  "q": "Twój znajomy zarobił dużo na coinie. Czy to znaczy, że ty też zarobisz, jeśli kupisz go teraz?",
+  "options": [
+   "Tak, będzie dalej rósł dla wszystkich",
+   "Tak, jeśli kupisz więcej niż on",
+   "Nie, dawne zyski nie obiecują przyszłych",
+   "Tak, bo znajomi dzielą się szczęściem"
+  ],
+  "explanation": "Zanim usłyszysz o dużym zysku, cena może już być wysoko. To, co stało się wcześniej, nie jest obietnicą tego, co będzie dalej."
+ },
+ "d_mindset_29": {
+  "q": "Co oznacza patrzenie długoterminowe?",
+  "options": [
+   "Sprawdzanie cen co kilka minut",
+   "Sprzedawanie, gdy tylko pojawi się jakikolwiek zysk",
+   "Kupowanie tylko akcji, które dziś najbardziej wzrosły",
+   "Myślenie o tym, jak inwestycja radzi sobie przez lata"
+  ],
+  "explanation": "Patrzenie długoterminowe pomija codzienny szum i skupia się na tym, jak inwestycja może rosnąć przez wiele lat."
+ },
+ "d_mindset_30": {
+  "q": "Nie rozumiesz, jak firma zarabia pieniądze. Jaki wybór jest rozsądny?",
+  "options": [
+   "Kupić i tak, bo jest popularna",
+   "Dowiedzieć się więcej, zanim w nią zainwestujesz",
+   "Włożyć w nią od razu wszystkie pieniądze",
+   "Zaufać pierwszemu komentarzowi, który przeczytasz"
+  ],
+  "explanation": "Jeśli nie potrafisz wyjaśnić, jak firma zarabia, trudno ocenić, czy jej cena ma sens."
+ },
+ "d_scams_20": {
+  "q": "Co zrobić, jeśli ktoś prosi o twoje hasło, nawet jeśli mówi, że jest z aplikacji?",
+  "options": [
+   "Podać je, jeśli brzmi oficjalnie",
+   "Podać je tylko mailem",
+   "Podać je, jeśli zna twoje imię",
+   "Nigdy nikomu go nie podawać"
+  ],
+  "explanation": "Prawdziwi pracownicy nigdy nie potrzebują twojego hasła. Każdy, kto o nie prosi, próbuje dostać się na twoje konto."
+ },
+ "d_scams_21": {
+  "q": "Co sprawia, że hasło jest silne?",
+  "options": [
+   "Twoje imię i data urodzin",
+   "Słowo hasło z cyfrą 1 na końcu",
+   "Długie połączenie słów, cyfr i symboli",
+   "To samo hasło, którego już używasz na wszystkich innych kontach"
+  ],
+  "explanation": "Długie, nietypowe hasła trudno zgadnąć. Do każdego konta używaj innego."
+ },
+ "d_scams_22": {
+  "q": "Oferta obiecuje podwojenie twoich pieniędzy w tydzień bez ryzyka. Co to najprawdopodobniej jest?",
+  "options": [
+   "Świetna oferta oszczędnościowa banku",
+   "Zwykły zwrot z giełdy",
+   "Państwowy program oszczędnościowy",
+   "Oszustwo"
+  ],
+  "explanation": "Żadna uczciwa inwestycja nie może obiecać szybkiego podwojenia pieniędzy bez ryzyka. Właśnie ta obietnica jest sygnałem ostrzegawczym."
+ },
+ "d_scams_23": {
+  "q": "Obca osoba w sieci chce być twoim trenerem tradingu i prosi, żebyś najpierw przesłał pieniądze. Co robisz?",
+  "options": [
+   "Wysyłasz małą kwotę, żeby ją sprawdzić",
+   "Odmawiasz i przestajesz z nią pisać",
+   "Wysyłasz pieniądze, jeśli wydaje się miła",
+   "Zamiast tego dajesz jej login do swojego konta"
+  ],
+  "explanation": "Prośba obcej osoby o pieniądze z góry to klasyczne oszustwo. Prawdziwa nauka nie zaczyna się od płacenia komuś, kogo dopiero poznałeś."
+ },
+ "d_scams_24": {
+  "q": "Dostajesz SMS-em link z informacją, że twoje konto jest zablokowane. Jaki ruch jest najbezpieczniejszy?",
+  "options": [
+   "Samemu otworzyć aplikację zamiast linku",
+   "Od razu kliknąć link",
+   "Odpisać ze swoim hasłem",
+   "Przesłać link znajomym"
+  ],
+  "explanation": "Fałszywe SMS-y podszywają się pod prawdziwe firmy. Wejście bezpośrednio do aplikacji pozwala ominąć fałszywe strony logowania."
+ },
+ "d_scams_25": {
+  "q": "Dlaczego używanie tego samego hasła na każdej stronie jest nierozsądne?",
+  "options": [
+   "Jeden wyciek otworzyłby wszystkie twoje konta",
+   "Strony odrzucają hasła używane na innych stronach",
+   "Twoje hasła szybciej wygasają",
+   "Spowalnia to twój telefon"
+  ],
+  "explanation": "Jeśli jedna strona zostanie zhakowana, przestępcy próbują tego samego hasła wszędzie. Różne hasła ograniczają szkody do jednego konta."
+ },
+ "d_scams_26": {
+  "q": "Ktoś udostępnia „tajną wskazówkę”, że akcja zaraz wystrzeli, i każe ci kupić teraz. Co o tym myśleć?",
+  "options": [
+   "Być podejrzliwym, to może być sztuczka, żeby napompować cenę",
+   "Szybko kupić, zanim inni się dowiedzą",
+   "Pożyczyć pieniądze, żeby kupić jeszcze więcej",
+   "Podzielić się wskazówką ze wszystkimi znajomymi"
+  ],
+  "explanation": "Tajne wskazówki często służą do wypchnięcia ceny w górę, żeby ludzie, którzy za nimi stoją, mogli sprzedać. Traktuj je ostrożnie."
+ },
+ "d_scams_27": {
+  "q": "Wiadomość mówi, że musisz zapłacić opłatę, żeby odblokować swoją wygraną. Co to jest?",
+  "options": [
+   "Oszustwo, prawdziwe wygrane nie wymagają opłat",
+   "Zwykły podatek, który trzeba najpierw zapłacić",
+   "Standardowa opłata bankowa",
+   "Znak, że naprawdę wygrałeś"
+  ],
+  "explanation": "Prośba o zapłatę za odebranie nagrody to częste oszustwo. Prawdziwe nagrody nie wymagają płatności z góry."
+ },
+ "d_scams_28": {
+  "q": "Z kim porozmawiać, jeśli myślisz, że zostałeś oszukany?",
+  "options": [
+   "Z zaufanym dorosłym, i zgłosić to",
+   "Z nikim, zachować to w tajemnicy",
+   "Z oszustem, żeby poprosić o zwrot",
+   "Tylko z obcymi ludźmi w sieci"
+  ],
+  "explanation": "Powiedzenie zaufanemu dorosłemu i szybkie zgłoszenie daje największą szansę na ograniczenie szkód."
+ },
+ "d_scams_29": {
+  "q": "Czym jest fałszywa aplikacja?",
+  "options": [
+   "Aplikacją, która kopiuje prawdziwą, żeby ukraść twoje dane",
+   "Aplikacją zupełnie bez reklam",
+   "Aplikacją, która jest jeszcze testowana przed pełnym wydaniem",
+   "Aplikacją, która działa tylko offline"
+  ],
+  "explanation": "Fałszywe aplikacje wyglądają jak prawdziwe, ale są zrobione, żeby przechwycić loginy albo pieniądze. Pobieraj aplikacje tylko z oficjalnych sklepów."
+ },
+ "d_scams_30": {
+  "q": "Dlaczego warto uważać, udostępniając w sieci dane osobowe, takie jak szkoła czy adres?",
+  "options": [
+   "Przez to szybciej rozładowuje się bateria telefonu",
+   "Aplikacje przestają działać, jeśli je udostępnisz",
+   "Oszuści mogą ich użyć, żeby cię oszukać albo wziąć na cel",
+   "Obniża to twoje opłaty transakcyjne"
+  ],
+  "explanation": "Im więcej obca osoba o tobie wie, tym bardziej przekonujące mogą być jej sztuczki. Zachowaj dane osobowe dla siebie."
+ },
+ "d_scams_31": {
+  "q": "Strona wygląda jak twój bank, ale w adresie jest literówka. Co robisz?",
+  "options": [
+   "Szybko się logujesz, żeby sprawdzić pieniądze",
+   "Wpisujesz swoje dane, żeby naprawić błąd",
+   "Udostępniasz link, żeby ostrzec bank",
+   "Zamykasz ją i sam wchodzisz na prawdziwą stronę"
+  ],
+  "explanation": "Adres z literówką to znak fałszywej strony. Zamknij ją i wpisz prawdziwy adres albo użyj oficjalnej aplikacji."
+ },
+ "d_basics_32": {
+  "q": "Czym jest raport roczny firmy?",
+  "options": [
+   "Rocznym podsumowaniem tego, jak radziła sobie firma",
+   "Listą wszystkich transakcji jej akcjonariuszy z danego roku",
+   "Prognozą ceny akcji na przyszły rok ustaloną przez giełdę",
+   "Rachunkiem podatkowym, który firma wysyła każdemu akcjonariuszowi"
+  ],
+  "explanation": "Notowane firmy co roku publikują raport roczny. Pokazuje sprzedaż, koszty, zysk i długi, a zarząd wyjaśnia, jak minął rok, żeby właściciele mogli ocenić firmę."
+ },
+ "d_basics_33": {
+  "q": "Czym jest IPO?",
+  "options": [
+   "Opłatą pobieraną przy sprzedaży akcji ze stratą",
+   "Zasadą, która wstrzymuje handel akcją po dużym spadku",
+   "Pierwszą sprzedażą akcji firmy szerokiej publiczności",
+   "Coroczne zgromadzenie, na którym głosują wszyscy akcjonariusze"
+  ],
+  "explanation": "IPO to skrót od initial public offering, czyli pierwszej oferty publicznej. To moment, w którym prywatna firma po raz pierwszy oferuje swoje akcje zewnętrznym inwestorom i trafia na giełdę."
+ },
+ "d_basics_34": {
+  "q": "Naspers jest notowany na JSE pod kodem NPN. Jak nazywa się taki kod?",
+  "options": [
+   "Świadectwo udziałowe",
+   "Ticker",
+   "Numer dywidendy",
+   "Indeks rynku"
+  ],
+  "explanation": "Ticker to krótki kod, który oznacza akcję na giełdzie, żebyś mógł ją szybko znaleźć. Nic nie mówi o cenie ani o jakości firmy."
+ },
+ "d_basics_35": {
+  "q": "Akcja zaczyna tydzień na 50 NT. W poniedziałek rośnie o 10 NT, a we wtorek spada o 4 NT. Ile jest teraz warta?",
+  "options": [
+   "54 NT",
+   "60 NT",
+   "46 NT",
+   "56 NT"
+  ],
+  "explanation": "Dodaj wzrost i odejmij spadek: 50 + 10 = 60, potem 60 - 4 = 56 NT."
+ },
+ "d_basics_36": {
+  "q": "Co ludzie mają na myśli, mówiąc o spółce blue chip?",
+  "options": [
+   "Nową firmę, która weszła na giełdę dopiero w tym roku",
+   "Dużą, dobrze ugruntowaną firmę z długą historią",
+   "Firmę, której akcje kosztują mniej niż 1 NT",
+   "Firmę, którą państwo samo posiada i prowadzi"
+  ],
+  "explanation": "Blue chipy to duże firmy działające od dawna, z solidną historią, na przykład duże banki albo producenci żywności. Ich cena też może spaść; ta nazwa opisuje ich wielkość i historię, a nie obietnicę."
+ },
+ "d_basics_37": {
+  "q": "Akcje z tego samego sektora często ruszają się razem. Czym jest sektor?",
+  "options": [
+   "Grupą firm z tej samej branży",
+   "Częścią budynku giełdy, w której odbywa się handel",
+   "Porą dnia, kiedy akcją handluje się najwięcej",
+   "Zestawem akcji, które kosztują mniej więcej tyle samo"
+  ],
+  "explanation": "Bankowość, górnictwo i handel detaliczny to przykłady sektorów. Firmy z jednego sektora działają w podobnych warunkach, więc wiadomości o tej branży mogą ruszyć wszystkie naraz."
+ },
+ "d_basics_38": {
+  "q": "Ceny akcji na JSE zwykle podaje się w centach. Akcja pokazuje 1,250 centów. Ile to w randach?",
+  "options": [
+   "R1,250",
+   "R125",
+   "R12.50",
+   "R1.25"
+  ],
+  "explanation": "Rand ma 100 centów, więc 1,250 centów podzielone przez 100 to R12.50."
+ },
+ "d_basics_39": {
+  "q": "Jakie jest główne zadanie brokera albo aplikacji do handlu?",
+  "options": [
+   "Decydować, jakie akcje powinieneś mieć w tym roku",
+   "Ustalać cenę, po której handluje się każdą akcją",
+   "Dbać, żeby każda transakcja kończyła się zyskiem",
+   "Przekazywać twoje zlecenia kupna i sprzedaży na rynek"
+  ],
+  "explanation": "Broker łączy cię z rynkiem i wykonuje twoje zlecenia. Wybory należą do ciebie, ceny biorą się z kupujących i sprzedających, a żaden broker nie może obiecać zysku."
+ },
+ "d_basics_40": {
+  "q": "Masz 1% firmy. Jej całkowita wartość rośnie z 200 milionów NT do 220 milionów NT. Ile jest teraz wart twój udział?",
+  "options": [
+   "2 miliony NT",
+   "2.2 miliona NT",
+   "2.02 miliona NT",
+   "20 milionów NT"
+  ],
+  "explanation": "Twój udział to 1% całej firmy. 1% z 220 milionów NT to 2.2 miliona NT, wcześniej 2 miliony NT."
+ },
+ "d_basics_41": {
+  "q": "Czym jest 52-tygodniowe maksimum akcji?",
+  "options": [
+   "Najwyższą ceną, do jakiej giełda pozwoli jej dojść",
+   "Ceną, do jakiej musi dojść, zanim zacznie płacić dywidendy",
+   "Najwyższą ceną, jaką osiągnęła w ostatnim roku",
+   "Najwyższą ceną, jakiej eksperci spodziewają się w przyszłym roku"
+  ],
+  "explanation": "Rok ma 52 tygodnie, więc 52-tygodniowe maksimum to najwyższa cena z ostatnich dwunastu miesięcy. To fakt o przeszłości, a nie limit ani cel."
+ },
+ "d_basics_42": {
+  "q": "Czym jest zysk firmy?",
+  "options": [
+   "Wszystkimi pieniędzmi, które wpływają ze sprzedaży",
+   "Całkowitą wartością wszystkich jej akcji na giełdzie",
+   "Gotówką zebraną ze sprzedaży nowych akcji",
+   "Tym, co zostaje ze sprzedaży po opłaceniu kosztów"
+  ],
+  "explanation": "Sprzedaż, czyli przychody, to wszystko, co wpływa. Zysk to to, co zostaje po zapłaceniu pensji, czynszu, materiałów, odsetek i podatków. Firma może mieć dużą sprzedaż, a mimo to ponieść stratę."
+ },
+ "d_charts_32": {
+  "q": "Akcja kosztowała 40 NT tydzień temu, a teraz kosztuje 38 NT. Co pokazuje jej wykres tygodniowy?",
+  "options": [
+   "Spadek o 2 NT, czyli 5%",
+   "Wzrost o 2 NT, czyli 5%",
+   "Spadek o 2 NT, czyli 2%",
+   "Spadek o 5 NT, czyli 2%"
+  ],
+  "explanation": "Cena spadła z 40 NT do 38 NT, czyli o 2 NT. Jako procent ceny startowej 2 podzielone przez 40 to 5%."
+ },
+ "d_charts_33": {
+  "q": "Świeca na wykresie ma korpus, ale nie ma żadnych knotów. Co to ci mówi?",
+  "options": [
+   "Nikt nie handlował akcją przez cały ten okres",
+   "Otworzyła się i zamknęła na maksimum i minimum tego okresu",
+   "Cena w ogóle się nie ruszyła w tym okresie",
+   "Na wykresie brakuje danych z tego okresu"
+  ],
+  "explanation": "Knoty pokazują ceny osiągnięte poza otwarciem i zamknięciem. Bez knotów otwarcie i zamknięcie były skrajnymi cenami: cena nigdy poza nie nie wyszła."
+ },
+ "d_charts_34": {
+  "q": "Aplikacja pokazuje przy akcji +3.2% dzisiaj. Względem czego zwykle mierzy się tę zmianę?",
+  "options": [
+   "Wczorajszej ceny zamknięcia",
+   "Ceny, którą za nią zapłaciłeś",
+   "Jej najwyższej ceny w historii",
+   "Jej średniej ceny w tym roku"
+  ],
+  "explanation": "Dzienna zmiana porównuje ostatnią cenę z zamknięciem z poprzedniego dnia. Twój własny zysk lub strata jest liczony względem tego, co zapłaciłeś, a to inna liczba."
+ },
+ "d_charts_35": {
+  "q": "Twoja pozycja pokazuje -8%, a ta sama akcja pokazuje dziś +2%. Jak obie te rzeczy mogą być prawdziwe?",
+  "options": [
+   "Aplikacja musiała pomylić się przy jednej z tych liczb",
+   "Twoja pozycja straciła dziś 8%, a sama akcja wzrosła o 2%",
+   "Pozycja zawsze jest kilka dni za prawdziwą ceną akcji",
+   "Jedna liczba jest względem ceny zakupu, druga względem wczoraj"
+  ],
+  "explanation": "-8% twojej pozycji porównuje dzisiejszą cenę z tym, co zapłaciłeś. +2% porównuje dzisiejszą cenę z wczorajszym zamknięciem. Akcja może być dziś na plusie i wciąż poniżej twojej ceny zakupu."
+ },
+ "d_charts_36": {
+  "q": "Jak traderzy nazywają wykres, który wciąż robi niższe szczyty i niższe dołki?",
+  "options": [
+   "Trend wzrostowy",
+   "Wybicie",
+   "Trend spadkowy",
+   "Konsolidacja w bok"
+  ],
+  "explanation": "W trendzie spadkowym każde odbicie kończy się niżej niż poprzednie i każdy dołek też jest niżej. To opisuje przeszłość i nie obiecuje następnego ruchu."
+ },
+ "d_charts_37": {
+  "q": "Akcja od miesięcy tkwi poniżej 50 NT. W końcu zamyka się na 53 NT przy dużym wolumenie. Jak traderzy nazywają taki ruch?",
+  "options": [
+   "Podział akcji",
+   "Dywidenda",
+   "Luka w dół",
+   "Wybicie"
+  ],
+  "explanation": "Wybicie to przejście przez poziom, którego cena wcześniej nie mogła pokonać. Duży wolumen pokazuje, że handlowało nią wiele osób, ale wybicia wciąż mogą się nie udać i cena może wrócić."
+ },
+ "d_charts_38": {
+  "q": "Na wykresie w skali logarytmicznej wzrost z 10 NT do 20 NT wygląda na tak samo wysoki jak wzrost ze 100 NT do 200 NT. Dlaczego?",
+  "options": [
+   "Wykres jest źle narysowany",
+   "Oba to wzrost o 10 NT",
+   "Oba to wzrost o 100%",
+   "Wykresy logarytmiczne ignorują wysokie ceny"
+  ],
+  "explanation": "Skala logarytmiczna rozmieszcza ceny według procentów, a nie według NT. Każdy z tych ruchów podwoił cenę, więc oba mają tę samą wysokość."
+ },
+ "d_charts_39": {
+  "q": "Jak zwykle wygląda 200-dniowa średnia krocząca obok 20-dniowej?",
+  "options": [
+   "Jest bardziej poszarpana i reaguje na każdy ruch",
+   "Jest gładsza i pokazuje dłuższy trend",
+   "To dokładnie ta sama linia co 20-dniowa",
+   "Zawsze jest powyżej ceny akcji"
+  ],
+  "explanation": "Uśrednianie cen z 200 dni wygładza krótkie wahania, więc linia porusza się powoli i pokazuje szerszy trend. 20-dniowa średnia dokładniej podąża za niedawnymi ruchami."
+ },
+ "d_charts_40": {
+  "q": "Akcja doszła w styczniu do 120 NT, a teraz kosztuje 90 NT. Ile procentowo jest poniżej tego szczytu?",
+  "options": [
+   "25%",
+   "30%",
+   "33%",
+   "75%"
+  ],
+  "explanation": "Spadła o 30 NT ze 120 NT. 30 podzielone przez 120 to 0.25, więc jest 25% poniżej szczytu."
+ },
+ "d_charts_41": {
+  "q": "Dwie akcje narysowano na jednym wykresie jako zmianę procentową od tej samej daty startu. Dlaczego to przydatne?",
+  "options": [
+   "Pokazuje, która firma ma większą całkowitą wartość",
+   "Uczciwie porównuje ich ruchy, bez względu na ich ceny",
+   "Pokazuje, która akcja od teraz wzrośnie bardziej",
+   "Sumuje ich ceny w jedną linię"
+  ],
+  "explanation": "Akcji za 1,000 NT i akcji za 10 NT nie da się dobrze porównać w NT. Pokazanie obu jako zmiany procentowej od tego samego dnia stawia je na równych warunkach."
+ },
+ "d_charts_42": {
+  "q": "Jak wygląda świeca doji?",
+  "options": [
+   "Bardzo wysoki korpus bez knotów na żadnym końcu",
+   "Luka między tą świecą a poprzednią",
+   "Bardzo cienki korpus, bo otwarcie i zamknięcie są prawie równe",
+   "Świeca w połowie zielona, w połowie czerwona"
+  ],
+  "explanation": "Doji powstaje, gdy akcja zamyka się mniej więcej na cenie otwarcia. Korpus to tylko kreska, często z knotami, i pokazuje, że kupujący i sprzedający skończyli okres mniej więcej na remis."
+ },
+ "d_costs_31": {
+  "q": "Czym jest wskaźnik całkowitych kosztów funduszu, czyli TER?",
+  "options": [
+   "Jego rocznym kosztem jako procentem twoich pieniędzy w nim",
+   "Opłatą płaconą tylko raz, w dniu dołączenia",
+   "Częścią zysków wypłacaną jako dywidendy",
+   "Procentem akcji, które sprzedaje co roku"
+  ],
+  "explanation": "TER łączy roczne opłaty funduszu w jeden procent. TER 0.5% zabiera mniej więcej 5 NT rocznie z każdego zainwestowanego 1,000 NT, czy fundusz rośnie, czy spada."
+ },
+ "d_costs_32": {
+  "q": "Transakcja daje 2 NT z ruchu ceny w twoją stronę, ale opłaty za kupno i sprzedaż wynoszą razem 3 NT. Jaki jest twój wynik?",
+  "options": [
+   "1 NT zysku",
+   "5 NT zysku",
+   "2 NT zysku",
+   "1 NT straty"
+  ],
+  "explanation": "Odejmij koszty od zysku: 2 NT minus 3 NT daje -1 NT. Ruch ceny na twoją korzyść wciąż może po opłatach skończyć się stratą."
+ },
+ "d_costs_33": {
+  "q": "Dlaczego coiny albo akcje, którymi prawie nikt nie handluje, często mają szerokie spready?",
+  "options": [
+   "Giełdy celowo pobierają więcej za rzadkie akcje",
+   "Firma, która za nimi stoi, ustala szeroki spread, żeby zarobić",
+   "Spready są zawsze najszersze przy najtańszych coinach i akcjach",
+   "Przy niewielu kupujących i sprzedających ich ceny są dalej od siebie"
+  ],
+  "explanation": "Spread to różnica między najlepszą ceną kupna a sprzedaży w ofercie. Gdy handluje niewiele osób, jest mniej konkurencji, która zawęża tę różnicę, więc tracisz więcej, przechodząc przez nią."
+ },
+ "d_costs_34": {
+  "q": "Aplikacja pobiera 0.25% od transakcji, z opłatą minimalną 2 NT. Ile wynosi opłata przy transakcji za 400 NT?",
+  "options": [
+   "1 NT",
+   "0.25 NT",
+   "2 NT",
+   "3 NT"
+  ],
+  "explanation": "0.25% z 400 NT to tylko 1 NT, czyli poniżej minimum, więc aplikacja pobiera minimalne 2 NT. Opłaty minimalne najbardziej bolą przy małych transakcjach."
+ },
+ "d_costs_35": {
+  "q": "Konto kosztuje 10 NT miesięcznie za samo utrzymanie. Masz na nim 200 NT. Dlaczego to problem?",
+  "options": [
+   "Zabiera 120 NT rocznie, czyli 60% pieniędzy",
+   "Ma znaczenie tylko, jeśli też dużo handlujesz",
+   "Płacą za nie twoje akcje, a nie ty",
+   "Jest mała, bo 10 NT to tylko 5% konta"
+  ],
+  "explanation": "10 NT razy 12 miesięcy to 120 NT rocznie. Przy koncie z 200 NT to 60%, więc opłata zjadłaby większość pieniędzy, nawet gdyby ceny w ogóle się nie ruszały."
+ },
+ "d_costs_36": {
+  "q": "Fundusz A zarobił 7% i pobiera 1% rocznie. Fundusz B zarobił 6.5% i pobiera 0.2% rocznie. Który zostawił więcej inwestorom?",
+  "options": [
+   "Fundusz A, 7% wobec 6.5%",
+   "Fundusz B, 6.3% wobec 6%",
+   "Fundusz A, 6% wobec 5.3%",
+   "Oba zostawiły dokładnie tyle samo"
+  ],
+  "explanation": "Odejmij opłatę od zwrotu: 7% - 1% = 6% dla A i 6.5% - 0.2% = 6.3% dla B. Fundusz z niższym zwrotem na pierwszy rzut oka zostawił inwestorom więcej."
+ },
+ "d_costs_37": {
+  "q": "Niektóre kraje pobierają mały podatek od transakcji akcjami, na przykład stamp duty w Wielkiej Brytanii. Kiedy pobiera się brytyjskie stamp duty?",
+  "options": [
+   "Tylko gdy sprzedajesz z zyskiem",
+   "Co miesiąc, gdy je trzymasz",
+   "Tylko od otrzymanych dywidend",
+   "Gdy kupujesz akcje"
+  ],
+  "explanation": "Brytyjskie stamp duty od akcji pobiera się przy zakupie, w wysokości 0.5% wartości kupionych akcji. Tak jak opłata, to koszt, który akcja musi odrobić wzrostem."
+ },
+ "d_costs_38": {
+  "q": "Dlaczego niektórzy inwestorzy nazywają opłaty jedyną pewną stratą w handlu?",
+  "options": [
+   "Opłaty są zwracane, jeśli transakcja da zysk",
+   "Płacisz je bez względu na to, co dalej zrobi cena",
+   "Opłaty obowiązują tylko, gdy transakcja kończy się stratą",
+   "Giełda zatrzymuje je tylko przy spadających akcjach"
+  ],
+  "explanation": "Ruchy cen są niepewne, ale opłatę pobiera się przy każdej transakcji, zyskownej czy nie. Dlatego cięcie kosztów to jeden z niewielu pewnych sposobów, żeby zatrzymać więcej zysku."
+ },
+ "d_costs_39": {
+  "q": "Fundusz A pobiera 0.5% rocznie, a fundusz B 0.1% rocznie. O ile więcej co roku kosztuje fundusz A przy 2,000 NT?",
+  "options": [
+   "8 NT",
+   "4 NT",
+   "10 NT",
+   "0.4 NT"
+  ],
+  "explanation": "Fundusz A bierze 0.5% z 2,000 NT, czyli 10 NT. Fundusz B bierze 0.1%, czyli 2 NT. Różnica to 10 - 2 = 8 NT rocznie."
+ },
+ "d_costs_40": {
+  "q": "Czym jest opłata za brak aktywności?",
+  "options": [
+   "Opłatą za handel w spokojnych godzinach przed otwarciem rynku",
+   "Opłatą za każdą akcję, której cena przez cały dzień się nie ruszyła",
+   "Opłatą, którą pobierają niektóre platformy, gdy przez jakiś czas nie handlujesz",
+   "Zwrotem dla ludzi, którzy handlują tylko raz lub dwa razy w roku"
+  ],
+  "explanation": "Niektórzy brokerzy pobierają opłatę, gdy konto przez miesiące stoi nieużywane. Warto przeczytać cennik, bo nawet nieaktywne konto może się kurczyć."
+ },
+ "d_costs_41": {
+  "q": "Robisz 10 transakcji. Każda kosztuje 0.5 NT opłaty i traci około 0.3 NT na spreadzie. Ile kosztują w sumie?",
+  "options": [
+   "5 NT",
+   "3 NT",
+   "0.8 NT",
+   "8 NT"
+  ],
+  "explanation": "Każda transakcja kosztuje 0.5 + 0.3 = 0.8 NT. Dziesięć transakcji kosztuje 10 razy 0.8, czyli 8 NT."
+ },
+ "d_crypto_32": {
+  "q": "Czym jest giełda kryptowalut?",
+  "options": [
+   "Bankiem, który gwarantuje wartość twoich coinów",
+   "Platformą, na której ludzie kupują i sprzedają coiny",
+   "Komputerem, który tworzy nowe coiny z niczego",
+   "Urzędem państwowym, który ustala ceny coinów"
+  ],
+  "explanation": "Giełda krypto łączy kupujących i sprzedających coiny, podobnie jak giełda papierów wartościowych robi to z akcjami. Nie gwarantuje cen, a niektóre giełdy upadły."
+ },
+ "d_crypto_33": {
+  "q": "Ile mniej więcej bitcoinów według jego kodu kiedykolwiek powstanie?",
+  "options": [
+   "Około 1 miliona",
+   "Około 100 milionów",
+   "Około 21 milionów",
+   "Nie ma limitu"
+  ],
+  "explanation": "Zasady Bitcoina ograniczają podaż do niecałych 21 milionów coinów, wypuszczanych powoli z czasem. Sam limit nie decyduje o cenie; decyduje popyt."
+ },
+ "d_crypto_34": {
+  "q": "Czym jest altcoin?",
+  "options": [
+   "Każdym coinem innym niż Bitcoin",
+   "Coinem, który działa tylko offline",
+   "Coinem wydanym przez bank centralny",
+   "Coinem, który nigdy nie traci wartości"
+  ],
+  "explanation": "Altcoin to skrót od alternative coin, czyli alternatywnej monety. Ether i tysiące mniejszych coinów to altcoiny; wiele z tych mniejszych jest bardzo ryzykownych."
+ },
+ "d_crypto_35": {
+  "q": "Coin spada z 2 NT do 0.50 NT. O ile procent spadł?",
+  "options": [
+   "25%",
+   "50%",
+   "75%",
+   "150%"
+  ],
+  "explanation": "Stracił 1.50 NT ze swojej ceny 2 NT. 1.50 podzielone przez 2 to 0.75, więc spadł o 75%."
+ },
+ "d_crypto_36": {
+  "q": "Jaka jest główna różnica między gorącym a zimnym portfelem?",
+  "options": [
+   "Gorący trzyma tylko Bitcoina, zimny każdy coin",
+   "Gorący jest darmowy, zimny jest płatny co roku",
+   "Gorący zarabia odsetki, zimny nie",
+   "Gorący jest online, zimny jest trzymany offline"
+  ],
+  "explanation": "Gorący portfel jest podłączony do internetu, co jest wygodne przy wydawaniu, ale łatwiej go zaatakować. Zimny portfel trzyma klucze offline, co jest bezpieczniejsze dla coinów, których nie używasz."
+ },
+ "d_crypto_37": {
+  "q": "Czym jest meme coin?",
+  "options": [
+   "Coinem zbudowanym wokół żartu albo internetowego trendu",
+   "Coinem zabezpieczonym złotem w skarbcu",
+   "Coinem wydanym przez bank centralny kraju",
+   "Coinem, który płaci posiadaczom stałe odsetki"
+  ],
+  "explanation": "Meme coiny zwykle nie mają prawie żadnego zastosowania poza żartem, który za nimi stoi, więc ich ceny zależą od hype'u. Mogą szybko rosnąć i jeszcze szybciej spadać."
+ },
+ "d_crypto_38": {
+  "q": "Coin, który masz, zostaje wycofany z giełdy. Co to oznacza?",
+  "options": [
+   "Coin zostaje usunięty z każdego portfela, który go ma",
+   "Ta giełda przestaje pozwalać na handel nim",
+   "Blockchain coina zostaje wyłączony na zawsze",
+   "Jego cena zostaje ustawiona na zero na każdej giełdzie"
+  ],
+  "explanation": "Wycofanie usuwa coina z rynku jednej giełdy. Coin może dalej istnieć i być handlowany gdzie indziej, ale często trudniej go sprzedać, a cena może spaść."
+ },
+ "d_crypto_39": {
+  "q": "Co oznacza HODL w krypto-slangu?",
+  "options": [
+   "Kupno coina w chwili jego startu",
+   "Wysłanie coina do innego portfela",
+   "Podzielenie coina na mniejsze części",
+   "Trzymanie coina zamiast sprzedawania go"
+  ],
+  "explanation": "HODL zaczęło się jako literówka w angielskim słowie hold (trzymać) w jednym poście w sieci i stało się slangiem na trzymanie coinów mimo wzlotów i spadków. Trzymanie to wybór, a nie gwarancja zysku."
+ },
+ "d_crypto_40": {
+  "q": "Jeden coin kosztuje 50,000 NT. Kupujesz 0.01 coina. Ile płacisz przed opłatami?",
+  "options": [
+   "500 NT",
+   "5,000 NT",
+   "50 NT",
+   "5 NT"
+  ],
+  "explanation": "Coiny można kupować w częściach. 0.01 razy 50,000 NT to 500 NT."
+ },
+ "d_crypto_41": {
+  "q": "Jak nazywa się najmniejsza jednostka Bitcoina?",
+  "options": [
+   "Wei",
+   "Cent",
+   "Satoshi",
+   "Blok"
+  ],
+  "explanation": "Jeden satoshi to jedna stumilionowa bitcoina, nazwana na cześć twórcy Bitcoina, Satoshiego Nakamoto. Wei to najmniejsza jednostka Etheru, a nie Bitcoina."
+ },
+ "d_crypto_42": {
+  "q": "Czym jest airdrop w krypto?",
+  "options": [
+   "Opłatą za przeniesienie coinów z jednego portfela do drugiego",
+   "Darmowymi tokenami wysyłanymi do wielu portfeli, często dla promocji coina",
+   "Nagłym krachem cen wszystkich coinów naraz",
+   "Sposobem przechowywania coinów offline na papierowej karcie"
+  ],
+  "explanation": "Projekty czasem rozdają darmowe tokeny, żeby się rozreklamować. Uważaj: fałszywe airdropy to częsta sztuczka, żeby ludzie podłączyli portfel do oszukańczej strony."
+ },
+ "d_income_31": {
+  "q": "Czym jest inflacja?",
+  "options": [
+   "Ogólnym wzrostem cen w czasie",
+   "Wzrostem ceny jednej akcji",
+   "Odsetkami, które bank płaci od oszczędności",
+   "Podatkiem od zakupów w sklepach"
+  ],
+  "explanation": "Inflacja oznacza, że za te same pieniądze co roku kupisz trochę mniej. Jeśli ceny rosną o 5% rocznie, coś, co teraz kosztuje 100 NT, za rok kosztuje około 105 NT."
+ },
+ "d_income_32": {
+  "q": "Czym jest lokata terminowa w banku?",
+  "options": [
+   "Kontem, z którego możesz wypłacić pieniądze w każdej chwili",
+   "Opłatą, którą bank co miesiąc pobiera za trzymanie pieniędzy",
+   "Kredytem z banku na zakup akcji na rynku",
+   "Pieniędzmi zamrożonymi na ustalony czas na ustalony procent"
+  ],
+  "explanation": "Przy lokacie terminowej zgadzasz się zostawić pieniądze na przykład na rok i dostajesz w zamian znane oprocentowanie. Wcześniejsza wypłata może kosztować cię część odsetek."
+ },
+ "d_income_33": {
+  "q": "Akcja rośnie w ciągu roku z 50 NT do 54 NT i dodatkowo wypłaca 1 NT dywidendy. Ile wynosi twój całkowity zwrot?",
+  "options": [
+   "8%",
+   "2%",
+   "10%",
+   "5%"
+  ],
+  "explanation": "Całkowity zwrot liczy zarówno wzrost ceny, jak i dochód. 4 NT wzrostu ceny plus 1 NT dywidendy to 5 NT, a 5 podzielone przez 50 to 10%."
+ },
+ "d_income_34": {
+  "q": "Jak często nazywa się regularną wypłatę odsetek z obligacji?",
+  "options": [
+   "Dywidenda",
+   "Kupon",
+   "Premia",
+   "Spread"
+  ],
+  "explanation": "Dawne papierowe obligacje miały kupony, które się odcinało i oddawało, żeby odebrać każdą wypłatę, i ta nazwa została. Dywidendy płaci się od akcji, a nie od obligacji."
+ },
+ "d_income_35": {
+  "q": "Co zwykle dzieje się z ceną istniejących obligacji, gdy stopy procentowe rosną?",
+  "options": [
+   "Zwykle rośnie",
+   "Zawsze zostaje taka sama",
+   "Od razu się podwaja",
+   "Zwykle spada"
+  ],
+  "explanation": "Nowe obligacje płacą teraz więcej, więc starsze z niższym oprocentowaniem są mniej atrakcyjne. Ich ceny spadają, aż ich zwrot mniej więcej zrówna się z nowymi stopami."
+ },
+ "d_income_36": {
+  "q": "Firma dwa razy w roku wypłaca dywidendę 1.50 NT na akcję. Masz 40 akcji. Ile dostajesz w ciągu roku?",
+  "options": [
+   "60 NT",
+   "120 NT",
+   "80 NT",
+   "150 NT"
+  ],
+  "explanation": "Każda wypłata to 1.50 NT razy 40 akcji, czyli 60 NT. Dwie wypłaty w roku dają 120 NT."
+ },
+ "d_income_37": {
+  "q": "Co oznacza dochód pasywny?",
+  "options": [
+   "Pieniądze z pracy dorywczej po szkole",
+   "Pieniądze, które tracą wartość, bo nikt ich nie używa",
+   "Pieniądze, które wpływają bez codziennej pracy, na przykład odsetki",
+   "Pieniądze, które firma jest ci winna, ale jeszcze nie zapłaciła"
+  ],
+  "explanation": "Odsetki, dywidendy i czynsz to przykłady dochodu pasywnego. Zwykle trzeba najpierw włożyć pieniądze albo wysiłek, a rzadko jest wolny od ryzyka."
+ },
+ "d_income_38": {
+  "q": "Czym jest dywidenda specjalna?",
+  "options": [
+   "Jednorazową dodatkową wypłatą, ponad te zwykłe",
+   "Dywidendą wypłacaną tylko szefom firmy",
+   "Dywidendą, która na pewno rośnie co roku",
+   "Wpłatą, którą akcjonariusze robią na rzecz firmy"
+  ],
+  "explanation": "Firma z nadwyżką gotówki, na przykład po sprzedaży części biznesu, może wypłacić jednorazową dywidendę specjalną. Akcjonariusze nie powinni się spodziewać, że się powtórzy."
+ },
+ "d_income_39": {
+  "q": "Firma ma wskaźnik wypłaty dywidendy 40%. Co to oznacza?",
+  "options": [
+   "Cena jej akcji wzrosła w tym roku o 40%",
+   "Wypłaca 40% swoich zysków jako dywidendy",
+   "Zatrzymuje 40% zysków, a resztę wypłaca",
+   "40% jej akcjonariuszy dostaje dywidendę"
+  ],
+  "explanation": "Wskaźnik wypłaty to część zysku przekazywana akcjonariuszom jako dywidendy. Przy 40% firma zatrzymuje pozostałe 60% na prowadzenie i rozwój biznesu."
+ },
+ "d_income_40": {
+  "q": "Banki centralne, na przykład South African Reserve Bank ze swoją stopą repo, ustalają kluczową stopę procentową. Do czego głównie służy?",
+  "options": [
+   "Do ustalania ceny każdej akcji na giełdzie",
+   "Do decydowania, ile każda firma płaci w dywidendach",
+   "Do sterowania kosztem pożyczania i trzymania inflacji w ryzach",
+   "Do ustalania wartości każdego coina na giełdach krypto"
+  ],
+  "explanation": "Podniesienie stopy sprawia, że pożyczanie drożeje, co zwykle schładza wydatki i spowalnia wzrost cen. Obniżka działa odwrotnie. Wpływa na kredyty, oszczędności i rynki, ale nie ustala ceny żadnej akcji."
+ },
+ "d_income_41": {
+  "q": "Pożyczasz 1,000 NT na 20% rocznie i nic nie spłacasz. Ile odsetek jesteś winien po roku?",
+  "options": [
+   "200 NT",
+   "20 NT",
+   "120 NT",
+   "1,200 NT"
+  ],
+  "explanation": "20% z 1,000 NT to 200 NT. Gdy pożyczasz, odsetki działają przeciwko tobie i dlatego drogi dług może szybko rosnąć."
+ },
+ "d_mindset_31": {
+  "q": "Czym w inwestowaniu jest efekt zakotwiczenia?",
+  "options": [
+   "Dokupowaniem akcji za każdym razem, gdy jej cena spada",
+   "Trzymaniem tych samych akcji przez wiele lat",
+   "Kopiowaniem transakcji znanego inwestora",
+   "Uczepieniem się jednej liczby, na przykład ceny zakupu"
+  ],
+  "explanation": "Zakotwiczenie to sytuacja, gdy jedna liczba, na przykład twoja cena zakupu albo dawny szczyt, utkwi ci w głowie i kieruje twoim wyborem. Rynek nie wie i nie obchodzi go, ile zapłaciłeś."
+ },
+ "d_mindset_32": {
+  "q": "Po co ustalać cel przed inwestowaniem, na przykład odłożenie 2,000 NT na laptopa do przyszłego roku?",
+  "options": [
+   "Gwarantuje, że rynek wzrośnie na czas",
+   "Dzięki temu nigdy nie musisz sprawdzać swoich pozycji",
+   "Pozwala pominąć wszystkie opłaty za transakcje",
+   "Pomaga wybrać, jakie ryzyko i jaki czas pasują"
+  ],
+  "explanation": "Pieniądze potrzebne niedługo nie powinny leżeć w czymś, co może spaść w złym momencie. Jasny cel i termin pomagają wybrać rozsądne inwestycje dla tych pieniędzy."
+ },
+ "d_mindset_33": {
+  "q": "Nagłówek krzyczy, że rynki się załamały. Sprawdzasz i indeks jest dziś 1.5% na minusie. Jak spokojnie to odczytać?",
+  "options": [
+   "Spadek o 1.5% oznacza, że na pewno zaczęła się długa bessa",
+   "Spadek o 1.5% to dość normalny dzienny ruch",
+   "Trzeba wszystko sprzedać, zanim spadnie dalej",
+   "Nagłówki zawsze dokładnie oddają wielkość ruchu"
+  ],
+  "explanation": "Rynki często ruszają się o 1% lub 2% dziennie. Dramatyczne nagłówki przyciągają uwagę; sprawdzenie prawdziwych liczb pomaga reagować na fakty, a nie na szum."
+ },
+ "d_mindset_34": {
+  "q": "Dlaczego porównywać swoje wyniki z indeksem, a nie z najlepszą transakcją znajomego?",
+  "options": [
+   "Indeks zawsze bije każdego inwestora",
+   "Transakcje znajomego nigdy nie są prawdziwe ani uczciwe",
+   "Indeks pokazuje, jak poradził sobie prosty zestaw akcji",
+   "Indeksy zawsze rosną w każdym roku handlu"
+  ],
+  "explanation": "Indeks to uczciwa miara: pokazuje, ile mógłbyś zarobić, po prostu trzymając szeroki zestaw akcji przez ten sam czas. Jedna szczęśliwa transakcja to nie jest uczciwe porównanie."
+ },
+ "d_mindset_35": {
+  "q": "Co oznacza powiedzenie „czas na rynku wygrywa z wyczuciem rynku”?",
+  "options": [
+   "Bycie zainwestowanym przez lata znaczy więcej niż idealny dzień",
+   "Powinieneś handlować tylko o jednej ustalonej porze każdego dnia",
+   "Rynki są otwarte dłużej, niż myśli większość ludzi",
+   "Szybka sprzedaż jest zawsze lepsza niż trzymanie przez długie lata"
+  ],
+  "explanation": "Nikt nie potrafi niezawodnie wybierać najlepszych dni na kupno i sprzedaż. Inwestorzy, którzy zostają w rynku mimo wzlotów i spadków, zwykle radzą sobie lepiej niż ci, którzy wskakują i wyskakują."
+ },
+ "d_mindset_36": {
+  "q": "Zarobiłeś na transakcji, której tak naprawdę nie rozumiałeś. Jaka jest najlepsza lekcja?",
+  "options": [
+   "Wyraźnie masz talent do wybierania zwycięzców",
+   "Dobry wynik nie dowodzi, że decyzja była dobra",
+   "Powinieneś zrobić to samo jeszcze raz, ale na większą skalę",
+   "Rozumienie transakcji nigdy nie jest naprawdę potrzebne"
+  ],
+  "explanation": "Szczęście może sprawić, że słaby wybór dobrze się skończy, a pech może zepsuć dobry. Oceniaj decyzje po powodach, które za nimi stały, a nie tylko po tym, jak się skończyły."
+ },
+ "d_mindset_37": {
+  "q": "Dlaczego gonienie za akcjami z góry dzisiejszej listy największych wzrostów może być ryzykowne?",
+  "options": [
+   "Akcje z tej listy mają jutro zakaz handlu",
+   "Listy największych ruchów pokazują tylko akcje, które spadły",
+   "Duże skoki mogą wiązać się z dużym ryzykiem i się odwrócić",
+   "Aplikacja wybiera te akcje, żebyś tracił pieniądze"
+  ],
+  "explanation": "Akcja, która dziś skoczyła o 20%, już się ruszyła, często przez wiadomości albo hype. Ceny, które rosną bardzo szybko, mogą równie szybko spaść, więc duży ruch to powód, żeby przyjrzeć się bliżej, a nie się spieszyć."
+ },
+ "d_mindset_38": {
+  "q": "Stawiasz sobie cel, żeby co tydzień poznać jeden nowy pomysł, zamiast próbować wygrać każdą transakcję. Dlaczego to dobry cel?",
+  "options": [
+   "Cele związane z nauką sprawiają, że każda transakcja jest zyskowna",
+   "Zyskowne transakcje w ogóle nie są ważne",
+   "Rynek nagradza ludzi, którzy więcej czytają",
+   "Kontrolujesz swoją naukę, a nie rynek"
+  ],
+  "explanation": "Nikt nie kontroluje tego, co ceny zrobią dalej. Cele dotyczące własnych nawyków i nauki da się naprawdę osiągnąć, a z czasem robią z ciebie lepszego inwestora."
+ },
+ "d_mindset_39": {
+  "q": "Dlaczego warto sprawdzić więcej niż jedno źródło, zanim uwierzysz w historię o akcji?",
+  "options": [
+   "Jedno źródło może być błędne, stronnicze albo nieaktualne",
+   "Wiadomości o akcjach są zawsze fałszywe",
+   "Pierwsze źródło, które widzisz, jest zawsze opłacone",
+   "Więcej źródeł oznacza, że ceny wzrosną"
+  ],
+  "explanation": "Nawet uczciwe źródła popełniają błędy, a niektóre posty są pisane po to, żeby ruszyć cenę. Sprawdzenie drugiego lub trzeciego wiarygodnego źródła pomaga wyłapać błędy i manipulację."
+ },
+ "d_mindset_40": {
+  "q": "Czym jest nadmierny trading?",
+  "options": [
+   "Kupnem akcji po wyższej cenie, niż chciałeś",
+   "Trzymaniem akcji dłużej niż rok",
+   "Handlowaniem więcej niż jednym rodzajem inwestycji",
+   "Handlowaniem dużo częściej, niż wymaga twój plan"
+  ],
+  "explanation": "Nadmierny trading często bierze się z nudy albo ekscytacji, a nie z konkretnego powodu. Każda transakcja dodaje koszty i okazje do błędów, więc więcej transakcji rzadko oznacza lepsze wyniki."
+ },
+ "d_mindset_41": {
+  "q": "Ktoś mówi „tym razem jest inaczej” o rynku, który wystrzelił w górę. Dlaczego doświadczeni inwestorzy podchodzą do tego zdania ostrożnie?",
+  "options": [
+   "To prawne ostrzeżenie, że ceny spadną",
+   "Często słychać je blisko szczytu bańki",
+   "Oznacza, że rynek zaraz się zamknie",
+   "Mówią je wyłącznie regulatorzy"
+  ],
+  "explanation": "Gdy ceny rosną daleko ponad to, co firmy zarabiają, ludzie często twierdzą, że stare zasady już nie obowiązują. Historia pokazuje, że to przekonanie poprzedziło wiele gwałtownych spadków."
+ },
+ "d_orders_32": {
+  "q": "Czym jest cena bid akcji?",
+  "options": [
+   "Najwyższą ceną, jaką kupujący oferuje w tej chwili",
+   "Ceną, jaką firma zapłaciła przy pierwszym wejściu na giełdę",
+   "Najniższą ceną, jaką sprzedający zaakceptuje w tej chwili",
+   "Ceną, na której akcja zamknęła się wczoraj"
+  ],
+  "explanation": "Bid to to, ile kupujący chcą zapłacić, a ask to to, ile chcą sprzedający. Jeśli sprzedajesz od razu zleceniem rynkowym, zwykle dostajesz mniej więcej cenę bid."
+ },
+ "d_orders_33": {
+  "q": "Składasz zlecenie sprzedaży z limitem 30 NT, gdy akcja kosztuje 33 NT. Co zwykle się dzieje?",
+  "options": [
+   "Czeka, aż cena spadnie do 30 NT",
+   "Aplikacja odrzuca je jako pomyłkę",
+   "Sprzedaje od razu, po około 33 NT",
+   "Sprzedaje od razu po dokładnie 30 NT"
+  ],
+  "explanation": "Zlecenie sprzedaży z limitem oznacza: sprzedaj po 30 NT lub lepiej. Kupujący już płacą około 33 NT, czyli lepiej niż twój limit, więc zlecenie od razu realizuje się w pobliżu tej ceny."
+ },
+ "d_orders_34": {
+  "q": "Czym jest kroczący stop (trailing stop)?",
+  "options": [
+   "Stopem, który spada za każdym razem, gdy spada cena akcji",
+   "Zleceniem, które dokupuje akcje przy każdym spadku ceny",
+   "Stopem, który działa dopiero po zamknięciu rynku",
+   "Stopem, który rośnie razem z ceną, trzymając stały odstęp"
+  ],
+  "explanation": "Kroczący stop idzie za ceną w górę, ale nigdy nie przesuwa się w dół. Ma zabezpieczyć część zysku: jeśli cena cofnie się o ustalony odstęp, stop sprzedaje."
+ },
+ "d_orders_35": {
+  "q": "Twój kroczący stop jest 10% poniżej najwyższej osiągniętej ceny. Akcja rośnie z 50 NT do 70 NT. Gdzie jest teraz stop?",
+  "options": [
+   "63 NT",
+   "45 NT",
+   "60 NT",
+   "70 NT"
+  ],
+  "explanation": "Najwyższa cena to teraz 70 NT. 10% z 70 NT to 7 NT, więc stop jest na 70 - 7 = 63 NT."
+ },
+ "d_orders_36": {
+  "q": "Co oznacza, że zlecenie zostało częściowo zrealizowane?",
+  "options": [
+   "Zlecenie anulowano w połowie",
+   "Na razie zrealizowano tylko część akcji",
+   "Zapłaciłeś tylko część opłaty za zlecenie",
+   "Aplikacja wysłała zlecenie na dwie giełdy"
+  ],
+  "explanation": "Jeśli chcesz 100 akcji, a po twojej cenie dostępnych jest tylko 60, to 60 zmienia właściciela, a pozostałe 40 czeka. Duże zlecenia na spokojnych akcjach często realizują się w kawałkach."
+ },
+ "d_orders_37": {
+  "q": "Kupujesz 20 akcji po 15 NT, a później kolejne 20 po 25 NT. Ile wynosi twoja średnia cena za akcję?",
+  "options": [
+   "15 NT",
+   "25 NT",
+   "20 NT",
+   "40 NT"
+  ],
+  "explanation": "Zapłaciłeś 300 NT plus 500 NT, czyli 800 NT za 40 akcji. 800 podzielone przez 40 to 20 NT za akcję."
+ },
+ "d_orders_38": {
+  "q": "Anulujesz zlecenie z limitem, które jeszcze się nie zrealizowało. Co się dzieje?",
+  "options": [
+   "Od razu realizuje się po cenie rynkowej",
+   "Zamienia się w zlecenie typu stop-loss",
+   "Pozostaje otwarte do następnego dnia",
+   "Zostaje usunięte, zanim dojdzie do transakcji"
+  ],
+  "explanation": "Otwarte zlecenie można anulować w każdej chwili przed realizacją. Akcje, które już zmieniły właściciela przy częściowo zrealizowanym zleceniu, nie zostają cofnięte."
+ },
+ "d_orders_39": {
+  "q": "Bid akcji to 9.95 NT, a ask to 10.05 NT. Składasz zlecenie rynkowe kupna. Po jakiej mniej więcej cenie się zrealizuje?",
+  "options": [
+   "9.95 NT",
+   "10.05 NT",
+   "10.00 NT",
+   "9.90 NT"
+  ],
+  "explanation": "Zlecenie rynkowe kupna bierze najlepszą cenę, jakiej żądają sprzedający, czyli ask 10.05 NT. Sprzedaż po cenie rynkowej dałaby zamiast tego bid 9.95 NT."
+ },
+ "d_orders_40": {
+  "q": "Sprzedajesz 30 akcji po 12 NT. Ile dostajesz przed opłatami?",
+  "options": [
+   "360 NT",
+   "42 NT",
+   "300 NT",
+   "400 NT"
+  ],
+  "explanation": "Pomnóż liczbę akcji przez cenę: 30 razy 12 NT to 360 NT. Ewentualna opłata zostałaby potem odjęta od tej kwoty."
+ },
+ "d_orders_41": {
+  "q": "Zlecenie dzienne nie zrealizowało się do zamknięcia rynku. Co się z nim dzieje?",
+  "options": [
+   "I tak realizuje się po cenie zamknięcia",
+   "Następnego dnia zamienia się w zlecenie rynkowe",
+   "Zostaje anulowane na koniec dnia",
+   "Zostaje otwarte, aż je anulujesz"
+  ],
+  "explanation": "Zlecenie dzienne żyje tylko przez ten jeden dzień handlu. Zlecenie, które ma być otwarte dłużej, musi być zleceniem ważnym do odwołania."
+ },
+ "d_orders_42": {
+  "q": "Ustawiasz stop-loss na 45 NT dla akcji kupionej za 50 NT. Jeśli ceny ruszają się płynnie, ile najwięcej planujesz stracić na akcji?",
+  "options": [
+   "Około 45 NT",
+   "Około 50 NT",
+   "Około 10 NT",
+   "Około 5 NT"
+  ],
+  "explanation": "Różnica między ceną zakupu a stopem to 50 - 45 = 5 NT. Jeśli cena przeskoczy stop, sprzedaż może zrealizować się niżej, więc to plan, a nie obietnica."
+ },
+ "d_risk_32": {
+  "q": "Masz cztery akcje, każda to 25% portfela. Jedna się podwaja, a pozostałe trzy stoją w miejscu. O ile rośnie cały portfel?",
+  "options": [
+   "100%",
+   "50%",
+   "25%",
+   "4%"
+  ],
+  "explanation": "Akcja, która się podwoiła, zyskała 100% na ćwierci twoich pieniędzy. 100% z 25% to 25% całego portfela."
+ },
+ "d_risk_33": {
+  "q": "Czym jest obsunięcie kapitału (drawdown)?",
+  "options": [
+   "Spadkiem od szczytu do późniejszego dołka",
+   "Pieniędzmi, które wypłacasz z konta",
+   "Opłatą pobieraną przy sprzedaży",
+   "Pierwszym dniem notowania akcji"
+  ],
+  "explanation": "Jeśli portfel urośnie do 1,000 NT, a potem spadnie do 800 NT, obsunięcie wynosi 20%. Mierzy, jak głębokie były spadki po drodze."
+ },
+ "d_risk_34": {
+  "q": "Dwa portfele zaczynały z 1,000 NT. Jeden spadł o 10%, drugi o 100 NT. Który stracił więcej?",
+  "options": [
+   "Ten, który spadł o 10%",
+   "Żaden, oba straciły 100 NT",
+   "Ten, który spadł o 100 NT",
+   "Nie da się tego ustalić"
+  ],
+  "explanation": "10% z 1,000 NT to 100 NT, więc oba straciły tyle samo. Procenty i NT to dwa sposoby opisania tego samego ruchu."
+ },
+ "d_risk_35": {
+  "q": "Dlaczego firma z bardzo dużymi długami może być bardziej ryzykowna do posiadania?",
+  "options": [
+   "Raty długu trzeba płacić, nawet gdy sprzedaż spada",
+   "Dług zawsze wypycha cenę akcji w górę",
+   "Wierzyciele dostają pieniądze dopiero po akcjonariuszach",
+   "Duże długi są zakazane dla notowanych firm"
+  ],
+  "explanation": "Odsetki i raty trzeba płacić w dobrych i złych latach. Jeśli sprzedaż spada, pieniądze zostające dla akcjonariuszy mogą szybko topnieć, a w najgorszym razie firma może upaść."
+ },
+ "d_risk_36": {
+  "q": "Kupujesz akcje notowane w innym kraju. Czym jest ryzyko walutowe?",
+  "options": [
+   "Inny kraj może zabronić ci sprzedaży akcji",
+   "Zagraniczne akcje zawsze mają wyższe opłaty niż krajowe",
+   "Twój bank może odmówić trzymania dla ciebie obcej waluty",
+   "Zmiany kursu walut mogą zmienić ich wartość dla ciebie"
+  ],
+  "explanation": "Nawet jeśli cena akcji stoi w miejscu, zmiana kursu walut zmienia jej wartość w twojej walucie. To może pomóc albo zaszkodzić."
+ },
+ "d_risk_37": {
+  "q": "Co oznacza rebalansowanie portfela?",
+  "options": [
+   "Sprzedanie wszystkich akcji i trzymanie gotówki",
+   "Transakcje, które przywracają zaplanowany podział",
+   "Przeniesienie wszystkich pieniędzy do jednej akcji",
+   "Sprawdzanie cen raz dziennie"
+  ],
+  "explanation": "Gdy ceny się zmieniają, twój podział odpływa od planu. Rebalansowanie to sprzedaż części tego, co urosło, i dokupienie tego, co się skurczyło, żeby wrócić do wybranego podziału."
+ },
+ "d_risk_38": {
+  "q": "Twój plan to połowa w akcjach i połowa w gotówce, po 500 NT. Akcje rosną do 700 NT. Na czym polegałoby rebalansowanie do połowy na połowę?",
+  "options": [
+   "Na sprzedaży akcji za 200 NT, żeby zostało po 500 NT",
+   "Na dokupieniu akcji za 200 NT z części gotówki",
+   "Na sprzedaży akcji za 100 NT, żeby zostało po 600 NT",
+   "Na sprzedaży wszystkich akcji i trzymaniu całych 1,200 NT w gotówce"
+  ],
+  "explanation": "Suma to teraz 700 + 500 = 1,200 NT, więc połowa to 600 NT. Sprzedaż akcji za 100 NT zostawia 600 NT w akcjach i 600 NT w gotówce."
+ },
+ "d_risk_39": {
+  "q": "Czym jest ustalanie wielkości pozycji?",
+  "options": [
+   "Decydowaniem, ile pieniędzy włożyć w każdą transakcję",
+   "Decydowaniem, ile firm jest na giełdzie",
+   "Mierzeniem wysokości świecy na wykresie",
+   "Ustalaniem, jak długo trzymać akcję"
+  ],
+  "explanation": "Ustalanie wielkości pozycji polega na tym, żeby nie stawiać za dużo na jeden pomysł. Rozsądna wielkość każdej pozycji sprawia, że jedna zła transakcja nie zniszczy całego portfela."
+ },
+ "d_risk_40": {
+  "q": "Zasada mówi: nigdy nie ryzykuj więcej niż 2% konta na jednej transakcji. Ile najwięcej zaryzykowałbyś przy 5,000 NT?",
+  "options": [
+   "250 NT",
+   "100 NT",
+   "50 NT",
+   "1,000 NT"
+  ],
+  "explanation": "2% z 5,000 NT to 100 NT. Takie zasady sprawiają, że każda pojedyncza strata jest na tyle mała, żeby dało się ją odrobić."
+ },
+ "d_risk_41": {
+  "q": "Któremu pożyczającemu zwykle bezpieczniej pożyczyć pieniądze?",
+  "options": [
+   "Zupełnie nowej małej firmie",
+   "Firmie z ogromnymi długami",
+   "Dużemu, stabilnemu państwu",
+   "Coinowi, który wystartował w zeszłym tygodniu"
+  ],
+  "explanation": "Duże, stabilne państwa mogą podnieść podatki i mają długą historię spłacania wierzycieli, więc ich obligacje zwykle niosą mniejsze ryzyko. Mniejsze ryzyko zwykle oznacza też niższe odsetki."
+ },
+ "d_risk_42": {
+  "q": "Akcja A zwykle zmienia się o 1% dziennie, a akcja B o 5%. Masz po 100 NT w każdej. Która w typowy dzień bardziej rusza twoimi pieniędzmi?",
+  "options": [
+   "Akcja A, bo jest stabilniejsza",
+   "Obie ruszają twoimi pieniędzmi tak samo",
+   "Żadna, bo dzienne ruchy uśredniają się do zera",
+   "Akcja B, około 5 NT wobec 1 NT"
+  ],
+  "explanation": "1% ze 100 NT to 1 NT, a 5% ze 100 NT to 5 NT. Im bardziej akcja się waha, tym większe są dzienne wzloty i spadki twoich pieniędzy."
+ },
+ "d_scams_32": {
+  "q": "Czym jest rug pull?",
+  "options": [
+   "Nagłym spadkiem wszystkich rynków tego samego ranka",
+   "Opłatą za przeniesienie coinów do nowego portfela",
+   "Zasadą, która wstrzymuje handel po dużym skoku ceny",
+   "Twórcy coina zabierają pieniądze kupujących i znikają"
+  ],
+  "explanation": "Przy rug pullu ludzie stojący za nowym coinem nakręcają hype, zbierają pieniądze kupujących, a potem wyprzedają albo wyprowadzają środki i znikają. Nowe coiny z anonimowymi zespołami niosą to ryzyko."
+ },
+ "d_scams_33": {
+  "q": "Czym jest piramida finansowa typu Ponzi?",
+  "options": [
+   "Funduszem, który śledzi top 40 akcji na giełdzie",
+   "Planem oszczędnościowym, który ubezpiecza za ciebie państwo",
+   "Wcześni inwestorzy dostają pieniądze późniejszych inwestorów",
+   "Sposobem kupowania akcji małymi miesięcznymi kwotami"
+  ],
+  "explanation": "Piramida Ponziego udaje, że zarabia, a po prostu płaci starym inwestorom nowymi pieniędzmi. Upada, gdy nowe pieniądze przestają napływać, a większość ludzi traci."
+ },
+ "d_scams_34": {
+  "q": "Czym jest SIM swapping?",
+  "options": [
+   "Przeniesieniem twojego numeru na SIM oszusta",
+   "Zmianą umowy telefonicznej na tańszą co roku",
+   "Dzieleniem się kartą SIM z członkiem rodziny",
+   "Zamianą coinów między dwoma twoimi portfelami"
+  ],
+  "explanation": "Jeśli oszust przekona operatora, żeby przeniósł twój numer na jego kartę SIM, dostaje twoje SMS-y, w tym kody logowania. PIN do konta u operatora i kody z aplikacji pomagają cię chronić."
+ },
+ "d_scams_35": {
+  "q": "Dlaczego aplikacja uwierzytelniająca jest zwykle bezpieczniejsza niż kody SMS przy weryfikacji dwuetapowej?",
+  "options": [
+   "Dzięki niej w ogóle nie potrzebujesz hasła",
+   "Kody zostają na twoim urządzeniu, a nie przy twoim numerze",
+   "Kody SMS zawsze trafiają na zły numer",
+   "Aplikacje uwierzytelniające mogą udostępniać kody"
+  ],
+  "explanation": "Kody wysyłane SMS-em można ukraść, jeśli ktoś przejmie twój numer telefonu. Aplikacja uwierzytelniająca tworzy kody na twoim własnym urządzeniu, więc SIM swap ich nie zdradzi."
+ },
+ "d_scams_36": {
+  "q": "Na filmie słynny miliarder promuje aplikację do tradingu, ale ruch ust nie do końca pasuje do słów. Co to może być?",
+  "options": [
+   "Zwykła reklama przy wolnym internecie",
+   "Deepfake zrobiony, żeby oszukać widzów",
+   "Dowód, że aplikacja jest oficjalnie zatwierdzona",
+   "Wywiad na żywo, któremu można ufać"
+  ],
+  "explanation": "Oszuści używają AI do podrabiania filmów, na których znane osoby popierają ich plany. Sprawdź oficjalne kanały tej osoby, zanim uwierzysz w takie poparcie."
+ },
+ "d_scams_37": {
+  "q": "Aplikacja, która tylko pokazuje ceny akcji, prosi o dostęp do wszystkich twoich wiadomości i kontaktów. Co o tym myśleć?",
+  "options": [
+   "Każda aplikacja potrzebuje takiego dostępu, żeby działać",
+   "Musi być bezpieczna, bo jest w sklepie z aplikacjami",
+   "Jest w porządku, dopóki aplikacja jest darmowa",
+   "Chce dużo więcej, niż potrzebuje, więc uważaj"
+  ],
+  "explanation": "Aplikacje powinny prosić tylko o dostęp, którego potrzebują. Aplikacja z cenami nie ma powodu czytać twoich wiadomości, a te mogą zawierać kody logowania."
+ },
+ "d_scams_38": {
+  "q": "Dlaczego logowanie się do konta z pieniędzmi przez darmowe publiczne Wi-Fi, na przykład w kawiarni, jest ryzykowne?",
+  "options": [
+   "Inni w tej sieci mogą podglądać",
+   "Publiczne Wi-Fi pobiera opłatę za każde logowanie",
+   "Aplikacje finansowe są blokowane w każdym publicznym Wi-Fi",
+   "Saldo konta zaczyna się źle wyświetlać"
+  ],
+  "explanation": "W otwartej sieci oszust może postawić fałszywy hotspot albo podglądać ruch. Do wszystkiego, co dotyczy pieniędzy albo haseł, używaj danych komórkowych albo zaufanej sieci."
+ },
+ "d_scams_39": {
+  "q": "Adres strony zaczyna się od https i widać kłódkę. Co to ci mówi?",
+  "options": [
+   "Strona została sprawdzona i zatwierdzona przez państwo",
+   "Strona nie może być oszustwem, bo oszustwa nie mają kłódki",
+   "Połączenie jest szyfrowane, a nie że strona jest uczciwa",
+   "Strona należy do banku albo innej oficjalnej instytucji"
+  ],
+  "explanation": "Kłódka oznacza, że dane przesyłane między tobą a stroną są szyfrowane. Strony oszustów też mogą mieć kłódkę, więc i tak sprawdź, czy adres jest dokładnie taki, jak trzeba."
+ },
+ "d_scams_40": {
+  "q": "Obca osoba wysyła ci kod QR i mówi, że po zeskanowaniu dostaniesz płatność. Co warto wiedzieć?",
+  "options": [
+   "Skanowanie każdego kodu QR jest bezpieczne na nowym telefonie",
+   "Zeskanowanie może otworzyć fałszywą stronę albo sprawić, że to ty zapłacisz",
+   "To normalny sposób, w jaki ludzie odbierają płatności",
+   "Kody QR mogą otwierać tylko prawdziwe strony banków"
+  ],
+  "explanation": "Kod QR to po prostu ukryty link. Oszuści używają ich, żeby kierować ludzi na fałszywe strony logowania albo do ekranów płatności, które zabierają pieniądze, zamiast je dawać."
+ },
+ "d_scams_41": {
+  "q": "Dlaczego warto aktualizować telefon i aplikacje?",
+  "options": [
+   "Aktualizacje łatają luki w zabezpieczeniach, których używają atakujący",
+   "Aktualizacje sprawiają, że twoje akcje rosną",
+   "Stare aplikacje w ogóle nie pokazują cen",
+   "Aktualizacje usuwają za ciebie każdą wiadomość od oszustów"
+  ],
+  "explanation": "Wiele aktualizacji łata słabe punkty, które znaleźli przestępcy. Do nieaktualnego telefonu albo aplikacji łatwiej się włamać."
+ },
+ "d_scams_42": {
+  "q": "Czym jest kradzież tożsamości?",
+  "options": [
+   "Zgubieniem telefonu w drodze ze szkoły do domu",
+   "Zapomnieniem hasła do jednego ze swoich kont",
+   "Wybraniem w sieci pseudonimu zamiast prawdziwego imienia",
+   "Podszywaniem się pod ciebie przy użyciu twoich danych osobowych"
+  ],
+  "explanation": "Mając twoje imię i nazwisko, numer dokumentu i inne dane, przestępca może zakładać konta albo brać kredyty na twoje nazwisko. Chroń dane osobowe i niszcz albo usuwaj stare dokumenty."
+ },
+ "d_scams_43": {
+  "q": "Dostajesz niespodziewany mail z załącznikiem o nazwie invoice.exe. Co robisz?",
+  "options": [
+   "Otwierasz go, żeby zobaczyć, ile jesteś winien",
+   "Przesyłasz go znajomym do sprawdzenia",
+   "Nie otwierasz go i go usuwasz",
+   "Odpisujesz z pytaniem, kto go wysłał"
+  ],
+  "explanation": "Plik kończący się na .exe to program, a nie faktura, i jego otwarcie może zainstalować złośliwe oprogramowanie. Niespodziewane załączniki to klasyczny sposób na włamanie do urządzeń."
+ },
+ "d_basics_43": {
+  "q": "Czym jest CFD?",
+  "options": [
+   "Akcją, która dodatkowo płaci comiesięczną dywidendę",
+   "Pożyczką z giełdy na zakup kolejnych akcji",
+   "Kontraktem, który wypłaca ci zmianę ceny",
+   "Coinem, który podąża za ceną złota"
+  ],
+  "explanation": "CFD to skrót od contract for difference, czyli kontrakt na różnicę. Nigdy nie masz akcji: ty i dostawca rozliczacie różnicę między ceną przy otwarciu a ceną przy zamknięciu. W Centrum CFD to wszystko wirtualne NT."
+ },
+ "d_basics_44": {
+  "q": "W Centrum CFD wybierasz „Spadnie”. Kiedy zarabiasz?",
+  "options": [
+   "Gdy cena spada po otwarciu",
+   "Gdy cena rośnie po otwarciu",
+   "Tylko gdy cena zostaje dokładnie taka sama",
+   "Gdy firma wypłaca dywidendę"
+  ],
+  "explanation": "„Spadnie” to pozycja krótka: zyskujesz, jeśli cena spada po otwarciu, a tracisz, jeśli rośnie. „Wzrośnie” działa odwrotnie."
+ },
+ "d_basics_45": {
+  "q": "Na zwykłej akcji zyskujesz tylko wtedy, gdy cena rośnie. Co dodaje CFD?",
+  "options": [
+   "Obietnicę, że nie możesz stracić",
+   "Częściową własność firmy",
+   "Głos na corocznym zgromadzeniu firmy",
+   "Sposób na zysk, gdy cena spada"
+  ],
+  "explanation": "CFD pozwala zająć dowolną stronę ceny, „Wzrośnie” albo „Spadnie”. Nie daje ci części firmy, głosu ani ochrony: na CFD można stracić równie łatwo, jak zyskać."
+ },
+ "d_risk_43": {
+  "q": "Co dźwignia robi z transakcją?",
+  "options": [
+   "Powiększa tylko zyski, nigdy straty",
+   "Powiększa i zyski, i straty",
+   "Usuwa jakąkolwiek szansę na stratę",
+   "Obniża cenę tej akcji"
+  ],
+  "explanation": "Dźwignia pozwala, żeby mały depozyt kontrolował większą transakcję. Każdy ruch jest mnożony, te złe tak samo jak dobre."
+ },
+ "d_risk_44": {
+  "q": "Używasz dźwigni 4x, a cena rusza się o 5% przeciwko tobie. Co mniej więcej dzieje się z twoim depozytem?",
+  "options": [
+   "Spada o około 5%",
+   "Spada o około 1%",
+   "Rośnie o około 20%",
+   "Spada o około 20%"
+  ],
+  "explanation": "Przy dźwigni 4x twoja transakcja jest cztery razy większa niż depozyt, więc ruch o 5% przeciwko tobie kosztuje około 4 x 5% = 20% depozytu."
+ },
+ "d_risk_45": {
+  "q": "Przy dźwigni 10x jak duży ruch przeciwko tobie zjada cały depozyt (przed kosztami)?",
+  "options": [
+   "10%",
+   "1%",
+   "50%",
+   "100%"
+  ],
+  "explanation": "Przy 10x transakcja jest dziesięć razy większa niż depozyt, więc ruch o 10% przeciwko tobie zabiera 10 x 10% = 100% depozytu. W praktyce pozycja zostaje zamknięta, zanim do tego dojdzie."
+ },
+ "d_risk_46": {
+  "q": "Czym jest depozyt zabezpieczający (margin) przy CFD?",
+  "options": [
+   "Opłatą za otwarcie konta do akcji",
+   "Odstępem między dwiema świecami na wykresie",
+   "Depozytem, który utrzymuje otwartą transakcję z dźwignią",
+   "Najwyższą ceną, jaką akcja dziś osiągnęła"
+  ],
+  "explanation": "Depozyt zabezpieczający to pieniądze, które wpłacasz, żeby utrzymać transakcję z dźwignią. Jeśli straty za bardzo go zmniejszą, pozycja nie może zostać otwarta."
+ },
+ "d_risk_47": {
+  "q": "Straty na twoim CFD zjadły większość depozytu. Co może się stać dalej?",
+  "options": [
+   "Strata zostaje anulowana",
+   "Pozycja zostaje za ciebie zamknięta",
+   "Twoja dźwignia rośnie, żeby odrobić stratę",
+   "Pozycja czeka, aż cena wróci"
+  ],
+  "explanation": "Gdy zostaje za mało depozytu, pozycja jest automatycznie zamykana po obecnej cenie. Strata zostaje zamknięta, nawet jeśli cena później się odwróci."
+ },
+ "d_risk_48": {
+  "q": "Dlaczego wielu traderów wybiera mniejszą dźwignię niż maksymalna dostępna?",
+  "options": [
+   "Żeby zwykły spadek nie zamknął ich pozycji",
+   "Bo mała dźwignia daje premię",
+   "Bo mała dźwignia nie ma żadnych kosztów",
+   "Bo duża dźwignia działa tylko na krypto"
+  ],
+  "explanation": "Ceny co dzień drgają. Przy dużej dźwigni nawet zwykły spadek może zjeść depozyt i zamknąć pozycję. Mniejsza dźwignia zostawia cenie miejsce na ruch."
+ },
+ "d_orders_43": {
+  "q": "Czym jest zlecenie take-profit?",
+  "options": [
+   "Zleceniem, które co miesiąc dokupuje",
+   "Zleceniem, które zamyka pozycję, gdy cena spadnie do linii",
+   "Zleceniem, które anuluje transakcję po jednym dniu",
+   "Zleceniem, które zamyka pozycję na wybranym przez ciebie celu zysku"
+  ],
+  "explanation": "Take-profit automatycznie zamyka pozycję, gdy cena dojdzie do ustawionego celu, więc zysk jest zapisany, nawet gdy nie patrzysz. Zamknięcie na linii poniżej to stop-loss."
+ },
+ "d_orders_44": {
+  "q": "Otwierasz „Wzrośnie” na 50 i ustawiasz take-profit na 55. Kiedy pozycja się zamknie?",
+  "options": [
+   "Gdy cena spadnie do 45",
+   "Gdy cena wzrośnie do 55",
+   "Gdy cena wróci do 50",
+   "Na koniec dnia, bez względu na cenę"
+  ],
+  "explanation": "Pozycja „Wzrośnie” zyskuje, gdy cena rośnie, więc jej take-profit jest powyżej ceny otwarcia. Gdy cena dojdzie do 55, pozycja zamyka się z zyskiem."
+ },
+ "d_orders_45": {
+  "q": "Otwierasz „Spadnie” na 200. Gdzie ustawić take-profit?",
+  "options": [
+   "Powyżej 200",
+   "Dokładnie na 200",
+   "Poniżej 200",
+   "Gdziekolwiek, kierunek nie ma znaczenia"
+  ],
+  "explanation": "Pozycja „Spadnie” zyskuje, gdy cena spada, więc jej cel zysku jest poniżej ceny otwarcia, na przykład na 180."
+ },
+ "d_orders_46": {
+  "q": "Otwierasz „Spadnie” na 200. Gdzie ustawić stop-loss?",
+  "options": [
+   "Powyżej 200",
+   "Poniżej 200",
+   "Dokładnie na 200",
+   "Na pozycji „Spadnie” nie da się go ustawić"
+  ],
+  "explanation": "Na pozycji „Spadnie” rosnąca cena oznacza stratę, więc stop-loss jest powyżej ceny otwarcia, na przykład na 210. To lustrzane odbicie pozycji „Wzrośnie”."
+ },
+ "d_orders_47": {
+  "q": "Pozycja ma stop-loss na 90 i take-profit na 120. Cena najpierw dochodzi do 120. Co się dzieje?",
+  "options": [
+   "Zamyka się na 90 ze stratą",
+   "Oba się uruchamiają i wzajemnie znoszą",
+   "Zamyka się na 120 z zyskiem",
+   "Nic, dopóki cena nie dotknie też 90"
+  ],
+  "explanation": "Pozycję zamyka ta linia, której cena dotknie pierwsza. Gdy pozycja zamknie się na 120, stop-loss na 90 nie ma już czego chronić."
+ },
+ "d_orders_48": {
+  "q": "Po co ustawiać stop-loss na transakcji z dźwignią?",
+  "options": [
+   "Żeby zwiększyć dźwignię przy następnej transakcji",
+   "Żeby ograniczyć stratę, zanim depozyt przepadnie",
+   "Żeby cena przestała się ruszać",
+   "Żeby odebrać dywidendę"
+  ],
+  "explanation": "Dźwignia sprawia, że straty szybko rosną. Stop-loss zamyka pozycję na wybranym przez ciebie poziomie, więc jeden zły ruch nie zabierze całego depozytu."
+ }
+}

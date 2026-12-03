@@ -1,0 +1,3912 @@
+{
+ "d_basics_01": {
+  "q": "Bir kahve zincirinde 3 hissen var. Dükkânlarından birine girip, ortak sahiplerden biri olduğun için bir kahve makinesini eve götürmek istiyorsun. Bunun nesi yanlış?",
+  "options": [
+   "Yanlış bir şey yok, ortak sahipler şirket malını alabilir",
+   "Hisseler ancak bir yıl elde tutulunca sahiplik sayılır",
+   "Şirketin bir dilimine sahipsin, ekipmanına doğrudan değil",
+   "Bunu yapabilmek için en az 100 hissen olması gerekir"
+  ],
+  "explanation": "Makineler, dükkânlar ve stok şirketindir; hisse ise sana şirketin bütünü üzerinde bir hak verir: bir oy ve şirketin dağıtmayı seçtiği kârlar. Eşyalarını alıp gitme hakkı vermez."
+ },
+ "d_basics_02": {
+  "q": "Bir fırın zinciri yeni şubeler açmak için 40 milyon NT'ye ihtiyaç duyuyor. Parayı bankadan borç almak yerine yatırımcılara yeni hisseler çıkararak topluyor. Fırın için bunun bedeli ne?",
+  "options": [
+   "Para hiç geri ödenmez ama sahiplik paylaşılır",
+   "Para her ay üstüne faiziyle geri ödenmek zorundadır",
+   "Fırın tüm sahipliği korur ve hiçbir şey geri ödemez",
+   "Fırın hisseleri on iki ay içinde geri almak zorundadır"
+  ],
+  "explanation": "Hisse çıkarmak, kredinin aksine şirketin asla geri ödemek zorunda olmadığı nakit toplar. Bunun bedeli sulanmadır: ilk sahipler artık aynı işin daha küçük bir dilimine sahiptir."
+ },
+ "d_basics_03": {
+  "q": "Yıllardır borsada işlem gören bir otomobil üreticisinden 200 NT'lik hisse alıyorsun. 200 NT'ni aslında kim alır?",
+  "options": [
+   "Otomobil üreticisi, nakdi daha fazla araba yapmak için kullanır",
+   "Aynı hisseleri satmakta olan başka bir yatırımcı",
+   "Borsa, kendi ücreti olarak kendine saklar",
+   "Devlet, sen yeniden satana kadar elinde tutar"
+  ],
+  "explanation": "Şirket yalnızca hisseleri kendisi çıkardığında para alır ve uzun süredir borsada olan bir şirket için bu yıllar önce oldu. Sonrasında aynı hisseler yatırımcılar arasında el değiştirir, yani paran onları sana satan kişiye gider."
+ },
+ "d_basics_04": {
+  "q": "Biri sana borsanın her sabah, her hissenin o gün ne kadar olacağına karar verdiğini söylüyor. Bu neden yanlış?",
+  "options": [
+   "Borsa fiyatları her sabah değil, haftada bir belirler",
+   "Her şirketin yöneticileri kendi hisse fiyatını belirler",
+   "Borsadaki her şirketin fiyatını devlet belirler",
+   "Fiyatlar, işlemlerde anlaşan alıcılar ve satıcılardan gelir"
+  ],
+  "explanation": "Borsa, alış ve satış emirlerinin eşleştirildiği yerdir; fiyatları sabitleyen bir komite değildir. Gördüğün fiyat, en son alıcı ile satıcının anlaştığı fiyattan ibarettir."
+ },
+ "d_basics_05": {
+  "q": "A Şirketi hisse başına 800 NT'den, B Şirketi hisse başına 20 NT'den işlem görüyor. Toplamda hangi şirket daha değerli?",
+  "options": [
+   "A Şirketi, çünkü hisse fiyatı çok daha yüksek",
+   "B Şirketi, çünkü ucuz hisseler hep daha çok satılır",
+   "Her birinin kaç hissesi olduğunu bilmeden söyleyemezsin",
+   "İkisi de borsadaysa değerleri aynı olmak zorundadır"
+  ],
+  "explanation": "Bir şirketin toplam değeri, hisse fiyatının dolaşımdaki hisse sayısıyla çarpımıdır; yani fiyat tek başına hiçbir şeyi belirlemez. Hisse başına yüksek fiyat, şirketin daha az sayıda ama daha büyük dilime bölündüğü anlamına da gelebilir."
+ },
+ "d_basics_06": {
+  "q": "Bir şirketin hisseleri 60 NT'den işlem görüyor. Şirket bire iki bölünme yapıyor, yani her hissedarın elinde tanesi 30 NT olan iki kat hisse oluyor. Senin payının değerine ne oldu?",
+  "options": [
+   "İki katına çıktı, çünkü artık iki kat hissen var",
+   "Değişmedi, aynı değer daha fazla dilime bölündü",
+   "Yarıya indi, çünkü her hisse artık daha az değerli",
+   "Ancak şirket gelecek yıl daha çok kazanırsa değişir"
+  ],
+  "explanation": "Bölünme pastanın kaç dilime kesildiğini değiştirir, pastanın büyüklüğünü değil. Yarı fiyattan iki kat hisse, aynı şirkette aynı paydır."
+ },
+ "d_basics_07": {
+  "q": "Bir süpermarket grubunda 50 adi hissen var. Bunlardan hangisini sahip olmak sana gerçekten sağlar?",
+  "options": [
+   "Toplantılarda hissedarlara sunulan konularda bir oy",
+   "Her çeyrek kârlardan garantili bir nakit ödeme",
+   "O süpermarketin kasalarında yasal bir indirim hakkı",
+   "En yakın şubenin raflarına ne konacağında söz hakkı"
+  ],
+  "explanation": "Adi hisseler normalde şirket toplantılarında, örneğin yönetim kurulunda kimin olacağı gibi konularda oy hakkı taşır. Hiçbir ödeme vaat etmezler ve işin günlük yönetimi üzerinde kontrol vermezler."
+ },
+ "d_basics_08": {
+  "q": "Tedarikçilerine büyük borçları olan ve batan bir şirkette 100 NT'lik hissen var. En fazla ne kaybedebilirsin?",
+  "options": [
+   "Tüm hissedarlar arasında bölünen borçlardan bir pay",
+   "100 NT, artı sana daha önce ödediği temettüler",
+   "Hiçbir şey, çünkü hissedarlara borç verenlerden önce ödenir",
+   "Yatırdığın 100 NT, bunun ötesinde hiçbir şey"
+  ],
+  "explanation": "Hissedarların sorumluluğu sınırlıdır; yani pay sıfıra düşebilir ama şirketin borçları asla kişisel olarak onlara geçmez. Bu anlaşmanın öbür yüzü, hissedarların borç verenlerin ve tedarikçilerin arkasında, sıranın en sonunda olmasıdır."
+ },
+ "d_basics_09": {
+  "q": "Borsadaki bir şirket bugün hiçbir şey açıklamadı ve işinde hiçbir şeyi değiştirmedi, yine de hisse fiyatı günü %3 düşük kapattı. Bu nasıl mümkün?",
+  "options": [
+   "Borsa yeni alıcı çekmek için fiyatı düşürdü",
+   "Eski fiyattan satmak isteyen, almak isteyenden fazlaydı",
+   "Bir hisse her gün değerinin bir kısmını kendiliğinden kaybeder",
+   "Fiyatlar kapanışta her zaman belirli bir miktar düşer"
+  ],
+  "explanation": "Fiyatlar sadece şirket haberleriyle değil, alıcıların ve satıcıların gerçekte ne yaptığıyla hareket eder. Eski fiyatı ödemeye kimse razı değilse, çıkmak isteyen satıcı daha düşük bir fiyatı kabul etmek zorunda kalır."
+ },
+ "d_basics_10": {
+  "q": "Her işlemin bir alıcısı ve bir satıcısı vardır. Bir hisse 45 NT'den el değiştiriyor. Bu fiyat sana işin içindeki iki kişi hakkında ne söyler?",
+  "options": [
+   "İkisi de fiyatın buradan yükselmesini bekliyor",
+   "İkisi de şirketin hisse başına tam bu kadar ettiğinde hemfikir",
+   "Sadece ikisinin de o fiyattan işlem yapmaya razı olduğunu",
+   "Satıcı borsanın kuralları yüzünden satmaya zorlandı"
+  ],
+  "explanation": "Bir işlem için fiyatta anlaşmak yeterlidir, başka bir şey gerekmez: bir taraf bir sezgiyle alıyor olabilir, öbürü sadece nakit topluyor olabilir. Bu yüzden görünen fiyat, şirketin değeri hakkında bir hüküm değil, iki kişinin buluşma noktasıdır."
+ },
+ "d_charts_01": {
+  "q": "Günlük bir mum NT 40'tan açılıp NT 43'ten kapanıyor; en yüksek NT 45, en düşük NT 39. Dolu gövde hangi fiyatları kapsar?",
+  "options": [
+   "NT 39 ile NT 45 arası, günün tüm aralığı",
+   "NT 40 ile NT 43 arası, açılış ve kapanış",
+   "NT 43 ile NT 45 arası, günün üst kısmı",
+   "NT 39 ile NT 40 arası, günün alt kısmı"
+  ],
+  "explanation": "Gövde açılıştan kapanışa uzanır, yani NT 40 ile NT 43 arasını kapsar. İnce fitiller geri kalanı gösterir: yukarıda NT 45 zirvesine, aşağıda NT 39 dibine kadar."
+ },
+ "d_charts_02": {
+  "q": "Bugünkü mumun altındaki hacim çubuğu, bütün aylık grafikteki en uzun çubuk. Tek başına bu uzun çubuk sana ne söyler?",
+  "options": [
+   "Hissenin fiyatı bugün kesinlikle yükseldi",
+   "Hissenin fiyatı bugün kesinlikle düştü",
+   "Alıcılar satıcılardan açık ara fazlaydı",
+   "Gün içinde çok sayıda hisse el değiştirdi"
+  ],
+  "explanation": "Hacim, el değiştiren hisseleri sayar, hareketin yönünü değil. Her işlemin bir alıcısı ve bir satıcısı vardır; yani uzun çubuk kazançlı değil, yoğun bir gün demektir."
+ },
+ "d_charts_03": {
+  "q": "İki hisse de günü %1 artıda bitirdi. A hissesinde minicik bir gövde ve uzun bir üst fitil, B hissesinde ise neredeyse fitilsiz dolu bir gövde var. Bu fark neyi gösterir?",
+  "options": [
+   "A hissesi gün içinde çok daha yukarıda işlem gördü, sonra geri itildi",
+   "A hissesi gün ortasında bir temettü ödedi",
+   "A hissesi, B hissesinden çok daha fazla kez el değiştirdi",
+   "A hissesinin kapanış fiyatı yanlış kaydedilmiş olmalı"
+  ],
+  "explanation": "Uzun bir üst fitil, fiyatın ulaştığı ama tutunamadığı bir zirveyi işaret eder. Kapanıştaki kazanç aynı, seans ise bambaşka; fitiller tam da bunu göstermek için vardır."
+ },
+ "d_charts_04": {
+  "q": "Bir hisse altı ayda NT 20'den NT 30'a çıktı ve çoğu hafta iki yöne de dalgalandı. Bugün NT 0.40 geriledi. Adil yorum hangisi?",
+  "options": [
+   "Yükseliş trendi bitti, yön tersine döndü",
+   "Küçük bir düşüş günü olağan dalgalanmanın içinde kalır",
+   "Hisse baştan beri düşüş trendindeydi",
+   "Bugünkü düşüşe şirketteki kötü haber neden oldu"
+  ],
+  "explanation": "Trend, birçok seans boyunca oluşan şekildir; gürültü ise onun içindeki küçük dalgalanmadır. NT 10 kazanmış bir hissede NT 0.40'lık bir geri çekilme dönüş değil, gürültüdür."
+ },
+ "d_charts_05": {
+  "q": "Bir hisse dünkü kapanışın %12 üzerinde açılıyor ve grafikte büyük bir boşluk bırakıyor. Grafiğin kendisi sana bunun nedeni hakkında ne söyler?",
+  "options": [
+   "Şirket çok güçlü kârlar açıklamış olmalı",
+   "Büyük bir yatırımcı büyük bir pay almış olmalı",
+   "Bu büyüklükte bir boşluk her zaman bir satın alma teklifi demektir",
+   "Hiçbir şey, grafik ne olduğunu gösterir, nedenini değil"
+  ],
+  "explanation": "Grafik fiyat ve hacmin kaydıdır; yani hareketi gösterir ama nedenini asla göstermez. Nedeni için haberlere, sonuçlara ya da açıklamaya bakman gerekir."
+ },
+ "d_charts_06": {
+  "q": "Küçük bir madencilik hissesinde bugün 200,000 hisse, dev bir bankada ise 3 milyon hisse işlem gördü. Hangisinin hacminin olağandışı olduğunu nasıl değerlendirmelisin?",
+  "options": [
+   "Her birini kendi normal günlük hacmiyle karşılaştır",
+   "Hangisinde daha çok hisse işlem gördüyse o daha olağandışıdır",
+   "İkisini de tüm piyasanın hacmiyle karşılaştır",
+   "Hacim sadece NT 100'ün üzerindeki hisseler için önemlidir"
+  ],
+  "explanation": "Hacim ancak o hissenin kendi olağan seviyesinin yanında bir anlam taşır. 200,000, küçük bir hisse için çok büyük, bir dev için ise çok sakin bir gün olabilir."
+ },
+ "d_charts_07": {
+  "q": "Bir hisse üç ayrı kez NT 12'den geri sekti. O seviyenin neden tutunmaya devam ettiğine dair en iyi açıklama hangisi?",
+  "options": [
+   "Borsa o fiyat seviyesinin altındaki her işlemi engeller",
+   "Yeterince yatırımcı NT 12'yi izler ve oraya gelince alım yapar",
+   "Şirket kendi hisselerini o fiyattan geri almak zorundadır",
+   "Bir fiyatın üç gün üst üste düşmesine izin verilmez"
+  ],
+  "explanation": "Destek, piyasa ona uymak zorunda olduğu için değil, insanlar ona göre davrandığı için tutar. Bu yüzden o alıcıların yeterince çoğu fikrini değiştirdiği anda da kırılır."
+ },
+ "d_charts_08": {
+  "q": "Bir yıllık grafikte bir hisse istikrarlı bir yükseliş gibi görünüyor. Beş dakikalık grafikte aynı hisse karmakarışık inişler ve çıkışlar gibi görünüyor. Hangi grafik doğru?",
+  "options": [
+   "Beş dakikalık olan, yakın görünüm gerçek olandır",
+   "Bir yıllık olan, tek gerçek görünüm geniş olanıdır",
+   "İkisi de, aynı fiyatları farklı sürelerde gösteriyorlar",
+   "Hiçbiri, birbirini tutmayan grafikler verinin hatalı olduğunu gösterir"
+  ],
+  "explanation": "Aynı fiyatlar, farklı yakınlaştırma. Seçtiğin süre neyin trend, neyin gürültü gibi görüneceğine karar verir; o yüzden ne kadar süre tutmayı planladığına uyan birini seç."
+ },
+ "d_charts_09": {
+  "q": "Bir hisse önceki zirvesinin üzerine çıkıyor ama bu yükselişten hemen önceki dip, ondan önceki dipten daha aşağıya inmişti. Trend hakkında dürüstçe ne söylenebilir?",
+  "options": [
+   "Açık bir yükseliş trendi, yeni zirve meseleyi çözer",
+   "Açık bir düşüş trendi, daha alçak dip meseleyi çözer",
+   "Yapı karışık, yani net bir trend görünmüyor",
+   "Fiyat şimdi aralığının ortasına dönmek zorunda"
+  ],
+  "explanation": "Yükseliş trendi için daha yüksek zirveler ve daha yüksek dipler birlikte gerekir. Biri olup öbürü olmayan bir grafik hâlâ kararsızdır ve bunu söylemek ona zorla bir etiket yapıştırmaktan iyidir."
+ },
+ "d_charts_10": {
+  "q": "Eski bir grafikte geriye kaydırırken, ders kitabındaki gibi bir omuz baş omuz, yani klasik üç tepeli zirve, tam fiyatın zirve yaptığı yerde duruyor. Bu neden göründüğü kadar etkileyici değil?",
+  "options": [
+   "Geriye bakınca şekil apaçık, canlıyken ise bitmemişti",
+   "O formasyon sadece bir yıl ya da daha uzun grafiklerde sayılır",
+   "Bir formasyon ancak şirket haberi doğrulayınca sayılır",
+   "Olaydan sonra fark edilen formasyonlar en güvenilir olanlardır"
+  ],
+  "explanation": "Bitmiş grafikler formasyonları kaçınılmazmış gibi gösterir. Canlıyken aynı yarım çizilmiş şekil birkaç olasılıktan sadece biridir ve bunların birçoğu asla tamamlanmaz."
+ },
+ "d_risk_01": {
+  "q": "Jaden 1,000 NT'nin tamamını tek bir madencilik hissesine yatırıyor. Kea beş hissenin her birine 200 NT koyuyor; bunlardan biri aynı madencilik hissesi. Madencilik hissesi %60 düşüyor, Kea'nın diğer dördü yerinde duruyor. Ne olur?",
+  "options": [
+   "İkisi de 600 NT kaybeder, çünkü düştüğünde aynı hisseyi tutuyorlardı",
+   "İkisi de bir şey kaybetmez, çünkü düşüş ancak satınca sayılır",
+   "Jaden 600 NT, Kea 120 NT kaybeder, beşte biri kadar",
+   "Kea daha çok kaybeder, çünkü beş pozisyon daha çok işlem ücreti demek"
+  ],
+  "explanation": "Aynı %60'lık düşüş Jaden'a 600 NT, Kea'ya 120 NT'ye mal olur, çünkü hasarın büyüklüğünü pozisyonun büyüklüğü belirler. Parayı dağıtmak bir hissenin düşmesini engellemez, tek bir düşüşün her şeyi belirlemesini engeller."
+ },
+ "d_risk_02": {
+  "q": "Thandi bankacılık, madencilik, perakende, teknoloji ve sağlık alanlarında sekiz hisse, artı geniş bir endeks ETF'si tutuyor. Dünya çapında bir panik neredeyse her piyasayı aynı anda düşürüyor ve portföyü %22 değer kaybediyor. Bu neyi gösterir?",
+  "options": [
+   "Tek bir şirketin kötü haberini yumuşatır ama tüm piyasanın düşüşünü durduramaz",
+   "Dağılımı gerçek değildi, çünkü doğru çeşitlendirme her kaybı önler",
+   "Çeşitlendirme bir portföyü sadece piyasalar yavaş düştüğünde korur",
+   "İki kat pozisyona ihtiyacı vardı, bu portföyünü sabit tutardı"
+  ],
+  "explanation": "Çeşitlendirme şirket riskini, yani tek bir işe düşen kötü haberi karşılar. Piyasa riskini, yani neredeyse her şeyin birlikte düştüğü günleri karşılayamaz; bu yüzden geniş bir çöküş yine de can yakar."
+ },
+ "d_risk_03": {
+  "q": "Bir hisse bir ay içinde birkaç kez 40 NT ile 60 NT arasında gidip geliyor ve tam ödediğin fiyat olan 50 NT'de bitiyor. Bir arkadaşın ona çok oynak bir hisse diyor. Bu kelime neyi anlatır?",
+  "options": [
+   "Ay boyunca onu tutan herkesin şu an zararda olduğunu",
+   "Zayıf bir şirket olduğunu, çünkü güçlüler yavaş hareket eder",
+   "Bir düşüşün geldiğini, çünkü büyük dalgalar çöküşten önce gelir",
+   "Dalgalarının büyük olduğunu, bu da yön hakkında bir şey söylemez"
+  ],
+  "explanation": "Oynaklık, bir fiyatın yukarı ve aşağı ne kadar sert dalgalandığını anlatır. Bir hisse bütün ay sert dalgalanıp yine tam başladığı yerde bitebilir; yani büyük dalgalanma kayıpla aynı şey değildir."
+ },
+ "d_risk_04": {
+  "q": "Sipho beş farklı banka hissesine sahip ve portföyüne çeşitlendirilmiş diyor. Sonra yeni kurallar tüm bankacılık sektöründe kredi kârlarını düşürüyor. Portföyüne ne olur?",
+  "options": [
+   "Beşinden sadece biri düşer, çünkü her bankanın müşterileri farklıdır",
+   "Beşi de aynı olayın yolunda, yani dağıtmak pek işe yaramadı",
+   "Beşi birbirini dengeler ve portföyün değeri değişmez",
+   "Korunuyor, çünkü beş farklı hisse çeşitlendirmedir"
+  ],
+  "explanation": "Hepsi tek bir sektöre bağlı beş pozisyon birlikte yükselip düşme eğilimindedir. Gerçek çeşitlendirme, aynı haberden zarar görmesi pek olası olmayan şeyleri tutmaktır."
+ },
+ "d_risk_05": {
+  "q": "Ayanda ve Rui'nin her birinin on farklı hissesi var. Ayanda parasının %10'unu her birine koymuş. Rui %70'ini en sevdiği hisseye koymuş ve kalanı diğer dokuzuna bölmüş. Tek bir şirketin kötü haberine kim daha açık?",
+  "options": [
+   "Ayanda, çünkü onundan herhangi birindeki düşüş portföyüne tam vurur",
+   "Hiçbiri, çünkü ikisi de tam on farklı şirket tutuyor",
+   "Rui, çünkü sayı ne olursa olsun parasının çoğu tek bir şirkette",
+   "İkisi de aynı, çünkü bir şirketteki kötü haber her hisseyi aynı oynatır"
+  ],
+  "explanation": "Çeşitlendirme listede kaç isim olduğuyla değil, paranın nasıl bölündüğüyle ilgilidir. Paranın yüzde yetmişi tek bir şirketteyse, listede on isim de olsa yüz isim de olsa portföy yoğunlaşmıştır."
+ },
+ "d_risk_06": {
+  "q": "Lerato geniş bir endeks ETF'si alıyor, sonra parasının %40'ını daha aynı endeksin içindeki en büyük üç şirkete yatırıyor. Daha fazla çeşitlendirmiş mi oldu?",
+  "options": [
+   "Hayır, artık o üçüne iki kez sahip, yani para daha yoğunlaştı",
+   "Evet, hisseleri doğrudan almak bir ETF'nin üstüne her zaman koruma ekler",
+   "Evet, çünkü üç pozisyon daha, öncekinden üç şirket daha demek",
+   "Hayır, çünkü bir ETF ve tek hisseler aynı portföyde duramaz"
+  ],
+  "explanation": "Bir endeks ETF'si o şirketlere zaten sahiptir; onları bir de ayrıca almak aynı isimleri ikiye katlar. Bu, birkaç şirkete bağlı olan miktarı azaltmaz, artırır."
+ },
+ "d_risk_07": {
+  "q": "Tek bir pozisyon 5,000 NT'lik portföyünün %8'i. Arkasındaki şirket çöküyor ve hisse değersiz hâle geliyor. Portföyün ne kadarı gitti?",
+  "options": [
+   "Neredeyse tamamı, çünkü bir çöküş diğer pozisyonları da aşağı çeker",
+   "Yaklaşık 1,250 NT, çünkü batan bir pozisyon kabaca dörtte birine mal olur",
+   "Hiç, çünkü para basitçe diğer pozisyonlarına geçer",
+   "Yaklaşık 400 NT, yani o şirkete konan %8"
+  ],
+  "explanation": "Bir pozisyon sana en fazla ona koyduğun kadara mal olabilir; yani 5,000 NT'nin %8'i en kötü ihtimalle 400 NT'dir. En kötü gününün ne kadar kötü olacağına güvenin değil, pozisyon büyüklüğü karar verir."
+ },
+ "d_risk_08": {
+  "q": "İki katına çıkabilecek ya da tamamen batabilecek, küçük ve aşırı oynak bir şirketi tutmak istiyorsun. Bunu pervasız değil de savunulabilir bir karar yapan nedir?",
+  "options": [
+   "Sadece büyük bir yükselişten sonra almak, bu şirketin işlediğini gösterir",
+   "Küçük tutmak, böylece hepsini kaybetmek portföyü çok az değiştirir",
+   "Fiyatın iki katına çıkacağından emin olana kadar hakkında okumak",
+   "Fiyatı birkaç hafta sakin kalana kadar bekleyip sonra almak"
+  ],
+  "explanation": "Riskli, kötü ile aynı şey değildir. Tamamen batabilecek bir pozisyon, batışı atlatılabilecek kadar küçükse savunulabilir; tüm portföyü de beraberinde götürecek kadar büyükse pervasızdır."
+ },
+ "d_risk_09": {
+  "q": "Bir pozisyondan ona çıkmak, tek bir şirketin etkisini keskin biçimde azaltır. Elli pozisyondan beş yüze çıkmak ise neredeyse hiçbir şeyi değiştirmez. Fayda neden düzleşir?",
+  "options": [
+   "Her yeni pozisyondaki ücretler artar ve ek dağılımı siler",
+   "Hiçbir portföyün yaklaşık elli şirketten fazlasını tutmasına izin verilmez",
+   "Geriye kalan piyasa riskidir ve her pozisyon onu aynı şekilde taşır",
+   "İlk seçilen pozisyonlar zaten piyasadaki en güvenli olanlardı"
+  ],
+  "explanation": "Pozisyon eklemek tek tek şirketlere bağlı riski hızla ortadan kaldırır, sonra kazanç düzleşir. Geriye kalan, her şeyin aynı anda paylaştığı piyasa riskidir ve hiçbir pozisyon sayısı onu yok etmez."
+ },
+ "d_risk_10": {
+  "q": "Bir arkadaşın, fiyatı bir günde yüzde birkaçtan fazla oynayan her hissenin kötü bir hisse olduğunu söylüyor. Bu mantığın nesi yanlış?",
+  "options": [
+   "Hareket dalgaların büyüklüğünü ölçer, şirketin kalitesini değil",
+   "Yanlış bir şey yok, iyi yönetilen şirketlerin fiyatları neredeyse kıpırdamaz",
+   "Yanlış, çünkü sert dalgalanan hisseler her zaman daha büyük temettü öder",
+   "Yanlış, çünkü bir hissenin fiyatını şirket günde bir kez belirler"
+  ],
+  "explanation": "Bir fiyat hareketinin büyüklüğü sana sadece fiyatın ne kadar oynadığını söyler, başka bir şey değil. Güçlü şirketler sert hareket edebilir, zayıflar sessizce sürüklenebilir; yani hareket ve kalite ayrı ölçümlerdir."
+ },
+ "d_crypto_01": {
+  "q": "Yanlışlıkla 50 NT değerinde kriptoyu yanlış cüzdan adresine gönderiyorsun ve ağ transferi onaylıyor. Sonra ne olur?",
+  "options": [
+   "Coinleri kimse sahiplenmezse ağ işlemi geri alır",
+   "Cüzdan uygulaman ilk bir saat içinde iptal edebilir",
+   "Hiçbir şey geri alamaz, çünkü onaylanmış transfer kesindir",
+   "Hatayı bildirince kripto borsası paranı iade eder"
+  ],
+  "explanation": "Onaylanmış bir blok zinciri transferinin geri al düğmesi yoktur ve ağın üstünde bir destek masası da yoktur. Göndermeden önce adresi kontrol etmek elindeki tek korumadır."
+ },
+ "d_crypto_02": {
+  "q": "Cumartesi öğleden sonra, hem elindeki bir coini hem de hissesine sahip olduğun bir şirketi etkileyen büyük bir haber patlıyor. Hangi fiyat önce tepki verir?",
+  "options": [
+   "Coin hemen hareket eder, hisse ise pazartesiyi bekler",
+   "İkisi birlikte hareket eder, çünkü piyasalar aynı haberleri okur",
+   "Hisse önce hareket eder, çünkü şirket haberleri daha hızlı fiyatlanır",
+   "Hiçbiri hareket etmez, çünkü piyasalar hafta sonu haberlerini yok sayar"
+  ],
+  "explanation": "Kripto haftanın her günü işlem görür, yani haber hemen fiyatlanır. Hisse borsalarının çalışma saatleri vardır, bu yüzden tepki bekler ve çoğu zaman bir sonraki açılışta bir boşluk olarak görünür."
+ },
+ "d_crypto_03": {
+  "q": "Bir coinin madencilik ödülü, kodunda yıllar önceden belirlenmiş bir noktada yarıya iniyor. Bu olunca aslında ne değişir?",
+  "options": [
+   "Ağın kurallarıyla her sahibinin bakiyesi yarıya iner",
+   "Yeni coinler eski hızın yarısıyla gelir, bakiyelere dokunulmaz",
+   "Toplam arz sınırı önceki rakamın yarısına indirilir",
+   "Arz değerini korusun diye fiyat kendiliğinden iki katına çıkar"
+  ],
+  "explanation": "Yarılanma yalnızca yeni coinlerin yaratılma hızını değiştirir. Zaten tutulan coinler tam olarak olduğu gibi kalır ve kodda hiçbir şey bir fiyat hareketi vaat etmez."
+ },
+ "d_crypto_04": {
+  "q": "Başka bir blok zincirinin ağında çıkarılmış bir token tutuyorsun ve o ağın kendi coininden hiç yok. Token'ı göndermeye çalışınca ne olur?",
+  "options": [
+   "Normal gönderilir, çünkü token'lar hiçbir zaman ağ ücreti taşımaz",
+   "Gönderilir ve ücret her zaman token miktarından kesilir",
+   "Bu seferlik gönderilir, sonraki transferlerde ücret başlar",
+   "Başarısız olur, çünkü ücret ağın kendi coiniyle ödenir"
+  ],
+  "explanation": "Coin kendi blok zincirinin yerel parasıdır, token ise başkasının zincirinin üstünde çıkarılır. Bir token'ı taşımak yine de ağ ücretine mal olur ve bu ücret ev sahibi ağın coiniyle alınır."
+ },
+ "d_crypto_05": {
+  "q": "1 NT etmesi gereken bir stablecoin 0.93 NT'den işlem görüyor. Mantıklı yorum hangisi?",
+  "options": [
+   "İndirimde, yani toparlanınca almak bedava para demek",
+   "Piyasa, gerçekten 1 NT'ye geri çevrilebileceğinden şüphe ediyor",
+   "Stablecoinler sıradan bir günde yaklaşık bu kadar dalgalanır",
+   "Borsada bir görüntü hatası var, çünkü fiyat sabittir"
+  ],
+  "explanation": "Sabitleme ancak insanlar coinin arkasında olması gereken şeye çevrilebileceğine inandığı sürece tutar. Sabitin altındaki bir fiyat, o şüphenin fiyata yansımasıdır ve bazı coinler sabitlerini kaybedip bir daha geri kazanamamıştır."
+ },
+ "d_crypto_06": {
+  "q": "Bir arkadaşın sana biraz kripto göndermek istiyor ve cüzdanından bir bilgi istiyor. Hangisini vermek güvenli?",
+  "options": [
+   "Herkese açık cüzdan adresin, paranın geldiği yer orası",
+   "On iki kelimelik gizli kurtarma ifaden, transfer tamamlansın diye",
+   "Özel anahtarın, cüzdanın gerçekten sana ait olduğunu kanıtlamak için",
+   "Borsa giriş bilgilerin ve şifren, yatırabilsinler diye"
+  ],
+  "explanation": "Alıcı adresi paylaşılmak için yapılmıştır, ama herkesin o cüzdanın bakiyesine bakmasına da izin verir. Özel anahtar ve kurtarma kelimeleri cüzdanın kendisini kontrol eder; onları elinde tutan herkes cüzdanı boşaltabilir."
+ },
+ "d_crypto_07": {
+  "q": "Bir coin neden bir günde büyük ve kârlı bir şirketin hisselerinden çok daha sert dalgalanabilir?",
+  "options": [
+   "Coinler hep borç parayla alınır, hisseler ise asla",
+   "Coin platformları daha büyük fiyat adımları kullanır, her hareket daha çok sayılır",
+   "Hisse bir iş üzerinde haktır ve onu değerlendirecek kazançları vardır",
+   "Hisse fiyatları belli bir düşüşe ulaşınca yasayla yukarıda tutulur"
+  ],
+  "explanation": "Kârlar, varlıklar ve temettüler hisse alıcılarına bir şirketin değeri için kabaca bir çapa verir. Bir coinin gösterebileceği bir kazancı yoktur, yani fiyatı neredeyse tamamen bir sonraki alıcının ne ödeyeceğine dayanır."
+ },
+ "d_crypto_08": {
+  "q": "Biri, arzı sonsuza dek sınırlı olduğu için bir coinin zamanla yükselmek zorunda olduğunu savunuyor. Bu argümandaki kusur ne?",
+  "options": [
+   "Kusur yok, çünkü sabit arz fiyatı yukarı zorlar",
+   "Coinler azalmaya başlayınca sınırlar hep sonradan yükseltilir",
+   "Sınır yalnızca coinler çıkarılmak yerine kazıldığında sayılır",
+   "Sınır arzı sabitler ama fiyat talep ister, talep de düşebilir"
+  ],
+  "explanation": "Kıtlık ancak insanlar o şeyi gerçekten isterse önemlidir. Sınır, sulanmanın bir kaynağını ortadan kaldırır ama alıcı yaratmaz; yani talebi düşen bir coinin fiyatı, sınırı ne derse desin düşer."
+ },
+ "d_crypto_09": {
+  "q": "Binlerce ayrı bilgisayarın her biri bir blok zincirinin kaydının özdeş bir kopyasını tutuyor. Tüm bu kopyalama aslında ne sağlar?",
+  "options": [
+   "İşi paylaştırır, yani her bilgisayar farklı bir parçayı saklar",
+   "Kapatılabilecek ya da sessizce yeniden yazılabilecek tek bir kopya yoktur",
+   "Her kullanıcının şifresini birkaç yerde yedekli tutar",
+   "Tek bir sahibin tüm ağdaki hataları düzeltmesine izin verir"
+  ],
+  "explanation": "Birbirini tutan birçok kopya, hiçbir makinenin ya da şirketin tek gerçeği elinde tutmadığı anlamına gelir. Kaydı yeniden yazmak ağın çoğunluğuna değişikliği kabul ettirmeyi gerektirir; ona saldırmayı zorlaştıran da budur."
+ },
+ "d_crypto_10": {
+  "q": "Yeni bir token'ın web sitesi, ondan yalnızca bir milyon tane olacağını, yani kıt olması gerektiğini söylüyor. İlk olarak neyi kontrol etmelisin?",
+  "options": [
+   "Kodun yeni token'ları engelleyip engellemediğini ve o kodu kimin değiştirebileceğini",
+   "Token'ın logosunun borsada gösterilenle eşleşip eşleşmediğini",
+   "Kurucuların hiç satmayacaklarına dair yazılı söz verip vermediğini",
+   "Token'ın şu anda 1 NT'nin üstünde mi altında mı işlem gördüğünü"
+  ],
+  "explanation": "Herkes bir token yaratıp web sitesine istediği arz rakamını yazabilir. Birçok token sözleşmesi, onları kontrol eden kişinin sonradan daha fazla basmasına izin verir; yani bir arz iddiası ancak kodun uyguladığı kadar değerlidir."
+ },
+ "d_costs_01": {
+  "q": "Uygulamanın işlem başına %0.50 aldığı bir küresel hisseden 1,000 NT'lik alıyorsun ve bir hafta sonra hepsini satıyorsun. Fiyat hiç kıpırdamadı. Ücretler sana toplamda kaça mal oldu?",
+  "options": [
+   "5 NT, ücret satışa değil alışa uygulanır",
+   "50 NT, çünkü ücret işlem başına %5 eder",
+   "10 NT, girerken bir ücret, çıkarken bir ücret",
+   "Hiç, ücret sadece kâr ettiğinde uygulanır"
+  ],
+  "explanation": "Ücret her işleme uygulanır, yani gidiş dönüş onu iki kez öder. Fiyat yatayken bile girip hemen çıkmak seni 10 NT geride bırakır."
+ },
+ "d_costs_02": {
+  "q": "Değerlendirecek 1,000 NT'n var ve işlem başına %0.30 alınan bir ETF ile %0.60 alınan bir coin arasında seçim yapıyorsun. Her birinde alım kaça mal olur?",
+  "options": [
+   "İkisi için de 5 NT, çünkü burada tek oran her piyasayı kapsar",
+   "Hiçbiri için bir şey, ücret yalnızca satınca alınır",
+   "ETF için 6 NT, coin için 3 NT, sepetler daha pahalıdır",
+   "ETF için 3 NT, coin için 6 NT, iki kat oran"
+  ],
+  "explanation": "Ücret, işlem yaptığın tutarın bir yüzdesidir ve oran her piyasada aynı değildir: iki kat oranla coini almak ETF'yi almanın iki katına mal olur. Bir piyasaya girmeden önce oranını kontrol et."
+ },
+ "d_costs_03": {
+  "q": "Bir hisse satarsan 49.90 NT, alırsan 50.10 NT olarak gösteriliyor. 100 hisse alıp bir dakika sonra tekrar satıyorsun ve hiç ücret alınmıyor. Durumun ne?",
+  "options": [
+   "Başabaş, çünkü fiyat teklifinin kendisi hiç kıpırdamadı",
+   "20 NT eksidesin, bu iki fiyat arasındaki fark",
+   "20 NT artıdasın, çünkü gösterilen satış fiyatından sattın",
+   "2 NT eksidesin, çünkü fark hisse başına iki kuruş eder"
+  ],
+  "explanation": "İki fiyattan yükseğinden alır, düşüğünden satarsın; yani gidiş dönüş 100 hissenin hepsinde 0.20 NT'lik farkı öder. O fark makastır (spread) ve hiçbir zaman ücret olarak görünmese de sana mal olur."
+ },
+ "d_costs_04": {
+  "q": "Bir uygulama 'sıfır komisyon, bedava işlem yap' reklamı yapıyor. Bu iddianın arkasındaki en olası gerçek ne?",
+  "options": [
+   "Alış ve satış fiyatları arasındaki farktan kazanıyor",
+   "Bir işlemi yürütmek ona hiçbir şeye mal olmuyor, o yüzden ücret almıyor",
+   "İşlemler gerçekten bedava, düzenleyiciler ücreti kaldırdı",
+   "Ücretler her çeyrek hesabına iade ediliyor"
+  ],
+  "explanation": "Paranı yöneten bir işin yine de bir şekilde para kazanması gerekir. Komisyon sıfır olduğunda maliyet genelde daha az görünür bir yere kayar: makas, döviz çevrimi ya da hesapta duran nakit üzerinden kazanılan faiz."
+ },
+ "d_costs_05": {
+  "q": "İşlem başına %0.50 alınan 10,000 NT'lik küresel hissen var ve ayda iki kez hepsini satıp hemen geri alıyorsun. Pozisyon 10,000 NT civarında kalırsa, bir yılda ücretler ne kadar tutar?",
+  "options": [
+   "Yaklaşık 1,200 NT, her ay bir gidiş dönüş ücretlenir",
+   "Yaklaşık 100 NT, çünkü ücret yılda bir kez uygulanır",
+   "Yaklaşık 50 NT, yani pozisyonun bir kerelik %0.50'si",
+   "Yaklaşık 2,400 NT, pozisyonun dörtte birine yakın"
+  ],
+  "explanation": "Her gidiş dönüş iki kez ücretlenir, 10,000 NT'lik pozisyonda kabaca 100 NT; bir yılda bunlardan 24 tanesi yaklaşık 2,400 NT eder. Hisselerin sırf seni başabaş bırakmak için dörtte bir civarında kazanması gerekir."
+ },
+ "d_costs_06": {
+  "q": "A Platformu her işlemde %0.60 alıyor ve alıcılara da satıcılara da tek fiyat gösteriyor. B Platformu ücret almıyor ama alış fiyatı satış fiyatının %2 üzerinde. Alıp sonra satmak için hangisi daha ucuz?",
+  "options": [
+   "B Platformu, çünkü ücret yoksa hiçbir şey kesilmez",
+   "Aynı maliyette, biri sadece ücreti açıkça adlandırıyor",
+   "A Platformu, %1.2'lik gidiş dönüşü B'nin %2'lik farkını yener",
+   "B Platformu, çünkü fark bir kez, ücret iki kez ödenir"
+  ],
+  "explanation": "A girerken %0.60, çıkarken %0.60 alır, yani gidiş dönüş %1.2 eder; B'nin farkını geçmek ise neredeyse %2'nin tamamına mal olur. Etikete değil ücrete bak, çünkü burada maliyetini açıkça söyleyen platform daha ucuz olandır."
+ },
+ "d_costs_07": {
+  "q": "Gelecek yıl boyunca işlem maliyetlerini, başka hiçbir şeyi değiştirmeden düşürmek istiyorsun. Hangi seçim gerçekten bunu yapar?",
+  "options": [
+   "Daha iyi anları yakalamak için fiyatlara daha sık bakmak",
+   "Daha az karar verip verdiklerini daha uzun tutmak",
+   "Aynı parayla eskisinden daha sık girip çıkmak",
+   "Her alımı tek yerine on küçük alıma bölmek"
+  ],
+  "explanation": "Yüzdesel bir ücret her işleme uygulanır; yani ödediğin tutar ne kadar dikkatle izlediğine değil, ne kadar sık işlem yaptığına bağlıdır. Bir alımı ona bölmek de bir şey değiştirmez, çünkü aynı toplama aynı oran uygulanır."
+ },
+ "d_costs_08": {
+  "q": "Uygulamada her yönde %0.60 alınan 500 NT'lik kripto alıyorsun. Makası hesaba katmazsan, satınca paranı geri alman için fiyat ne kadar yükselmeli?",
+  "options": [
+   "Yaklaşık %1.2, iki yöndeki ücreti karşılar",
+   "Yaklaşık %0.6, çünkü şimdiye kadar sadece alım ücretlendi",
+   "Hiç yükselmesine gerek yok, ücret elde edilen kârdan çıkar",
+   "Yaklaşık %6, yani her işlemdeki oranın on katı"
+  ],
+  "explanation": "%0.60 girerken ve çıkarken tekrar alınır; yani fiyat daha hiçbir şey yapmadan gidiş dönüş yaklaşık %1.2'ye mal olur. Bunun altında satarsan, fikir ne kadar iyi görünmüş olursa olsun hâlâ geridesin."
+ },
+ "d_costs_09": {
+  "q": "İki uygulama da işlemlerde komisyon olmadığını söylüyor. Hangisinin sana gerçekten daha az mal olduğunu bulmak için neyi karşılaştırmalısın?",
+  "options": [
+   "Hiçbir şeyi, çünkü sıfır komisyon maliyetlerin aynı olduğu anlamına gelir",
+   "Alış ve satış fiyatları arasındaki farkı, artı diğer ücretleri",
+   "Her birinin işlem yapmana izin verdiği piyasa ve coin sayısını",
+   "Her birinin yeni kullanıcılara verdiği kayıt bonusunun büyüklüğünü"
+  ],
+  "explanation": "Sıfır komisyon başlığı iki fiyat arasındaki fark hakkında hiçbir şey söylemez ve o fark, adı konsun ya da konmasın her işlemde ödenir. Peşine düşmeye değer olan maliyet, göremediğin maliyettir."
+ },
+ "d_income_01": {
+  "q": "İki kişi aynı şirkette hisse sahibi. Birinin 30, diğerinin 90 hissesi var. Şirket hisse başına 0.50 NT temettü açıklıyor. Hesaplarına ne yatar?",
+  "options": [
+   "Her birine 15 NT, çünkü ödeme eşit bölünür",
+   "Her birine 45 NT, çünkü temettü kişi başına ödenir",
+   "15 NT ve 45 NT, çünkü tutulan hisse başına ödenir",
+   "Henüz hiçbir şey, temettü ancak satınca ödenir"
+  ],
+  "explanation": "Temettü hisse başına belirli bir tutardır; yani 30 hisse 15 NT, 90 hisse 45 NT getirir. Nakit, ikisi de hiçbir şey satmadan gelir."
+ },
+ "d_income_02": {
+  "q": "Hızla büyüyen bir yazılım şirketi üç yıldır üst üste kâr ediyor ve hiç temettü ödemedi. En olası neden ne?",
+  "options": [
+   "Daha hızlı büyümek için kârı işe yeniden yatırıyor",
+   "Borsa kuralları teknoloji şirketlerinin temettü ödemesini yasaklar",
+   "Bir şirket temettü ödemeden önce tüm borçlarını kapatmalıdır",
+   "Kârlar ancak bir temettü ödenince gerçek sayılır"
+  ],
+  "explanation": "Aynı kâr ya dağıtılır ya da işe geri yatırılır, ikisi birden olmaz. Daha genç, daha hızlı büyüyen şirketler çoğu zaman işe harcamanın bir ödemeden daha fazla değer yaratacağına karar verir."
+ },
+ "d_income_03": {
+  "q": "Bir şirket on bir yıldır her çeyrek aynı temettüyü ödüyor. İşler kötüleşiyor ve nakit azalıyor. Bir sonraki ödeme için ne yapabilir?",
+  "options": [
+   "Hiçbir şey, on bir yıllık bir geçmiş ödemeyi yasal olarak kilitler",
+   "Bir kesintiyi ancak mahkeme onaylayabilir, o da yılda bir kez",
+   "Ödemek zorundadır, sonra gereken nakdi borç alır",
+   "Ödemeyi azaltabilir ya da tamamen durdurabilir"
+  ],
+  "explanation": "Temettüye yönetim kurulu her seferinde yeniden karar verir; yani uzun bir geçmiş bir alışkanlıktır, asla bir söz değildir. Kesintiler genelde tam da şirketin o nakdi en az karşılayabildiği anda gelir."
+ },
+ "d_income_04": {
+  "q": "Bir pozisyondan gelen her temettüyü beş yıldır yeniden yatırıyorsun ve hiç yeni para koymadın. Pozisyonunda aslında ne değişti?",
+  "options": [
+   "Hisse sayısı aynı, her biri daha değerli",
+   "Artık yeni nakit koymadan daha fazla hissen var",
+   "Aracı kurum hisse başına temettü oranını artırdı",
+   "Hisselerin artık her yıl ödeme yapmayı garanti ediyor"
+  ],
+  "explanation": "Yeniden yatırmak geliri ek hisselere harcar; yani hiç yeni para girmeden hisse sayısı artar. Sonra o ek hisseler de kendi temettülerini kazanır."
+ },
+ "d_income_05": {
+  "q": "İki hesabın her biri 1,000 NT üzerine yılda %10 ödüyor. Biri faizi her yıl sana ödüyor, diğeri bakiyede bırakıyor. On yıl sonra hangisinde toplamda daha çok para var?",
+  "options": [
+   "Ödeme yapanda, çünkü eldeki nakit riskten kaçınır",
+   "Hiçbiri, ikisi de aynı 1,000 NT başlangıca %10 uygular",
+   "Ödeme yapanda, çünkü bakiye sabit kalır",
+   "Bakiyede bırakanda, çünkü faiz de faiz kazanır"
+  ],
+  "explanation": "Ödenirse 1,000 NT bakiye artı on kez 100 NT ile, yani 2,000 NT ile bitirirsin. Bırakılırsa her yılın faizi bakiyeye katılır ve kendisi de faiz kazanır, yaklaşık 2,594 NT'ye ulaşır."
+ },
+ "d_income_06": {
+  "q": "İki arkadaşın her biri, tüm gelirin içinde bırakılıp büyüdüğü ve yılda ortalama %8 getiren aynı fona toplam 12,000 NT yatırıyor. Biri 1 ile 12. yıllar arasında yılda 1,000 NT yatırıp sonra duruyor. Diğeri 13 ile 24. yıllar arasında yılda 1,000 NT yatırıyor. İkisi de her şeyi 40. yıla kadar bırakıyor. Kim daha çok parayla bitirir?",
+  "options": [
+   "Erken yatıran, kabaca iki buçuk kat farkla",
+   "Geç yatıran, çünkü yeni para en hızlı büyür",
+   "Eşit bitirirler, ikisi de toplam 12,000 NT yatırdı",
+   "Erken yatıran, ama sadece birkaç yüz NT farkla"
+  ],
+  "explanation": "İkisi de 12,000 NT yatırdı, ama erken yatıranın her ödemesi fonda on iki yıl fazla kaldı ve %8 ile on iki yıl, orada ne varsa kabaca iki buçukla çarpar. Paranın ne zaman girdiği, ne kadar girdiğinden daha önemli olabilir."
+ },
+ "d_income_07": {
+  "q": "Bir hisse 50 NT'den işlem görüyor ve 1 NT temettü ödemek üzere. Hissenin o ödeme hakkı olmadan işlem gördüğü ilk gün fiyatına genelde ne olur?",
+  "options": [
+   "Yaklaşık 1 NT yükselir, çünkü ödeme kârları kanıtlar",
+   "Yaklaşık 1 NT düşer, çünkü o nakit artık çıktı",
+   "Ödeme yapılırken gün boyunca dondurulur",
+   "Her iki yönde de olağanın iki katı dalgalanır"
+  ],
+  "explanation": "O ilk güne temettüsüz işlem (ex-dividend) günü denir ve o andan sonra alan kişi ödemeyi almaz. Nakit şirketten çıkmak üzere olduğu için hisse, önceki güne göre kabaca temettü kadar daha az eder."
+ },
+ "d_income_08": {
+  "q": "Bir hisse 40 NT'ye mal oldu ve yılda 2 NT ödedi, yani %5 getiri. Kötü bir haber fiyatı yarıya, 20 NT'ye indiriyor ve temettü değişmiyor. Getiri şimdi ne?",
+  "options": [
+   "%2.5, çünkü getiri hisse fiyatıyla birlikte düşer",
+   "%5, çünkü getiri aldığın anda kilitlenir",
+   "%10, çünkü aynı ödeme artık yarı fiyatına geliyor",
+   "%0, çünkü fiyat düşüşü bir sonraki ödemeyi iptal eder"
+  ],
+  "explanation": "Getiri, yıllık temettünün güncel fiyata bölümüdür; yani 20 NT'lik bir hissede 2 NT, %10'dur. Sırf fiyat çöktüğü için fırlayan bir getiri çoğu zaman ödemenin kendisinin risk altında olduğunun bir uyarısıdır."
+ },
+ "d_income_09": {
+  "q": "Bir arkadaşın, faiz ödeyen bir hesaba şimdi 20 NT koymanın anlamı olmadığını, çünkü 20 NT'nin önemsenmeyecek kadar küçük olduğunu ve on yıl sonra düzgünce başlayacağını söylüyor. Bu mantık neden zayıf?",
+  "options": [
+   "Küçük tutarlara büyük tutarlardan daha yüksek oran ödenir",
+   "1,000 NT'nin altındaki birikim piyasa düşüşlerinden etkilenmez",
+   "Daha geç başlamak tüm son bakiyeye vergi demektir",
+   "On yıllık büyüme sonradan geri satın alınamaz"
+  ],
+  "explanation": "Daha büyük bir ödeme sonra bulunabilir ama kaçan yıllar bulunamaz. Bileşik getiri, paranın yatırımda geçirdiği zamana ödeme yapar; küçük ama erken bir başlangıcın göründüğünden daha değerli olmasının nedeni budur."
+ },
+ "d_orders_01": {
+  "q": "Ekranda 42.10 NT görünen bir hissede Al'a dokunuyorsun ve uygulama işleminin 42.16 NT'den gerçekleştiğini onaylıyor. En olası açıklama ne?",
+  "options": [
+   "Piyasa emri yalnızca ekrandaki fiyatın üstünde gerçekleşebilir.",
+   "Emrin sana söylenmeden limit emrine çevrildi.",
+   "Piyasa emri, piyasanın o an sunduğu fiyattan gerçekleşir.",
+   "Uygulama fiyatları her zaman gerçek piyasa fiyatının biraz altında gösterilir."
+  ],
+  "explanation": "Piyasa emri fiyat kesinliği değil, gerçekleşme kesinliği satın alır. Ekrandaki rakam son işlem fiyatıdır ve emrin piyasaya ulaştığında, gerçekte o an sunulan neyse onu alırsın."
+ },
+ "d_orders_02": {
+  "q": "Pazartesi 30 NT'ye bir limit alış emri koyuyorsun. Bütün hafta hissenin işlem gördüğü en düşük fiyat 31.20 NT. Cuma gününe kadar o emir sana ne aldı?",
+  "options": [
+   "Hiçbir şey, çünkü emir hâlâ 30 NT'yi bekliyor.",
+   "Hisseleri, en yakın mevcut fiyat olan 31.20 NT'den.",
+   "Hisselerin yarısını, çünkü fiyat birkaç NT yaklaştı.",
+   "Hisseleri, çünkü gerçekleşmeyen limit emirleri kapanışta gerçekleşir."
+  ],
+  "explanation": "Limit emri kabul edeceğin en kötü fiyatı belirtir ve sonra bekler. O kontrolün bedelini, işlemin hiç gerçekleşmeme ihtimaliyle ödersin."
+ },
+ "d_orders_03": {
+  "q": "60 NT'den işlem gören bir hissen var ve 75 NT'ye zarar durdur koymaya çalışıyorsun. Uygulama emri reddediyor. Bu neden doğru karar?",
+  "options": [
+   "Zarar durdur emirlerine sadece 100 NT'nin üzerindeki hisselerde izin verilir.",
+   "Borsa piyasanın üzerinde fiyatlanmış bir emri asla kabul etmez.",
+   "Zarar durdur yalnızca hisseyi aldığın gün konabilir.",
+   "Tetik koşulu zaten sağlanıyor, yani bugünkü fiyattan satardı."
+  ],
+  "explanation": "Zarar durdur, fiyat senin seviyene düştüğünde tetiklenir; yani seviye şu anki fiyatın altında olmalıdır. Üstüne konursa koşul koyduğun anda sağlanır ve bu bir güvenlik ağı değil, sıradan bir satış olur."
+ },
+ "d_orders_04": {
+  "q": "Bir limit satış emri veriyorsun, sonra uygulamayı kapatıp bütün gün telefonuna dokunmuyorsun. O emre ne oluyor?",
+  "options": [
+   "Uygulamayı yeniden açıp onaylayana kadar duraklar.",
+   "Piyasada bekler ve sen yokken gerçekleşebilir.",
+   "Telefonun bağlantıyı kaybettiği anda silinir.",
+   "Seansın başında yalnızca bir kez kontrol edilir."
+  ],
+  "explanation": "Bekleyen emir aracı kurumuna bırakılmış bir talimattır, telefonunun senin için izlediği bir şey değildir. Kabul edildikten sonra sen baksan da bakmasan da işlem günü boyunca çalışmaya devam eder."
+ },
+ "d_orders_05": {
+  "q": "Borsa günü kapattı ve sen 21:00'de bir piyasa alış emri veriyorsun. Sonra ne olur?",
+  "options": [
+   "Piyasa kapanırken gösterilen fiyattan hemen gerçekleşir.",
+   "O gün işlem gören fiyatların ortalamasından gerçekleşir.",
+   "Bekler ve borsa bir sonraki açılışında işleme alınır.",
+   "Gece gerçekleşir, çünkü eşleştirme bilgisayarları hiç durmaz."
+  ],
+  "explanation": "Her işlemin karşı tarafında birinin olması gerekir ve borsa kapalıyken orada kimse yoktur. Saat dışında verilen emirler bir sonraki seans için sıraya girer ve açılış fiyatı gördüğün son fiyattan çok uzak olabilir."
+ },
+ "d_orders_06": {
+  "q": "Cape Town'daki arkadaşın, New York'ta işlem gören bir hisseyi açıldığı anda almak istiyor. New York'un açılış zili neden onun öğleden sonrasına denk geliyor?",
+  "options": [
+   "Borsalar kendi yerel saatlerine göre açılır ve Güney Afrika ileridedir.",
+   "Borsalar sırayla açılır, yani aynı anda yalnızca biri açıktır.",
+   "New York, Avrupalı yatırımcılar önce bitirsin diye geç açılır.",
+   "Açılış saatlerini en çok hisseye sahip ülke belirler."
+  ],
+  "explanation": "Bir borsa kendi şehrinde olağan mesai saatlerini uygular. Güney Afrika'nın saati New York'unkinden birkaç saat ileridedir; yani New York'ta sabah, Güney Afrika'da öğleden sonraya denk gelir."
+ },
+ "d_orders_07": {
+  "q": "Bir borsa neden kesintisiz çalışmak yerine belirli açılış ve kapanış saatleriyle uğraşır?",
+  "options": [
+   "Hisse fiyatları gece boyunca kötü haberlerden toparlanabilsin diye.",
+   "Çünkü yasaya göre karanlıktan sonra hisse alım satımı yasaktır.",
+   "Şirketler kimse izlemezken kendi hisse fiyatlarını ayarlayabilsin diye.",
+   "Belirli saatler alıcıları ve satıcıları aynı anda bir araya getirir."
+  ],
+  "explanation": "Herkesin emirlerini aynı zaman aralığına toplamak, daha çok alıcı ve satıcının birlikte bulunması demektir; böylece emirler daha kolay eşleşir ve fiyat daha güvenilir olur. Kapalı saatler ayrıca borsalara ve aracı kurumlara günün işlemlerini işleme zamanı verir."
+ },
+ "d_orders_08": {
+  "q": "Şok bir açıklama, sahip olduğun bir hisseyi hızla aşağı kaydırıyor. 40 NT'deki zarar durdurun tetikleniyor ve satış 37.30 NT'den tamamlanıyor. Ne oldu?",
+  "options": [
+   "Aracı kurum hata yaptı ve sana 2.70 NT'lik farkı borçlu.",
+   "Stop tetiği belirledi, satış da alıcıların olduğu yerden gerçekleşti.",
+   "Zarar durdur başarısız oldu, daha aşağıya yeniden konmalı.",
+   "Zarar durdur emirleri hep seviyenin birkaç NT altında tamamlanır."
+  ],
+  "explanation": "Zarar durdur çık der, tam bu rakamdan çık demez. Fiyat hızla düşerken senin seviyende hiç alıcı kalmamış olabilir; bu yüzden satış gerçekte mevcut olan en iyi fiyattan gerçekleşir."
+ },
+ "d_orders_09": {
+  "q": "Bir hisse cuma günü 52 NT'den kapanıyor ve zarar durdurun 48 NT'de duruyor. Cumartesi kötü bir haber patlıyor. O zarar durdur hafta sonu ne yapabilir?",
+  "options": [
+   "Hiçbir şey, çünkü borsa kapalıyken işlem yapılmaz.",
+   "Haber duyulur duyulmaz tam 48 NT'den satar.",
+   "Haber yeterince kötü sayılınca kendini iptal eder.",
+   "Seni korumak için cumanın 52 NT'lik kapanış fiyatından satar."
+  ],
+  "explanation": "Bir emir ancak ait olduğu piyasa işlem görürken yerine getirilebilir. Kapalı bir dönemde gelen haber bir sonraki seansın ilk fiyatlarında görünür ve bunlar senin seviyenin çok altında olabilir."
+ },
+ "d_orders_10": {
+  "q": "Gece boyunca 50 NT'ye bir limit alış emri bırakıyorsun. Hisse ertesi sabah 47 NT'den açılıyor. Ne kadar ödemeyi beklemelisin?",
+  "options": [
+   "Tam 50 NT, çünkü senin yazdığın rakam tam olarak o.",
+   "İki fiyatın tam ortası olan 48.50 NT olur.",
+   "Yaklaşık 47 NT; limit, senin fiyatın ya da daha iyisinde gerçekleşir.",
+   "Hiçbir şey, çünkü fiyat boşluğu emri gece iptal eder."
+  ],
+  "explanation": "Limit emri sabit bir fiyat değil, kabul edeceğin en kötü fiyatı belirler. Piyasa alış limitinin altında açılırsa emir, piyasanın gerçekten sunduğu daha iyi fiyattan gerçekleşebilir."
+ },
+ "d_mindset_01": {
+  "q": "Pazartesi portföyün 200 NT kazanıyor. Salı 200 NT kaybediyor, yani başladığın yere dönüyorsun. Salı düşüşü seni, pazartesi yükselişinin sevindirdiğinden çok daha fazla rahatsız etti. Bu sana ne söyler?",
+  "options": [
+   "Bir kayıp genelde aynı büyüklükteki bir kazançtan büyük hissettirir",
+   "Portföyün pazartesi sabahkinden daha az değerli",
+   "Salının fiyatı pazartesinin fiyatından daha doğruydu",
+   "Aynı büyüklükte bir kazanç ve kayıp duygusal olarak birbirini götürür"
+  ],
+  "explanation": "Çoğu insan bir kaybı, hesap aynı olsa bile eşit büyüklükteki bir kazançtan daha güçlü hisseder. Bu farkı fark etmek, seni harekete iten şeyin bir rakam değil bir duygu olduğu anları görmene yardım eder."
+ },
+ "d_mindset_02": {
+  "q": "İki hissen var. Biri 40 NT artıda, diğeri 40 NT ekside ve nakde ihtiyacın var, yani biri gitmeli. Bu durumdaki çoğu insan kazananı satar. Neden?",
+  "options": [
+   "Yükselmiş bir hisse başladığı yere geri düşemez",
+   "Kaybedeni satmak kaybı kesinleşmiş gibi hissettirir",
+   "Düşen bir hisse beklersen her zaman toparlanır",
+   "Aracı kurumlar zararına satışa ceza keser"
+  ],
+  "explanation": "Düşen bir hisse hâlâ tutulurken kayıp kâğıt üzerinde kalır ve henüz belli olmamış gibi hissettirir, bu yüzden insanlar onu kapatmaktan kaçınır. Neyi tutacağın, hangi satışın daha çok acıtacağına değil, her hissenin bundan sonra ne ettiğine bağlı olmalı."
+ },
+ "d_mindset_03": {
+  "q": "Güçlü sonuçlardan sonra bir hisse bir sabahta %25 fırlıyor ve uçtuğu için hemen alıyorsun. Aslında ne yaptın?",
+  "options": [
+   "%25'lik yükselişi kendin için kilitledin",
+   "Fiyatın tırmanmaya devam edeceğini garantiledin",
+   "İyi haberi zaten içeren bir fiyat ödedin",
+   "Piyasa habere tepki veremeden aldın"
+  ],
+  "explanation": "Yükseliş senin emrinden önce oldu; yani hisseye eski değil, yeni ve daha yüksek fiyattan sahipsin. Peşinden koştuğun hareket, zaten elinde tutanlara ait."
+ },
+ "d_mindset_04": {
+  "q": "Devasa takipçisi olan bir hesap, küçücük bir şirketin patlamak üzere olduğunu kendi kârının ekran görüntüsüyle paylaşıyor. Fark edilmesi gereken en önemli şey ne?",
+  "options": [
+   "Kâr ekran görüntüsü tüyonun doğru olduğunu kanıtlar",
+   "Çok takipçi, tavsiyenin kontrol edildiği anlamına gelir",
+   "Ücretsiz bir paylaşım, paylaşanın senden bir şey istemediği demektir",
+   "Sen alırsan paylaşan kazanır, kayıplar ise paylaşılmaz"
+  ],
+  "explanation": "Bir hisseyi zaten tutan herkes, başkaları üşüşünce kazanır ve kimse kötü giden işlemlerin ekran görüntüsünü paylaşmaz. Şirketi kendin kontrol edene kadar bir tüyoya reklam gözüyle bak."
+ },
+ "d_mindset_05": {
+  "q": "Almadan önce, düşerse hangi fiyattan satacağını yazdın. Fiyat oraya ulaşıyor ve geri sekeceğinden eminsin. O rakam neden önceden yazılmıştı?",
+  "options": [
+   "Korku ve umut seni çekiştirmeden önce sakin kafayla seçtin",
+   "Notlarına bir fiyat yazmak aracı kurumunu ona bağlar",
+   "Bir seviyeyi yazmak fiyatın onu geçip düşmesini engeller",
+   "Yazılmış seviyeler piyasanın saygı gösterme eğiliminde olduğu seviyelerdir"
+  ],
+  "explanation": "Erken karar vermenin amacı, kuralı sakin hâlinin koyması ve endişeli hâlinin sadece ona uymasıdır. Fiyat düşerken seviyeyi kaydırmak, tam da planın önlemek için var olduğu karardır."
+ },
+ "d_mindset_06": {
+  "q": "Bir hisse aldıktan sonra onunla ilgili haber arıyorsun, yükseleceğini söyleyen üç paylaşım okuyorsun ve tersini savunan uzun bir raporu atlıyorsun. Bu araştırmanın sorunu ne?",
+  "options": [
+   "Daha çok görüş okumak bir kararı her zaman iyileştirir",
+   "Fikri test etmek yerine onay topladın",
+   "Üç kaynak her kararın ihtiyaç duyduğu en az sayıdır",
+   "Uzun raporlar kısa paylaşımlardan daha az güvenilirdir"
+  ],
+  "explanation": "Sadece kendi görüşüne uyanları toplamak araştırma gibi hissettirir ama fikrini değiştiremez, araştırma ise tam bunun içindir. İşe yarayan hamle, sana karşı en güçlü argümanı bulup fikrinin ondan sağ çıkıp çıkmadığını görmektir."
+ },
+ "d_mindset_07": {
+  "q": "Portföyün düştü ve hiçbir şey alıp satmak yerine bekleyip görmeye karar veriyorsun. Bu seçim hakkında hangi ifade doğru?",
+  "options": [
+   "Beklemek, hiçbir yönde pozisyon almadığın anlamına gelir",
+   "Beklemek, yeniden harekete geçene kadar riskini ortadan kaldırır",
+   "Tutmak, bugünkü fiyattan yatırımda kalmayı seçmektir",
+   "Beklemek hem yeni kazançları hem yeni kayıpları duraklatır"
+  ],
+  "explanation": "Tutmayı seçmek, pozisyonu bugünkü fiyattan yeniden almayı seçmekle aynıdır. Hiçbir şey duraklamaz: paran bundan sonra ne olursa olsun tamamen ona açık kalır; yani hiçbir şey yapmamak da diğerleri gibi bir karardır."
+ },
+ "d_mindset_08": {
+  "q": "Bir saattir piyasayı izliyorsun ve hiçbir şey planına uymuyor, ama uygulamayı açma zahmetine girdiğin için işlem yapman gerektiğini hissediyorsun. Yerinde durmanın en güçlü nedeni ne?",
+  "options": [
+   "Piyasa ilk saatten sonra emir kabul etmeyi bırakır",
+   "Günün ilerleyen saatlerinde verilen işlemler hep daha pahalıya gelir",
+   "Fiyatlar yalnızca işlem günü bitmek üzereyken hareket eder",
+   "Dürtüyü tatmin etmek için yapılan işlem planında yoktur"
+  ],
+  "explanation": "İşlem yapmamak tamamen geçerli bir sonuçtur ve hiçbir şey kurallarına uymadığında doğru olan da odur. Yapman gerekiyormuş gibi hissettiğin için işlem yapmak, bir planın sessizce bir ruh hâliyle yer değiştirmesinin yoludur."
+ },
+ "d_mindset_09": {
+  "q": "100 NT'ye alınmış bir pozisyon şimdi 50 NT ediyor. Bir arkadaşın, başabaşa dönmek için sadece %50 kazanması gerektiğini söylüyor. Gerçekte ne kadarlık bir yükseliş gerekiyor?",
+  "options": [
+   "%50",
+   "%75",
+   "%100",
+   "%200"
+  ],
+  "explanation": "100 NT'den 50 NT'ye düşmek %50'lik bir düşüştür, ama 50 NT'den 100 NT'ye geri tırmanmak %100'lük bir yükseliştir. Bir kaybı geri almak için her zaman onu yaratandan daha büyük bir yüzde gerekir; büyük kaybı önlemenin onu geri kazanmaktan daha önemli olmasının nedeni budur."
+ },
+ "d_scams_01": {
+  "q": "Bir grup sohbetindeki paylaşım şöyle diyor: cumaya kadar 500 NT'yi 5,000 NT'ye çevir, garantili, sıfır risk. Bu teklifin en büyük tek sorunu ne?",
+  "options": [
+   "Süre kısa, yani ücretler kazançları yer",
+   "Cuma sakin bir işlem günüdür, kazançlar daha küçük olur",
+   "Kimse getiri garanti edemez ve yüksek kazanç risk demektir",
+   "Başlangıç tutarı o kadar büyümek için çok küçük"
+  ],
+  "explanation": "Getiri ve risk birlikte yol alır; yani hiç riski olmayan büyük bir kazanç, kimsenin dürüstçe satabileceği bir şey değildir. Garantili kelimesi güvence değil, uyarının ta kendisidir."
+ },
+ "d_scams_02": {
+  "q": "Bir sohbet kanalı 2,000 üyesine, fiyat fırlasın diye hepsinin aynı küçük coini tam akşam 9'da almasını söylüyor. Para büyük ihtimalle kimde kalır?",
+  "options": [
+   "Yarattıkları alım dalgasına satış yapan organizatörlerde",
+   "Herkeste eşit, çünkü fiyat tüm sahipler için yükselir",
+   "Son alıcılarda, çünkü ivme fiyatları yüksek tutar",
+   "Hiç kimsede, çünkü koordineli alım bir fiyatı oynatamaz"
+  ],
+  "explanation": "Buna pompala ve boşalt (pump and dump) denir. Alımı düzenleyenler coini zaten tutar ve hücuma satış yapar; yani fırlama sırasında alan herkes düşüşte onunla baş başa kalır."
+ },
+ "d_scams_03": {
+  "q": "Çok takipçisi olan bir içerik üreticisi bir haftadır her gün aynı yepyeni coin hakkında paylaşım yapıyor ve uçmak üzere olduğunu söylüyor. Bunu ciddiye almadan önce en önemli şey ne?",
+  "options": [
+   "Üreticinin bu ay kaç takipçi kazandığı",
+   "Coinin zaten beş gün üst üste yükselip yükselmediği",
+   "Üreticinin videoda ne kadar emin ve ayrıntılı konuştuğu",
+   "Paylaşmak için para alıp almadığı ya da erkenden girip girmediği"
+  ],
+  "explanation": "Bir coini tanıtmak için para alan ya da zaten ondan bir yığın tutan biri, sen aldığın anda kazanır. Bu da paylaşımı bir reklam yapar ve reklam tavsiye değildir."
+ },
+ "d_scams_04": {
+  "q": "Ünlü birinin adını taklit eden bir hesap onun paylaşımının altına yanıt yazıyor: bu adrese 100 NT gönder, sana hemen 200 NT geri gönderelim, sadece ilk 500 kişi. Bu neden asla işe yaramaz?",
+  "options": [
+   "Çünkü ağ ücreti kârı silerdi",
+   "Çünkü ödeme tek yönlü gider ve geri hiçbir şey gelmez",
+   "Çünkü çekilişlerin bir borsaya kayıtlı olması gerekir",
+   "Çünkü sana geri gönderilen her şey için vergi borçlanırdın"
+  ],
+  "explanation": "Hesap ünlü bir ismin kopyasıdır ve onu ikiye katlama sözü veren bir yabancıya gönderilen para düpedüz onda kalır. Gerçek bir çekiliş senden asla önce para yatırmanı istemez."
+ },
+ "d_scams_05": {
+  "q": "Bir uygulamanın güvenlik ekibinden geldiğini iddia eden bir e-posta, hesabının hedef alındığını söylüyor ve kilitleyebilmeleri için şifreni yanıt olarak göndermeni istiyor. Ne yapmalısın?",
+  "options": [
+   "Şifreyle yanıt ver, sonra hemen değiştir",
+   "Sadece yarısını gönder, tek başına kullanılamasın",
+   "Asla gönderme, gerçek çalışanlar hesabı onsuz kilitleyebilir",
+   "Sadece gönderenin adresi doğru gibi görünüyorsa gönder"
+  ],
+  "explanation": "Gerçek bir güvenlik ekibi bir hesabı kendi tarafından kilitleyebilir ya da sıfırlayabilir; yani şifreni istemek çözüm değil, saldırının kendisidir. Gönderen adları ve adresleri kolayca taklit edilir, bu yüzden uygulamayı kendin aç ve şifreyi orada değiştir."
+ },
+ "d_scams_06": {
+  "q": "Bir yabancı sana bir teklif gönderiyor ve fırsatın on dakika içinde kapanacağını, şimdilik kimseye söylememen gerektiğini ekliyor. Dolandırıcılar neden böyle bir süre sınırı ekler?",
+  "options": [
+   "Harekete geçmeden önce kontrol etmeni ya da birine sormanı engellemek için",
+   "Çünkü iyi fırsatlar gerçekten dakikalar içinde sona erer",
+   "Çünkü işlem sistemleri her akşam sabit saatlerde kapanır",
+   "Davet edilen herkesin adil ve eşit bir şansı olsun diye"
+  ],
+  "explanation": "Süre sınırı düşünme zamanını, gizlilik de ikinci bir görüşü ortadan kaldırmak için vardır. Hızlı davranman için yapılan baskı başlı başına uyarı işaretidir."
+ },
+ "d_scams_07": {
+  "q": "Bir coin normalde günde birkaç yüz NT'lik işlem görüyor. Bir akşam bir sohbet grubu birlikte üşüşüyor, fiyat bir saatte %400 yükseliyor, sonra gece yarısına kadar hepsini geri veriyor. Bu şekli en iyi ne açıklar?",
+  "options": [
+   "Proje bir ürün çıkardı ve sonra geri çekti",
+   "Büyük bir borsa coini listeledi ve sonra yeniden kaldırdı",
+   "Coindeki işlem ücretleri sert yükseldi ve sonra geri düştü",
+   "Piyasa sığ, yani kısa bir alım patlaması onu çok oynattı"
+  ],
+  "explanation": "Çok az kişinin işlem yaptığı bir şeyde kısa bir alım patlaması fiyatı çok oynatır, çünkü onu karşılayacak satıcı neredeyse yoktur. Patlama durup erken sahipler ona satış yapınca fiyatı yukarıda tutan hiçbir şey kalmaz ve geri düşer."
+ },
+ "d_scams_08": {
+  "q": "Yatırımlar için iki reklam görüyorsun. Hangi ayrıntı sıradan riskli bir yatırıma değil, açık bir dolandırıcılığa işaret eder?",
+  "options": [
+   "Reklam, değerin yükselebileceği gibi düşebileceğini de söylüyor",
+   "Reklam her hafta sabit %3 kâr vaat ediyor",
+   "Şirket son beş yıldır temettü ödemedi",
+   "Hisse fiyatı geçen ay sert hareket etti"
+  ],
+  "explanation": "Riskli ile sahtekâr aynı şey değildir ve dürüst bir reklam değerin düşebileceğini kabul eder. Gerçek hiçbir şey piyasa ne yaparsa yapsın her hafta sabit kâr ödemez; yani dağıtılan para kârlardan değil, başkalarının yatırdığı paralardan gelir."
+ },
+ "d_scams_09": {
+  "q": "Bir arkadaşın bedava coin sunan bir bağlantı iletiyor; sayfa kullandığın bir uygulamaya tıpatıp benziyor ve coinleri almak için giriş yapmanı istiyor. Bu ne?",
+  "options": [
+   "Bir davet sayfası, sana yükleme yapabilmek için giriş istiyor",
+   "Uygulamanın kayıtlı bir kopyası, yani her zamanki gibi girmek güvenli",
+   "Uygulamanın erken bir test sürümü, herkesten önce bakmaya değer",
+   "Yazdığın giriş bilgilerini ele geçirmek için yapılmış bir kopya"
+  ],
+  "explanation": "Bir uygulamayı taklit edip giriş yapmanı isteyen sayfa oltalamadır (phishing) ve web adresindeki tek bir yanlış harfi gözden kaçırmak kolaydır. Birinin gönderdiği bağlantıyı izlemek yerine zaten sahip olduğun uygulamayı aç."
+ },
+ "d_basics_11": {
+  "q": "Hissesine sahip olduğun bir şirket kendi hisselerinin bir kısmını geri alıp iptal ediyor. Sen hiçbir hisseni satmıyorsun. Şirketteki dilimine ne olur?",
+  "options": [
+   "Büyür, çünkü artık aynı şirketi daha az hisse paylaşıyor",
+   "Küçülür, çünkü şirket kendi nakdini harcadı",
+   "Tamamen aynı kalır, çünkü hiçbir şey satmadın",
+   "O da geri alınan hisselerle birlikte iptal edilir"
+  ],
+  "explanation": "Hisseleri iptal etmek aynı işi daha az hisseye böler; yani kalan her hisse daha büyük bir dilimdir. Aynı sayıda hissen var ama şirketin daha büyük bir yüzdesine sahipsin."
+ },
+ "d_basics_12": {
+  "q": "JSE Top 40 gibi bir endeks nedir?",
+  "options": [
+   "Borsadaki en büyük kırk şirketin sahibi olan bir şirket",
+   "Devletin insanların birikimlerini korumak için yönettiği bir fon",
+   "Belirli bir hisse grubunun fiyatlarını izleyen bir ölçü",
+   "Bu yıl alınacak en güvenli kırk hissenin listesi"
+  ],
+  "explanation": "Endeks bir skor tablosudur: tanımlı bir hisse grubunun, burada JSE'deki en büyük 40 hissenin, fiyatlarını tek bir rakamda birleştirir. Endeksin kendisini satın alamazsın, ama onu kopyalayan fonlar vardır."
+ },
+ "d_basics_13": {
+  "q": "Bir ETF benzer büyüklükte 100 şirket tutuyor. Biri berbat bir yıl geçirip değerinin yarısını kaybediyor, geri kalanlar ise neredeyse kıpırdamıyor. ETF'ye kabaca ne olur?",
+  "options": [
+   "Biraz düşer, çünkü o şirket küçük bir dilim",
+   "O da yarıya iner, çünkü pozisyonlarından biri yarıya indi",
+   "Kapanır ve herkese parasını geri öder",
+   "Yatay kalır, çünkü ETF'ler her türlü kayba karşı korunur"
+  ],
+  "explanation": "ETF paranı tuttuğu her şeye dağıtır. Benzer büyüklükteki yüz pozisyondan biri yarıya inerse fon yarı yarıya değil, yüzde birin yarısı kadar düşer."
+ },
+ "d_basics_14": {
+  "q": "Bir şirketin kârları bu yıl güçlü biçimde artıyor, yine de sonuçlar açıklanınca hisse fiyatı düşüyor. En olası açıklama hangisi?",
+  "options": [
+   "Genel kural olarak yüksek kârlar hisse fiyatlarını aşağı iter",
+   "Borsa olağandışı iyi sonuçlardan sonra fiyatları düşürür",
+   "Güçlü kârlar şirketi temettü ödemeyi bırakmaya zorlar",
+   "Yatırımcılar yaptığından daha da büyük bir artış ummuştu"
+  ],
+  "explanation": "Fiyatlar tek başına haberle değil, sürprizle hareket eder. Alıcılar daha büyük bir artışı zaten fiyatlamışsa, iyi ama beklentinin altında kalan sonuçlar fiyatı yine de düşürebilir."
+ },
+ "d_basics_15": {
+  "q": "Bir şirket için borsada işlem görüyor (halka açık) dendiğinde bu ne anlama gelir?",
+  "options": [
+   "Devlet tarafından güvenli bir yatırım olarak onaylanmıştır",
+   "Temettü ödeyen şirketler listesinde yer alır",
+   "Hisseleri bir borsada alınıp satılabilir",
+   "Bin kişiden fazla çalışanı vardır"
+  ],
+  "explanation": "Borsada işlem gören bir şirketin hisseleri bir borsada işleme kabul edilmiştir; yani işlem hesabı olan herkes onları alıp satabilir. Borsada olmak, iyi bir yatırım olup olmadığı hakkında hiçbir şey söylemez."
+ },
+ "d_basics_16": {
+  "q": "Hisselerin 18 NT'den işlem görüyor. Daha büyük bir rakip, şirketin tamamını hisse başına 25 NT nakitle satın almayı kabul ediyor. Pozisyonuna genelde ne olur?",
+  "options": [
+   "Anlaşma tamamlanınca her hisse için 25 NT alırsın",
+   "Eski 18 NT fiyatından rakipte hisse verilir",
+   "Hisselerin iptal edilir ve geri hiçbir şey almazsın",
+   "Anlaşmadan önce satmalısın, yoksa fazladan 7 NT'yi kaybedersin"
+  ],
+  "explanation": "Nakit bir devralmada alıcı, anlaşma tamamlanınca her hissedara hisse başına anlaşılan fiyatı öder. Bir teklif açıklanır açıklanmaz hissenin çoğu zaman teklif fiyatına doğru fırlamasının nedeni budur."
+ },
+ "d_basics_17": {
+  "q": "İki hisse de bu yıl %10 yükseldi. Şirketlerden biri yılda 1 milyar NT'lik mal satıyor, diğerinin henüz hiç satışı yok. Aynı %10 sana ne söyler?",
+  "options": [
+   "Eşit geleceğe sahip eşit derecede iyi işler olduklarını",
+   "Satışı olmayanın oraya varmak için daha az risk aldığını",
+   "Büyük şirketin gelecek yıl %10 daha yükseleceğini",
+   "İşlerin nasıl gittiğini değil, fiyatlarının nasıl hareket ettiğini"
+  ],
+  "explanation": "Bir fiyat değişimi iş hakkında bir hüküm değil, alıcıların ne ödediğinin kaydıdır. Çok farklı iki şirket bambaşka nedenlerle aynı getiriyi gösterebilir."
+ },
+ "d_basics_18": {
+  "q": "Bir şirketin dolaşımda 10 milyon hissesi var ve her biri 15 NT'den işlem görüyor. Şirketin toplam piyasa değeri ne?",
+  "options": [
+   "15 milyon NT",
+   "25 milyon NT",
+   "150 milyon NT",
+   "1.5 milyar NT"
+  ],
+  "explanation": "Piyasa değeri, hisse fiyatının hisse sayısıyla çarpımıdır: 15 NT çarpı 10 milyon hisse 150 milyon NT eder."
+ },
+ "d_basics_19": {
+  "q": "İnsanlar boğa piyasası derken neyi kastediyor?",
+  "options": [
+   "Tarım şirketlerinin alınıp satıldığı bir piyasa",
+   "Fiyatların %10'dan fazla düştüğü tek bir gün",
+   "Birkaç büyük yatırımcının kontrol etmesine izin verilen bir piyasa",
+   "Fiyatların genel olarak yükseldiği uzun bir dönem"
+  ],
+  "explanation": "Boğa piyasası fiyatların yükseldiği uzun bir dönemdir, ayı piyasası ise uzun bir düşüştür ve çoğu zaman yakın zamandaki bir zirveden %20 ya da daha fazla düşüş olarak sayılır. İki etiket de sana bundan sonra ne olacağını söylemez."
+ },
+ "d_basics_20": {
+  "q": "Bir arkadaşın, 90 NT'den 30 NT'ye düşen bir hissenin artık ucuz olması gerektiğini söylüyor. Bu mantıkta eksik olan ne?",
+  "options": [
+   "İşin hisse başına 30 NT'den fazla mı az mı ettiği",
+   "Hissenin daha önce herhangi bir anda 90 NT'nin üstünde işlem görüp görmediği",
+   "Düşüşün hafta içi mi hafta sonu mu olduğu",
+   "Hissenin birden fazla borsada işlem görüp görmediği"
+  ],
+  "explanation": "Daha düşük fiyat, iyi değer ile aynı şey değildir. Şirketin beklentileri fiyatından da fazla düştüyse 30 NT hâlâ pahalı olabilir; önemli olan işin ne ettiğidir."
+ },
+ "d_charts_11": {
+  "q": "Bir çizgi grafik her gün için bir fiyatı birleştirir. Genelde hangi fiyatı kullanır?",
+  "options": [
+   "O gün ulaşılan en yüksek fiyatı",
+   "Her günün kapanış fiyatını",
+   "Her günün açılış fiyatını",
+   "Haftanın ortalama fiyatını"
+  ],
+  "explanation": "Çoğu çizgi grafik her günün kapanış fiyatını işaretler ve noktaları birleştirir. Bu, fiyatın gün içinde ne kadar yol aldığını gizler; mumların gösterdiği de budur."
+ },
+ "d_charts_12": {
+  "q": "Bir grafiğin fiyat ekseni 98 NT'den 102 NT'ye uzanıyor, yani küçük bir hareket bütün ekranı dolduruyor. Tepki vermeden önce neden eksene bakmalısın?",
+  "options": [
+   "Dar bir eksen %2'lik bir dalgalanmayı çöküş gibi gösterir",
+   "Eksen şirketin gelecek yıl beklediği fiyatı gösterir",
+   "Dar bir eksen hissenin işleme kapatıldığı anlamına gelir",
+   "Şirket ekseni kendi hissesini güzel göstermek için ayarlar"
+  ],
+  "explanation": "Grafik uygulamaları ekseni veriye sığacak şekilde yakınlaştırır; yani aynı küçük hareket dramatik ya da yatay görünebilir. Ekrandaki eğime değil, eksendeki rakamlara bak."
+ },
+ "d_charts_13": {
+  "q": "Bir hisse 10 NT'den 20 NT'ye, sonra 20 NT'den 30 NT'ye çıkıyor. Yüzde olarak hangi tırmanış daha büyüktü?",
+  "options": [
+   "İkincisi, çünkü daha yüksek bir fiyatta bitti",
+   "Eşitler, çünkü ikisi de tam 10 NT yükseldi",
+   "İlki, %50'ye karşı %100",
+   "Farklı zamanlarda yapılan tırmanışlar karşılaştırılamaz"
+  ],
+  "explanation": "İlk hareket fiyatı ikiye katladı, yani %100 kazanç; ikincisi ise aynı 10 NT'yi daha büyük bir başlangıç noktasına ekledi, yani %50 kazanç. Eşit NT adımları eşit yüzde adımları değildir."
+ },
+ "d_charts_14": {
+  "q": "Bir grafiğe 50 günlük hareketli ortalama çizgisi çizilmiş. O çizgideki her nokta neyi gösterir?",
+  "options": [
+   "Hissenin 50 gün içinde ulaşması beklenen fiyatı",
+   "Önceki 50 günün en yüksek fiyatını",
+   "Önceki 50 günün ortalama kapanış fiyatını",
+   "Önceki 50 günde işlem gören hisse sayısını"
+  ],
+  "explanation": "Hareketli ortalama, her noktada son 50 kapanışın ortalamasını alarak fiyatı yumuşatır. Yapısı gereği fiyatın gerisinden gelir; yani geleceği tahmin etmez, yakın geçmişi anlatır."
+ },
+ "d_charts_15": {
+  "q": "Bir hissenin fiyatı 50 günlük hareketli ortalamasının üzerine çıkıyor. Bunu dürüstçe nasıl okumalısın?",
+  "options": [
+   "Hissenin yükselmeye devam edeceği artık kesin",
+   "Son fiyat yakın dönemdeki ortalamasının üzerinde",
+   "Şirket az önce rekor kârlar açıkladı",
+   "Satıcılar artık fiyatı aşağı itemez"
+  ],
+  "explanation": "Hareketli ortalamayı geçmek, yakın dönem fiyatları hakkında bir gerçektir, fazlası değil. Bazı yatırımcılar bunu bir sinyal sayar ama çoğu zaman tersine döner ve bundan sonra ne olacağı hakkında kesin bir şey söylemez."
+ },
+ "d_charts_16": {
+  "q": "Çoğu grafikte kırmızı bir mum ne anlama gelir?",
+  "options": [
+   "Şirket o dönemde zarar etti",
+   "O gün hissede işlemler durduruldu",
+   "Hisse tüm zamanların en düşük fiyatının altına indi",
+   "Hisse açıldığından daha düşük kapandı"
+  ],
+  "explanation": "Çoğu grafikte kırmızı mum, o dönemde kapanış fiyatının açılış fiyatının altında olduğu anlamına gelir. Bazı uygulamalar başka renkler kullanır, o yüzden grafiğin kendi açıklamasına bak."
+ },
+ "d_charts_17": {
+  "q": "Bir hisse 80 NT'ye doğru yükselirken birkaç kez oradan geri döndü. Yatırımcılar böyle bir seviyeye ne der?",
+  "options": [
+   "Destek",
+   "Direnç",
+   "Hacim",
+   "Boşluk"
+  ],
+  "explanation": "Yükselen fiyatların defalarca takıldığı seviyeye direnç denir, çünkü satıcılar orada ortaya çıkma eğilimindedir. Bunun tersi, alıcıların sürekli devreye girdiği bir taban ise destektir."
+ },
+ "d_charts_18": {
+  "q": "Bir hissenin on yıllık fiyat grafiği neredeyse yatay. Grafik getirinin hangi önemli kısmını dışarıda bırakıyor olabilir?",
+  "options": [
+   "Ödenen temettüleri, bunlar gerçek bir getiri sağlamış olabilir",
+   "Hissenin işlem saatlerini, yatay çizgiyi bunlar açıklar",
+   "Çalışan sayısını, fiyatı belirleyen budur",
+   "Hiçbir şeyi, çünkü yatay fiyat sıfır getiri demektir"
+  ],
+  "explanation": "Fiyat grafiği sadece fiyatı gösterir. On yıl boyunca düzenli temettü ödeyen bir hisse, fiyatı yatay olsa da makul bir getiri sağlamış olabilir; toplam getiri grafiği bu ödemeleri de ekler."
+ },
+ "d_charts_19": {
+  "q": "Bir hisse %50 düşüyor, sonra %50 yükseliyor. Başladığı yere göre nerede?",
+  "options": [
+   "Başladığı yere döndü",
+   "Başlangıçtan %25 daha düşük",
+   "Başlangıçtan %25 daha yüksek",
+   "Başlangıçtan %50 daha düşük"
+  ],
+  "explanation": "100 NT'den %50 düşüş 50 NT bırakır ve 50 NT'den %50 yükseliş sadece 75 NT'ye ulaşır. Kazanç daha küçük tutar üzerinden ölçülür, yani düşüşün götürdüğünden daha azını geri getirir."
+ },
+ "d_charts_20": {
+  "q": "Bir fiyat grafiğinin altındaki çubuklar hacmi gösterir. Her çubuk neyi ölçer?",
+  "options": [
+   "O dönemde fiyatın ne kadar yükseldiğini ya da düştüğünü",
+   "O anda hisseye kaç kişinin sahip olduğunu",
+   "O dönemde kaç hissenin el değiştirdiğini",
+   "Analistlerin hisseyi ne kadar güçlü önerdiğini"
+  ],
+  "explanation": "Hacim her dönemde işlem gören hisseleri sayar. Fiyatın hangi yöne gittiğini ya da nedenini değil, piyasanın ne kadar yoğun olduğunu gösterir."
+ },
+ "d_risk_11": {
+  "q": "Bir hisseye 1,000 NT yatırıyorsun ve %30 düşüyor. Pozisyonun şimdi ne kadar ediyor?",
+  "options": [
+   "300 NT",
+   "700 NT",
+   "970 NT",
+   "1,300 NT"
+  ],
+  "explanation": "%30'luk düşüş 1,000 NT'nin %30'unu, yani 300 NT'yi götürür ve geriye 700 NT kalır."
+ },
+ "d_risk_12": {
+  "q": "Nakit az kazandırmasına rağmen birçok insan neden birikiminin bir kısmını nakitte tutar?",
+  "options": [
+   "Çünkü nakit uzun dönemde hisselerden daha hızlı büyür",
+   "Çünkü nakit fiyatlar artarken alım gücünü korur",
+   "Çünkü yasa her yatırımcının biraz nakit tutmasını şart koşar",
+   "Acil durumlar düşüşte satış yapmadan karşılanabilsin diye"
+  ],
+  "explanation": "Nakit bir tampondur: piyasalar düşükken paraya ihtiyacın olursa hisseleri zararına satmak yerine onu kullanabilirsin. Zayıf yanı, artan fiyatların alım gücünü yavaş yavaş yemesidir."
+ },
+ "d_risk_13": {
+  "q": "Bir hisse bir yıl boyunca her ay yükseldi. Bu sana gelecek ay hakkında ne söyler?",
+  "options": [
+   "Çok az şey, çünkü geçmiş yükselişler hiçbir şeyi garanti etmez",
+   "Yine yükselmeli, çünkü trend artık sabitlendi",
+   "Düşmeli, çünkü bir düşüşün vakti çoktan geldi",
+   "Tam olarak ortalama aylık kazancı kadar hareket edecek"
+  ],
+  "explanation": "Art arda yükselişler geçmişi anlatır. Fiyatlar yeni bilgilere tepki verir ve hiçbir seri, gelecek ayı hangi yönde olursa olsun onu takip etmeye zorlamaz."
+ },
+ "d_risk_14": {
+  "q": "2,000 NT'lik portföyünün yarısı hisse, yarısı nakit. Hisseler %20 düşüyor. Tüm portföy ne kadar düştü?",
+  "options": [
+   "%20",
+   "%40",
+   "%10",
+   "%5"
+  ],
+  "explanation": "Sadece hisselerdeki 1,000 NT düştü ve 200 NT kaybetti. Bu 2,000 NT'nin 200 NT'si, yani tüm portföy %10 aşağıda."
+ },
+ "d_risk_15": {
+  "q": "Dükkânlarda fiyatlar yılda %6 artıyor ve birikimin yılda %2 kazandırıyor. Paranın alabileceği şeylere ne oluyor?",
+  "options": [
+   "Yılda yaklaşık %2 artıyor",
+   "Tamamen aynı kalıyor",
+   "Yılda yaklaşık %8 artıyor",
+   "Yılda yaklaşık %4 azalıyor"
+  ],
+  "explanation": "Bakiyen %2 büyürken fiyatlar %6 büyüyor; yani paran her yıl kabaca %4 daha az şey alıyor. Fiyat artış hızının altındaki faiz, gerçek anlamda yine bir kayıptır."
+ },
+ "d_risk_16": {
+  "q": "Genel olarak bir yatırımın olası getirisi ile riski arasında nasıl bir ilişki vardır?",
+  "options": [
+   "Yüksek getiriler genelde daha düşük riskle gelir",
+   "Risk ve getirinin birbiriyle hiçbir ilgisi yoktur",
+   "Yüksek olası getiriler genelde daha fazla riskle gelir",
+   "Düşük riskli yatırımlar genelde en çok kazandırır"
+  ],
+  "explanation": "Yatırımcılar daha fazla belirsizlik üstlenmek için daha yüksek olası bir ödül ister; bu yüzden büyük kazanç şansı neredeyse her zaman büyük kayıp şansıyla gelir. Risksiz yüksek getiri vaat eden her şey şüpheyi hak eder."
+ },
+ "d_risk_17": {
+  "q": "Altı ay içinde ödemen gereken bir şey için para biriktiriyorsun. Hisseler bu para için neden riskli bir yer?",
+  "options": [
+   "Hisseler bir yıl tutulmadan satılamaz",
+   "Önümüzdeki birkaç aydaki bir düşüş zamanında toparlanmayabilir",
+   "Hisseler ayda yalnızca bir kez, son gün satılabilir",
+   "Hisseler bir yıldan kısa tutuldukları her ay değer kaybeder"
+  ],
+  "explanation": "Birkaç ay içinde hisseler sert düşebilir ve paraya ihtiyaç duymadan önce toparlanmalarına zaman kalmayabilir. Hisseler yıllarca yatırımda bırakabileceğin paraya uygundur."
+ },
+ "d_risk_18": {
+  "q": "İki hissenin yıllık ortalama getirisi aynı, ama biri yıldan yıla çok daha fazla dalgalanıyor. Olağan anlamda hangisi daha riskli?",
+  "options": [
+   "Daha az dalgalanan",
+   "Tamamen aynı riski taşırlar",
+   "Hiçbiri, çünkü önemli olan sadece ortalamadır",
+   "Daha çok dalgalanan"
+  ],
+  "explanation": "Oynaklık, yani getirilerin ortalamalarının etrafında ne kadar geniş dalgalandığı, riskin olağan ölçüsüdür. Daha büyük dalgalar daha geniş bir sonuç yelpazesi demektir; buna satman gereken anda gelen kötü sonuçlar da dahildir."
+ },
+ "d_risk_19": {
+  "q": "Tüm hisselerin tek bir ülkenin şirketlerinde ve yalnızca o ülkeyi bir durgunluk vuruyor. Ülkelere dağıtmak neyi eklerdi?",
+  "options": [
+   "Para kaybetme ihtimalini tamamen ortadan kaldırırdı",
+   "Yabancı hisseler hükümetlerinin garantisi altındadır",
+   "Yurt içi piyasalar düşünce yurt dışındaki hisseler düşemez",
+   "Yurt içindeki kayıplar başka piyasalarla yumuşatılabilirdi"
+  ],
+  "explanation": "Farklı ekonomiler aynı anda yavaşlamaz; yani birkaç ülkede şirket tutmak birindeki gerilemeyi yumuşatabilir. Hasarı azaltır, riski ortadan kaldırmaz."
+ },
+ "d_risk_20": {
+  "q": "Bir yıl %10 kaybediyor, ertesi yıl %10 kazanıyorsun. Toplamda neredesin?",
+  "options": [
+   "%1 eksi",
+   "Tam başabaş",
+   "%1 artı",
+   "%10 artı"
+  ],
+  "explanation": "100 NT 90 NT'ye düşer, sonra %10'luk kazanç 9 NT ekleyerek 99 NT'ye ulaştırır. Eşit yüzdeli kayıplar ve kazançlar birbirini götürmez."
+ },
+ "d_crypto_11": {
+  "q": "Bir kripto cüzdanının kurtarma ifadesi (seed phrase) ya da özel anahtarı nedir?",
+  "options": [
+   "İnsanların sana coin göndermek için kullandığı herkese açık adres",
+   "Unutursan borsanın senin için sıfırlayabileceği bir şifre",
+   "Coinleri kontrol eden ve gizli kalması gereken sır",
+   "Toplamda kaç coin olduğunu gösteren bir kod"
+  ],
+  "explanation": "Kurtarma ifadesi kimdeyse coinleri o kontrol eder ve bir hırsızlığı geri alacak bir yardım masası yoktur. Ne kadar resmi görünürlerse görünsünler, onu asla bir web sitesine yazma ya da kimseyle paylaşma."
+ },
+ "d_crypto_12": {
+  "q": "Coinlerini kontrol ettiğin bir cüzdan yerine bir kripto borsasında tutuyorsun. Hangi ek riski üstlenirsin?",
+  "options": [
+   "Borsa batarsa ya da hacklenirse erişimini kaybedebilirsin",
+   "Coinler toplam arza sayılmayı bırakır",
+   "Coinler bir borsadayken fiyatı yükselemez",
+   "Borsa senin adına yeni coinler yaratabilir"
+  ],
+  "explanation": "Borsada bırakılan coinleri borsa senin adına tutar. Borsa çökerse, para çekmeyi dondurursa ya da hacklenirse onları geri almak yavaş ya da imkânsız olabilir."
+ },
+ "d_crypto_13": {
+  "q": "Bir coinin fiyatı bir günde %30 düşüyor. Bir arkadaşın blok zincirinin kendisinin bozulmuş olması gerektiğini söylüyor. Daha olası olan ne?",
+  "options": [
+   "Ağ hiçbir işlemi kaydetmeyi bıraktı",
+   "Coinin kodu tüm coinlerin %30'unu sildi",
+   "Borsa herkesin coinlerinin %30'unu aldı",
+   "Alıcılar ve satıcılar değeri hakkında fikir değiştirdi"
+  ],
+  "explanation": "Fiyat dalgalanırken bir blok zinciri kusursuz çalışmaya devam edebilir. Fiyatı insanların ödemeye razı olduğu tutar belirler ve kripto fiyatları bir günde çok oynayabilir."
+ },
+ "d_crypto_14": {
+  "q": "Bir kripto işlem ücreti genelde neyin karşılığıdır?",
+  "options": [
+   "İşlemi işleme ve kaydetme emeğinin",
+   "Coinin fiyatının düşmesine karşı sigortanın",
+   "Doğrudan devlete giden bir verginin",
+   "Transferin her an geri alınabileceğine dair bir garantinin"
+  ],
+  "explanation": "Ücretler, ağda işlemleri işleyen ve kaydeden bilgisayarları ödüllendirir. Seni sigortalamazlar ve onaylanmış bir transfer yine de geri alınamaz."
+ },
+ "d_crypto_15": {
+  "q": "Tuttuğun bir coin büyük ve yeni bir borsada listeleniyor ve fiyatı fırlıyor. Coinin kendisinde ne değişti?",
+  "options": [
+   "Kodu artık yeni coinleri daha hızlı yaratıyor",
+   "Toplam arzı yarı yarıya azaltıldı",
+   "Hiçbir şey, artık daha çok kişi alıp satabiliyor",
+   "Resmi bir para birimi hâline geldi"
+  ],
+  "explanation": "Listelenmek bir coini almayı kolaylaştırır; bu da bir süreliğine talebi ve fiyatı yükseltebilir. Coinin tasarımı ve arzı tam olarak eskisi gibidir."
+ },
+ "d_crypto_16": {
+  "q": "Kripto piyasaları hafta sonları dahil her günün her saati işlem görür. Bu coin tutan biri için ne anlama gelir?",
+  "options": [
+   "Sen uyurken ya da hafta sonları büyük hareketler olabilir",
+   "İşlemler yayıldığı için fiyatlar yavaş hareket eder",
+   "Kayıplar işlemler yeniden başlayana kadar gece duraklar",
+   "Hafta sonu işlemleri her pazartesi sabahı geri alınır"
+  ],
+  "explanation": "Kriptoda kapanış zili yoktur; yani büyük bir hareket bir pazar günü gece 3'te olabilir. Coin tutanların ekrana bakmaya dayanmayan bir plana ihtiyacı vardır."
+ },
+ "d_crypto_17": {
+  "q": "Nakit rezervlerle desteklenen bir stablecoinin asıl amacı nedir?",
+  "options": [
+   "Zamanla sıradan coinlerden daha hızlı büyümek",
+   "Onu tutan herkese garantili yüksek faiz ödemek",
+   "Sahibinin bedava yeni coin kazmasını sağlamak",
+   "Genelde bir para birimine eşlenmiş, sabit bir değer tutmak"
+  ],
+  "explanation": "Stablecoin, insanlar fiyat dalgalanmaları olmadan bir blok zincirinde değer taşıyabilsin diye bir para birimiyle aynı seviyede kalmayı hedefler. Ancak rezervleri ve arkasındaki şirket kadar sabittir."
+ },
+ "d_crypto_18": {
+  "q": "Bir coinin piyasa değeri ne anlama gelir?",
+  "options": [
+   "Coinin ulaştığı en yüksek fiyat",
+   "Coini tutan kişi sayısı",
+   "Coin başına fiyat çarpı dolaşımdaki coinler",
+   "Coinin yaratıcılarının çıkışta topladığı toplam para"
+  ],
+  "explanation": "Piyasa değeri, bir coinin fiyatının dolaşımdaki coin sayısıyla çarpımıdır. 1 NT'nin çok küçük bir kesrine fiyatlanan bir coinin, milyarlarca tane varsa yine de devasa bir piyasa değeri olabilir."
+ },
+ "d_crypto_19": {
+  "q": "Aynı coin neden bazen iki borsada biraz farklı fiyatlanır?",
+  "options": [
+   "Her borsanın kendi alıcıları ve satıcıları vardır",
+   "İki borsadan biri dolandırıcılık olmalı",
+   "Farklı borsalardaki coinler farklı coinlerdir",
+   "Her borsanın sahibi fiyatı elle belirler"
+  ],
+  "explanation": "Her borsa kendi piyasasını yürütür; yani fiyatı kendi emirlerine bağlıdır. Birinden alıp öbüründe satan yatırımcılar farkı genelde küçük tutar."
+ },
+ "d_crypto_20": {
+  "q": "Bir coinin yaratıcıları tüm coinlerin yarısını tutuyor ve istedikleri zaman satabiliyor. Bu bir alıcı için neden önemli?",
+  "options": [
+   "Yaratıcıların fiyatı destekleyeceğini garanti eder",
+   "Coinin arzının asla değişemeyeceği anlamına gelir",
+   "Büyük satışları fiyatı sert biçimde düşürebilir",
+   "Coini, sahipliği geniş dağılmış bir coinden daha güvenli yapar"
+  ],
+  "explanation": "Birkaç sahip bir coinin büyük bir kısmına sahipse, satışları piyasayı boğabilir. Arzı kimin tuttuğunu kontrol etmek, yeni bir coin almadan önce yapılacak ilk şeylerden biridir."
+ },
+ "d_costs_10": {
+  "q": "Bir uygulama her işlemde %0.25 alıyor. 2,000 NT'lik hisse alıyorsun. Ücret ne kadar?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "25 NT",
+   "50 NT"
+  ],
+  "explanation": "%0.25, yüzde birin dörtte biridir. 2,000 NT'nin yüzde biri 20 NT'dir ve onun dörtte biri 5 NT'dir."
+ },
+ "d_costs_11": {
+  "q": "Bir fon paranı yönetmek için yılda %1 alıyor. 10,000 NT üzerinden bir yılda kabaca ne kadar alır?",
+  "options": [
+   "1 NT",
+   "10 NT",
+   "100 NT",
+   "1,000 NT"
+  ],
+  "explanation": "10,000 NT'nin yüzde biri 100 NT'dir ve fon yükselse de düşse de her yıl alınır."
+ },
+ "d_costs_12": {
+  "q": "A Fonu yılda %0.2, B Fonu yılda %2 alıyor. İkisi de aynı endeksi takip ediyor. Uzun yıllar içinde genelde ne olur?",
+  "options": [
+   "B Fonu öne geçer, çünkü daha çok ödemek daha iyi sonuç satın alır",
+   "İkisi eşit biter, çünkü yıllık ücretler önemsenmeyecek kadar küçüktür",
+   "B Fonu öne geçer, çünkü endeksi daha sık alıp satar",
+   "A Fonu öne geçer, çünkü düşük ücret yatırımda daha çok para bırakır"
+  ],
+  "explanation": "İki fon aynı hisseleri tutuyorsa, ucuz olan her yılın getirisinden daha fazlasını tutar ve bu fark bileşik olarak büyür. On yıllar içinde yılda %1.8'lik bir fark büyük bir toplama ulaşır."
+ },
+ "d_costs_13": {
+  "q": "Bir uygulama her işlem için sabit 5 NT alıyor. Bu 50 NT'lik bir işlemde neden ağır?",
+  "options": [
+   "Fiyat kıpırdamadan işlemin %10'una mal olur",
+   "İşlemin %0.1'ine mal olur, bu çok az",
+   "Küçük işlemlerde sabit ücretler iade edilir",
+   "Hisse fiyatının 5 NT düşmesine yol açar"
+  ],
+  "explanation": "50 NT'nin 5 NT'si %10'dur; yani fiyatın sırf alım ücretini karşılamak için %10 yükselmesi gerekir. Sabit ücretler küçük işlemlere büyüklerden çok daha fazla zarar verir."
+ },
+ "d_costs_14": {
+  "q": "Ayda 20 işlem yapıyorsun ve her işlem 2 NT'ye mal oluyor. Ücretler bir yılda sana kaça mal olur?",
+  "options": [
+   "24 NT",
+   "40 NT",
+   "480 NT",
+   "240 NT"
+  ],
+  "explanation": "2 NT'den 20 işlem ayda 40 NT eder ve bunun 12 ayı 480 NT'dir."
+ },
+ "d_costs_15": {
+  "q": "İşlemlerin yarısı kazansa bile günde birçok kez işlem yapmak küçük bir hesaba neden zarar verebilir?",
+  "options": [
+   "Ücretler ve makaslar kazansan da kaybetsen de her işlemde ödenir",
+   "Kazanan işlemler kayıplardan daha yüksek oranda vergilendirilir",
+   "Uygulama sık işlem yapan hesaplarda kârları engeller",
+   "Her işlem herkes için hisse fiyatını düşürür"
+  ],
+  "explanation": "Her işlem bir ücret öder ve alış ile satış fiyatları arasındaki farkı geçer. Kazançlar ve kayıplar kabaca birbirini götürürse geriye bu maliyetler kalır ve her işlemle büyürler."
+ },
+ "d_costs_16": {
+  "q": "Başka bir para biriminde fiyatlanan bir hisseyi almak %1 çevrim ücretine mal oluyor. 500 NT değerinde alıyorsun. Çevrim kaça mal olur?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "50 NT",
+   "1 NT"
+  ],
+  "explanation": "500 NT'nin yüzde biri 5 NT'dir. Çevrim ücretlerini gözden kaçırmak kolaydır, çünkü işlemin üstünde değil, döviz kurunun içinde dururlar."
+ },
+ "d_costs_17": {
+  "q": "İki fon da ücretlerden önce %8 getirdi. Biri yılda %0.5, diğeri %1.5 alıyor. Her yatırımcı kabaca ne kadarını tuttu?",
+  "options": [
+   "%8 ve %8",
+   "%8.5 ve %9.5",
+   "%7.5 ve %6.5",
+   "%0.5 ve %1.5"
+  ],
+  "explanation": "Ücretler getiriden çıkar; yani %8 eksi %0.5 geriye %7.5, %8 eksi %1.5 ise %6.5 bırakır."
+ },
+ "d_costs_18": {
+  "q": "Ücretler 30 yılda neden bir yıla göre daha önemlidir?",
+  "options": [
+   "Ücretler yatırımda kaldığın her yıl yasayla artar",
+   "Ücretlere giden para gelecekteki tüm büyümesini de kaybeder",
+   "Ücretler ilk kez on yıl tuttuktan sonra alınır",
+   "Maliyetler en sonda tek seferde ödenir"
+  ],
+  "explanation": "Ücrete ödenen her NT artık büyüyemeyecek bir NT'dir. On yıllar içinde o ücretlerin kaçırdığı büyüme, ücretlerin kendisinden çok daha büyük olabilir."
+ },
+ "d_costs_19": {
+  "q": "Bir hisse 100 NT. 1,000 NT harcıyorsun ve 9.95 hisse alıyorsun. Bu sana ne söyler?",
+  "options": [
+   "Sen alırken hisse fiyatı %5 yükseldi",
+   "Uygulama para tasarrufu için emrini aşağı yuvarladı",
+   "İşlemde senden 50 NT ücret alındı",
+   "Paranın içinden yaklaşık 5 NT'lik bir ücret çıktı"
+  ],
+  "explanation": "1,000 NT, 100 NT'den 10 hisse alırdı. 9.95 almak, yaklaşık 995 NT'nin hisseye gittiği anlamına gelir; yani kabaca 5 NT, ya da %0.5, ücrete gitti."
+ },
+ "d_income_10": {
+  "q": "Bir tasarruf hesabı yılda %6 ödüyor. 1,000 NT yatırıp faizi içinde bırakıyorsun. Tam iki yıl sonra ne kadar olur?",
+  "options": [
+   "1,060.00 NT",
+   "1,120.00 NT",
+   "1,123.60 NT",
+   "1,200.00 NT"
+  ],
+  "explanation": "Birinci yıl 1,000 NT'nin %6'sını ekler ve 1,060 NT'ye ulaşır. İkinci yıl 1,060 NT'nin %6'sını, yani 63.60 NT ekler; bakiye 1,123.60 NT olur."
+ },
+ "d_income_11": {
+  "q": "Bir hissenin temettü verimi nedir?",
+  "options": [
+   "Şirketin geçen yıl elde ettiği toplam kâr",
+   "Yıllık temettünün fiyata oranı, yüzde olarak",
+   "Her yıl aldığın yeni hisse sayısı",
+   "Gelecek yıl bekleyebileceğin fiyat artışı"
+  ],
+  "explanation": "Temettü verimi, bir yılın temettülerini hisse fiyatına böler. 40 NT'lik bir hissede 2 NT temettü %5 verimdir ve fiyat her oynadığında verim de oynar."
+ },
+ "d_income_12": {
+  "q": "Pratik bir kurala göre para, 72'nin yıllık büyüme oranına bölümü kadar yılda ikiye katlanır. Yılda %8 ile ikiye katlanma ne kadar sürer?",
+  "options": [
+   "Yaklaşık 9 yıl",
+   "Yaklaşık 6 yıl",
+   "Yaklaşık 12 yıl",
+   "Yaklaşık 72 yıl"
+  ],
+  "explanation": "72 bölü 8, 9 eder; yani yılda %8 ile para kabaca dokuz yılda ikiye katlanır. Bu kesin bir cevap değil, bir kestirmedir."
+ },
+ "d_income_13": {
+  "q": "Bir şirket yıllardır kazandığından fazlasını temettü olarak ödüyor. Risk ne?",
+  "options": [
+   "Hisse fiyatının yükselmeye devam etmesi garanti",
+   "Hissedarlardan temettüleri geri ödemeleri istenecek",
+   "Kârlar karşılamadığı için temettü kesilebilir",
+   "Şirket gelecek yıl temettüsünü ikiye katlamak zorunda"
+  ],
+  "explanation": "Bir şirket kazandığından fazlasını ancak bir süreliğine, birikimlerini harcayarak ya da borç alarak ödeyebilir. Er ya da geç temettünün genelde işin karşılayabileceği seviyeye inmesi gerekir."
+ },
+ "d_income_14": {
+  "q": "Bir birikimcinin gözünden faiz nedir?",
+  "options": [
+   "Paranı güvende tutsun diye bankaya ödediğin bir ücret",
+   "Bankada tutulan paradan alınan vergi",
+   "Bankanın sana ücretsiz verdiği borç para",
+   "Bankanın paranı kullandığı için sana ödediği tutar"
+  ],
+  "explanation": "Para yatırdığında banka onu başkalarına borç olarak verir. Faiz, o parayı kullanmasının karşılığında sana yaptığı ödemedir ve genelde yıllık bir yüzdedir."
+ },
+ "d_income_15": {
+  "q": "Bir tahvil normalde onu tutan kişiye ne öder?",
+  "options": [
+   "Düzenli faiz, sonra sonunda ana parayı geri",
+   "Şirketin kârından bir pay artı toplantılarda bir oy",
+   "Tutulan her yıl için sabit bir fiyat artışı",
+   "İhraççı batmadıkça hiçbir şey"
+  ],
+  "explanation": "Tahvil bir şirkete ya da devlete verilen borçtur. Borç alan belirli tarihlerde faiz öder ve tahvil sona erdiğinde ana parayı geri öder, tabii ödeyemez duruma düşmezse."
+ },
+ "d_income_16": {
+  "q": "Bir şirket bu yıl temettü ödemedi ama sen yine de hisselerinden para kazandın. Nasıl?",
+  "options": [
+   "Hisse fiyatı yükseldi, yani hisselerin daha değerli",
+   "Tuttuğun hisseler için sana faiz ödedi",
+   "Yıl sonunda yatırdığın parayı geri verdi",
+   "Sonuçlarıyla birlikte her sahibine nakit ikramiye gönderdi"
+  ],
+  "explanation": "Hisseler sana iki yoldan kazandırabilir: temettüler ve yükselen fiyat. Büyümek için kârlarını elinde tutan bir şirket yine de sahiplerini hisse fiyatıyla ödüllendirebilir."
+ },
+ "d_income_17": {
+  "q": "Basit faiz yalnızca ana para üzerinden, bileşik faiz faizin üzerinden de ödenir. 1,000 NT'de 3 yıl boyunca %10 ile bileşik faiz ne kadar fazla öder?",
+  "options": [
+   "0 NT",
+   "10 NT",
+   "31 NT",
+   "100 NT"
+  ],
+  "explanation": "Basit faiz yılda 100 NT, toplamda 300 NT öder. Bileşik faiz önce 100 NT, sonra 110 NT, sonra 121 NT verir, bu da 331 NT eder; yani 31 NT fazla."
+ },
+ "d_income_18": {
+  "q": "En yüksek temettü verimine sahip hisseyi almanın asıl tehlikesi nedir?",
+  "options": [
+   "Yüksek verimli hisseler fiyat düşüşlerine karşı korunur",
+   "%5'in üzerindeki temettüler çoğu ülkede yasaktır",
+   "Yüksek verimler nakit yerine coinle ödenir",
+   "Çok yüksek bir verim, ödemenin kesileceğinin işareti olabilir"
+  ],
+  "explanation": "Verim çoğu zaman hisse fiyatı kötü haberle düştüğü için yüksek görünür. Şirket sonra temettüsünü keserse, sahibi geliri kaybeder ve çoğu zaman fiyattan da daha fazlasını."
+ },
+ "d_income_19": {
+  "q": "Temettüleri yeniden yatırmak, her ödemeyi aynı hisseden daha fazla almak için kullanmak demektir. Bu büyümeyi neden hızlandırabilir?",
+  "options": [
+   "Yeniden yatırılan temettüler şimdi ve sonsuza dek her vergiden muaftır",
+   "Yeni hisseler bir dahaki sefere kendi temettülerini kazanır",
+   "Şirket yeniden yatıranlara iki kat öder",
+   "Hisse fiyatını düşemeyecek şekilde kilitler"
+  ],
+  "explanation": "Yeniden yatırılan her ödeme ek hisse alır ve o hisseler kendi temettülerini kazanır. Zamanla büyüme, tıpkı bileşik faizde olduğu gibi kendi üzerine eklenir."
+ },
+ "d_orders_11": {
+  "q": "Piyasa emri nedir?",
+  "options": [
+   "Önceden seçtiğin bir fiyattan al ya da sat",
+   "Piyasa kapandıktan sonra al ya da sat",
+   "Şimdi, mevcut en iyi fiyattan al ya da sat",
+   "Bütün bir piyasa endeksini tek seferde al ya da sat"
+  ],
+  "explanation": "Piyasa emri, o anda mevcut olan en iyi fiyattan hemen gerçekleşir. Hızlıdır ama tam fiyatı sen seçmezsin."
+ },
+ "d_orders_12": {
+  "q": "Bir hisseyi almak istiyorsun ama sadece 25 NT'ye düşerse. Hangi emir uygun?",
+  "options": [
+   "Piyasa alış emri",
+   "25 NT'den limit alış emri",
+   "25 NT'den zarar durdur",
+   "Piyasa satış emri"
+  ],
+  "explanation": "Limit alış emri fiyat 25 NT'ye ya da daha aşağıya inene kadar bekler, sonra alır. Piyasa alış emri ise hemen bugünkü fiyattan gerçekleşirdi."
+ },
+ "d_orders_13": {
+  "q": "60 NT'ye aldığın bir hissen var ve 80 NT'ye ulaşırsa otomatik satmak istiyorsun. Hangi emir uygun?",
+  "options": [
+   "80 NT'den zarar durdur",
+   "80 NT'den piyasa alış emri",
+   "80 NT'den limit alış emri",
+   "80 NT'den limit satış emri"
+  ],
+  "explanation": "Limit satış emri şu anki fiyatın üstünde durur ve fiyat oraya ulaşınca satarak kazancı kilitler. Zarar durdur ise fiyatın altında durur ve düşüşe karşı korur."
+ },
+ "d_orders_14": {
+  "q": "Bir limit emri neden hiç gerçekleşmeyebilir?",
+  "options": [
+   "Fiyat limitine hiç ulaşmadı",
+   "Uygulama emirleri bir dakika sonra unutur",
+   "Limit emirleri yılda bir kez çalışır",
+   "Borsa her limit emrini reddeder"
+  ],
+  "explanation": "Limit emri yalnızca senin fiyatından ya da daha iyisinden işlem görür. Piyasa oraya hiç ulaşmazsa hiçbir şey olmaz; istediğin koruma da budur."
+ },
+ "d_orders_15": {
+  "q": "Bir emrin gerçekleşmiş olması ne anlama gelir?",
+  "options": [
+   "İşlem bir fiyattan tamamlandı",
+   "Emir bir sırada bekliyor",
+   "Uygulama emri iptal etti",
+   "Hisse en yüksek fiyatına ulaştı"
+  ],
+  "explanation": "Gerçekleşti, işlemin olduğu anlamına gelir: artık hisselere sahipsin ya da onları sattın, geçmişinde gösterilen fiyattan."
+ },
+ "d_orders_16": {
+  "q": "10 hisse almaya çalışıyorsun ama sadece 8'ine yetecek paran var. İyi yapılmış bir uygulama ne yapmalı?",
+  "options": [
+   "10 tane alıp bakiyeni sıfırın altına düşürmeli",
+   "Kalanını diğer kullanıcılardan borç almalı",
+   "Emri reddetmeli ya da değiştirmene izin vermeli",
+   "10 tane alıp sana gelecek ay ödetmeli"
+  ],
+  "explanation": "Bir işlem uygulaması bakiyenin asla eksiye düşmesine izin vermemeli. Emri reddeder ya da karşılayabileceğin miktara indirmene izin verir."
+ },
+ "d_orders_17": {
+  "q": "Bir piyasa açıldıktan sonraki ilk dakikalarda fiyatlar neden çoğu zaman sert hareket eder?",
+  "options": [
+   "Fiyatlar her sabah sıfırlanır",
+   "Borsa her gün sabit bir sıçrama ekler",
+   "Profesyonellerin önce işlem yapmasına izin verilir",
+   "Gece boyunca biriken emirler aynı anda buluşur"
+  ],
+  "explanation": "Gece gelen haberler açılıştaki emir patlamasına yansır. Birçok yatırımcı fiyatların oturması için birkaç dakika bekler."
+ },
+ "d_orders_18": {
+  "q": "Alış fiyatının %10 altına normal bir zarar durdur koyuyorsun, sonra hisse çok yükseliyor. Zarar durdur ne yapar?",
+  "options": [
+   "Hisse fiyatıyla birlikte kendiliğinden yükselir",
+   "Sen taşımadıkça koyduğun yerde kalır",
+   "Kâra geçince kendini iptal eder",
+   "Kendini bir alış emrine çevirir"
+  ],
+  "explanation": "Normal bir zarar durdur seçtiğin seviyede kalır. Fiyatı yukarı takip edip kazançlarını korumasını istiyorsan, onu kendin taşıman gerekir."
+ },
+ "d_orders_19": {
+  "q": "Her gün sadece birkaç yüz hissenin işlem gördüğü bir şirkette 5,000 hisse satmak istiyorsun. Piyasa satış emrinin riski ne?",
+  "options": [
+   "Uygulama 100 hisseden fazlasını satmayı reddeder",
+   "Satışın gerçekleşirken fiyatı aşağı itebilir",
+   "5,000 hissenin hepsi satılana kadar fiyat sabit tutulur",
+   "Sana günün en yüksek fiyatı ödenir"
+  ],
+  "explanation": "Az işlem gören bir hissede şu anki fiyattan yeterince alıcı olmayabilir. Büyük bir piyasa satışı, bekleyen alış tekliflerini her biri daha düşük fiyattan olmak üzere tüketir."
+ },
+ "d_orders_20": {
+  "q": "İptal edilene kadar geçerli emir nedir?",
+  "options": [
+   "Gün sonunda kendini iptal eden emir",
+   "Tam koyduğun fiyattan gerçekleşmesi kesin olan emir",
+   "Gerçekleşene ya da sen iptal edene kadar açık kalan emir",
+   "Pazartesi açılışı için hafta sonu verilen emir"
+  ],
+  "explanation": "İptal edilene kadar geçerli emir, işlem görene ya da sen iptal edene kadar gün be gün aktif kalır. Günlük emir ise piyasa kapanınca sona erer."
+ },
+ "d_mindset_10": {
+  "q": "İlk üç işlemin de para kazandırdı ve şimdi kaybedemeyeceğini hissediyorsun. Tehlike ne?",
+  "options": [
+   "Üst üste üç kazanç bir stratejinin gerçekten işe yaradığını kanıtlar",
+   "Aşırı güven daha büyük, daha riskli bahislere yol açabilir",
+   "Bir kazanma serisi mutlaka devam eder",
+   "Kendine güvenmek ödediğin ücretleri düşürür"
+  ],
+  "explanation": "Üç işlem, şansı değil beceriyi göstermek için çok azdır. Yenilmez hissetmek, insanları tam da en az bildikleri anda daha büyük ve daha riskli bahislere çeker."
+ },
+ "d_mindset_11": {
+  "q": "Sınıfının yarısı aynı hisseyi alıyor. Kendi kararın için en önemli olan ne olmalı?",
+  "options": [
+   "Kaç arkadaşının onu zaten aldığı",
+   "Bu hafta %10'dan fazla yükselip yükselmediği",
+   "Arkadaşlarından hangisinin onu ilk aldığı",
+   "Kendi planına ve araştırmana uyup uymadığı"
+  ],
+  "explanation": "Popülerlik alım nedeni değildir: çok sayıda insanın üşüşmesi bir fiyatı işin değerinin üstüne itebilir. Kendi nedenlerine ve kendi planına göre karar ver."
+ },
+ "d_mindset_12": {
+  "q": "Birçok deneyimli yatırımcı neden işlem yapmadan önce bir plan yazar?",
+  "options": [
+   "O anki duygulara göre değil, nedenlere göre davranmak için",
+   "Yazmak işlemin işe yarayacağını garanti eder",
+   "Borsa her işlem için yazılı bir plan ister",
+   "Böylece artık hiç işlem ücreti ödemek zorunda kalmazlar"
+  ],
+  "explanation": "O anda korku ve heyecan çok baskındır. Önceden sakin kafayla, nedenleri ve çıkış noktalarıyla yazılmış bir plan sana takip edecek daha iyi bir şey verir."
+ },
+ "d_mindset_13": {
+  "q": "Bütün gün birkaç dakikada bir portföyüne bakıyorsun. Olası bir etkisi ne?",
+  "options": [
+   "Ne kadar sık bakarsan getirilerin o kadar artar",
+   "Sık bakmak kayıp riskini düşürür",
+   "Küçük dalgalar daha büyük hissettirir ve seni daha çok işleme iter",
+   "Sen izlerken fiyatlar senin lehine hareket etme eğilimindedir"
+  ],
+  "explanation": "Kısa vadeli fiyatlar sürekli zıplar. Her kıpırtıyı izlemek normal gürültüyü kriz gibi hissettirir ve seni planlamadığın işlemlere çeker."
+ },
+ "d_mindset_14": {
+  "q": "Büyük bir kayıptan sonra hepsini riskli tek bir bahisle hızla geri kazanmak istiyorsun. Bu dürtüye genelde ne denir?",
+  "options": [
+   "İntikam işlemi",
+   "Çeşitlendirme",
+   "Yeniden dengeleme",
+   "Kademeli alım"
+  ],
+  "explanation": "İntikam işlemi, bir kaybın peşinden daha büyük ve aceleci bahislerle koşmaktır. Genelde bir kaybı daha büyük bir kayba çevirir; bir adım geri çekilip gözden geçirmek daha iyi bir hamledir."
+ },
+ "d_mindset_15": {
+  "q": "Bir hisse geçen yıl ikiye katlandı ve sen bunu bildiğini düşünüyorsun. Bu his neden yanıltıcı?",
+  "options": [
+   "Her işlemde içgüdüne güvenmen gerektiğini kanıtlar",
+   "Hissenin bu yıl yine ikiye katlanacağı anlamına gelir",
+   "Piyasanın güveni her seferinde ödüllendirdiğini gösterir",
+   "Olaydan sonra sonuçlar olduklarından daha bariz görünür"
+  ],
+  "explanation": "Geriye bakış geçmişi tahmin edilebilir gösterir, çünkü sonucu hatırlarız. O sırada birçok olası gelecek vardı ve bu tür önsezilerin çoğu yanlış çıkar."
+ },
+ "d_mindset_16": {
+  "q": "Ünlü bir yatırımcının işlemlerini onlar yaptıktan bir hafta sonra kopyalamak neden riskli?",
+  "options": [
+   "Ünlü yatırımcıların işlemlerini paylaşmasına izin verilmez",
+   "Başka birinin işlemlerini kopyalamak çoğu yerde yasa dışıdır",
+   "Sen alana kadar fiyat çoktan hareket etmiş olabilir",
+   "İşlemleri ilk haftadan sonra para kaybetme eğilimindedir"
+  ],
+  "explanation": "Bir işlem herkese açıklandığında başkaları da çoğu zaman almıştır ve fiyat hareket etmiştir. Ayrıca tüm planlarını, zamanlamalarını ya da ne zaman satacaklarını bilmezsin."
+ },
+ "d_mindset_17": {
+  "q": "Yatırımda batık maliyet tuzağı nedir?",
+  "options": [
+   "Zaten ödediğin fiyat yüzünden kaybeden bir hisseyi tutmak",
+   "Bir hisseyi en küçük kâra geçer geçmez satmak",
+   "Ücretlere işlemin kendisinin kazandırdığından fazlasını harcamak",
+   "Temettü ödemeyen şirketlerin hisselerini almak"
+  ],
+  "explanation": "Ödediğin fiyat değiştirilemez, yani bundan sonra ne yapacağına o karar vermemeli. İşe yarayan soru, hisseyi bugün bugünkü fiyattan alıp almayacağındır."
+ },
+ "d_mindset_18": {
+  "q": "Sattığın bir hisse yükselmeye devam ediyor. En yararlı tepki ne?",
+  "options": [
+   "Satma nedeninin sağlam olup olmadığını gözden geçirmek",
+   "Hatayı düzeltmek için hemen geri almak",
+   "Bundan sonra hisse satmayı tamamen bırakmak",
+   "Satışının zamanlaması için uygulamayı suçlamak"
+  ],
+  "explanation": "İyi bir kararın ardından bile kötü bir sonuç gelebilir. Mantığını kontrol et: sağlamsa yükseliş peşinden koşulacak bir hata değildir; değilse bir şey öğrenmişsindir."
+ },
+ "d_mindset_19": {
+  "q": "Bir işlemde 50 NT sanal para kaybettin ve kendini kötü hissediyorsun. Buna sağlıklı bir bakış ne olur?",
+  "options": [
+   "Yatırımın kesinlikle sana göre olmadığının kanıtı",
+   "Piyasanın sana karşı hileli olduğunun işareti",
+   "Neyin yanlış gittiğini çözersen bir öğrenme bedeli",
+   "Para hakkında öğrenmeyi bırakmak için bir neden"
+  ],
+  "explanation": "Kayıplar her yatırımcının başına gelir. Değer, neden olduğunu anlamakta yatar ve sanal parayla pratik yapmak dersin ucuza gelmesi demektir."
+ },
+ "d_scams_10": {
+  "q": "İnternette biri, bir dolandırıcılıkta kaybettiğin kriptoyu peşin bir ücret karşılığında geri getirmeyi teklif ediyor. Bu büyük ihtimalle ne?",
+  "options": [
+   "Dolandırıcılık mağdurlarına yardım için kurulmuş bir devlet hizmeti",
+   "Zaten dolandırılmış insanları hedefleyen ikinci bir dolandırıcılık",
+   "Her borsanın aldığı normal bir ücret",
+   "Borsanın ödemek zorunda olduğu bir iade"
+  ],
+  "explanation": "Kurtarma dolandırıcılıkları az önce para kaybetmiş insanları hedefler, çünkü çaresizdirler. Polis ya da bankan gibi gerçek yardım kaynakları peşin ücret istemez."
+ },
+ "d_scams_11": {
+  "q": "Bir mesaj ödül kazandığını ama onu almak için küçük bir ücret ödemen gerektiğini söylüyor. Ne varsaymalısın?",
+  "options": [
+   "Ücret 50 NT'nin altındaysa gerçek bir ödüldür",
+   "Adını kullandığı için gerçek bir ödüldür",
+   "Mesajda bir logo varsa güvenli demektir",
+   "Dolandırıcılıktır, gerçek ödül ücret istemez"
+  ],
+  "explanation": "Gerçek bir ödül, onu almak için asla ödeme yapmanı gerektirmez. Küçük ücret dolandırıcılığın kendisidir ve onu ödemek genelde daha fazla talebe yol açar."
+ },
+ "d_scams_12": {
+  "q": "Bunlardan hangisi bir uygulamanın ya da web sitesinin sahte olabileceğinin uyarı işaretidir?",
+  "options": [
+   "Gizlilik politikası sayfası var",
+   "Güçlü bir şifre belirlemeni istiyor",
+   "Web adresi biraz yanlış yazılmış",
+   "Fiyatları gün içinde değişiyor"
+  ],
+  "explanation": "Sahte siteler gerçeklerini kopyalar ve bir harfi değiştirilmiş ya da eklenmiş adresler kullanır. Adresi dikkatle kontrol et ya da bir bağlantıyı izlemek yerine gerçek uygulamayı kendin aç."
+ },
+ "d_scams_13": {
+  "q": "Hesaplarında neden iki adımlı doğrulamayı açmalısın?",
+  "options": [
+   "O zaman çalınmış bir şifre tek başına girmeye yetmez",
+   "Hesabının her ziyarette daha hızlı yüklenmesini sağlar",
+   "Fiyatların pozisyonlarının aleyhine hareket etmesini durdurur",
+   "Arkadaşlarının şifre olmadan giriş yapmasına izin verir"
+  ],
+  "explanation": "İki adımlı doğrulama, telefonuna gelen bir kod gibi ikinci bir kanıt ister. Biri şifreni çalsa bile o olmadan giremez."
+ },
+ "d_scams_14": {
+  "q": "Bir arkadaşın yeni bir numaradan mesaj atıp acilen para göndermeni istiyor. İlk ne yapmalısın?",
+  "options": [
+   "Onunla başka bir yoldan, örneğin arayarak kontrol et",
+   "Acil dediği için hızlıca gönder",
+   "Yarısını şimdi, diğer yarısını sonra gönder",
+   "Geri ödeyebilsin diye banka bilgilerinle yanıt ver"
+  ],
+  "explanation": "Dolandırıcılar yeni numaralardan arkadaş ve aile gibi davranır. Kısa bir arama ya da sadece gerçek kişinin cevaplayabileceği bir soru bu mesajların çoğunu açığa çıkarır."
+ },
+ "d_scams_15": {
+  "q": "Bir işlem kursu, katılmak için 2,000 NT ödersen 30 günde zengin olacağını vaat ediyor. En açık uyarı işareti ne?",
+  "options": [
+   "Katılmak için ücret alması",
+   "İnternetten sunulması",
+   "Hızlı ve kesin zenginlik vaadi",
+   "Hisselerden bahsetmesi"
+  ],
+  "explanation": "Birçok dürüst kurs ücret alır ve internettedir. Bunu ele veren vaattir: hiç kimse işlemden hızlı zenginlik garanti edemez."
+ },
+ "d_scams_16": {
+  "q": "Oltalama (phishing) nedir?",
+  "options": [
+   "Bir hisseyi yükselmeden hemen önce almak",
+   "İşlem ücretlerini düşürmenin yasal bir yolu",
+   "Yeni kripto coinler kazma yöntemi",
+   "Seni kandırıp giriş bilgilerini ele geçirmek"
+  ],
+  "explanation": "Oltalama, şifrelerini ya da kodlarını almak için resmi görünen sahte mesajlar, siteler ya da aramalar kullanır. En güvenli alışkanlık, birinin gönderdiği bir bağlantıdan asla giriş yapmamaktır."
+ },
+ "d_scams_17": {
+  "q": "İnternette tanıştığın biri sana işlem yapmayı öğretmeyi teklif ediyor ve önerdiği bir siteye para yatırmanı istiyor. Sonra çoğu zaman ne olur?",
+  "options": [
+   "Site sahtedir ve para geri çekilemez",
+   "Sitenin bir banka olduğu ortaya çıkar, yani para güvendedir",
+   "Arkadaşların önerdiği siteler daha yüksek getiri öder",
+   "Yeni arkadaş yaptığın her kaybı geri ödemek zorundadır"
+  ],
+  "explanation": "Bu yaygın dolandırıcılıkta site, daha büyük yatırımları teşvik etmek için uydurma büyük kârlar gösterir, sonra para çekmeyi engeller. Cana yakın yabancı da planın bir parçasıdır."
+ },
+ "d_scams_18": {
+  "q": "Cüzdanının ya da işlem hesabının ekran görüntüsünü paylaşmak neden riskli?",
+  "options": [
+   "Ekran görüntüleri gösterilen coinlerin değerini düşürür",
+   "Dolandırıcılara seni hedef almak için bilgi verebilir",
+   "Bunu yaparsan uygulama hesabını tamamen siler",
+   "Paylaşmak, hesabında bir alım satım işlemi sayılır"
+  ],
+  "explanation": "Bakiyeler, adresler ve hesap bilgileri dolandırıcılara kimi ve nasıl hedefleyeceklerini söyler. Onları gizli tut ve paylaştığın her şeyi bulanıklaştır."
+ },
+ "d_scams_19": {
+  "q": "Bir paylaşım, ünlü birinin yeni bir coini desteklediğini söylüyor ve onun fotoğrafını gösteriyor. Ne yapmalısın?",
+  "options": [
+   "Fiyat yükselmeye başlamadan hızlıca al",
+   "Arkadaşların da alabilsin diye paylaş",
+   "Kanıtlanmamış say ve resmi kaynakları kontrol et",
+   "Güven, çünkü fotoğraf gerçek görünüyor"
+  ],
+  "explanation": "Ünlü fotoğrafları ve sahte destekler kolayca yapılır. Kişinin kendi resmi kanallarını kontrol et ve gerçek bir desteğin bile bir yatırımı güvenli yapmadığını unutma."
+ },
+ "d_basics_21": {
+  "q": "Bir hisse aldığında neye sahip olursun?",
+  "options": [
+   "Bir bankaya verdiğin bir borca",
+   "Şirketin etkinliklerine bir bilete",
+   "Bir şirketin küçük bir parçasına",
+   "Sabit haftalık bir ödeme sözüne"
+  ],
+  "explanation": "Hisse, bir şirketteki sahipliğin bir dilimidir. Şirket iyi giderse dilimin daha değerli hâle gelebilir."
+ },
+ "d_basics_22": {
+  "q": "Borsa nedir?",
+  "options": [
+   "Yepyeni şirketlere büyümeleri için borç veren bir banka",
+   "Şirket ürünleri satan bir dükkân",
+   "Hisselerin alınıp satıldığı bir pazar yeri",
+   "Her şirketin kârını belirleyen bir ofis"
+  ],
+  "explanation": "JSE gibi bir borsa, hisse alıcılarının ve satıcılarının eşleştirildiği yerdir."
+ },
+ "d_basics_23": {
+  "q": "JSE kısaltması neyin açılımıdır?",
+  "options": [
+   "Joint Savings Enterprise",
+   "Junior Share Exchange",
+   "Johannesburg Savings Estate",
+   "Johannesburg Stock Exchange"
+  ],
+  "explanation": "JSE, Afrika'nın en büyük borsası olan Johannesburg Stock Exchange, yani Johannesburg Borsası'dır."
+ },
+ "d_basics_24": {
+  "q": "Bir hissenin fiyatı 10 NT'den 12 NT'ye çıkıyor. NT olarak ne kadar yükseldi?",
+  "options": [
+   "12 NT",
+   "20 NT",
+   "2 NT",
+   "1.2 NT"
+  ],
+  "explanation": "12 NT eksi 10 NT, 2 NT'lik bir yükseliştir; bu da 10 NT'lik başlangıç fiyatı üzerinden %20 kazançtır."
+ },
+ "d_basics_25": {
+  "q": "Hissedar kimdir?",
+  "options": [
+   "Borsada çalışan biri",
+   "Bir bankaya borç veren biri",
+   "Bir şirketin fiyatlarını belirleyen biri",
+   "Bir şirkette hisse sahibi olan biri"
+  ],
+  "explanation": "Bir şirkette en az bir hissesi olan herkes hissedardır, yani o şirketin ortak sahiplerinden biridir."
+ },
+ "d_basics_26": {
+  "q": "ETF nedir?",
+  "options": [
+   "Sabit faiz ödeyen bir tür banka hesabı",
+   "Birçok hisse tutan ve tek bir hisse gibi işlem gören bir fon",
+   "Her yıl sabit bir faiz oranı ödeyen bir tür banka hesabı",
+   "Her hisse sattığında alınan bir vergi"
+  ],
+  "explanation": "Borsa yatırım fonu (ETF) birçok hisseyi bir araya toplar; yani tek bir alım paranı hepsine dağıtır."
+ },
+ "d_basics_27": {
+  "q": "Şirketler neden halka hisse satar?",
+  "options": [
+   "Çalışanlarının aylık maaşlarını ödemek için",
+   "Ürünlerinin fiyatını düşürmek için",
+   "Hiç kâr etmek zorunda kalmamak için",
+   "İşi büyütmek için para toplamak için"
+  ],
+  "explanation": "Hisse satmak, alıcılara sahiplikten bir dilim vermek karşılığında şirketin inşa etmek, işe almak ve genişlemek için kullanabileceği parayı getirir."
+ },
+ "d_basics_28": {
+  "q": "Tanesi 25 NT'den 4 hisse alıyorsun. Herhangi bir ücretten önce ne kadar harcarsın?",
+  "options": [
+   "29 NT",
+   "25 NT",
+   "125 NT",
+   "100 NT"
+  ],
+  "explanation": "4 hisse çarpı tanesi 25 NT, 100 NT eder."
+ },
+ "d_basics_29": {
+  "q": "Ayı piyasası nedir?",
+  "options": [
+   "Fiyatların düştüğü uzun bir dönem",
+   "Hayvanat bahçesi ve hayvan şirketleri için bir piyasa",
+   "Fiyatların neredeyse hiç kıpırdamadığı bir gün",
+   "Sadece geceleri açık olan bir piyasa"
+  ],
+  "explanation": "Ayı piyasası fiyatlarda uzun bir düşüştür, çoğu zaman yakın zamandaki bir zirveden %20 ya da daha fazla. Boğa piyasası bunun tersidir."
+ },
+ "d_basics_30": {
+  "q": "Portföy nedir?",
+  "options": [
+   "Geçen hafta alınmış tek bir hisse",
+   "Bir kişinin tuttuğu tüm yatırımlar",
+   "Bir uygulamanın her ay aldığı ücretler",
+   "Bir şirketin her yıl yazdığı bir rapor"
+  ],
+  "explanation": "Portföyün, hisseler, fonlar, coinler ve nakit gibi sahip olduğun her şeyin tamamıdır."
+ },
+ "d_basics_31": {
+  "q": "Bir hisse 50 NT'ydi ve şimdi 40 NT. Yükseldi mi düştü mü ve ne kadar?",
+  "options": [
+   "10 NT yükseldi",
+   "40 NT düştü",
+   "10 NT düştü",
+   "90 NT yükseldi"
+  ],
+  "explanation": "50 NT'den 40 NT'ye düştü, yani 10 NT'lik bir düşüş; bu da başlangıç fiyatının %20'sidir."
+ },
+ "d_charts_21": {
+  "q": "Bir fiyat grafiğinde soldan sağa yukarı giden bir çizgi genelde neyi gösterir?",
+  "options": [
+   "Fiyat zamanla düştü",
+   "Şirket daha çok çalışan işe aldı",
+   "Hisse işlem görmeyi bıraktı",
+   "Fiyat zamanla yükseldi"
+  ],
+  "explanation": "Grafikler solda eskiden sağda yeniye doğru ilerler; yani sağa doğru yükselen bir çizgi fiyatın arttığı anlamına gelir."
+ },
+ "d_charts_22": {
+  "q": "Çoğu fiyat grafiğinde alttaki eksen neyi gösterir?",
+  "options": [
+   "Günler ya da aylar gibi zamanı",
+   "Şirketin çalışan sayısını",
+   "Diğer hisselerin fiyatını",
+   "İzleyen kişi sayısını"
+  ],
+  "explanation": "Yatay eksen zaman, dikey eksen fiyattır; yani her nokta bir andaki fiyatı gösterir."
+ },
+ "d_charts_23": {
+  "q": "Çoğu grafikte yeşil bir mum ne anlama gelir?",
+  "options": [
+   "Fiyat açılıştan yüksek kapandı",
+   "Şirket çevreye çok duyarlı",
+   "O gün işlemler tamamen durduruldu",
+   "Fiyat o gün %10'dan fazla düştü"
+  ],
+  "explanation": "Yeşil mum, o dönemde kapanış fiyatının açılış fiyatının üstünde olduğunu gösterir. Kırmızı ise daha düşük kapandığı anlamına gelir."
+ },
+ "d_charts_24": {
+  "q": "Bir mumun ince fitilinin tepesi neyi gösterir?",
+  "options": [
+   "O dönemin açılış fiyatını",
+   "Yılın ortalama fiyatını",
+   "Yarın beklenen fiyatı",
+   "O dönemdeki en yüksek fiyatı"
+  ],
+  "explanation": "Gövdenin üstündeki ince çizgi, orada kalmasa bile fiyatın ne kadar yükseğe ulaştığını gösterir."
+ },
+ "d_charts_25": {
+  "q": "Bir grafik bir yıllık fiyatları gösteriyor. Hangi kısmı en son fiyatı gösterir?",
+  "options": [
+   "En sol uç",
+   "Tam orta",
+   "En sağ uç",
+   "Grafiğin alt kenarı"
+  ],
+  "explanation": "Zaman soldan sağa ilerler; yani en yeni fiyat çizginin sağ ucundadır."
+ },
+ "d_charts_26": {
+  "q": "Bir hissenin grafiği aylardır yatay gidiyor, ne pek yükseliyor ne pek düşüyor. Bu sana ne söyler?",
+  "options": [
+   "Fiyatı oldukça istikrarlı kaldı",
+   "Gelecek hafta sert bir sıçrama yapması kesin",
+   "Şirket kapandı",
+   "Grafik çalışmayı bıraktı"
+  ],
+  "explanation": "Yatay bir çizgi, alıcıların ve satıcıların benzer fiyatlarda anlaşmaya devam ettiği anlamına gelir. Bundan sonra ne olacağı hakkında kesin bir şey söylemez."
+ },
+ "d_charts_27": {
+  "q": "1D ya da 1 günlük grafik neyi gösterir?",
+  "options": [
+   "Fiyatın bir yıl boyunca nasıl hareket ettiğini",
+   "İşlemin ilk günündeki fiyatı",
+   "Bir günlük şirket haberlerini",
+   "Fiyatın bir gün içinde nasıl hareket ettiğini"
+  ],
+  "explanation": "1D, 1M ve 1Y gibi grafik düğmeleri, bir günden bir yıla ya da daha fazlasına kadar gösterilen zaman dilimini seçer."
+ },
+ "d_charts_28": {
+  "q": "Bir hissenin grafiğinde bir gün içinde büyük bir sıçrama ve hemen ardından geri düşüş var. Mantıklı ilk adım ne?",
+  "options": [
+   "Bunu açıklayabilecek haberlere bakmak",
+   "Hemen alabileceğin kadar çok almak",
+   "Grafiğin bozuk olduğunu varsaymak",
+   "Sahip olduğun her şeyi bir anda satmak"
+  ],
+  "explanation": "Ani bir sıçramanın genelde haber ya da bir işlem patlaması gibi bir nedeni vardır. Bir şeye karar vermeden önce nedenini öğren."
+ },
+ "d_charts_29": {
+  "q": "Bir fiyat grafiği sana bir hissenin bundan sonra nereye gideceğini kesin olarak söyleyebilir mi?",
+  "options": [
+   "Evet, çizgi yukarı gidiyorsa",
+   "Hayır, sadece fiyatın nerede olduğunu gösterir",
+   "Evet, yeterince uzun bir döneme geriye bakarsan",
+   "Evet, grafik yeşilse"
+  ],
+  "explanation": "Grafikler geçmişi kaydeder. Formasyonlar düşünmene yardım edebilir ama hiçbir grafik geleceği vaat edemez."
+ },
+ "d_charts_30": {
+  "q": "Bir hisse 20 NT'den 30 NT'ye çıktı. Bu yüzde kaç kazanç?",
+  "options": [
+   "%10",
+   "%50",
+   "%30",
+   "%150"
+  ],
+  "explanation": "Yükseliş 10 NT'dir ve 10 NT, 20 NT'lik başlangıç fiyatının yarısıdır; yani %50 kazançtır."
+ },
+ "d_charts_31": {
+  "q": "İnsanlar neden aynı hissenin 1 haftalık grafiğini 1 yıllık grafiğiyle karşılaştırır?",
+  "options": [
+   "Çünkü 1 haftalık grafik her zaman yanlıştır",
+   "Kısa vadeli hareketleri büyük resimle kıyaslamak için",
+   "Şirketin kârlarını öğrenmek için",
+   "Çünkü bir yıllık grafik diğerlerinden daha sık güncellenir"
+  ],
+  "explanation": "Kısa bir grafik son kıpırtıları, uzun bir grafik genel yönü gösterir. İkisine birden bakmak, kötü bir haftanın felaket gibi görünmesini engeller."
+ },
+ "d_risk_21": {
+  "q": "Yatırımlarını çeşitlendirmek ne anlama gelir?",
+  "options": [
+   "Bütün paranı en sevdiğin hisseye koymak",
+   "Sadece tek bir ülkenin şirketlerine yatırım yapmak",
+   "Paranı farklı yatırımlara dağıtmak",
+   "Aynı hisseyi her gün alıp satmaya devam etmek"
+  ],
+  "explanation": "Çeşitlendirmek, bütün yumurtalarını aynı sepete koymamak demektir; böylece tek bir kötü yatırım her şeyi batıramaz."
+ },
+ "d_risk_22": {
+  "q": "Bir hissenin fiyatı yükselebildiği gibi düşebilir de mi?",
+  "options": [
+   "Hayır, hisseler zamanla hep yükselir",
+   "Hayır, borsa fiyatların düşmesini engellemek için devreye girer",
+   "Evet, hisse fiyatları yükselebildiği gibi düşebilir de",
+   "Sadece piyasaların kapandığı hafta sonlarında"
+  ],
+  "explanation": "Hisse fiyatları iki yöne de hareket eder. Yatırım yapan herkes yükselişler kadar düşüşlere de hazır olmalıdır."
+ },
+ "d_risk_23": {
+  "q": "Tek bir hisseye 100 NT koyuyorsun ve sıfıra iniyor. Ne kadar kaybedersin?",
+  "options": [
+   "50 NT",
+   "0 NT",
+   "200 NT",
+   "100 NT"
+  ],
+  "explanation": "Bir hisse değersiz hâle gelirse koyduğunu kaybedersin, burada 100 NT, ama bundan fazlasını değil."
+ },
+ "d_risk_24": {
+  "q": "Tutmak için genelde hangisi daha riskli: tek bir küçük şirket mi, yoksa 100 büyük şirketten oluşan bir fon mu?",
+  "options": [
+   "100 büyük şirketten oluşan fon",
+   "Her zaman tam olarak aynı derecede risklidirler",
+   "Tek küçük şirket",
+   "İkisi de hiç risk taşımaz"
+  ],
+  "explanation": "Tek bir küçük şirket tamamen batabilir. Bir fon paranı birçok şirkete dağıtır; yani tek bir batış çok daha az acıtır."
+ },
+ "d_risk_25": {
+  "q": "Hisselere yatırdığın para için mantıklı bir kural ne?",
+  "options": [
+   "Her seferinde tüm birikimini yatır",
+   "Daha çok yatırabilmek için borç al",
+   "Faturaları ödemek için ayrılmış parayı yatır",
+   "Sadece yakında ihtiyacın olmayacak parayı yatır"
+  ],
+  "explanation": "Hisseler bir süre düşebilir; bu yüzden yatırımda bırakabileceğin ve günlük masraflar için ihtiyacın olmayacak parayı kullan."
+ },
+ "d_risk_26": {
+  "q": "Zarar durdur emri neyi yapmana yardım eder?",
+  "options": [
+   "Tuttuğun bir hissenin fiyatının hep yükselmesini sağlamaya",
+   "Hiç işlem ücreti ödememeye",
+   "Hisseleri herkesten önce almaya",
+   "Fiyat düşerse ne kadar kaybedeceğini sınırlamaya"
+  ],
+  "explanation": "Zarar durdur, fiyat seçtiğin bir seviyeye düşerse otomatik olarak satar; bu da kaybı sınırlamaya yardım eder."
+ },
+ "d_risk_27": {
+  "q": "Portföyün bir günde %5 düşüyor. En sakin ilk adım ne?",
+  "options": [
+   "Güvende olmak için her şeyi bir anda sat",
+   "Çok daha fazla alabilmek için hemen borç al",
+   "Uygulamayı sil ve bir daha hiç bakma",
+   "Planının gerçekten değişip değişmediğini kontrol et"
+  ],
+  "explanation": "Günlük düşüşler normaldir. Duyguyla hareket etmeden önce önemli bir şeyin değişip değişmediğini sor."
+ },
+ "d_risk_28": {
+  "q": "Bir arkadaşın bir yatırımın para kaybettiremeyeceğini söylüyor. Ne düşünmelisin?",
+  "options": [
+   "Bir arkadaş söylüyorsa doğru olmalı",
+   "Sadece pahalı yatırımlar kaybettirebilir",
+   "Her yatırım bir miktar risk taşır",
+   "Kayıplar sadece yeni başlayanların başına gelir"
+  ],
+  "explanation": "Hiçbir gerçek yatırım risksiz değildir. Kaybedemeyeceğin iddiası daha az değil, daha dikkatli olmak için bir nedendir."
+ },
+ "d_risk_29": {
+  "q": "Biri neden hem hisse hem nakit tutabilir?",
+  "options": [
+   "Hisselerdeki bir düşüş her şeyi vurmasın diye",
+   "Çünkü nakit her zaman hisselerden fazla kazandırır",
+   "Çünkü hisseler nakde çevrilemez",
+   "Çünkü yasa ikisini de şart koşar"
+  ],
+  "explanation": "Hisseleri nakitle karıştırmak, borsadaki bir düşüşün paranın sadece bir kısmını etkilemesi demektir."
+ },
+ "d_risk_30": {
+  "q": "Tanesi 100 NT eden 5 hissen var. Biri 50 NT'ye düşüyor. Toplamın şimdi ne?",
+  "options": [
+   "500 NT",
+   "250 NT",
+   "400 NT",
+   "450 NT"
+  ],
+  "explanation": "Dört hisse hâlâ tanesi 100 NT, yani 400 NT eder; artı düşen hisse için 50 NT, toplam 450 NT."
+ },
+ "d_risk_31": {
+  "q": "İnsanlar bir hisse için oynak dediğinde ne kastediyor?",
+  "options": [
+   "Fiyatı hiç değişmiyor",
+   "Fiyatı çok inip çıkıyor",
+   "Yükselmesi garanti",
+   "Büyük bir temettü ödüyor"
+  ],
+  "explanation": "Oynak bir hissenin fiyatı çok dalgalanır. Bu daha büyük kazançlar ama aynı zamanda daha büyük kayıplar da getirebilir."
+ },
+ "d_crypto_21": {
+  "q": "Bitcoin nedir?",
+  "options": [
+   "Bir banka kasasında saklanan altın bir sikke",
+   "Büyük Amerikan teknoloji şirketlerinden birinin hissesi",
+   "Bir blok zinciri üzerinde çalışan dijital bir para birimi",
+   "Bir bankanın verdiği bir tür kredi kartı"
+  ],
+  "explanation": "Bitcoin, bir banka tarafından değil, herkese açık bir blok zincirine kaydedilen ilk ve en bilinen kripto paradır."
+ },
+ "d_crypto_22": {
+  "q": "Bir kripto cüzdanı ne için kullanılır?",
+  "options": [
+   "Coinlerini kontrol eden anahtarları tutmak için",
+   "Kâğıt parayı evde güvenle saklamak için",
+   "JSE'de hisse ödemesi yapmak için",
+   "İnternet alışverişi için banka kartı bilgilerini güvende tutmak için"
+  ],
+  "explanation": "Cüzdan, coin göndermeni ve almanı sağlayan anahtarları tutar. Anahtarlar kimdeyse coinleri o kontrol eder."
+ },
+ "d_crypto_23": {
+  "q": "Bitcoin'in fiyatını kim kontrol eder?",
+  "options": [
+   "Tek bir ülkenin hükümeti",
+   "Ona sahip olan tek bir şirket",
+   "Onu alıp satan kişiler",
+   "Onu yaratan banka"
+  ],
+  "explanation": "Tıpkı bir hisse gibi, bir coinin fiyatını alıcıların ödeyeceği ve satıcıların kabul edeceği tutar belirler."
+ },
+ "d_crypto_24": {
+  "q": "Büyük şirket hisselerine kıyasla kripto fiyatları genelde nasıl hareket eder?",
+  "options": [
+   "Çok daha fazla inip çıkarlar",
+   "Neredeyse hiç kıpırdamazlar",
+   "Tamamen aynı hareket ederler",
+   "Ayda sadece bir kez hareket ederler"
+  ],
+  "explanation": "Kripto fiyatları tek bir günde çok yükselebilir ya da düşebilir; bu da onları daha riskli yapar."
+ },
+ "d_crypto_25": {
+  "q": "Onaylanmış bir kripto transferi normalde iptal edilebilir mi?",
+  "options": [
+   "Evet, ağın yardım masasını arayarak",
+   "Evet, gönderdikten sonraki 30 gün içinde ağa başvurursan",
+   "Evet, kişiden kibarca rica edersen",
+   "Hayır, onaylandıktan sonra geri alınamaz"
+  ],
+  "explanation": "Kriptoda bir ödemeyi geri alacak merkez bankası yoktur; bu yüzden göndermeden önce adresi her zaman iki kez kontrol et."
+ },
+ "d_crypto_26": {
+  "q": "Blok zinciri nedir?",
+  "options": [
+   "Bir bankanın kasasını kilitleyen zincir",
+   "Yasaklı kripto coinlerin listesi",
+   "Birçok bilgisayarın tuttuğu ortak bir işlem kaydı",
+   "Yeni kripto coin kazmak için kullanılan bir tür makine"
+  ],
+  "explanation": "Blok zinciri birçok bilgisayara kopyalanmış bir kayıttır; bu da kimsenin geçmiş kayıtları değiştirmesini çok zorlaştırır."
+ },
+ "d_crypto_27": {
+  "q": "Biri sana yardım etmek için cüzdanının gizli kurtarma ifadesini istiyor. Ne yapmalısın?",
+  "options": [
+   "Cana yakın görünüyorsa gönder",
+   "Güvende olmak için yarısını gönder",
+   "Reddet ve onu asla paylaşma",
+   "Başkaları kontrol edebilsin diye herkese açık paylaş"
+  ],
+  "explanation": "Kurtarma ifadene sahip olan herkes coinlerini alabilir. Hiçbir gerçek yardımcının ona asla ihtiyacı olmaz."
+ },
+ "d_crypto_28": {
+  "q": "Bitcoin 100,000 NT'den 110,000 NT'ye çıkıyor. Bu yüzde kaç yükseliş?",
+  "options": [
+   "%1",
+   "%11",
+   "%10",
+   "%110"
+  ],
+  "explanation": "Yükseliş 10,000 NT'dir; bu da 100,000 NT'nin onda biri, yani %10'dur."
+ },
+ "d_crypto_29": {
+  "q": "Ethereum nedir?",
+  "options": [
+   "Kendi coini Ether olan bir blok zinciri ağı",
+   "Sadece Bitcoin saklayan bir banka",
+   "JSE'de işlem gören bir hisse",
+   "Kripto fiyatlarını sınırlayan bir kural"
+  ],
+  "explanation": "Ethereum, üzerinde programların çalışabildiği bir blok zinciridir ve Ether onun üzerinde kullanılan coindir."
+ },
+ "d_crypto_30": {
+  "q": "Kripto coinler normal bir para birimi gibi bir hükümet tarafından desteklenir mi?",
+  "options": [
+   "Evet, her bir coin bir kasada tutulan altınla desteklenir",
+   "Çoğu hiçbir hükümet tarafından desteklenmez",
+   "Evet, Birleşmiş Milletler onları destekler",
+   "Evet, her ülke kendi coinini destekler"
+  ],
+  "explanation": "Çoğu kripto para bir hükümet tarafından çıkarılmaz ya da korunmaz; fiyatlarının bu kadar dalgalanmasının bir nedeni de budur."
+ },
+ "d_crypto_31": {
+  "q": "Uygulamada sanal NT'nle neyin alım satımını yapabilirsin?",
+  "options": [
+   "Çekebileceğin gerçek coinlerin",
+   "Kripto dükkânlarından hediye kartlarının",
+   "Gerçek para olmadan, coin ve hisselerde pratik işlemlerin",
+   "NoobTrader uygulamasının kendi hisselerinin"
+  ],
+  "explanation": "NT öğrenmek için sanal paradır. Buradaki işlemler, gerçek nakdi riske atmadan gerçek kararların pratiğini yapar."
+ },
+ "d_costs_20": {
+  "q": "İşlem ücreti nedir?",
+  "options": [
+   "Şirketin sana her yıl ödediği para",
+   "Her alım ya da satımda ödediğin bir ücret",
+   "Birikimlerinin her ay kazandığı faiz",
+   "Hisseleri uzun süre tuttuğun için uygulamanın verdiği ödül"
+  ],
+  "explanation": "Çoğu platform her işlemde bir ücret alır. Bu, hisselerin fiyatının üstüne eklenen bir maliyettir."
+ },
+ "d_costs_21": {
+  "q": "Bir işlemin ücreti 1 NT ve 10 işlem yapıyorsun. Ücret olarak ne kadar ödersin?",
+  "options": [
+   "1 NT",
+   "10 NT",
+   "11 NT",
+   "100 NT"
+  ],
+  "explanation": "Tanesi 1 NT'den 10 işlem, 10 NT ücret eder."
+ },
+ "d_costs_22": {
+  "q": "Çok sayıda küçük işlem neden pahalı olabilir?",
+  "options": [
+   "Küçük işlemler iki kat oranla vergilendirilir",
+   "Uygulama küçük işlemlerde kârları engeller",
+   "Her işlem yaptığında fiyatlar yükselir",
+   "Ücretler her bir işlemde birikir"
+  ],
+  "explanation": "Her işlemin bir maliyeti vardır; yani sık işlem yapmak, fiyatlar kıpırdamasa bile paranı eritebilir."
+ },
+ "d_costs_23": {
+  "q": "Ücret işlemin %1'i. 300 NT'lik hisse alıyorsun. Ücret ne kadar?",
+  "options": [
+   "1 NT",
+   "3 NT",
+   "30 NT",
+   "0.30 NT"
+  ],
+  "explanation": "300 NT'nin yüzde biri 3 NT'dir."
+ },
+ "d_costs_24": {
+  "q": "Bir hisse alıp hemen aynı fiyattan satıyorsun. Neden elinde daha az para kalıyor?",
+  "options": [
+   "Hem alışta hem satışta ücret ödedin",
+   "Sen alınca hisse fiyatı hep düşer",
+   "Uygulama her satışın yarısını alır",
+   "Hisseler sen tutarken değer kaybeder"
+  ],
+  "explanation": "Alım ve satımın her biri bir ücrete mal olur; yani aynı fiyattan gidiş dönüş seni biraz daha kötü durumda bırakır."
+ },
+ "d_costs_25": {
+  "q": "İşlemde makas (spread) ne anlama gelir?",
+  "options": [
+   "Bir şirketin halka çıkardığı toplam hisse sayısı",
+   "Birikimlerden yılda bir kez alınan ücret",
+   "Alış fiyatı ile satış fiyatı arasındaki fark",
+   "Bir fiyatın bir ayda ne kadar hareket ettiği"
+  ],
+  "explanation": "Genelde orta fiyatın biraz üstünden alır, biraz altından satarsın. Bu fark, yani makas, gizli bir maliyettir."
+ },
+ "d_costs_26": {
+  "q": "İki uygulama aynı hisseleri sunuyor. Biri işlem başına %0.1, diğeri %1 alıyor. Hangisi daha ucuz?",
+  "options": [
+   "%0.1 alan",
+   "%1 alan",
+   "Tamamen aynı maliyette",
+   "Ücretlerden anlaşılamaz"
+  ],
+  "explanation": "%0.1, %1'in onda biridir; yani aynı işlem için ilk uygulama çok daha az alır."
+ },
+ "d_costs_27": {
+  "q": "Bir hisseyi almak için 2 NT, satmak için 2 NT ödüyorsun. Sırf başabaş olmak için fiyat ne kadar yükselmeli?",
+  "options": [
+   "Hiç, ücretler önemli değil",
+   "4 NT'lik ücretleri karşılayacak kadar",
+   "Tam 2 NT",
+   "Paranı ikiye katlayacak kadar"
+  ],
+  "explanation": "İki ücret birlikte 4 NT tutar; yani bir şey kazanmadan önce hissenin değeri en az 4 NT artmalıdır."
+ },
+ "d_costs_28": {
+  "q": "Nerede işlem yapacağını seçmeden önce ücretleri kontrol etmek neden değerli?",
+  "options": [
+   "Yüksek ücretler her zaman daha iyi hisseler demektir",
+   "Düşük ücretler paranın daha fazlasını yatırımda bırakır",
+   "Ücretler sadece çok zenginler için önemlidir",
+   "Kullanabileceğin her işlem uygulamasında ücretler tamamen aynıdır"
+  ],
+  "explanation": "Ücretler doğrudan paranın içinden çıkar. Birçok işlem ve yıl boyunca düşük maliyetler gerçek bir fark yaratır."
+ },
+ "d_costs_29": {
+  "q": "Bir fon yılda %0.5 alıyor. İçinde 1,000 NT'n var. Bu yılda kabaca ne kadar eder?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "50 NT",
+   "500 NT"
+  ],
+  "explanation": "1,000 NT'nin yüzde birinin yarısı yılda 5 NT'dir."
+ },
+ "d_costs_30": {
+  "q": "Bir hisseyi uzun süre tutmak, onu her gün alıp satmaktan genelde daha fazla işlem ücretine mi mal olur?",
+  "options": [
+   "Hayır, her gün işlem yapmak çok daha fazla ücrete mal olur",
+   "Evet, tutmak her zaman daha pahalıdır",
+   "Evet, ne kadar uzun tutarsan ücretler o kadar büyür",
+   "Tamamen aynı maliyettedirler"
+  ],
+  "explanation": "İşlem ücretlerini alırken ve satarken ödersin. Her gün işlem yapmak onları tekrar tekrar ödemek demektir."
+ },
+ "d_income_20": {
+  "q": "Temettü nedir?",
+  "options": [
+   "Bir hisse almak için ödediğin ücret",
+   "Bir şirketin hissedarlarına ödediği kâr payı",
+   "Bir bankanın bir şirkete büyümesi için verdiği borç",
+   "Bir hissenin fiyatındaki artış"
+  ],
+  "explanation": "Bir şirket kâr ettiğinde, bunun bir kısmını hissedarlarına temettü olarak ödeyebilir."
+ },
+ "d_income_21": {
+  "q": "Bir şirket hisse başına 2 NT temettü ödüyor. 10 hissen var. Ne kadar alırsın?",
+  "options": [
+   "20 NT",
+   "2 NT",
+   "12 NT",
+   "200 NT"
+  ],
+  "explanation": "10 hissenin her biri için 2 NT, 20 NT eder."
+ },
+ "d_income_22": {
+  "q": "Bileşik faiz nedir?",
+  "options": [
+   "Faizinin üzerinden de faiz kazanmak",
+   "Hayatında sadece bir kez ödenen faiz",
+   "Parayı erken çekmenin ücreti",
+   "Her yıl küçülen faiz"
+  ],
+  "explanation": "Bileşik faizde kazandığın faiz bakiyene eklenir ve sonra o da faiz kazanır."
+ },
+ "d_income_23": {
+  "q": "Yılda %10 faizle 100 NT biriktiriyorsun. İlk yıl ne kadar faiz kazanırsın?",
+  "options": [
+   "10 NT",
+   "1 NT",
+   "100 NT",
+   "110 NT"
+  ],
+  "explanation": "100 NT'nin %10'u 10 NT'dir; yani bir yıl sonra 110 NT'n olur."
+ },
+ "d_income_24": {
+  "q": "Erken birikime başlamak neden bu kadar yardımcı olur?",
+  "options": [
+   "Bankalar gençlere daha çok öder",
+   "Paranın büyümek için daha çok yılı olur",
+   "Genç birikimciler için fiyatlar daha düşüktür",
+   "Birikimler 30 yaşından sonra büyümeyi bırakır"
+  ],
+  "explanation": "Bileşik getirinin zamana ihtiyacı vardır. Ne kadar erken başlarsan, paranın kendi üzerine eklenmek için o kadar çok yılı olur."
+ },
+ "d_income_25": {
+  "q": "Bütün şirketler temettü öder mi?",
+  "options": [
+   "Hayır, birçoğu kârını büyümek için tutar",
+   "Evet, yasa hepsini ödemeye zorlar",
+   "Evet, istisnasız her ay öderler",
+   "Sadece zararda olan şirketler öder"
+  ],
+  "explanation": "Bazı şirketler temettü öder, diğerleri büyümek için kârlarını yeniden yatırır. İki seçim de her zaman daha iyi değildir."
+ },
+ "d_income_26": {
+  "q": "Tasarruf hesabı nedir?",
+  "options": [
+   "JSE'de hisse almak için bir hesap",
+   "Her ay geri ödediğin bir borç",
+   "Kripto coinleri güvenle saklamak için kullanılan bir cüzdan",
+   "Paran üzerinden sana faiz ödeyen bir banka hesabı"
+  ],
+  "explanation": "Tasarruf hesabı paranı bir bankada tutar ve genelde çok düşük riskle faiz öder."
+ },
+ "d_income_27": {
+  "q": "Bir yıl boyunca her ay 50 NT biriktiriyorsun. Faizden önce ne kadar biriktirmiş olursun?",
+  "options": [
+   "50 NT",
+   "500 NT",
+   "600 NT",
+   "650 NT"
+  ],
+  "explanation": "50 NT çarpı 12 ay, 600 NT eder."
+ },
+ "d_income_28": {
+  "q": "Bir hissenin temettü hakkı taşımayı bıraktığı gün fiyatına genelde ne olur?",
+  "options": [
+   "Hemen iki katına çıkar",
+   "Tamamen olduğu gibi kalır",
+   "Çoğu zaman yaklaşık temettü kadar düşer",
+   "Hissede işlemler durdurulur"
+  ],
+  "explanation": "Yeni bir alıcı artık o ödemeyi almaz; bu yüzden fiyat genelde kabaca temettünün büyüklüğü kadar düşer."
+ },
+ "d_income_29": {
+  "q": "Diğer her şey eşitken, uzun yıllar içinde hangisi parayı daha hızlı büyütür: yılda %5 mi, yılda %8 mi?",
+  "options": [
+   "Yılda %5",
+   "Aynı büyütürler",
+   "Başladığın güne bağlıdır",
+   "Yılda %8"
+  ],
+  "explanation": "Daha yüksek bir yıllık büyüme oranı daha hızlı bileşik büyür ve fark her yıl açılır."
+ },
+ "d_income_30": {
+  "q": "Bir temettüyü yeniden yatırmak ne anlama gelir?",
+  "options": [
+   "Onu bir süredir istediğin bir şeye harcamak",
+   "Onu şirkete geri vermek",
+   "Onu hesabının dışında bırakmak",
+   "Onunla aynı hisseden daha fazla almak"
+  ],
+  "explanation": "Yeniden yatırmak her temettüyü daha fazla hisseye çevirir; bu hisseler de sonra kendi temettülerini ödeyebilir."
+ },
+ "d_orders_21": {
+  "q": "Bir hisse almak ne anlama gelir?",
+  "options": [
+   "Borsaya borç para vermek",
+   "Bir şirketin bir kısmına sahip olmak için para ödemek",
+   "Sahip olduğun bir şirketin bir kısmını satmak",
+   "Bir şirkete işlem yapmayı bırakması için para ödemek"
+  ],
+  "explanation": "Hisse almak, paranı o şirketteki bir sahiplik dilimiyle takas etmektir."
+ },
+ "d_orders_22": {
+  "q": "Bir hisse satmak ne anlama gelir?",
+  "options": [
+   "Aynı şirketten daha fazla hisse almak",
+   "Hisseyi bir bankaya ödünç vermek",
+   "Hisseyi bedavaya geri vermek",
+   "Sahip olduğun hisseyi parayla takas etmek"
+  ],
+  "explanation": "Satmak, hisseni anlaşılan fiyattan para karşılığında bir alıcıya devreder."
+ },
+ "d_orders_23": {
+  "q": "JSE normalde ne zaman işleme açıktır?",
+  "options": [
+   "Hafta içi gündüz",
+   "Yılın her günü, bütün gece",
+   "Sadece hafta sonları",
+   "Sadece resmi tatillerde"
+  ],
+  "explanation": "JSE pazartesiden cumaya Güney Afrika mesai saatlerinde işlem görür ve hafta sonları ile resmi tatillerde kapalıdır."
+ },
+ "d_orders_24": {
+  "q": "Piyasa kapalıyken bir emir veriyorsun. Ne zaman gerçekleşebilir?",
+  "options": [
+   "Hemen, gece",
+   "Asla, silinir",
+   "Sadece gelecek hafta sonu",
+   "Piyasa yeniden açıldığında"
+  ],
+  "explanation": "İşlem saatleri dışında verilen emirler, işlem görebilmek için piyasanın yeniden açılmasını bekler."
+ },
+ "d_orders_25": {
+  "q": "Limit emri nedir?",
+  "options": [
+   "Kaç hisse olacağını sınırlayan bir emir",
+   "Sadece seçtiğin fiyattan ya da daha iyisinden işlem yapma emri",
+   "Hangi fiyattan olursa olsun hemen gerçekleşmesi gereken bir emir",
+   "Yılda bir kez verebileceğin bir emir"
+  ],
+  "explanation": "Limit emri kabul edeceğin en kötü fiyatı belirler. Sadece piyasa o fiyata ulaşırsa işlem görür."
+ },
+ "d_orders_26": {
+  "q": "Hangi emir türü en hızlı gerçekleşir?",
+  "options": [
+   "Fiyattan uzak bir limit emri",
+   "Piyasa emri",
+   "Tetiklenmemiş bir zarar durdur",
+   "Hafta sonu verilen bir emir"
+  ],
+  "explanation": "Piyasa emri mevcut en iyi fiyattan hemen işlem görür; yani en hızlı gerçekleşen odur."
+ },
+ "d_orders_27": {
+  "q": "10 hissen var ve 4'ünü satmak istiyorsun. Kaç tanen kalır?",
+  "options": [
+   "4 hisse",
+   "6 hisse",
+   "14 hisse",
+   "10 hisse"
+  ],
+  "explanation": "10 hisseden sattığın 4'ü çıkarınca 6 kalır."
+ },
+ "d_orders_28": {
+  "q": "Uygulamanın normal işlemlerinde sahip olmadığın bir hisseyi satabilir misin?",
+  "options": [
+   "Evet, istediğin kadar",
+   "Hayır, sadece tuttuğun hisseleri satabilirsin",
+   "Evet, ama sadece cuma günleri",
+   "Evet, ama sadece hisse fiyatı o sırada düşüyorsa"
+  ],
+  "explanation": "Normal işlemlerde sadece sahip olduğunu satabilirsin. Uygulama pozisyonundan büyük bir satışı reddeder."
+ },
+ "d_orders_29": {
+  "q": "Emir geçmişin nedir?",
+  "options": [
+   "JSE'de işlem gören her hissenin tüm fiyat geçmişi",
+   "JSE'deki şirketlerin listesi",
+   "Yaptığın işlemlerin ve verdiğin emirlerin listesi",
+   "Sahip olduğun bir hisseyle ilgili haberler"
+  ],
+  "explanation": "Geçmişin her alımı ve satımı fiyatı ve ücretiyle gösterir; böylece ne yaptığını kontrol edebilirsin."
+ },
+ "d_orders_30": {
+  "q": "Tam fiyat ne olursa olsun bir hisseyi şimdi almak istiyorsun. Hangi emir uygun?",
+  "options": [
+   "Limit emri",
+   "Piyasa emri",
+   "Zarar durdur emri",
+   "Emre gerek yok"
+  ],
+  "explanation": "Piyasa emri o anki en iyi fiyattan hemen alır; tam fiyattan çok hız önemliyse sana uyar."
+ },
+ "d_orders_31": {
+  "q": "Bir işlemi onaylamadan önce fiyatı ve hisse sayısını neden kontrol etmelisin?",
+  "options": [
+   "Çünkü işlemler her an geri alınabilir",
+   "Çünkü uygulama onu sonra değiştirir",
+   "Kastettiğin şeyin işlemini yaptığından emin olmak için",
+   "Çünkü fiyatlar asla değişmez"
+  ],
+  "explanation": "Kısa bir kontrol, fazladan bir sıfır gibi hataları sana mal olmadan yakalar."
+ },
+ "d_mindset_20": {
+  "q": "Bir hisse almak için iyi bir neden hangisi?",
+  "options": [
+   "İnternette takip ettiğin biri yakında yükseleceğini söyledi",
+   "Şirketi anlıyorsun ve planına uyuyor",
+   "En havalı logo onda",
+   "Arkadaşın dün aldı"
+  ],
+  "explanation": "İyi kararlar heyecan dalgasından ya da başkalarının yaptığından değil, kendi nedenlerinden ve planından gelir."
+ },
+ "d_mindset_21": {
+  "q": "Yatırım yaparken sabır neden faydalıdır?",
+  "options": [
+   "İyi yatırımların büyümesi yıllar sürebilir",
+   "Fiyatlar yılda sadece bir kez hareket eder",
+   "Sabırlı insanlar ücret ödemez",
+   "Uygulama beklemeyi bedava hisseyle ödüllendirir"
+  ],
+  "explanation": "Hisse fiyatları kısa vadede inip çıkar. Bekleyebilen yatırımcılar çoğu zaman yatırımlarına büyümek için zaman tanır."
+ },
+ "d_mindset_22": {
+  "q": "Çok heyecanlısın ve tüm NT'ni şu an tek bir hisseye koymak istiyorsun. Ne yapmalısın?",
+  "options": [
+   "His sönmeden hızlıca harekete geç",
+   "Üstüne eklemek için daha fazla NT borç al",
+   "Harekete geçmeden önce dur ve düşün",
+   "Herkese aynısını yapmasını söyle"
+  ],
+  "explanation": "Güçlü bir heyecan acele etmek için değil, yavaşlamak için bir işarettir. Sakin kafayla verilen kararlar genelde daha iyidir."
+ },
+ "d_mindset_23": {
+  "q": "Yatırımda FOMO nedir?",
+  "options": [
+   "Fırsatı kaçırma korkusu, başkaları giriyor diye acele etmek",
+   "Hemen satış yapan bir emir türü",
+   "Hızlı işlemlerden alınan bir ücret",
+   "Bir şirketin kârını ölçmenin bir yolu"
+  ],
+  "explanation": "FOMO, insanları sırf bir fiyat yükseliyor ve başkaları katılıyor diye almaya iter, çoğu zaman zirveye yakın bir yerde."
+ },
+ "d_mindset_24": {
+  "q": "Bazı kaybeden işlemlerin olması normal mi?",
+  "options": [
+   "Hayır, iyi yatırımcılar asla kaybetmez",
+   "Hayır, kayıplar uygulamada bir şeyin bozuk olduğu anlamına gelir",
+   "Sadece yeni başlayanlar para kaybeder",
+   "Evet, her yatırımcının kaybeden işlemleri olur"
+  ],
+  "explanation": "En iyi yatırımcılar bile bazı işlemlerde kaybeder. Önemli olan kayıpları nasıl yönettiğin ve onlardan nasıl öğrendiğindir."
+ },
+ "d_mindset_25": {
+  "q": "Her işlemi neden yaptığına dair kısa bir not tutmak neden faydalıdır?",
+  "options": [
+   "Çünkü uygulama notu olmayan işlemleri siler",
+   "Çünkü notlar hisseleri yükseltir",
+   "Çünkü yasa bunu şart koşar",
+   "Neyin işe yarayıp neyin yaramadığından öğrenebilmek için"
+  ],
+  "explanation": "Nedenlerini yazmak geriye bakıp hangi fikirlerin işe yaradığını görmeni sağlar; böylece zamanla gelişirsin."
+ },
+ "d_mindset_26": {
+  "q": "Sahip olduğun bir hisse bugün %3 düşüyor. Genelde en mantıklı tepki ne?",
+  "options": [
+   "Paniğe kapılıp sahip olduğun her şeyi satmak",
+   "Borç parayla alabildiğin kadar almak",
+   "Sakin kalmak, küçük günlük düşüşler normaldir",
+   "Yatırımı sonsuza dek bırakmak"
+  ],
+  "explanation": "Fiyatlar her gün hareket eder. Küçük bir düşüş, mantıklı bir planı değiştirmek için nadiren bir nedendir."
+ },
+ "d_mindset_27": {
+  "q": "Sanal parayla pratik yapmak neden faydalıdır?",
+  "options": [
+   "Sanal kârlar uygulamadan gerçek nakit olarak çekilebilir",
+   "Gerçek nakit kaybetmeden hatalarından öğrenebilirsin",
+   "Sanal işlemler her zaman para kazandırır",
+   "Temelleri öğrenmeyi atlamana izin verir"
+  ],
+  "explanation": "Pratik, fikirleri denemeni ve güvenle hata yapmanı sağlar; böylece bir gün gerçekten yatırım yaparsan daha hazırlıklı olursun."
+ },
+ "d_mindset_28": {
+  "q": "Arkadaşın bir coinde büyük kâr etti. Bu, şimdi alırsan senin de edeceğin anlamına mı gelir?",
+  "options": [
+   "Evet, herkes için yükselmeye devam edecek",
+   "Evet, ondan daha fazla alırsan",
+   "Hayır, geçmiş kazançlar gelecektekileri vaat etmez",
+   "Evet, çünkü arkadaşlar şansı paylaşır"
+  ],
+  "explanation": "Büyük bir kazancı duyduğunda fiyat çoktan yükselmiş olabilir. Daha önce olanlar, bundan sonra olacakların bir vaadi değildir."
+ },
+ "d_mindset_29": {
+  "q": "Uzun vadeli bakış açısına sahip olmak ne anlama gelir?",
+  "options": [
+   "Fiyatlara birkaç dakikada bir bakmak",
+   "Herhangi bir kâr oluşur oluşmaz satmak",
+   "Sadece bugün en çok yükselen hisseleri almak",
+   "Bir yatırımın yıllar içinde nasıl gittiğini düşünmek"
+  ],
+  "explanation": "Uzun vadeli bakış, günlük gürültünün ötesine, bir yatırımın uzun yıllar içinde nasıl büyüyebileceğine bakar."
+ },
+ "d_mindset_30": {
+  "q": "Bir şirketin nasıl para kazandığını anlamıyorsun. Mantıklı seçim ne?",
+  "options": [
+   "Popüler olduğu için yine de almak",
+   "Yatırım yapmadan önce daha çok öğrenmek",
+   "Bütün paranı bir anda ona koymak",
+   "Okuduğun ilk yoruma güvenmek"
+  ],
+  "explanation": "Bir işin nasıl para kazandığını açıklayamıyorsan, fiyatının mantıklı olup olmadığına karar vermek zordur."
+ },
+ "d_scams_20": {
+  "q": "Biri şifreni isterse ne yapmalısın, uygulamadan olduğunu söylese bile?",
+  "options": [
+   "Resmi görünüyorsa paylaş",
+   "Sadece e-postayla paylaş",
+   "Adını biliyorsa paylaş",
+   "Asla kimseyle paylaşma"
+  ],
+  "explanation": "Gerçek çalışanların şifrene asla ihtiyacı olmaz. Onu isteyen herkes hesabına girmeye çalışıyordur."
+ },
+ "d_scams_21": {
+  "q": "Güçlü bir şifreyi ne oluşturur?",
+  "options": [
+   "Kendi adın ve doğum tarihin",
+   "Sonuna 1 eklenmiş 'şifre' kelimesi",
+   "Kelime, rakam ve sembollerden uzun bir karışım",
+   "Diğer tüm hesaplarında zaten kullandığın aynı şifre"
+  ],
+  "explanation": "Uzun ve sıra dışı şifreleri tahmin etmek zordur. Her hesap için farklı bir tane kullan."
+ },
+ "d_scams_22": {
+  "q": "Bir teklif paranı bir haftada risksiz ikiye katlamayı vaat ediyor. Büyük ihtimalle ne?",
+  "options": [
+   "Harika bir banka tasarruf fırsatı",
+   "Normal bir borsa getirisi",
+   "Bir devlet tasarruf programı",
+   "Bir dolandırıcılık"
+  ],
+  "explanation": "Hiçbir dürüst yatırım paranı hızla ve risksiz ikiye katlamayı vaat edemez. Bu vaat başlı başına uyarı işaretidir."
+ },
+ "d_scams_23": {
+  "q": "İnternetteki bir yabancı işlem koçun olmak istiyor ve önce para göndermeni istiyor. Ne yapmalısın?",
+  "options": [
+   "Onu denemek için küçük bir miktar gönder",
+   "Hayır de ve onunla konuşmayı bırak",
+   "Nazik görünüyorsa para gönder",
+   "Onun yerine hesap giriş bilgilerini ver"
+  ],
+  "explanation": "Bir yabancının peşin para istemesi klasik bir dolandırıcılıktır. Gerçek öğrenme, yeni tanıştığın birine para ödemekle başlamaz."
+ },
+ "d_scams_24": {
+  "q": "Hesabının kilitlendiğini söyleyen bir bağlantı SMS'le geliyor. En güvenli hamle ne?",
+  "options": [
+   "Bağlantı yerine uygulamayı kendin aç",
+   "Bağlantıya hemen dokun",
+   "Şifrenle yanıt ver",
+   "Bağlantıyı arkadaşlarına ilet"
+  ],
+  "explanation": "Dolandırıcılık mesajları gerçek şirketleri taklit eder. Doğrudan uygulamaya gitmek sahte giriş sayfalarından korur."
+ },
+ "d_scams_25": {
+  "q": "Her sitede aynı şifreyi kullanmak neden akıllıca değil?",
+  "options": [
+   "Tek bir sızıntı tüm hesaplarının kilidini açar",
+   "Web siteleri başka sitelerde kullandığın şifreleri reddeder",
+   "Şifrelerinin süresinin daha hızlı dolmasına yol açar",
+   "Telefonunu yavaşlatır"
+  ],
+  "explanation": "Bir site hacklenirse suçlular aynı şifreyi her yerde dener. Farklı şifreler hasarı tek bir hesapta tutar."
+ },
+ "d_scams_26": {
+  "q": "Biri bir hissenin fırlamak üzere olduğuna dair 'gizli bir tüyo' paylaşıyor ve hemen almanı söylüyor. Ne düşünmelisin?",
+  "options": [
+   "Şüphelen, fiyatı pompalamak için bir oyun olabilir",
+   "Başkaları duymadan hızlıca al",
+   "Daha da fazla almak için borç al",
+   "Tüyoyu tanıdığın herkesle paylaş"
+  ],
+  "explanation": "Gizli tüyolar çoğu zaman bir fiyatı yukarı itmek için kullanılır ki arkalarındaki kişiler satabilsin. Onlara temkinli yaklaş."
+ },
+ "d_scams_27": {
+  "q": "Bir mesaj, kazancının kilidini açmak için bir ücret ödemen gerektiğini söylüyor. Bu ne?",
+  "options": [
+   "Bir dolandırıcılık, gerçek kazançlar ücret istemez",
+   "Önce ödemen gereken normal bir vergi",
+   "Bir bankanın standart ücreti",
+   "Gerçekten kazandığının işareti"
+  ],
+  "explanation": "Bir ödülü almak için ödeme yapman istenmesi yaygın bir dolandırıcılıktır. Gerçek ödüller peşin ödeme gerektirmez."
+ },
+ "d_scams_28": {
+  "q": "Dolandırıldığını düşünüyorsan kiminle konuşmalısın?",
+  "options": [
+   "Güvendiğin bir yetişkinle, ve şikâyet et",
+   "Hiç kimseyle, sır olarak sakla",
+   "Parayı geri istemek için dolandırıcıyla",
+   "Sadece internette tanımadığın insanlarla"
+  ],
+  "explanation": "Güvendiğin bir yetişkine anlatmak ve hızla şikâyet etmek, zararı sınırlamak için en iyi şansı verir."
+ },
+ "d_scams_29": {
+  "q": "Sahte uygulama nedir?",
+  "options": [
+   "Bilgilerini çalmak için gerçeğini taklit eden uygulama",
+   "Hiçbir reklam göstermeyen bir uygulama",
+   "Tam sürümünden önce hâlâ test edilen bir uygulama",
+   "Sadece çevrimdışı çalışan bir uygulama"
+  ],
+  "explanation": "Sahte uygulamalar gerçeklerine benzer ama giriş bilgilerini ya da parayı ele geçirmek için yapılmıştır. Uygulamaları sadece resmi mağazalardan indir."
+ },
+ "d_scams_30": {
+  "q": "Okulun ya da adresin gibi kişisel bilgileri internette paylaşırken neden dikkatli olmalısın?",
+  "options": [
+   "Telefonunun şarjının çabucak bitmesine yol açar",
+   "Paylaşırsan uygulamalar çalışmayı bırakır",
+   "Dolandırıcılar onlarla seni kandırabilir, hedef alabilir",
+   "Alım satım ücretlerini düşürür"
+  ],
+  "explanation": "Bir yabancı senin hakkında ne kadar çok şey bilirse oyunları o kadar inandırıcı olabilir. Kişisel bilgilerini gizli tut."
+ },
+ "d_scams_31": {
+  "q": "Bir web sitesi bankana benziyor ama adresinde bir yazım hatası var. Ne yapmalısın?",
+  "options": [
+   "Paranı kontrol etmek için hemen giriş yap",
+   "Hatayı düzeltmek için bilgilerini gir",
+   "Bankanı uyarmak için bağlantıyı paylaş",
+   "Siteden çık ve gerçek siteye kendin git"
+  ],
+  "explanation": "Yanlış yazılmış bir adres sahte bir sitenin işaretidir. Onu kapat ve gerçek adresi kendin yaz ya da resmi uygulamayı kullan."
+ },
+ "d_basics_32": {
+  "q": "Bir şirketin faaliyet raporu nedir?",
+  "options": [
+   "İşin nasıl gittiğinin yıllık bir dökümü",
+   "Hissedarlarının o yıl yaptığı her işlemin listesi",
+   "Borsanın belirlediği gelecek yılın hisse fiyatı tahmini",
+   "Şirketin her hissedarına gönderdiği bir vergi faturası"
+  ],
+  "explanation": "Borsadaki şirketler her yıl bir faaliyet raporu yayımlar. Raporda satışları, maliyetleri, kârı ve borçları gösterilir, yöneticiler de yılın nasıl geçtiğini açıklar; böylece sahipler işi değerlendirebilir."
+ },
+ "d_basics_33": {
+  "q": "Halka arz (IPO) nedir?",
+  "options": [
+   "Hisseleri zararına sattığında alınan bir ücret",
+   "Büyük bir düşüşten sonra bir hissenin işlemlerini durduran kural",
+   "Bir şirketin hisselerinin halka ilk satışı",
+   "Tüm hissedarların oy verdiği yıllık bir toplantı"
+  ],
+  "explanation": "IPO, İngilizcede initial public offering, yani ilk halka arz demektir. Özel bir şirketin hisselerini ilk kez dışarıdan yatırımcılara sunduğu ve bir borsada listelendiği andır."
+ },
+ "d_basics_34": {
+  "q": "Naspers JSE'de NPN koduyla işlem görüyor. Böyle bir koda ne denir?",
+  "options": [
+   "Hisse senedi belgesi",
+   "Hisse kodu (ticker)",
+   "Temettü numarası",
+   "Piyasa endeksi"
+  ],
+  "explanation": "Hisse kodu, bir hisseyi borsada tanımlayan kısa bir koddur; böylece onu hızla bulabilirsin. Şirketin fiyatı ya da kalitesi hakkında hiçbir şey söylemez."
+ },
+ "d_basics_35": {
+  "q": "Bir hisse haftaya 50 NT'den başlıyor. Pazartesi 10 NT yükseliyor, salı 4 NT düşüyor. Şimdi ne kadar ediyor?",
+  "options": [
+   "54 NT",
+   "60 NT",
+   "46 NT",
+   "56 NT"
+  ],
+  "explanation": "Yükselişi ekle, düşüşü çıkar: 50 + 10 = 60, sonra 60 - 4 = 56 NT."
+ },
+ "d_basics_36": {
+  "q": "İnsanlar mavi çip (blue chip) şirket derken neyi kastediyor?",
+  "options": [
+   "Borsaya ancak bu yıl giren yeni bir şirket",
+   "Uzun bir geçmişi olan büyük, köklü bir şirket",
+   "Hisselerinin tanesi 1 NT'den ucuz olan bir şirket",
+   "Devletin sahibi olduğu ve kendisinin yönettiği bir şirket"
+  ],
+  "explanation": "Mavi çipler, büyük bankalar ya da gıda üreticileri gibi sağlam bir geçmişe sahip, büyük ve uzun soluklu işlerdir. Fiyatları yine de düşebilir; isim bir vaadi değil, büyüklüklerini ve geçmişlerini anlatır."
+ },
+ "d_basics_37": {
+  "q": "Aynı sektördeki hisseler çoğu zaman birlikte hareket eder. Sektör nedir?",
+  "options": [
+   "Aynı iş kolundaki şirketlerden oluşan bir grup",
+   "Borsa binasında işlemlerin yapıldığı bir bölüm",
+   "Bir hissenin en çok işlem gördüğü gün içindeki saat",
+   "Hepsinin fiyatı aşağı yukarı aynı olan bir hisse grubu"
+  ],
+  "explanation": "Bankacılık, madencilik ve perakende sektörlere örnektir. Bir sektördeki şirketler benzer koşullarla karşılaşır; bu yüzden o sektörle ilgili haberler hepsini birden oynatabilir."
+ },
+ "d_basics_38": {
+  "q": "JSE'de hisse fiyatları genelde sent olarak gösterilir. Bir hisse 1,250 sent gösteriyor. Bu rand olarak ne eder?",
+  "options": [
+   "R1,250",
+   "R125",
+   "R12.50",
+   "R1.25"
+  ],
+  "explanation": "Bir randda 100 sent vardır; yani 1,250 sent bölü 100, R12.50 eder."
+ },
+ "d_basics_39": {
+  "q": "Bir aracı kurumun ya da işlem uygulamasının asıl işi nedir?",
+  "options": [
+   "Bu yıl hangi hisselere sahip olman gerektiğine karar vermek",
+   "Her hissenin işlem göreceği fiyatı belirlemek",
+   "Her işlemin kârla bitmesini sağlamak",
+   "Alış ve satış emirlerini piyasaya iletmek"
+  ],
+  "explanation": "Aracı kurum seni piyasaya bağlar ve emirlerini yerine getirir. Seçimler senindir, fiyatlar alıcılardan ve satıcılardan gelir ve hiçbir aracı kurum kâr vaat edemez."
+ },
+ "d_basics_40": {
+  "q": "Bir şirketin %1'ine sahipsin. Şirketin toplam değeri 200 milyon NT'den 220 milyon NT'ye çıkıyor. Payın şimdi ne kadar ediyor?",
+  "options": [
+   "2 milyon NT",
+   "2.2 milyon NT",
+   "2.02 milyon NT",
+   "20 milyon NT"
+  ],
+  "explanation": "Payın, şirketin tamamının %1'idir. 220 milyon NT'nin %1'i 2.2 milyon NT'dir; önceki 2 milyon NT'den yukarıda."
+ },
+ "d_basics_41": {
+  "q": "Bir hissenin 52 haftalık en yükseği nedir?",
+  "options": [
+   "Borsanın ulaşmasına izin vereceği en yüksek fiyat",
+   "Temettü ödeyebilmesi için ulaşması gereken fiyat",
+   "Geçen yıl boyunca ulaştığı en yüksek fiyat",
+   "Uzmanların gelecek yıl için beklediği en yüksek fiyat"
+  ],
+  "explanation": "Bir yılda 52 hafta vardır; yani 52 haftalık en yüksek, son on iki ayın zirve fiyatıdır. Bu bir sınır ya da hedef değil, geçmişe dair bir gerçektir."
+ },
+ "d_basics_42": {
+  "q": "Bir şirketin kârı nedir?",
+  "options": [
+   "Satışlarından gelen paranın tamamı",
+   "Borsadaki tüm hisselerinin toplam değeri",
+   "Yeni hisse satarak topladığı nakit",
+   "Maliyetlerini ödedikten sonra satışlarından kalan"
+  ],
+  "explanation": "Hasılat da denen satışlar, gelen her şeydir. Kâr, maaşlar, kira, malzemeler, faiz ve vergi ödendikten sonra kalandır. Bir şirketin satışları büyük olup yine de zarar etmesi mümkündür."
+ },
+ "d_charts_32": {
+  "q": "Bir hisse bir hafta önce 40 NT'ydi, şimdi 38 NT. Bir haftalık grafiği neyi gösterir?",
+  "options": [
+   "2 NT'lik düşüş, yani %5",
+   "2 NT'lik yükseliş, yani %5",
+   "2 NT'lik düşüş, yani %2",
+   "5 NT'lik düşüş, yani %2"
+  ],
+  "explanation": "Fiyat 40 NT'den 38 NT'ye indi, yani 2 NT düştü. Başlangıç fiyatının yüzdesi olarak 2 bölü 40, %5 eder."
+ },
+ "d_charts_33": {
+  "q": "Grafikteki bir mumun gövdesi var ama hiç fitili yok. Bu sana ne söyler?",
+  "options": [
+   "O dönem boyunca hissede hiç kimse işlem yapmadı",
+   "Dönemin en yüksek ve en düşük fiyatında açılıp kapandı",
+   "Fiyat o dönem boyunca hiç kıpırdamadı",
+   "Grafikte o döneme ait veriler eksik"
+  ],
+  "explanation": "Fitiller, açılış ve kapanışın ötesinde ulaşılan fiyatları gösterir. Fitil yoksa açılış ve kapanış uç noktalardır: fiyat hiçbir zaman onların ötesine geçmemiştir."
+ },
+ "d_charts_34": {
+  "q": "Bir uygulama bir hisseyi bugün +%3.2 gösteriyor. Bu değişim genelde neye göre ölçülür?",
+  "options": [
+   "Dünkü kapanış fiyatına",
+   "Senin ona ödediğin fiyata",
+   "Tüm zamanların en yüksek fiyatına",
+   "Bu yılki ortalama fiyatına"
+  ],
+  "explanation": "Günlük değişim son fiyatı bir önceki günün kapanışıyla karşılaştırır. Senin kendi kazancın ya da kaybın ise ödediğin fiyata göre ölçülür ve o farklı bir rakamdır."
+ },
+ "d_charts_35": {
+  "q": "Pozisyonun -%8 gösteriyor, ama aynı hisse bugün +%2 gösteriyor. İkisi birden nasıl doğru olabilir?",
+  "options": [
+   "Uygulama iki rakamdan birinde hata yapmış olmalı",
+   "Pozisyonun bugün %8 kaybetti, hissenin kendisi ise %2 yükseldi",
+   "Bir pozisyon her zaman hissenin gerçek fiyatının birkaç gün gerisindedir",
+   "Biri senin alış fiyatına, öbürü düne göre"
+  ],
+  "explanation": "Pozisyonundaki -%8, bugünkü fiyatı ödediğin fiyatla karşılaştırır. +%2 ise bugünkü fiyatı dünkü kapanışla karşılaştırır. Bir hisse gün içinde artıda olup yine de alış fiyatının altında olabilir."
+ },
+ "d_charts_36": {
+  "q": "Sürekli daha alçak zirveler ve daha alçak dipler yapan bir grafiğe yatırımcılar ne der?",
+  "options": [
+   "Yükseliş trendi",
+   "Kırılım",
+   "Düşüş trendi",
+   "Yatay bant"
+  ],
+  "explanation": "Düşüş trendinde her sekme bir öncekinden daha aşağıda durur ve her dip de daha aşağı iner. Bu geçmişi anlatır, bir sonraki hareketi vaat etmez."
+ },
+ "d_charts_37": {
+  "q": "Bir hisse aylardır 50 NT'nin altında takılı kaldı. Sonunda yüksek hacimle 53 NT'den kapanıyor. Yatırımcılar bu harekete ne der?",
+  "options": [
+   "Hisse bölünmesi",
+   "Temettü",
+   "Aşağı boşluk",
+   "Kırılım"
+  ],
+  "explanation": "Kırılım, fiyatın geçmeyi sürekli başaramadığı bir seviyeyi aşan harekettir. Yüksek hacim çok kişinin işlem yaptığını gösterir, ama kırılımlar yine de başarısız olup geri düşebilir."
+ },
+ "d_charts_38": {
+  "q": "Logaritmik ölçekli bir grafikte 10 NT'den 20 NT'ye bir yükseliş, 100 NT'den 200 NT'ye bir yükselişle aynı yükseklikte görünüyor. Neden?",
+  "options": [
+   "Grafik yanlış çizilmiş",
+   "İkisi de 10 NT'lik yükseliş",
+   "İkisi de %100'lük yükseliş",
+   "Logaritmik grafikler büyük fiyatları yok sayar"
+  ],
+  "explanation": "Logaritmik ölçek fiyatları NT'ye göre değil, yüzdeye göre aralar. Bu hareketlerin her biri fiyatı ikiye katladı, yani her biri aynı yüksekliği alır."
+ },
+ "d_charts_39": {
+  "q": "200 günlük hareketli ortalama, 20 günlük olanın yanında genelde nasıl görünür?",
+  "options": [
+   "Daha zıplak, her harekete tepki verir",
+   "Daha yumuşak, uzun vadeli trendi gösterir",
+   "20 günlükle tamamen aynı çizgi",
+   "Her zaman hissenin fiyatının üstünde"
+  ],
+  "explanation": "200 günlük fiyatların ortalamasını almak kısa dalgaları düzleştirir; yani çizgi yavaş hareket eder ve daha büyük trendi gösterir. 20 günlük ortalama son hareketleri daha yakından takip eder."
+ },
+ "d_charts_40": {
+  "q": "Bir hisse ocakta 120 NT'ye ulaştı ve şimdi 90 NT. Yüzde olarak o zirvenin ne kadar altında?",
+  "options": [
+   "%25",
+   "%30",
+   "%33",
+   "%75"
+  ],
+  "explanation": "120 NT'den 30 NT düştü. 30 bölü 120, 0.25 eder; yani zirvenin %25 altında."
+ },
+ "d_charts_41": {
+  "q": "İki hisse aynı grafikte, aynı başlangıç tarihinden itibaren yüzde değişim olarak çiziliyor. Bu neden faydalı?",
+  "options": [
+   "Hangi şirketin toplam değerinin daha büyük olduğunu gösterir",
+   "Fiyatları ne olursa olsun hareketlerini adil biçimde karşılaştırır",
+   "Bundan sonra hangi hissenin daha çok yükseleceğini gösterir",
+   "Fiyatlarını toplayıp tek bir çizgi yapar"
+  ],
+  "explanation": "1,000 NT'lik bir hisse ile 10 NT'lik bir hisse NT olarak iyi karşılaştırılamaz. İkisini de aynı günden itibaren yüzde değişim olarak göstermek onları eşit şartlara koyar."
+ },
+ "d_charts_42": {
+  "q": "Doji mumu neye benzer?",
+  "options": [
+   "İki ucundan da fitil çıkmayan çok uzun bir gövde",
+   "Bu mumla bir öncekinin arasında bir boşluk",
+   "Çok ince bir gövde, çünkü açılış ve kapanış neredeyse eşit",
+   "Yarısı yeşil, yarısı kırmızı renkli bir mum"
+  ],
+  "explanation": "Doji, bir hisse açıldığı fiyata yakın bir yerden kapandığında oluşur. Gövde sadece bir çizgidir, çoğu zaman fitillidir ve alıcılarla satıcıların dönemi kabaca berabere bitirdiğini gösterir."
+ },
+ "d_costs_31": {
+  "q": "Bir fonun toplam gider oranı (TER) nedir?",
+  "options": [
+   "Fondaki paranın yüzdesi olarak yıllık maliyeti",
+   "Yalnızca bir kez, katıldığın gün ödediğin ücret",
+   "Kârından temettü olarak dağıttığı pay",
+   "Her yıl sattığı hisselerinin yüzdesi"
+  ],
+  "explanation": "TER, bir fonun yıllık ücretlerini tek bir yüzdede toplar. %0.5'lik bir TER, fon yükselse de düşse de yatırılan her 1,000 NT'den yılda yaklaşık 5 NT alır."
+ },
+ "d_costs_32": {
+  "q": "Bir işlem, fiyatın lehine hareket etmesinden 2 NT kazandırıyor ama alış ve satış ücretleri toplam 3 NT tutuyor. Sonucun ne?",
+  "options": [
+   "1 NT kâr",
+   "5 NT kâr",
+   "2 NT kâr",
+   "1 NT zarar"
+  ],
+  "explanation": "Maliyetleri kazançtan çıkar: 2 NT eksi 3 NT, -1 NT bırakır. Kazandıran bir fiyat hareketi bile ücretlerden sonra zararla bitebilir."
+ },
+ "d_costs_33": {
+  "q": "Neredeyse kimsenin işlem yapmadığı coinlerin ya da hisselerin makası neden çoğu zaman geniştir?",
+  "options": [
+   "Borsalar nadir hisselerden bilerek fazla ücret alır",
+   "Arkalarındaki şirket para toplamak için geniş makas belirler",
+   "Makaslar her zaman en ucuz coin ve hisselerde en geniştir",
+   "Az alıcı ve satıcı olunca fiyatları birbirinden daha uzak durur"
+  ],
+  "explanation": "Makas, sunulan en iyi alış ve satış fiyatları arasındaki farktır. Az kişi işlem yaptığında o farkı daraltacak rekabet azdır; yani onu geçerken daha çok kaybedersin."
+ },
+ "d_costs_34": {
+  "q": "Bir uygulama işlem başına %0.25 alıyor ve en düşük ücreti 2 NT. 400 NT'lik bir işlemde ücret ne?",
+  "options": [
+   "1 NT",
+   "0.25 NT",
+   "2 NT",
+   "3 NT"
+  ],
+  "explanation": "400 NT'nin %0.25'i sadece 1 NT'dir, bu da en düşük ücretin altında kalır; yani uygulama en düşük ücreti olan 2 NT'yi alır. En düşük ücretler en çok küçük işlemleri vurur."
+ },
+ "d_costs_35": {
+  "q": "Bir hesap sırf açık tutmak için ayda 10 NT alıyor. İçinde 200 NT'n var. Bu neden bir sorun?",
+  "options": [
+   "Yılda 120 NT alır, bu da paranın %60'ı",
+   "Sadece çok işlem de yaparsan önemlidir",
+   "Onu sen değil, tuttuğun hisseler öder",
+   "Küçük, çünkü 10 NT hesabın sadece %5'i"
+  ],
+  "explanation": "10 NT çarpı 12 ay, yılda 120 NT eder. 200 NT'lik bir hesapta bu %60'tır; yani fiyatlar hiç kıpırdamasa bile ücret paranın çoğunu yerdi."
+ },
+ "d_costs_36": {
+  "q": "A Fonu %7 kazandırdı ve yılda %1 alıyor. B Fonu %6.5 kazandırdı ve yılda %0.2 alıyor. Hangisi yatırımcılarına daha fazla bıraktı?",
+  "options": [
+   "A Fonu, %6.5'e karşı %7",
+   "B Fonu, %6'ya karşı %6.3",
+   "A Fonu, %5.3'e karşı %6",
+   "İkisi de tamamen aynı bıraktı"
+  ],
+  "explanation": "Her ücreti getiriden çıkar: A için %7 - %1 = %6, B için %6.5 - %0.2 = %6.3. Görünen getirisi daha düşük olan fon, yatırımcılarına daha fazlasını bıraktı."
+ },
+ "d_costs_37": {
+  "q": "Bazı ülkeler hisse işlemlerinden küçük bir vergi alır, örneğin Birleşik Krallık'taki damga vergisi (stamp duty). Birleşik Krallık'ta damga vergisi ne zaman alınır?",
+  "options": [
+   "Sadece kârla sattığında",
+   "Onları tuttuğun her ay",
+   "Sadece aldığın temettülerden",
+   "Hisse aldığında"
+  ],
+  "explanation": "Birleşik Krallık'ta hisselerdeki damga vergisi alımlardan, alınan değerin %0.5'i oranında alınır. Bir ücret gibi, hissenin karşılamak için yükselmesi gereken bir maliyettir."
+ },
+ "d_costs_38": {
+  "q": "Bazı yatırımcılar ücretlere neden işlemdeki tek kesin kayıp der?",
+  "options": [
+   "İşlem kârla biterse ücretler iade edilir",
+   "Fiyat bundan sonra ne yaparsa yapsın onları ödersin",
+   "Ücretler sadece bir işlem zararla bittiğinde uygulanır",
+   "Borsa onları sadece düşen hisselerde alıkoyar"
+  ],
+  "explanation": "Fiyat hareketleri belirsizdir ama ücret kazansan da kaybetsen de her işlemde alınır. Maliyetleri düşürmenin, getirinin daha fazlasını tutmanın az sayıdaki kesin yolundan biri olmasının nedeni budur."
+ },
+ "d_costs_39": {
+  "q": "A Fonu yılda %0.5, B Fonu yılda %0.1 alıyor. 2,000 NT üzerinden A Fonu her yıl ne kadar daha pahalı?",
+  "options": [
+   "8 NT",
+   "4 NT",
+   "10 NT",
+   "0.4 NT"
+  ],
+  "explanation": "A Fonu 2,000 NT'nin %0.5'ini, yani 10 NT alır. B Fonu %0.1'ini, yani 2 NT alır. Fark yılda 10 - 2 = 8 NT'dir."
+ },
+ "d_costs_40": {
+  "q": "Hareketsizlik ücreti nedir?",
+  "options": [
+   "Piyasa açılmadan önceki sakin saatlerde işlem yapmanın ücreti",
+   "Gün boyunca fiyatı kıpırdamayan her hisse için alınan ücret",
+   "Bir süre işlem yapmazsan bazı platformların aldığı ücret",
+   "Yılda sadece bir iki kez işlem yapanlara ödenen iade"
+  ],
+  "explanation": "Bazı aracı kurumlar, bir hesap aylarca kullanılmadan durduğunda ücret alır. Ücret listesini okumaya değer, çünkü sessiz bir hesap bile küçülebilir."
+ },
+ "d_costs_41": {
+  "q": "10 işlem yapıyorsun. Her biri 0.5 NT ücrete mal oluyor ve makasa yaklaşık 0.3 NT kaybettiriyor. Toplamda kaça mal olurlar?",
+  "options": [
+   "5 NT",
+   "3 NT",
+   "0.8 NT",
+   "8 NT"
+  ],
+  "explanation": "Her işlem 0.5 + 0.3 = 0.8 NT'ye mal olur. On işlem 10 çarpı 0.8, yani 8 NT'ye mal olur."
+ },
+ "d_crypto_32": {
+  "q": "Kripto borsası nedir?",
+  "options": [
+   "Coinlerinin değerini garanti eden bir banka",
+   "İnsanların coin alıp sattığı bir platform",
+   "Yoktan yeni coinler yaratan bir bilgisayar",
+   "Coinlerin fiyatını belirleyen bir devlet dairesi"
+  ],
+  "explanation": "Kripto borsası, tıpkı bir hisse borsasının hisseler için yaptığı gibi, coin alıcılarını ve satıcılarını eşleştirir. Fiyatları garanti etmez ve bazı borsalar batmıştır."
+ },
+ "d_crypto_33": {
+  "q": "Koduna göre toplamda kabaca kaç bitcoin var olacak?",
+  "options": [
+   "Yaklaşık 1 milyon",
+   "Yaklaşık 100 milyon",
+   "Yaklaşık 21 milyon",
+   "Sınırı yok"
+  ],
+  "explanation": "Bitcoin'in kuralları arzı 21 milyonun biraz altında coinle sınırlar ve bu coinler zamanla yavaş yavaş çıkarılır. Sınır tek başına fiyatı belirlemez; talep belirler."
+ },
+ "d_crypto_34": {
+  "q": "Altcoin nedir?",
+  "options": [
+   "Bitcoin dışındaki herhangi bir coin",
+   "Sadece çevrimdışı çalışan bir coin",
+   "Bir merkez bankasının çıkardığı coin",
+   "Asla değer kaybedemeyen bir coin"
+  ],
+  "explanation": "Altcoin, alternatif coin'in kısaltmasıdır. Ether ve binlerce küçük coin altcoindir; küçük olanların birçoğu çok risklidir."
+ },
+ "d_crypto_35": {
+  "q": "Bir coin 2 NT'den 0.50 NT'ye düşüyor. Yüzde kaç düştü?",
+  "options": [
+   "%25",
+   "%50",
+   "%75",
+   "%150"
+  ],
+  "explanation": "2 NT'lik fiyatının 1.50 NT'sini kaybetti. 1.50 bölü 2, 0.75 eder; yani %75 düştü."
+ },
+ "d_crypto_36": {
+  "q": "Sıcak cüzdan ile soğuk cüzdan arasındaki asıl fark nedir?",
+  "options": [
+   "Sıcak cüzdan sadece Bitcoin tutar, soğuk olan her coini",
+   "Sıcak cüzdan bedavadır, soğuk cüzdan yıllık ücret alır",
+   "Sıcak cüzdan faiz kazandırır, soğuk cüzdan kazandırmaz",
+   "Sıcak cüzdan çevrimiçidir, soğuk cüzdan çevrimdışı tutulur"
+  ],
+  "explanation": "Sıcak cüzdan internete bağlıdır; harcamak için kullanışlıdır ama saldırıya daha açıktır. Soğuk cüzdan anahtarları çevrimdışı tutar, bu da kullanmadığın coinler için daha güvenlidir."
+ },
+ "d_crypto_37": {
+  "q": "Meme coin nedir?",
+  "options": [
+   "Bir şaka ya da internet akımı etrafında kurulan coin",
+   "Bir kasada tutulan altınla desteklenen coin",
+   "Bir ülkenin merkez bankasının çıkardığı coin",
+   "Sahiplerine sabit faiz ödeyen coin"
+  ],
+  "explanation": "Meme coinlerin genelde arkalarındaki şakanın ötesinde çok az kullanımı vardır ya da hiç yoktur; bu yüzden fiyatları heyecan dalgasına bağlıdır. Hızla yükselip daha da hızlı düşebilirler."
+ },
+ "d_crypto_38": {
+  "q": "Tuttuğun bir coin bir borsadan çıkarılıyor (delist). Bu ne anlama gelir?",
+  "options": [
+   "Coin onu tutan her cüzdandan silinir",
+   "O borsada artık onunla işlem yapılamaz",
+   "Coinin blok zinciri kalıcı olarak kapatıldı",
+   "Fiyatı her borsada sıfıra sabitlenir"
+  ],
+  "explanation": "Borsadan çıkarılmak, bir coini tek bir borsanın piyasasından kaldırır. Coin hâlâ var olabilir ve başka yerlerde işlem görebilir, ama satması çoğu zaman zorlaşır ve fiyatı düşebilir."
+ },
+ "d_crypto_39": {
+  "q": "Kripto argosunda HODL ne anlama gelir?",
+  "options": [
+   "Bir coini çıktığı anda almak",
+   "Bir coini başka bir cüzdana göndermek",
+   "Bir coini daha küçük parçalara bölmek",
+   "Bir coini satmak yerine tutmak"
+  ],
+  "explanation": "HODL, internetteki bir paylaşımda İngilizce hold (tutmak) kelimesinin yazım hatası olarak başladı ve iniş çıkışlara rağmen coinleri elde tutmanın argo adı oldu. Tutmak bir seçimdir, kâr garantisi değildir."
+ },
+ "d_crypto_40": {
+  "q": "Bir coin 50,000 NT. Bir coinin 0.01'ini alıyorsun. Ücretlerden önce ne kadar ödersin?",
+  "options": [
+   "500 NT",
+   "5,000 NT",
+   "50 NT",
+   "5 NT"
+  ],
+  "explanation": "Coinler parça parça alınabilir. 0.01 çarpı 50,000 NT, 500 NT eder."
+ },
+ "d_crypto_41": {
+  "q": "Bitcoin'in en küçük birimine ne denir?",
+  "options": [
+   "Bir wei",
+   "Bir sent",
+   "Bir satoshi",
+   "Bir blok"
+  ],
+  "explanation": "Bir satoshi, bir bitcoinin yüz milyonda biridir ve adını Bitcoin'in yaratıcısı Satoshi Nakamoto'dan alır. Wei, Bitcoin'in değil, Ether'in en küçük birimidir."
+ },
+ "d_crypto_42": {
+  "q": "Kripto airdrop nedir?",
+  "options": [
+   "Coinleri bir cüzdandan diğerine taşımak için ödenen ücret",
+   "Çoğu zaman bir coini tanıtmak için birçok cüzdana gönderilen bedava token'lar",
+   "Her coinin fiyatında aynı anda yaşanan ani bir çöküş",
+   "Coinleri kâğıt bir kartta çevrimdışı saklamanın bir yolu"
+  ],
+  "explanation": "Projeler bazen duyurmak için bedava token dağıtır. Dikkatli ol: sahte airdroplar, insanları cüzdanlarını dolandırıcı bir siteye bağlamaya ikna etmek için yaygın bir oyundur."
+ },
+ "d_income_31": {
+  "q": "Enflasyon nedir?",
+  "options": [
+   "Fiyatların zamanla genel olarak artması",
+   "Tek bir hissenin fiyatındaki artış",
+   "Bir bankanın birikimlere ödediği faiz",
+   "Dükkân alışverişlerinden alınan bir vergi"
+  ],
+  "explanation": "Enflasyon, aynı paranın her yıl biraz daha az şey alması demektir. Fiyatlar yılda %5 artarsa, şimdi 100 NT tutan bir şey bir yıl sonra yaklaşık 105 NT tutar."
+ },
+ "d_income_32": {
+  "q": "Bankada vadeli mevduat nedir?",
+  "options": [
+   "İstediğin an para çekebileceğin bir hesap",
+   "Bankanın paranı tutmak için her ay aldığı ücret",
+   "Bankanın sana piyasada hisse alman için verdiği borç",
+   "Belirli bir süre belirli bir faiz oranıyla bağlanan para"
+  ],
+  "explanation": "Vadeli mevduatta parayı örneğin bir yıl bırakmayı kabul edersin ve karşılığında bilinen bir oran alırsın. Erken çekmek sana faizin bir kısmına mal olabilir."
+ },
+ "d_income_33": {
+  "q": "Bir hisse bir yılda 50 NT'den 54 NT'ye çıkıyor ve ayrıca 1 NT temettü ödüyor. Toplam getirin ne?",
+  "options": [
+   "%8",
+   "%2",
+   "%10",
+   "%5"
+  ],
+  "explanation": "Toplam getiri hem fiyat kazancını hem geliri sayar. 4 NT fiyat kazancı artı 1 NT temettü 5 NT eder ve 5 bölü 50, %10'dur."
+ },
+ "d_income_34": {
+  "q": "Bir tahvilin düzenli faiz ödemesine çoğu zaman ne denir?",
+  "options": [
+   "Temettü",
+   "Kupon",
+   "Prim",
+   "Makas"
+  ],
+  "explanation": "Eski kâğıt tahvillerde, her ödemeyi almak için kesip teslim ettiğin kuponlar vardı ve isim öyle kaldı. Temettüler tahvillere değil, hisselere ödenir."
+ },
+ "d_income_35": {
+  "q": "Faiz oranları yükseldiğinde mevcut tahvillerin fiyatına genelde ne olur?",
+  "options": [
+   "Genelde yükselir",
+   "Her zaman aynı kalır",
+   "Hemen ikiye katlanır",
+   "Genelde düşer"
+  ],
+  "explanation": "Yeni tahviller artık daha fazla öder; bu yüzden faizi daha düşük olan eski tahviller daha az çekicidir. Fiyatları, getirileri yeni oranlara kabaca eşitlenene kadar düşer."
+ },
+ "d_income_36": {
+  "q": "Bir şirket yılda iki kez hisse başına 1.50 NT temettü ödüyor. 40 hissen var. Bir yılda ne kadar alırsın?",
+  "options": [
+   "60 NT",
+   "120 NT",
+   "80 NT",
+   "150 NT"
+  ],
+  "explanation": "Her ödeme 1.50 NT çarpı 40 hisse, yani 60 NT'dir. Yılda iki ödeme 120 NT eder."
+ },
+ "d_income_37": {
+  "q": "Pasif gelir ne demektir?",
+  "options": [
+   "Okuldan sonra yarı zamanlı bir işten kazandığın para",
+   "Kimse kullanmadığı için değer kaybeden para",
+   "Faiz gibi, günlük çalışma olmadan gelen para",
+   "Bir şirketin sana borçlu olduğu ama henüz ödemediği para"
+  ],
+  "explanation": "Faiz, temettü ve kira pasif gelire örnektir. Genelde önce para ya da emek koymayı gerektirir ve nadiren risksizdir."
+ },
+ "d_income_38": {
+  "q": "Özel temettü nedir?",
+  "options": [
+   "Olağan ödemelerin üstüne tek seferlik ek bir ödeme",
+   "Sadece şirket yöneticilerine ödenen temettü",
+   "Her yıl büyümesi vaat edilen temettü",
+   "Hissedarların şirkete yaptığı bir ödeme"
+  ],
+  "explanation": "Örneğin işinin bir kısmını sattıktan sonra fazla nakdi olan bir şirket, tek seferlik özel bir temettü ödeyebilir. Hissedarlar bunun tekrarlanmasını beklememelidir."
+ },
+ "d_income_39": {
+  "q": "Bir şirketin dağıtım oranı %40. Bu ne anlama gelir?",
+  "options": [
+   "Hisse fiyatı bu yıl %40 yükseldi",
+   "Kârının %40'ını temettü olarak dağıtıyor",
+   "Kârın %40'ını tutuyor ve kalanını dağıtıyor",
+   "Hissedarlarının %40'ı temettü alıyor"
+  ],
+  "explanation": "Dağıtım oranı, kârın hissedarlara temettü olarak verilen payıdır. %40'ta şirket kalan %60'ı işi yürütmek ve büyütmek için tutar."
+ },
+ "d_income_40": {
+  "q": "Repo oranıyla Güney Afrika Merkez Bankası gibi merkez bankaları önemli bir faiz oranı belirler. Bu oran esas olarak ne için kullanılır?",
+  "options": [
+   "Borsadaki her hissenin fiyatını belirlemek için",
+   "Her şirketin ne kadar temettü ödeyeceğine karar vermek için",
+   "Borçlanma maliyetlerini yönlendirip enflasyonu kontrol altında tutmak için",
+   "Kripto borsalarındaki her coinin değerini sabitlemek için"
+  ],
+  "explanation": "Oranı yükseltmek borçlanmayı pahalılaştırır; bu da harcamaları soğutup fiyat artışlarını yavaşlatma eğilimindedir. İndirmek tersini yapar. Kredileri, birikimleri ve piyasaları etkiler ama hiçbir hisse fiyatını belirlemez."
+ },
+ "d_income_41": {
+  "q": "Yılda %20 faizle 1,000 NT borç alıyorsun ve hiçbir şey geri ödemiyorsun. Bir yıl sonra ne kadar faiz borcun olur?",
+  "options": [
+   "200 NT",
+   "20 NT",
+   "120 NT",
+   "1,200 NT"
+  ],
+  "explanation": "1,000 NT'nin %20'si 200 NT'dir. Borç aldığında faiz senin aleyhine çalışır; pahalı borcun hızla büyüyebilmesinin nedeni budur."
+ },
+ "d_mindset_31": {
+  "q": "Yatırımda çıpalama nedir?",
+  "options": [
+   "Bir hissenin fiyatı her düştüğünde ondan daha fazla almak",
+   "Aynı hisseleri uzun yıllar tutmak",
+   "Ünlü bir yatırımcının işlemlerini kopyalamak",
+   "Ödediğin fiyat gibi tek bir rakama takılıp kalmak"
+  ],
+  "explanation": "Çıpalama, alış fiyatın ya da eski bir zirve gibi tek bir rakamın aklına takılıp seçimini yönlendirmesidir. Piyasa ne ödediğini bilmez de umursamaz da."
+ },
+ "d_mindset_32": {
+  "q": "Yatırım yapmadan önce neden örneğin gelecek yıla kadar bir dizüstü bilgisayar için 2,000 NT biriktirmek gibi bir hedef koymalısın?",
+  "options": [
+   "Piyasanın zamanında yükseleceğini garanti eder",
+   "Pozisyonlarını hiç kontrol etmen gerekmez demektir",
+   "İşlemlerinde hiç ücret ödememeni sağlar",
+   "Ne kadar risk ve sürenin uygun olduğunu seçmene yardım eder"
+  ],
+  "explanation": "Yakında gereken para, yanlış anda düşebilecek bir şeyde durmamalıdır. Net bir hedef ve tarih, o para için mantıklı yatırımlar seçmene yardım eder."
+ },
+ "d_mindset_33": {
+  "q": "Bir manşet piyasaların çöktüğünü haykırıyor. Kontrol ediyorsun ve endeks bugün %1.5 aşağıda. Sakin bir yorum ne olur?",
+  "options": [
+   "%1.5'lik düşüş, uzun bir çöküşün kesinlikle başladığı anlamına gelir",
+   "%1.5'lik düşüş oldukça normal büyüklükte bir günlük harekettir",
+   "Daha fazla düşmeden her şeyi satmalısın",
+   "Manşetler büyüklük konusunda her zaman tam doğrudur"
+  ],
+  "explanation": "Piyasalar çoğu zaman bir günde %1 ya da %2 hareket eder. Dramatik manşetler dikkat çeker; gerçek rakamları kontrol etmek gürültüye değil gerçeklere tepki vermene yardım eder."
+ },
+ "d_mindset_34": {
+  "q": "Sonuçlarını neden bir arkadaşının en iyi işlemiyle değil de bir endeksle karşılaştırmalısın?",
+  "options": [
+   "Bir endeks her zaman her yatırımcıyı yener",
+   "Bir arkadaşın işlemleri asla gerçek ya da dürüst değildir",
+   "Bir endeks, basit bir hisse dağılımının ne yaptığını gösterir",
+   "Endeksler herhangi bir işlem yılında hep yükselir"
+  ],
+  "explanation": "Endeks adil bir ölçüttür: aynı süre boyunca geniş bir dağılımı basitçe tutarak ne kazanabileceğini gösterir. Tek bir şanslı işlem adil bir karşılaştırma değildir."
+ },
+ "d_mindset_35": {
+  "q": "'Piyasada geçen zaman, piyasayı zamanlamaktan iyidir' sözü ne anlama gelir?",
+  "options": [
+   "Yıllarca yatırımda kalmak kusursuz günü bulmaktan daha önemlidir",
+   "Her gün sadece tam belirli bir saatte işlem yapmalısın",
+   "Piyasalar çoğu insanın sandığından daha uzun süre açıktır",
+   "Hızlı satmak yıllarca tutmaktan her zaman daha iyidir"
+  ],
+  "explanation": "Kimse almak ve satmak için en iyi günleri güvenilir biçimde seçemez. İnişlerde ve çıkışlarda içeride kalan yatırımcılar, girip çıkanlardan genelde daha iyi sonuç alır."
+ },
+ "d_mindset_36": {
+  "q": "Gerçekten anlamadığın bir işlemden kâr ettin. Çıkarılacak en iyi ders ne?",
+  "options": [
+   "Kazananları seçmekte açıkça yeteneğin var",
+   "İyi bir sonuç kararın iyi olduğunu kanıtlamaz",
+   "Aynı şeyi yine, ama daha büyük yapmalısın",
+   "Bir işlemi anlamaya aslında hiç gerek yoktur"
+  ],
+  "explanation": "Şans kötü bir seçimin iyi sonuçlanmasını sağlayabilir, kötü şans da iyi bir seçimi bozabilir. Kararları sadece nasıl bittiklerine göre değil, arkalarındaki nedenlere göre değerlendir."
+ },
+ "d_mindset_37": {
+  "q": "Bugünün en çok hareket edenler listesinin tepesindeki hisselerin peşinden koşmak neden riskli olabilir?",
+  "options": [
+   "O listedeki hisselerin yarın işlem görmesi yasaktır",
+   "Hareket edenler listesi sadece düşen hisseleri gösterir",
+   "Büyük sıçramalar büyük risklerle gelebilir ve tersine dönebilir",
+   "Uygulama o hisseleri sana para kaybettirmek için seçer"
+  ],
+  "explanation": "Bugün %20 fırlayan bir hisse zaten hareket etmiştir, çoğu zaman haber ya da heyecan dalgasıyla. Çok hızlı yükselen fiyatlar aynı hızla düşebilir; yani büyük bir hareket acele etmek için değil, daha yakından bakmak için bir nedendir."
+ },
+ "d_mindset_38": {
+  "q": "Her işlemi kazanmayı hedeflemek yerine haftada bir yeni fikir öğrenmeyi hedef koyuyorsun. Bu neden iyi bir hedef?",
+  "options": [
+   "Öğrenme hedefleri her işlemi kazandırır",
+   "Kazanan işlemler hiç önemli değildir",
+   "Piyasa daha çok okuyanları ödüllendirir",
+   "Piyasayı değil, öğrenmeni sen kontrol edersin"
+  ],
+  "explanation": "Fiyatların bundan sonra ne yapacağını kimse kontrol edemez. Kendi alışkanlıkların ve öğrenmenle ilgili hedefler gerçekten ulaşabileceğin hedeflerdir ve zamanla seni daha iyi bir yatırımcı yapar."
+ },
+ "d_mindset_39": {
+  "q": "Bir hisseyle ilgili bir habere inanmadan önce neden birden fazla kaynağı kontrol etmelisin?",
+  "options": [
+   "Tek bir kaynak yanlış, taraflı ya da eskimiş olabilir",
+   "Hisselerle ilgili haberler her zaman yanlıştır",
+   "Gördüğün ilk kaynak her zaman ücretlidir",
+   "Daha çok kaynak fiyatların yükseleceği anlamına gelir"
+  ],
+  "explanation": "Dürüst kaynaklar bile hata yapar ve bazı paylaşımlar bir fiyatı oynatmak için yazılır. İkinci ya da üçüncü güvenilir bir kaynağı kontrol etmek hataları ve çarpıtmaları fark etmene yardım eder."
+ },
+ "d_mindset_40": {
+  "q": "Aşırı işlem nedir?",
+  "options": [
+   "Bir hisseyi istediğinden daha yüksek fiyata almak",
+   "Bir hisseyi bir yıldan uzun tutmak",
+   "Birden fazla yatırım türünde işlem yapmak",
+   "Planının gerektirdiğinden çok daha sık işlem yapmak"
+  ],
+  "explanation": "Aşırı işlem çoğu zaman bir nedenden değil, can sıkıntısından ya da heyecandan gelir. Her işlem maliyet ve hata ihtimali ekler; yani daha çok işlem nadiren daha iyi sonuç demektir."
+ },
+ "d_mindset_41": {
+  "q": "Biri tavan yapmış bir piyasa için 'bu sefer farklı' diyor. Deneyimli yatırımcılar bu sözden neden çekinir?",
+  "options": [
+   "Fiyatların düşeceğine dair yasal bir uyarıdır",
+   "Çoğu zaman bir balonun tepesine yakın duyulur",
+   "Piyasanın kapanmak üzere olduğu anlamına gelir",
+   "Sadece düzenleyiciler tarafından söylenir"
+  ],
+  "explanation": "Fiyatlar şirketlerin kazandığının çok ötesine çıktığında, insanlar çoğu zaman eski kuralların artık geçerli olmadığını savunur. Tarih, bu inancın birçok sert düşüşten önce geldiğini gösteriyor."
+ },
+ "d_orders_32": {
+  "q": "Bir hissenin alış teklifi (bid) fiyatı nedir?",
+  "options": [
+   "Bir alıcının şu anda önerdiği en yüksek fiyat",
+   "Şirketin borsaya ilk girdiğinde ödediği fiyat",
+   "Bir satıcının şu anda kabul edeceği en düşük fiyat",
+   "Hissenin dün kapandığı fiyat"
+  ],
+  "explanation": "Alış teklifi (bid) alıcıların ödemeye razı olduğu, satış teklifi (ask) ise satıcıların istediği fiyattır. Piyasa emriyle hemen satarsan genelde yaklaşık alış teklifi fiyatını alırsın."
+ },
+ "d_orders_33": {
+  "q": "Hisse 33 NT'den işlem görürken 30 NT'ye bir limit satış emri veriyorsun. Genelde ne olur?",
+  "options": [
+   "Fiyat 30 NT'ye düşene kadar bekler",
+   "Uygulama onu hata sayıp reddeder",
+   "Hemen, yaklaşık 33 NT'den satar",
+   "Hemen tam 30 NT'den satar"
+  ],
+  "explanation": "Limit satış emri, 30 NT'den ya da daha iyisinden sat demektir. Alıcılar zaten yaklaşık 33 NT ödüyor ve bu senin limitinden daha iyi; yani emir o fiyata yakın bir yerden hemen gerçekleşir."
+ },
+ "d_orders_34": {
+  "q": "İz süren stop (trailing stop) nedir?",
+  "options": [
+   "Hissenin fiyatı her düştüğünde düşen bir stop",
+   "Fiyat her düştüğünde daha fazla hisse alan bir emir",
+   "Sadece piyasa kapandıktan sonra çalışan bir stop",
+   "Fiyat yükseldikçe belirli bir mesafeyi koruyarak yükselen stop"
+  ],
+  "explanation": "İz süren stop fiyatı yukarı doğru takip eder ama asla aşağı inmez. Amacı kazancın bir kısmını kilitlemektir: fiyat belirlenen mesafe kadar geri düşerse stop satar."
+ },
+ "d_orders_35": {
+  "q": "İz süren stopun, ulaşılan en yüksek fiyatın %10 altında duruyor. Hisse 50 NT'den 70 NT'ye çıkıyor. Stop şimdi nerede?",
+  "options": [
+   "63 NT",
+   "45 NT",
+   "60 NT",
+   "70 NT"
+  ],
+  "explanation": "En yüksek fiyat artık 70 NT. 70 NT'nin %10'u 7 NT'dir; yani stop 70 - 7 = 63 NT'de durur."
+ },
+ "d_orders_36": {
+  "q": "Bir emrin kısmen gerçekleşmiş olması ne anlama gelir?",
+  "options": [
+   "Emir işlemin yarısında iptal edildi",
+   "Hisselerin şimdilik sadece bir kısmı işlem gördü",
+   "Emrin ücretinin sadece bir kısmını ödedin",
+   "Uygulama emri aynı anda iki borsaya gönderdi"
+  ],
+  "explanation": "100 hisse istersen ve senin fiyatından sadece 60 tane varsa, 60'ı işlem görür ve diğer 40'ı bekler. Sakin hisselerdeki büyük emirler çoğu zaman parça parça gerçekleşir."
+ },
+ "d_orders_37": {
+  "q": "15 NT'den 20 hisse, sonra 25 NT'den 20 hisse daha alıyorsun. Hisse başına ortalama fiyatın ne?",
+  "options": [
+   "15 NT",
+   "25 NT",
+   "20 NT",
+   "40 NT"
+  ],
+  "explanation": "300 NT artı 500 NT ödedin, yani 40 hisse için 800 NT. 800 bölü 40, hisse başına 20 NT eder."
+ },
+ "d_orders_38": {
+  "q": "Henüz gerçekleşmemiş bir limit emrini iptal ediyorsun. Ne olur?",
+  "options": [
+   "Hemen piyasa fiyatından gerçekleşir",
+   "Bir zarar durdur emrine çevrilir",
+   "Ertesi güne kadar açık kalır",
+   "Hiç hisse işlem görmeden kaldırılır"
+  ],
+  "explanation": "Açık bir emir, işlem görmeden önce her an iptal edilebilir. Kısmen gerçekleşmiş bir emirde zaten işlem görmüş hisseler geri alınmaz."
+ },
+ "d_orders_39": {
+  "q": "Bir hissenin alış teklifi (bid) 9.95 NT, satış teklifi (ask) 10.05 NT. Bir piyasa alış emri veriyorsun. Yaklaşık hangi fiyattan gerçekleşir?",
+  "options": [
+   "9.95 NT",
+   "10.05 NT",
+   "10.00 NT",
+   "9.90 NT"
+  ],
+  "explanation": "Piyasa alış emri satıcıların istediği en iyi fiyatı, yani 10.05 NT'lik satış teklifini alır. Piyasadan satsaydın bunun yerine 9.95 NT'lik alış teklifini alırdın."
+ },
+ "d_orders_40": {
+  "q": "Tanesi 12 NT'den 30 hisse satıyorsun. Ücretlerden önce ne kadar alırsın?",
+  "options": [
+   "360 NT",
+   "42 NT",
+   "300 NT",
+   "400 NT"
+  ],
+  "explanation": "Hisse sayısını fiyatla çarp: 30 çarpı 12 NT, 360 NT eder. Varsa ücret sonra bu tutardan alınır."
+ },
+ "d_orders_41": {
+  "q": "Bir günlük emir piyasa kapanana kadar gerçekleşmedi. Ona ne olur?",
+  "options": [
+   "Yine de kapanış fiyatından gerçekleşir",
+   "Ertesi gün piyasa emrine dönüşür",
+   "Gün sonunda iptal edilir",
+   "Sen iptal edene kadar açık kalır"
+  ],
+  "explanation": "Günlük emir yalnızca o işlem günü boyunca yaşar. Daha uzun açık kalması gereken bir emrin bunun yerine iptal edilene kadar geçerli emir olması gerekir."
+ },
+ "d_orders_42": {
+  "q": "50 NT'ye aldığın bir hisseye 45 NT'den zarar durdur koyuyorsun. Fiyatlar akıcı hareket ederse, hisse başına en fazla ne kadar kaybetmeyi planlıyorsun?",
+  "options": [
+   "Yaklaşık 45 NT",
+   "Yaklaşık 50 NT",
+   "Yaklaşık 10 NT",
+   "Yaklaşık 5 NT"
+  ],
+  "explanation": "Alış fiyatınla stop arasındaki fark 50 - 45 = 5 NT'dir. Fiyat stopun üzerinden atlarsa satış daha aşağıdan gerçekleşebilir; yani bu bir söz değil, bir plandır."
+ },
+ "d_risk_32": {
+  "q": "Her biri portföyünün %25'i olan dört hissen var. Biri ikiye katlanıyor, diğer üçü kıpırdamıyor. Tüm portföy ne kadar yükselir?",
+  "options": [
+   "%100",
+   "%50",
+   "%25",
+   "%4"
+  ],
+  "explanation": "İkiye katlanan hisse paranın dörtte birinde %100 kazandı. %25'in %100'ü, tüm portföyün %25'idir."
+ },
+ "d_risk_33": {
+  "q": "Düşüş (drawdown) nedir?",
+  "options": [
+   "Bir zirveden sonraki dibe düşüş",
+   "Hesabından çektiğin para",
+   "Satış yaptığında alınan ücret",
+   "Bir hissenin borsada ilk günü"
+  ],
+  "explanation": "Bir portföy 1,000 NT'ye çıkıp sonra 800 NT'ye inerse, düşüş %20'dir. Yol boyunca yaşanan düşüşlerin ne kadar derin olduğunu ölçer."
+ },
+ "d_risk_34": {
+  "q": "İki portföyün her biri 1,000 NT ile başladı. Biri %10 düştü, diğeri 100 NT düştü. Hangisi daha çok kaybetti?",
+  "options": [
+   "%10 düşen portföy",
+   "Hiçbiri, ikisi de 100 NT kaybetti",
+   "100 NT düşen portföy",
+   "Bu bilgilerle anlaşılamaz"
+  ],
+  "explanation": "1,000 NT'nin %10'u 100 NT'dir; yani ikisi de aynı miktarı kaybetti. Yüzdeler ve NT aynı hareketi anlatmanın iki yoludur."
+ },
+ "d_risk_35": {
+  "q": "Çok büyük borçları olan bir şirkete sahip olmak neden daha riskli olabilir?",
+  "options": [
+   "Borç ödemeleri satışlar düştüğünde bile vadesi gelir",
+   "Borç hisse fiyatını hep yukarı iter",
+   "Borç verenlere ancak hissedarlardan sonra ödeme yapılır",
+   "Borsadaki şirketlerin büyük borcu olması yasaktır"
+  ],
+  "explanation": "Faiz ve geri ödemeler iyi yıllarda da kötü yıllarda da yapılmalıdır. Satışlar düşerse hissedarlara kalan para hızla küçülebilir ve en kötü durumda şirket batabilir."
+ },
+ "d_risk_36": {
+  "q": "Başka bir ülkede işlem gören hisseler alıyorsun. Kur riski nedir?",
+  "options": [
+   "Diğer ülke hisseleri satmanı yasaklayabilir",
+   "Yabancı hisseler her zaman yerli olanlardan yüksek ücret taşır",
+   "Bankan senin için yabancı para tutmayı reddedebilir",
+   "Döviz kuru hareketleri senin için değerlerini değiştirebilir"
+  ],
+  "explanation": "Hisse fiyatı yerinde dursa bile döviz kurundaki bir değişim, kendi para birimindeki değerini değiştirir. Bu işine de yarayabilir, zarar da verebilir."
+ },
+ "d_risk_37": {
+  "q": "Bir portföyü yeniden dengelemek ne anlama gelir?",
+  "options": [
+   "Tüm hisselerini satıp nakit tutmak",
+   "Planladığın karışıma geri dönmek için işlem yapmak",
+   "Bütün paranı tek bir hisseye taşımak",
+   "Fiyatlarını her gün bir kez kontrol etmek"
+  ],
+  "explanation": "Fiyatlar hareket ettikçe karışımın planından uzaklaşır. Yeniden dengelemek, seçtiğin karışıma dönmek için büyüyenlerin bir kısmını satıp küçülenlerden biraz almak demektir."
+ },
+ "d_risk_38": {
+  "q": "Planın yarı hisse yarı nakit, her biri 500 NT. Hisseler 700 NT'ye çıkıyor. Yarı yarıya yeniden dengelemek ne gerektirir?",
+  "options": [
+   "200 NT'lik hisse satmak, her birinde 500 NT bırakmak",
+   "Nakdin bir kısmıyla 200 NT'lik daha hisse almak",
+   "100 NT'lik hisse satmak, her birinde 600 NT bırakmak",
+   "Her hisseyi satıp 1,200 NT'nin tamamını nakitte tutmak"
+  ],
+  "explanation": "Toplam artık 700 + 500 = 1,200 NT, yani yarısı 600 NT. 100 NT'lik hisse satmak 600 NT hisse ve 600 NT nakit bırakır."
+ },
+ "d_risk_39": {
+  "q": "Pozisyon büyüklüğü belirleme nedir?",
+  "options": [
+   "Her işleme ne kadar para koyacağına karar vermek",
+   "Borsada kaç şirket olduğuna karar vermek",
+   "Grafikteki bir mumun ne kadar uzun olduğunu ölçmek",
+   "Bir hisseyi ne kadar süre tutman gerektiğini hesaplamak"
+  ],
+  "explanation": "Pozisyon büyüklüğü belirleme, tek bir fikre çok fazla bahis koymamakla ilgilidir. Her pozisyonu makul bir büyüklükte tutmak, tek bir kötü işlemin tüm portföyü mahvedemeyeceği anlamına gelir."
+ },
+ "d_risk_40": {
+  "q": "Bir kural, tek bir işlemde hesabının %2'sinden fazlasını asla riske atma diyor. 5,000 NT ile en fazla ne kadar riske atarsın?",
+  "options": [
+   "250 NT",
+   "100 NT",
+   "50 NT",
+   "1,000 NT"
+  ],
+  "explanation": "5,000 NT'nin %2'si 100 NT'dir. Böyle kurallar her tek kaybı, toparlanabileceğin kadar küçük tutar."
+ },
+ "d_risk_41": {
+  "q": "Borç vermek için genelde hangisi daha güvenli bir borçludur?",
+  "options": [
+   "Yepyeni küçük bir şirket",
+   "Devasa borçları olan bir şirket",
+   "Büyük, istikrarlı bir devlet",
+   "Geçen hafta çıkan bir coin"
+  ],
+  "explanation": "Büyük, istikrarlı devletler vergi artırabilir ve borç verenlere geri ödeme konusunda uzun bir geçmişleri vardır; bu yüzden tahvilleri genelde daha az risk taşır. Daha az risk genelde daha düşük faiz de demektir."
+ },
+ "d_risk_42": {
+  "q": "A hissesi tipik olarak günde %1, B hissesi %5 hareket ediyor. Her birinden 100 NT'lik tutuyorsun. Tipik bir günde hangisi paranı daha çok oynatır?",
+  "options": [
+   "A hissesi, çünkü daha istikrarlı hisse o",
+   "İkisi de paranı aynı miktarda oynatır",
+   "Hiçbiri, çünkü günlük hareketlerin ortalaması sıfırdır",
+   "B hissesi, 1 NT'ye karşı yaklaşık 5 NT"
+  ],
+  "explanation": "100 NT'nin %1'i 1 NT, 100 NT'nin %5'i 5 NT'dir. Bir hisse ne kadar çok dalgalanırsa paranın günlük inişleri ve çıkışları o kadar büyük olur."
+ },
+ "d_scams_32": {
+  "q": "Halı çekme (rug pull) nedir?",
+  "options": [
+   "Aynı sabah tüm piyasalarda yaşanan ani bir düşüş",
+   "Coinleri yeni bir cüzdana taşıdığında alınan ücret",
+   "Büyük bir fiyat sıçramasından sonra işlemleri durduran kural",
+   "Bir coinin yapımcılarının alıcıların parasını alıp ortadan kaybolması"
+  ],
+  "explanation": "Halı çekmede yeni bir coinin arkasındaki kişiler onu şişirir, alıcıların parasını toplar, sonra elden çıkarır ya da fonları boşaltıp ortadan kaybolur. Ekibi anonim olan yeni coinler bu riski taşır."
+ },
+ "d_scams_33": {
+  "q": "Ponzi şeması nedir?",
+  "options": [
+   "Bir borsadaki ilk 40 hisseyi takip eden bir fon",
+   "Devletin senin için sigortaladığı bir tasarruf planı",
+   "İlk yatırımcılara sonraki yatırımcıların parasıyla ödeme yapılması",
+   "Küçük aylık tutarlarla hisse almanın bir yolu"
+  ],
+  "explanation": "Ponzi şeması getiri kazanıyormuş gibi yapar ama eski yatırımcılara düpedüz yeni parayla ödeme yapar. Yeni para gelmeyi bırakınca çöker ve çoğu kişi kaybeder."
+ },
+ "d_scams_34": {
+  "q": "SIM kart değiştirme (SIM swap) nedir?",
+  "options": [
+   "Bir dolandırıcının numaranı kendi SIM kartına taşıması",
+   "Her yıl daha ucuz bir telefon tarifesine geçmek",
+   "Bir aile üyesiyle SIM kart paylaşmak",
+   "Sahip olduğun iki cüzdan arasında coin takas etmek"
+  ],
+  "explanation": "Bir dolandırıcı telefon şirketini numaranı kendi SIM kartına taşımaya ikna ederse, giriş kodları dahil mesajlarını o alır. Telefon hesabındaki bir PIN ve uygulama tabanlı kodlar seni korumaya yardım eder."
+ },
+ "d_scams_35": {
+  "q": "İki adımlı doğrulamada bir doğrulayıcı uygulama neden genelde SMS kodlarından daha güvenlidir?",
+  "options": [
+   "Hiç şifreye ihtiyacın olmadığı anlamına gelir",
+   "Kodlar numaranda değil, cihazında kalır",
+   "SMS kodları hep yanlış numaraya gönderilir",
+   "Doğrulayıcı uygulamaların kod paylaşmasına izin verilir"
+  ],
+  "explanation": "SMS ile gönderilen kodlar, biri telefon numarana el koyarsa çalınabilir. Doğrulayıcı uygulama kodları kendi cihazında üretir; yani bir SIM değiştirme onları açığa çıkarmaz."
+ },
+ "d_scams_36": {
+  "q": "Bir video, ünlü bir milyarderin bir işlem uygulamasını tanıttığını gösteriyor ama dudakları sözlere tam uymuyor. Bu ne olabilir?",
+  "options": [
+   "İnternet bağlantısı yavaş olan normal bir reklam",
+   "İzleyicileri kandırmak için yapılmış bir deepfake",
+   "Uygulamanın resmi olarak onaylandığının kanıtı",
+   "Güvenilmesi güvenli olan canlı bir röportaj"
+  ],
+  "explanation": "Dolandırıcılar, ünlülerin planlarını destekliyormuş gibi göründüğü sahte videolar yapmak için yapay zekâ kullanır. Böyle bir desteğe inanmadan önce kişinin resmi kanallarını kontrol et."
+ },
+ "d_scams_37": {
+  "q": "Sadece hisse fiyatlarını gösteren bir uygulama tüm mesajlarını ve kişilerini okumak istiyor. Ne düşünmelisin?",
+  "options": [
+   "Her uygulamanın düzgün çalışması için bu erişim gerekir",
+   "Bir uygulama mağazasında olduğu için güvenli olmalı",
+   "Uygulama ücretsiz olduğu sürece sorun yok",
+   "İhtiyacından çok daha fazlasını istiyor, temkinli ol"
+  ],
+  "explanation": "Uygulamalar sadece ihtiyaç duydukları erişimi istemelidir. Bir fiyat uygulamasının mesajlarını okuması için hiçbir neden yoktur ve mesajlarında giriş kodları olabilir."
+ },
+ "d_scams_38": {
+  "q": "Bir kafedeki gibi ücretsiz, herkese açık Wi-Fi'da bir para hesabına giriş yapmak neden riskli?",
+  "options": [
+   "O ağdaki başkaları gizlice izleyebilir",
+   "Herkese açık Wi-Fi her giriş için ücret alır",
+   "Para uygulamaları tüm herkese açık Wi-Fi'larda engellidir",
+   "Hesap bakiyeni yanlış gösterir"
+  ],
+  "explanation": "Açık bir ağda bir dolandırıcı sahte bir erişim noktası kurabilir ya da trafiği izleyebilir. Parayla ya da şifrelerle ilgili her şey için mobil veri ya da güvendiğin bir ağ kullan."
+ },
+ "d_scams_39": {
+  "q": "Bir web adresi https ile başlıyor ve bir asma kilit gösteriyor. Bu sana ne söyler?",
+  "options": [
+   "Site devlet tarafından kontrol edilip onaylanmıştır",
+   "Site dolandırıcılık olamaz, çünkü dolandırıcı sitelerde asma kilit olmaz",
+   "Bağlantı şifrelidir, ama bu sitenin dürüst olduğu anlamına gelmez",
+   "Site bir bankaya ya da başka bir resmi kuruma aittir"
+  ],
+  "explanation": "Asma kilit, seninle site arasında giden verinin karıştırıldığı anlamına gelir. Dolandırıcı siteler de asma kilit alabilir; yani adresin tam doğru olduğunu yine de kontrol et."
+ },
+ "d_scams_40": {
+  "q": "Bir yabancı sana bir QR kod gönderiyor ve onu taramanın bir ödeme almanı sağlayacağını söylüyor. Ne bilmelisin?",
+  "options": [
+   "Yeni bir telefonda herhangi bir QR kodu taramak güvenlidir",
+   "Taramak sahte bir sayfa açabilir ya da sana ödeme yaptırabilir",
+   "İnsanların ödeme almasının normal yolu budur",
+   "QR kodlar yalnızca gerçek banka sitelerini açabilir"
+  ],
+  "explanation": "QR kod sadece gizlenmiş bir bağlantıdır. Dolandırıcılar onları insanları sahte giriş sayfalarına ya da para vermek yerine para alan ödeme ekranlarına göndermek için kullanır."
+ },
+ "d_scams_41": {
+  "q": "Telefonunu ve uygulamalarını neden güncel tutmalısın?",
+  "options": [
+   "Güncellemeler saldırganların kullandığı güvenlik açıklarını kapatır",
+   "Güncellemeler hisselerinin değerini artırır",
+   "Eski uygulamalar hiçbir fiyat gösteremez",
+   "Güncellemeler senin için her dolandırıcılık mesajını siler"
+  ],
+  "explanation": "Birçok güncelleme suçluların bulduğu zayıflıkları yamar. Güncel olmayan bir telefona ya da uygulamaya sızmak daha kolaydır."
+ },
+ "d_scams_42": {
+  "q": "Kimlik hırsızlığı nedir?",
+  "options": [
+   "Okuldan eve dönerken telefonunu kaybetmek",
+   "Hesaplarından birinin şifresini unutmak",
+   "İnternette gerçek adın yerine takma ad seçmek",
+   "Birinin senin kişisel bilgilerini kullanarak sen gibi davranması"
+  ],
+  "explanation": "Adın, kimlik numaran ve diğer bilgilerinle bir suçlu senin adına hesap açabilir ya da kredi çekebilir. Kişisel bilgilerini gizli tut ve eski belgeleri imha et ya da sil."
+ },
+ "d_scams_43": {
+  "q": "Beklemediğin bir e-posta geliyor ve ekinde invoice.exe adlı bir dosya var. Ne yapmalısın?",
+  "options": [
+   "Ne borçlu olduğunu görmek için aç",
+   "Kontrol etsinler diye arkadaşlarına ilet",
+   "Açma ve sil",
+   "Yanıt verip kimin gönderdiğini sor"
+  ],
+  "explanation": ".exe ile biten bir dosya fatura değil, bir programdır ve onu açmak kötü amaçlı yazılım yükleyebilir. Beklenmedik ekler cihazlara sızmanın klasik bir yoludur."
+ },
+ "d_basics_43": {
+  "q": "CFD nedir?",
+  "options": [
+   "Ayrıca aylık temettü de ödeyen bir hisse",
+   "Daha fazla hisse almak için borsadan alınan borç",
+   "Sana bir fiyattaki değişimi ödeyen bir sözleşme",
+   "Altın fiyatını takip eden bir coin"
+  ],
+  "explanation": "CFD, fark sözleşmesi (contract for difference) demektir. Hisseye asla sahip olmazsın: sen ve sağlayıcı, açtığın andaki fiyat ile kapattığın andaki fiyat arasındaki farkı ödeşirsiniz. CFD Merkezinde bunların hepsi sanal NT'dir."
+ },
+ "d_basics_44": {
+  "q": "CFD Merkezinde Düşer'i seçiyorsun. Ne zaman para kazanırsın?",
+  "options": [
+   "Açtıktan sonra fiyat düşünce",
+   "Açtıktan sonra fiyat yükselince",
+   "Sadece fiyat tamamen aynı kalırsa",
+   "Şirket temettü ödeyince"
+  ],
+  "explanation": "Düşer bir kısa pozisyondur: açtıktan sonra fiyat düşerse kazanırsın, yükselirse kaybedersin. Yükselir bunun tersidir."
+ },
+ "d_basics_45": {
+  "q": "Normal bir hissede sadece fiyat yükselince kazanırsın. CFD neyi ekler?",
+  "options": [
+   "Kaybedemeyeceğine dair bir söz",
+   "Şirkette ortak sahiplik",
+   "Şirketin yıllık toplantısında bir oy",
+   "Bir fiyat düşünce kazanmanın bir yolu"
+  ],
+  "explanation": "CFD, bir fiyatın iki tarafından birini, Yükselir ya da Düşer'i, seçmene izin verir. Sana şirketten bir pay, oy ya da koruma vermez: bir CFD kazandırdığı kadar kolay kaybettirebilir."
+ },
+ "d_risk_43": {
+  "q": "Kaldıraç bir işleme ne yapar?",
+  "options": [
+   "Sadece kazançları büyütür, kayıpları asla",
+   "Hem kazançları hem kayıpları büyütür",
+   "Kayıp ihtimalini ortadan kaldırır",
+   "Hissenin fiyatını düşürür"
+  ],
+  "explanation": "Kaldıraç, küçük bir teminatın daha büyük bir işlemi kontrol etmesini sağlar. Her hareket çarpılır, kötü olanlar da iyi olanlar kadar."
+ },
+ "d_risk_44": {
+  "q": "4x kaldıraç kullanıyorsun ve fiyat %5 aleyhine hareket ediyor. Teminatına kabaca ne olur?",
+  "options": [
+   "Yaklaşık %5 düşer",
+   "Yaklaşık %1 düşer",
+   "Yaklaşık %20 büyür",
+   "Yaklaşık %20 düşer"
+  ],
+  "explanation": "4x kaldıraçla işlemin teminatının dört katıdır; yani aleyhine %5'lik bir hareket teminatın yaklaşık 4 x %5 = %20'sine mal olur."
+ },
+ "d_risk_45": {
+  "q": "10x kaldıraçla, aleyhine ne büyüklükte bir hareket tüm teminatı siler (maliyetlerden önce)?",
+  "options": [
+   "%10",
+   "%1",
+   "%50",
+   "%100"
+  ],
+  "explanation": "10x'te işlem teminatın on katıdır; yani aleyhine %10'luk bir hareket onun 10 x %10 = %100'ünü kaybettirir. Pratikte işlem oraya varmadan kapatılır."
+ },
+ "d_risk_46": {
+  "q": "Bir CFD'de teminat (marj) nedir?",
+  "options": [
+   "Bir hisse hesabı açmanın ücreti",
+   "Grafikteki iki mum arasındaki boşluk",
+   "Kaldıraçlı bir işlemi açık tutan yatırılmış tutar",
+   "Bir hissenin bugün ulaştığı en yüksek fiyat"
+  ],
+  "explanation": "Teminat, kaldıraçlı bir işlemi tutmak için yatırdığın paradır. Kayıplar onu fazla küçültürse işlem açık kalamaz."
+ },
+ "d_risk_47": {
+  "q": "CFD'ndeki kayıplar teminatının çoğunu yedi. Sonra ne olabilir?",
+  "options": [
+   "Kayıp iptal edilir",
+   "İşlem senin yerine kapatılır",
+   "Geri kazanman için kaldıracın artırılır",
+   "İşlem fiyat geri gelene kadar bekler"
+  ],
+  "explanation": "Kalan teminat çok küçüldüğünde işlem o anki fiyattan otomatik olarak kapatılır. Fiyat sonradan dönse bile kayıp kesinleşir."
+ },
+ "d_risk_48": {
+  "q": "Birçok yatırımcı neden sunulan en yüksek kaldıraçtan daha azını seçer?",
+  "options": [
+   "Sıradan bir düşüş onları pozisyondan atmasın diye",
+   "Çünkü düşük kaldıraç bonus öder",
+   "Çünkü düşük kaldıracın hiç maliyeti yoktur",
+   "Çünkü yüksek kaldıraç sadece kriptoda çalışır"
+  ],
+  "explanation": "Fiyatlar her gün kıpırdar. Yüksek kaldıraçla normal bir düşüş bile teminatı yiyip işlemi kapatabilir. Daha az kaldıraç fiyata hareket edecek alan bırakır."
+ },
+ "d_orders_43": {
+  "q": "Kâr al emri nedir?",
+  "options": [
+   "Her ay daha fazla alan bir emir",
+   "Fiyat bir çizgiye düşünce kapanan bir emir",
+   "Bir işlemi bir gün sonra iptal eden bir emir",
+   "Seçtiğin bir kâr hedefinde kapanan bir emir"
+  ],
+  "explanation": "Kâr al, fiyat belirlediğin hedefe ulaşınca işlemini otomatik olarak kapatır; böylece sen izlemiyor olsan bile kâr cebe girer. Aşağıdaki bir çizgide kapanmak ise zarar durdurdur."
+ },
+ "d_orders_44": {
+  "q": "50'den Yükselir açıyorsun ve 55'e kâr al koyuyorsun. Ne zaman kapanır?",
+  "options": [
+   "Fiyat 45'e düşünce",
+   "Fiyat 55'e yükselince",
+   "Fiyat 50'ye geri düşünce",
+   "Gün sonunda, fiyat ne olursa olsun"
+  ],
+  "explanation": "Yükselir işlemi fiyat tırmandıkça kazanır; bu yüzden kâr al seviyesi açılış fiyatının üstünde durur. Fiyat 55'e ulaşınca işlem kazançla kapanır."
+ },
+ "d_orders_45": {
+  "q": "200'den Düşer açıyorsun. Kâr al nereye konur?",
+  "options": [
+   "200'ün üstüne",
+   "Tam 200'e",
+   "200'ün altına",
+   "Herhangi bir yere, yön önemli değil"
+  ],
+  "explanation": "Düşer işlemi fiyat düştükçe kazanır; bu yüzden kâr hedefi açılış fiyatının altında, örneğin 180'de durur."
+ },
+ "d_orders_46": {
+  "q": "200'den Düşer açıyorsun. Zarar durdurun nereye konur?",
+  "options": [
+   "200'ün üstüne",
+   "200'ün altına",
+   "Tam 200'e",
+   "Düşer işleminde konamaz"
+  ],
+  "explanation": "Düşer işleminde yükselen fiyat kayıptır; bu yüzden zarar durdur açılış fiyatının üstünde, örneğin 210'da durur. Yükselir işleminin ayna görüntüsüdür."
+ },
+ "d_orders_47": {
+  "q": "Bir işlemin zarar durduru 90'da, kâr alı 120'de. Fiyat önce 120'ye ulaşıyor. Ne olur?",
+  "options": [
+   "90'dan zararla kapanır",
+   "İkisi de tetiklenir ve birbirini iptal eder",
+   "120'den kârla kapanır",
+   "90'a da dokunana kadar hiçbir şey olmaz"
+  ],
+  "explanation": "Fiyat hangi çizgiye önce dokunursa işlemi o kapatır. İşlem 120'den kapandıktan sonra 90'daki zarar durdurun koruyacak bir şeyi kalmaz."
+ },
+ "d_orders_48": {
+  "q": "Kaldıraçlı bir işleme neden zarar durdur konur?",
+  "options": [
+   "Bir sonraki işlemde kaldıracı büyütmek için",
+   "Teminat bitmeden kaybı sınırlamak için",
+   "Fiyatın hareket etmesini durdurmak için",
+   "Temettü toplamak için"
+  ],
+  "explanation": "Kaldıraç kayıpların hızla büyümesine yol açar. Zarar durdur işlemi seçtiğin bir seviyede kapatır; böylece tek bir kötü hareket tüm teminatı alıp götüremez."
+ }
+}
