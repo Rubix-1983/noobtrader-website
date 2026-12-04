@@ -1,0 +1,3912 @@
+{
+ "d_basics_01": {
+  "q": "You own 3 shares in a coffee chain. You walk into one of its shops and ask to take a coffee machine home, on the grounds that you are part owner. What is wrong with that?",
+  "options": [
+   "Nothing is wrong, part owners may collect company property",
+   "Shares only count as ownership after you hold them a year",
+   "You own a slice of the company, not its equipment directly",
+   "You would need at least 100 shares before you could do that"
+  ],
+  "explanation": "The company owns its machines, shops and stock, and a share gives you a claim on the company as a whole: a vote, and any profits it chooses to pay out. It does not give you the right to walk off with its things."
+ },
+ "d_basics_02": {
+  "q": "A bakery chain needs 40 million NT to open new branches. It raises the money by issuing new shares to investors rather than borrowing from a bank. What is the trade off for the bakery?",
+  "options": [
+   "The money never has to be repaid, but ownership is shared",
+   "The money must be repaid monthly with interest on top",
+   "The bakery keeps full ownership and pays back nothing at all",
+   "The bakery must buy the shares back within twelve months"
+  ],
+  "explanation": "Issuing shares raises cash the company is never required to pay back, unlike a loan. The price of that is dilution: the original owners now hold a smaller slice of the same business."
+ },
+ "d_basics_03": {
+  "q": "You buy 200 NT of shares in a car maker that has been listed for years. Who actually receives your 200 NT?",
+  "options": [
+   "The car maker, which uses the cash to build more cars",
+   "Another investor who was selling those same shares",
+   "The stock exchange, which keeps it as its own fee",
+   "The government, which holds it until you sell again"
+  ],
+  "explanation": "A company is paid only when it issues shares itself, which for a long listed business happened years ago. After that the same shares change hands between investors, so your money goes to whoever sold them to you."
+ },
+ "d_basics_04": {
+  "q": "Someone tells you the stock exchange decides each morning what every share will cost that day. Why is that wrong?",
+  "options": [
+   "The exchange sets prices once a week, not every morning",
+   "The bosses of each company set their own share price",
+   "The government sets the price of every listed company",
+   "Prices come from buyers and sellers agreeing on trades"
+  ],
+  "explanation": "An exchange is the venue where buy and sell orders are matched, not a committee that fixes prices. The price you see quoted is simply what the most recent buyer and seller agreed on."
+ },
+ "d_basics_05": {
+  "q": "Company A trades at 800 NT a share and Company B at 20 NT a share. Which company is worth more in total?",
+  "options": [
+   "Company A, because its share price is much higher",
+   "Company B, because cheaper shares always sell more",
+   "You cannot tell until you know how many shares each has",
+   "They must be worth the same if both are listed"
+  ],
+  "explanation": "A company's total value is its share price multiplied by the number of shares in issue, so the price on its own settles nothing. A high price per share can simply mean the company was divided into fewer, larger slices."
+ },
+ "d_basics_06": {
+  "q": "A company's shares trade at 60 NT. It carries out a two for one split, so every holder ends up with twice as many shares priced at 30 NT each. What has happened to the value of your holding?",
+  "options": [
+   "It has doubled, because you now hold twice as many",
+   "It is unchanged, the same value is cut into more slices",
+   "It has halved, because each share is worth less now",
+   "It only changes if the company earns more next year"
+  ],
+  "explanation": "A split changes how many slices the cake is cut into, not the size of the cake. Twice as many shares at half the price is the same stake in the same company."
+ },
+ "d_basics_07": {
+  "q": "You own 50 ordinary shares in a supermarket group. Which of these does owning them genuinely give you?",
+  "options": [
+   "A vote on the matters put to shareholders at meetings",
+   "A guaranteed cash payment from profits every quarter",
+   "A legal right to a discount at that supermarket's tills",
+   "A say in what your nearest branch puts on its shelves"
+  ],
+  "explanation": "Ordinary shares normally carry a vote at company meetings, on matters such as who sits on the board. They promise no payment and give no control over how the business is run day to day."
+ },
+ "d_basics_08": {
+  "q": "You hold 100 NT of shares in a company that goes bust owing large sums to its suppliers. What is the most you can lose?",
+  "options": [
+   "A share of the debts, split among all the shareholders",
+   "The 100 NT, plus any dividends it has already paid you",
+   "Nothing, because shareholders are repaid before lenders",
+   "The 100 NT you put in, and nothing beyond that"
+  ],
+  "explanation": "Shareholders have limited liability, so a holding can fall to zero but the company's debts are never passed on to them personally. The other side of that deal is that shareholders are last in the queue, behind lenders and suppliers."
+ },
+ "d_basics_09": {
+  "q": "A listed company announced nothing today and changed nothing about its business, yet its share price closed 3% lower. How is that possible?",
+  "options": [
+   "The exchange lowered the price to attract new buyers",
+   "More people wanted to sell than to buy at the old price",
+   "A share loses a little of its value automatically each day",
+   "Prices always drop by a set amount at the close"
+  ],
+  "explanation": "Prices move on what buyers and sellers actually do, not only on company news. If nobody is willing to pay the old price, a seller who wants out has to accept a lower one."
+ },
+ "d_basics_10": {
+  "q": "Every trade has a buyer and a seller. A share changes hands at 45 NT. What does that price tell you about the two people involved?",
+  "options": [
+   "Both of them expect the price to rise from here",
+   "Both agree the company is worth exactly that per share",
+   "Only that each was willing to trade at that price",
+   "The seller was made to sell by the exchange's rules"
+  ],
+  "explanation": "A trade needs agreement on the price and nothing else: one side may be buying on a hunch while the other is simply raising cash. That is why a quoted price is a meeting point between two people, not a verdict on what a company is worth."
+ },
+ "d_charts_01": {
+  "q": "A daily candle opens at NT 40, closes at NT 43, with a high of NT 45 and a low of NT 39. Which prices does the solid body cover?",
+  "options": [
+   "NT 39 to NT 45, the whole range of the day",
+   "NT 40 to NT 43, the open and the close",
+   "NT 43 to NT 45, the top part of the day",
+   "NT 39 to NT 40, the bottom part of the day"
+  ],
+  "explanation": "The body runs from the open to the close, so it covers NT 40 to NT 43. The thin wicks show the rest, up to the NT 45 high and down to the NT 39 low."
+ },
+ "d_charts_02": {
+  "q": "The volume bar under today's candle is the tallest one on the whole month's chart. On its own, what does that tall bar tell you?",
+  "options": [
+   "The price of the share definitely rose today",
+   "The price of the share definitely fell today",
+   "Buyers outnumbered sellers by a wide margin",
+   "A lot of shares changed hands during the day"
+  ],
+  "explanation": "Volume counts the shares that changed hands, not the direction they moved. Every trade has a buyer and a seller, so a tall bar means a busy day, not a winning one."
+ },
+ "d_charts_03": {
+  "q": "Two shares both finished 1% up. Share A shows a tiny body with a long upper wick, Share B shows a solid body with almost no wick. What does that difference show?",
+  "options": [
+   "Share A traded much higher in the day, then got pushed back",
+   "Share A paid out a dividend part way through the day",
+   "Share A changed hands far more times than Share B did",
+   "Share A's closing price must have been recorded wrongly"
+  ],
+  "explanation": "A long upper wick marks a high the price reached and could not hold. Same closing gain, very different session, which is exactly what wicks are there to show."
+ },
+ "d_charts_04": {
+  "q": "A share has climbed from NT 20 to NT 30 over six months, wobbling both ways most weeks. Today it slipped NT 0.40. What is the fair reading?",
+  "options": [
+   "The uptrend has ended, the direction has flipped",
+   "One small down day fits inside the usual wobble",
+   "The share has been in a downtrend all along",
+   "Bad news at the company caused today's fall"
+  ],
+  "explanation": "A trend is the shape across many sessions, noise is the small wobble inside it. A NT 0.40 dip on a share that has gained NT 10 is noise, not a turn."
+ },
+ "d_charts_05": {
+  "q": "A share opens 12% above yesterday's close, leaving a big gap on the chart. What does the chart itself tell you about the reason?",
+  "options": [
+   "The company must have reported very strong profits",
+   "A big investor must have bought a large stake",
+   "A gap that size always means a takeover offer",
+   "Nothing, a chart shows what happened, not why"
+  ],
+  "explanation": "A chart is a record of price and volume, so it shows the move but never the cause. For the why you have to go to the news, the results or the announcement."
+ },
+ "d_charts_06": {
+  "q": "A small mining share traded 200,000 shares today and a huge bank traded 3 million. How should you judge whether either day's volume was unusual?",
+  "options": [
+   "Compare each one against its own normal daily volume",
+   "Whichever traded more shares had the more unusual day",
+   "Compare both of them against the whole market's volume",
+   "Volume only matters for shares priced above NT 100"
+  ],
+  "explanation": "Volume only means something next to that share's own usual level. 200,000 can be a huge day for a small share and a very quiet one for a giant."
+ },
+ "d_charts_07": {
+  "q": "A share has bounced off NT 12 three separate times. What is the best explanation for why that level keeps holding?",
+  "options": [
+   "The exchange blocks any trade below that price level",
+   "Enough traders watch NT 12 to buy whenever it is hit",
+   "The company must buy its own shares back at that price",
+   "A price is not allowed to fall three days in a row"
+  ],
+  "explanation": "Support holds because people act on it, not because the market has to obey it. That is also why it breaks the moment enough of those buyers change their minds."
+ },
+ "d_charts_08": {
+  "q": "On the one year chart a share looks like a steady climb. On the five minute chart the same share looks like a mess of ups and downs. Which chart is right?",
+  "options": [
+   "The five minute one, the close up view is the true one",
+   "The one year one, the wide view is the only true one",
+   "Both, they show the same prices over different spans",
+   "Neither, charts that disagree mean the data is faulty"
+  ],
+  "explanation": "Same prices, different zoom. The span you choose decides what looks like a trend and what looks like noise, so pick one that matches how long you plan to hold."
+ },
+ "d_charts_09": {
+  "q": "A share climbs above its previous high, but the dip just before that climb went lower than the dip before it. What is honest to say about the trend?",
+  "options": [
+   "It is a clear uptrend, the new high settles it",
+   "It is a clear downtrend, the lower dip settles it",
+   "The structure is mixed, so no clean trend is shown",
+   "The price must now return to the middle of its range"
+  ],
+  "explanation": "An uptrend needs higher highs and higher lows together. One half without the other is a chart still making up its mind, and saying so beats forcing a label on it."
+ },
+ "d_charts_10": {
+  "q": "Scrolling back through an old chart, a textbook head and shoulders, the classic three peak top, sits exactly where the price peaked. Why is that less impressive than it looks?",
+  "options": [
+   "In hindsight the shape is obvious, live it was unfinished",
+   "That pattern only counts on charts of a year or longer",
+   "A pattern only counts once the company confirms the news",
+   "Patterns spotted after the event are the most reliable"
+  ],
+  "explanation": "Finished charts make patterns look inevitable. Live, the same half drawn shape is one of several possibilities, and plenty of them never complete."
+ },
+ "d_risk_01": {
+  "q": "Jaden puts all 1,000 NT into one mining share. Kea puts 200 NT into each of five shares, one of them that same mining share. The mining share falls 60% and her other four hold steady. What happens?",
+  "options": [
+   "Both lose 600 NT, because they held the same share when it fell",
+   "Neither loses anything, because a fall only counts once you sell",
+   "Jaden loses 600 NT and Kea loses 120 NT, one fifth as much",
+   "Kea loses more, because five holdings cost more in trading fees"
+  ],
+  "explanation": "The same 60% fall costs Jaden 600 NT and Kea 120 NT, because the size of a position decides the size of the damage. Spreading money does not stop a share falling, it stops one fall deciding everything."
+ },
+ "d_risk_02": {
+  "q": "Thandi holds eight shares across banking, mining, retail, tech and healthcare, plus a broad index ETF. A worldwide panic sends nearly every market down at once and her portfolio falls 22%. What does that show?",
+  "options": [
+   "It softens one company's bad news, but cannot stop a whole market falling",
+   "Her spread was not real, because proper diversification prevents every loss",
+   "Diversification only protects a portfolio when markets fall slowly",
+   "She needed twice as many holdings, which would have kept her portfolio flat"
+  ],
+  "explanation": "Diversification handles company risk, the bad news that lands on one business. It cannot handle market risk, the days when almost everything falls together, so a broad crash still hurts."
+ },
+ "d_risk_03": {
+  "q": "A share swings between 40 NT and 60 NT several times in one month and ends at 50 NT, exactly what you paid. A friend calls it a very volatile share. What does that word describe?",
+  "options": [
+   "That everyone who held it through the month is now down on it",
+   "That it is a weak company, because strong ones move only slowly",
+   "That a fall is coming, since big swings arrive before a crash",
+   "That its swings are large, which says nothing about direction"
+  ],
+  "explanation": "Volatility describes how far a price swings, upwards as well as downwards. A share can swing hard all month and still finish exactly where it started, so a big swing is not the same thing as a loss."
+ },
+ "d_risk_04": {
+  "q": "Sipho owns five different bank shares and calls his portfolio diversified. New rules then cut lending profits right across banking. What happens to his portfolio?",
+  "options": [
+   "Only one of the five falls, since each bank has different customers",
+   "All five sit in the path of the same event, so the spread helped little",
+   "The five cancel each other out, leaving his portfolio value unchanged",
+   "He is protected, because five different shares is diversification"
+  ],
+  "explanation": "Five holdings that all depend on one industry tend to rise and fall together. Real diversification means holding things that are unlikely to be hurt by the same piece of news."
+ },
+ "d_risk_05": {
+  "q": "Ayanda and Rui each hold ten different shares. Ayanda has 10% of her money in each one. Rui has 70% in his favourite and splits the rest across the other nine. Who is more exposed to one company's bad news?",
+  "options": [
+   "Ayanda, because a fall in any of her ten hits her portfolio in full",
+   "Neither, because each of them holds exactly ten different companies",
+   "Rui, because most of his money sits in one company whatever the count",
+   "Both the same, since bad news at one company moves every share alike"
+  ],
+  "explanation": "Diversification is about how the money is split, not how many names are on the list. Seventy percent in one company is a concentrated portfolio whether the list holds ten names or a hundred."
+ },
+ "d_risk_06": {
+  "q": "Lerato buys a broad index ETF, then puts another 40% of her money into three of the largest companies inside that same index. Has she diversified further?",
+  "options": [
+   "No, she owns those three twice over now, so the money is more concentrated",
+   "Yes, buying shares directly always adds protection on top of an ETF",
+   "Yes, because three more holdings is three more companies than before",
+   "No, because an ETF and single shares cannot sit in one portfolio"
+  ],
+  "explanation": "An index ETF already owns those companies, so buying them again on the side doubles up on the same names. That raises how much rides on a few companies rather than lowering it."
+ },
+ "d_risk_07": {
+  "q": "A single holding is 8% of your 5,000 NT portfolio. The company behind it collapses and the share becomes worthless. How much of the portfolio has gone?",
+  "options": [
+   "Nearly all of it, because one collapse drags the other holdings down",
+   "About 1,250 NT, since a failed holding costs roughly a quarter",
+   "Nothing, because the money simply moves into your other holdings",
+   "About 400 NT, which is the 8% that was placed in that company"
+  ],
+  "explanation": "A holding can only cost you what you put into it, so 8% of 5,000 NT is 400 NT at worst. Position size, not confidence, decides how bad your worst day can be."
+ },
+ "d_risk_08": {
+  "q": "You want to hold one small, wildly volatile company that could double or could fail completely. What makes that a defensible decision rather than a reckless one?",
+  "options": [
+   "Buying it only after a big rise, which shows the company works",
+   "Sizing it small, so losing the lot changes the portfolio very little",
+   "Reading about it until you are certain the price will double",
+   "Waiting until its price has been calm for a few weeks, then buying"
+  ],
+  "explanation": "Risky is not the same as bad. A holding that could fail completely is defensible when it is small enough that the failure is survivable, and reckless when it is big enough to take the whole portfolio with it."
+ },
+ "d_risk_09": {
+  "q": "Going from one holding to ten cuts the effect of any single company sharply. Going from fifty holdings to five hundred barely changes anything. Why does the benefit flatten out?",
+  "options": [
+   "Fees on each new holding rise and cancel out the extra spread",
+   "No portfolio is allowed to hold more than about fifty companies",
+   "What is left is market risk, which every holding carries alike",
+   "The first holdings chosen were already the safest on the market"
+  ],
+  "explanation": "Adding holdings strips out the risk attached to single companies quickly, then the gain flattens. What remains is market risk, shared by everything at once, and no number of holdings removes it."
+ },
+ "d_risk_10": {
+  "q": "A friend says any share whose price moves more than a few percent in a day is a bad share. What is wrong with that reasoning?",
+  "options": [
+   "Movement measures the size of the swings, not the quality of the company",
+   "Nothing is wrong, since well run companies have prices that barely move",
+   "It is wrong, because shares that swing hard always pay bigger dividends",
+   "It is wrong, because a share's price is set once a day by the company"
+  ],
+  "explanation": "The size of a price move tells you how much the price moves and nothing else. Strong companies can move sharply and weak ones can drift quietly, so movement and quality are separate measurements."
+ },
+ "d_crypto_01": {
+  "q": "You send crypto worth 50 NT to the wrong wallet address by mistake, and the network confirms the transfer. What happens next?",
+  "options": [
+   "The network reverses it once nobody claims the coins",
+   "Your wallet app can cancel it within the first hour",
+   "Nothing can undo it, because a confirmed transfer is final",
+   "The exchange refunds you once you report the mistake"
+  ],
+  "explanation": "A confirmed blockchain transfer has no undo button, and no support desk sits above the network. Checking the address before you send is the only protection you get."
+ },
+ "d_crypto_02": {
+  "q": "A big news story breaks on Saturday afternoon, affecting both a coin you hold and a company whose shares you own. Which price reacts first?",
+  "options": [
+   "The coin moves at once, while the share waits for Monday",
+   "Both move together, because markets read the same news feed",
+   "The share moves first, because company news prices faster",
+   "Neither moves, because weekend news is ignored by markets"
+  ],
+  "explanation": "Crypto trades every day of the week, so the news is priced straight away. Share exchanges keep opening hours, so the reaction waits and often shows up as a gap at the next open."
+ },
+ "d_crypto_03": {
+  "q": "A coin's mining reward halves at a point set in its code years in advance. What actually changes when that happens?",
+  "options": [
+   "Every holder's balance is cut in half by the network's rules",
+   "New coins arrive at half the old rate, and balances are untouched",
+   "The total supply cap is lowered to half its previous figure",
+   "The price doubles automatically so the supply keeps its value"
+  ],
+  "explanation": "A halving changes only the speed at which new coins are created. Coins already held stay exactly as they were, and nothing in the code promises a price move."
+ },
+ "d_crypto_04": {
+  "q": "You hold a token issued on another blockchain's network, and none of that network's own coin. What happens when you try to send the token?",
+  "options": [
+   "It sends normally, because tokens never carry a network fee",
+   "It sends, and the fee is always taken from the token amount",
+   "It sends this once, then later transfers start charging a fee",
+   "It fails, because the fee is paid in the network's own coin"
+  ],
+  "explanation": "A coin is the native money of its own blockchain, while a token is issued on top of someone else's. Moving a token still costs a network fee, and that fee is charged in the host network's coin."
+ },
+ "d_crypto_05": {
+  "q": "A stablecoin meant to be worth 1 NT is trading at 0.93 NT. What is the sensible read?",
+  "options": [
+   "It is on sale, so buying it is free money once it recovers",
+   "The market doubts it can really be swapped back for 1 NT",
+   "Stablecoins swing by about this much on any ordinary day",
+   "The exchange has a display bug, because the price is fixed"
+  ],
+  "explanation": "A peg holds only while people believe the coin can be exchanged for whatever is supposed to back it. A price under the peg is that doubt being priced in, and some coins have lost their peg and never regained it."
+ },
+ "d_crypto_06": {
+  "q": "A friend wants to send you some crypto and asks for a detail from your wallet. Which one is safe to give?",
+  "options": [
+   "Your public wallet address, which is where funds arrive",
+   "Your twelve secret recovery words, so the transfer settles",
+   "Your private key, to prove the wallet really belongs to you",
+   "Your exchange login and password, so they can deposit it"
+  ],
+  "explanation": "The receiving address is built to be shared, though it does let anyone look up that wallet's balance. The private key and the recovery words control the wallet itself, so whoever holds them can empty it."
+ },
+ "d_crypto_07": {
+  "q": "Why can a coin swing far harder in a day than the shares of a large, profitable company?",
+  "options": [
+   "Coins are always bought with borrowed money, but shares never are",
+   "Coin venues use bigger price steps, so each move counts for more",
+   "A share is a claim on a business, with earnings to value it against",
+   "Share prices are held up by law once a fall reaches a set size"
+  ],
+  "explanation": "Profits, assets and dividends give share buyers a rough anchor for what a company is worth. A coin has no earnings to point at, so its price rests almost entirely on what the next buyer will pay."
+ },
+ "d_crypto_08": {
+  "q": "Someone argues that a coin must rise over time because its supply is capped for ever. What is the flaw in that argument?",
+  "options": [
+   "There is no flaw, because a fixed supply forces the price up",
+   "Caps are always raised later, once the coins start running short",
+   "A cap counts only when coins are mined rather than issued",
+   "A cap fixes supply, but price needs demand, which can fall"
+  ],
+  "explanation": "Scarcity matters only if people actually want the thing. A cap removes one source of dilution, it does not create buyers, so a coin with falling demand falls in price whatever its cap says."
+ },
+ "d_crypto_09": {
+  "q": "Thousands of separate computers each keep an identical copy of a blockchain's record. What does all that copying actually buy?",
+  "options": [
+   "It shares the work out, so each computer stores a different part",
+   "There is no single copy to switch off or quietly rewrite",
+   "It keeps every user's password backed up in several places",
+   "It lets one owner correct mistakes across the whole network"
+  ],
+  "explanation": "Many matching copies mean no single machine or company holds the only truth. Rewriting the record would mean getting most of the network to accept the change, which is what makes it hard to attack."
+ },
+ "d_crypto_10": {
+  "q": "A new token's website says only one million of them will ever exist, so it must be scarce. What should you check first?",
+  "options": [
+   "Whether the code blocks new tokens, and who can change that code",
+   "Whether the token's logo matches the one shown on the exchange",
+   "Whether the founders have promised in writing not to sell any",
+   "Whether the token trades above or below 1 NT right now"
+  ],
+  "explanation": "Anyone can create a token and write any supply figure they like on a website. Many token contracts let whoever controls them mint more later, so a supply claim is worth only what the code enforces."
+ },
+ "d_costs_01": {
+  "q": "You buy 1,000 NT of a global share, where the app charges 0.50% per trade, and sell the whole lot a week later. The price has not moved. What have the charges cost you in total?",
+  "options": [
+   "5 NT, the charge lands on the buy and not the sell",
+   "50 NT, because the charge works out at 5% a trade",
+   "10 NT, one charge going in and another coming out",
+   "Nothing, a charge only applies when you make a profit"
+  ],
+  "explanation": "The fee lands on each trade, so a round trip pays it twice. With the price flat, going in and straight back out still leaves you 10 NT behind."
+ },
+ "d_costs_02": {
+  "q": "You have 1,000 NT to put to work and are choosing between an ETF, charged at 0.30% a trade, and a coin, charged at 0.60%. What does the buy cost in each case?",
+  "options": [
+   "5 NT for both, since one rate covers every market here",
+   "Nothing for either, the charge lands only when you sell",
+   "6 NT for the ETF and 3 NT for the coin, baskets cost more",
+   "3 NT for the ETF and 6 NT for the coin, double the rate"
+  ],
+  "explanation": "The fee is a percentage of what you trade, and the rate is not the same in every market: at double the rate, the coin costs twice as much to buy as the ETF. Check the rate for a market before you commit to it."
+ },
+ "d_costs_03": {
+  "q": "A share is quoted at 49.90 NT if you sell and 50.10 NT if you buy. You buy 100 shares and sell them again a minute later, with no fee charged at all. Where do you stand?",
+  "options": [
+   "Even, because the quote itself did not move at all",
+   "Down 20 NT, which is the gap between the two prices",
+   "Up 20 NT, because you sold at the quoted sell price",
+   "Down 2 NT, since the gap comes to two cents a share"
+  ],
+  "explanation": "You buy at the higher of the two prices and sell at the lower one, so a round trip pays the 0.20 NT gap on all 100 shares. That gap is the spread, and it costs you even though it never appears as a fee."
+ },
+ "d_costs_04": {
+  "q": "An app advertises 'zero commission, trade for free'. What is the most likely truth behind that claim?",
+  "options": [
+   "It earns from the gap between its buy and sell prices",
+   "Handling a trade costs it nothing, so it charges nothing",
+   "Trades really are free, regulators removed the charge",
+   "The charges are refunded to your account each quarter"
+  ],
+  "explanation": "A business that handles your money still has to be paid somehow. When the commission is zero the cost usually moves somewhere less visible: the spread, the currency conversion, or interest earned on cash sitting in the account."
+ },
+ "d_costs_05": {
+  "q": "You hold 10,000 NT of global shares, charged at 0.50% a trade, and twice a month you sell the lot and buy straight back in. If the holding stays near 10,000 NT, what do the charges add up to over a year?",
+  "options": [
+   "About 1,200 NT, one round trip charged in each month",
+   "About 100 NT, since the charge is applied once a year",
+   "About 50 NT, which is 0.50% of the holding one time",
+   "About 2,400 NT, close to a quarter of the holding"
+  ],
+  "explanation": "Each round trip is charged twice, roughly 100 NT on a 10,000 NT holding, and 24 of those over a year comes to about 2,400 NT. The shares have to gain about a quarter just to leave you level."
+ },
+ "d_costs_06": {
+  "q": "Platform A charges 0.60% on every trade and quotes one price to buyers and sellers. Platform B charges no fee, but its buy price sits 2% above its sell price. Which is cheaper for buying and later selling?",
+  "options": [
+   "Platform B, because no fee means nothing is deducted",
+   "They cost the same, one just labels the charge openly",
+   "Platform A, whose 1.2% round trip beats B's 2% gap",
+   "Platform B, since a gap is paid once and a fee twice"
+  ],
+  "explanation": "A charges 0.60% going in and 0.60% coming out, which is 1.2% for the round trip, while crossing B's gap costs close to the full 2%. Price the charge rather than the label, because the platform that names its cost is the cheaper one here."
+ },
+ "d_costs_07": {
+  "q": "You want to cut what trading costs you over the next year, with everything else unchanged. Which choice actually does it?",
+  "options": [
+   "Check prices more often so you catch the better moments",
+   "Make fewer decisions and hold the ones you make longer",
+   "Trade the same money in and out more often than before",
+   "Split every purchase into ten smaller ones instead of one"
+  ],
+  "explanation": "A percentage charge lands on every trade, so what you pay tracks how often you trade, not how closely you watch. Splitting one buy into ten changes nothing either, because the same rate applies to the same total."
+ },
+ "d_costs_08": {
+  "q": "You buy 500 NT of crypto in the app, charged at 0.60% each way. Ignoring any spread, how far must the price rise before selling gets your money back?",
+  "options": [
+   "About 1.2%, which covers the charge in both directions",
+   "About 0.6%, since only the buy has been charged so far",
+   "No rise at all, the charge comes out of any profit made",
+   "About 6%, which is ten times the rate on each trade"
+  ],
+  "explanation": "The 0.60% is charged going in and again coming out, so the round trip costs about 1.2% before the price has done anything. Sell below that and you are still behind, however good the idea looked."
+ },
+ "d_costs_09": {
+  "q": "Two apps both advertise no commission on trades. What should you compare to work out which one really costs you less?",
+  "options": [
+   "Nothing, because zero commission means the costs match",
+   "The gap between their buy and sell prices, plus other charges",
+   "The number of markets and coins each one lets you trade in",
+   "The size of the sign-up bonus each one hands new users"
+  ],
+  "explanation": "A headline of zero commission says nothing about the gap between the two prices, and that gap is paid on every trade whether it is named or not. The cost you cannot see is the one worth hunting for."
+ },
+ "d_income_01": {
+  "q": "Two people own shares in the same company. One holds 30 shares, the other holds 90. The company declares a dividend of 0.50 NT per share. What lands in their accounts?",
+  "options": [
+   "15 NT each, because the payment is split evenly",
+   "45 NT each, since dividends are paid per holder",
+   "15 NT and 45 NT, since it is paid per share held",
+   "Nothing yet, dividends only pay out when you sell"
+  ],
+  "explanation": "A dividend is a set amount per share, so 30 shares pay 15 NT and 90 shares pay 45 NT. The cash arrives without either of them selling anything."
+ },
+ "d_income_02": {
+  "q": "A fast-growing software company has made a profit three years running and has never paid a dividend. What is the most likely reason?",
+  "options": [
+   "It is reinvesting the profit into the business to grow faster",
+   "Stock exchange rules forbid technology firms from paying one",
+   "A company must clear every debt it has before paying one",
+   "Profits only count as real once a dividend has been paid"
+  ],
+  "explanation": "The same profit can be paid out or ploughed back, not both. Younger, faster growing companies often judge that spending on the business builds more value than a payout would."
+ },
+ "d_income_03": {
+  "q": "A company has paid the same dividend every quarter for eleven years. Trade turns bad and cash runs short. What can it do about the next payment?",
+  "options": [
+   "Nothing, an eleven-year record legally locks the payment in",
+   "Only a court can approve a cut, and only once in a year",
+   "It must pay it, then borrow whatever cash it needs",
+   "It can reduce the payment, or stop paying it altogether"
+  ],
+  "explanation": "A dividend is decided fresh by the board each time, so a long record is a habit and never a promise. Cuts tend to arrive exactly when a company can least afford the cash."
+ },
+ "d_income_04": {
+  "q": "You have reinvested every dividend from one holding for five years and paid in no new money. What has actually changed about your position?",
+  "options": [
+   "The number of shares is unchanged, each one is worth more",
+   "You hold more shares now, without paying in new cash",
+   "Your dividend rate per share was raised by the broker",
+   "Your shares are now guaranteed to pay every year"
+  ],
+  "explanation": "Reinvesting spends the income on extra shares, so the share count grows without any new money going in. Those extra shares then earn dividends of their own."
+ },
+ "d_income_05": {
+  "q": "Two accounts each pay 10% a year on 1,000 NT. One pays the interest out to you every year, the other leaves it in the balance. After ten years, which one has more money in total?",
+  "options": [
+   "The one paying out, since cash in hand avoids risk",
+   "Neither, both apply 10% to the same 1,000 NT start",
+   "The one paying out, because the balance stays stable",
+   "The one leaving it in, since interest then earns interest"
+  ],
+  "explanation": "Paid out, you end with the 1,000 NT balance plus ten lots of 100 NT, so 2,000 NT. Left in, each year's interest joins the balance and earns interest itself, reaching about 2,594 NT."
+ },
+ "d_income_06": {
+  "q": "Two friends each pay 12,000 NT in total into the same fund, which averages 8% a year with all income left in to build up. One pays 1,000 NT a year in years 1 to 12 and then stops. The other pays 1,000 NT a year in years 13 to 24. Both leave everything until year 40. Who ends up with more?",
+  "options": [
+   "The early payer, by roughly two and a half times",
+   "The later payer, since recent money grows fastest",
+   "They finish level, both paid in 12,000 NT in total",
+   "The early payer, but only by a few hundred NT"
+  ],
+  "explanation": "Both paid in 12,000 NT, but every one of the early payer's payments sat in the fund for twelve extra years, and twelve years at 8% multiplies whatever is there by about two and a half. When money goes in can matter more than how much goes in."
+ },
+ "d_income_07": {
+  "q": "A share trades at 50 NT and is about to pay a 1 NT dividend. On the first day the share trades without the right to that payment, what usually happens to its price?",
+  "options": [
+   "It rises by about 1 NT, since the payout proves profits",
+   "It falls by about 1 NT, since that cash has now left",
+   "It is frozen for the day while the payment is made",
+   "It swings twice as far as usual in either direction"
+  ],
+  "explanation": "That first day is called going ex-dividend, and a buyer from then on does not get the payment. The cash is on its way out of the company, so the share is worth roughly the dividend less than the day before."
+ },
+ "d_income_08": {
+  "q": "A share cost 40 NT and paid 2 NT a year, a yield of 5%. Bad news halves the price to 20 NT and the dividend is left unchanged. What is the yield now?",
+  "options": [
+   "2.5%, because the yield falls with the share price",
+   "5%, because the yield is locked in when you buy",
+   "10%, because the same payment now costs half as much",
+   "0%, because a price fall cancels the next payment"
+  ],
+  "explanation": "Yield is the yearly dividend divided by the current price, so 2 NT on a 20 NT share is 10%. A yield that jumps only because the price collapsed is often a warning that the payment itself is at risk."
+ },
+ "d_income_09": {
+  "q": "A friend says there is no point putting 20 NT into an account that pays interest now, because 20 NT is too small to matter, and they will start properly in ten years. Why is that reasoning weak?",
+  "options": [
+   "Small amounts are paid a higher rate than large ones",
+   "A pot below 1,000 NT is not affected by market falls",
+   "Starting later means tax on the whole final balance",
+   "The ten years of growth cannot be bought back later"
+  ],
+  "explanation": "A bigger payment can be found later, but the missing years cannot. Compounding pays for the time money spends invested, which is why a small early start is worth more than it looks."
+ },
+ "d_orders_01": {
+  "q": "You tap Buy on a share showing 42.10 NT and the app confirms your fill at 42.16 NT. What is the most likely explanation?",
+  "options": [
+   "A market order can only ever fill above the price on screen.",
+   "Your order was switched to a limit order without telling you.",
+   "A market order fills at whatever price the market is offering.",
+   "App prices are always shown slightly below the real market price."
+  ],
+  "explanation": "A market order buys certainty of filling, not certainty of price. The number on screen is the last price traded, and by the time your order reaches the market you get whatever is genuinely on offer."
+ },
+ "d_orders_02": {
+  "q": "You set a limit buy at 30 NT on Monday. All week the lowest the share trades is 31.20 NT. What has that order bought you by Friday?",
+  "options": [
+   "Nothing, because the order is still waiting for 30 NT.",
+   "The shares, at 31.20 NT as the closest available price.",
+   "Half the shares, since the price came within a couple of NT.",
+   "The shares, because unfilled limit orders fill at the close."
+  ],
+  "explanation": "A limit order names the worst price you will accept and then waits. You pay for that control with the real chance that the trade never happens at all."
+ },
+ "d_orders_03": {
+  "q": "You own a share trading at 60 NT and try to set a stop-loss at 75 NT. The app refuses the order. Why is that the right call?",
+  "options": [
+   "Stop-loss orders are only allowed on shares priced above 100 NT.",
+   "An exchange never accepts an order priced above the market.",
+   "A stop-loss can only be set on the day you bought the share.",
+   "The trigger is already true, so it would sell at today's price."
+  ],
+  "explanation": "A stop-loss fires when the price falls to your level, so the level has to sit below where the price is now. Placed above, the condition is met the moment you set it, which is an ordinary sale rather than a safety net."
+ },
+ "d_orders_04": {
+  "q": "You place a limit sell, then close the app and leave your phone alone all day. What is happening to that order?",
+  "options": [
+   "It pauses until you open the app again and confirm it.",
+   "It waits in the market and can fill while you are away.",
+   "It is deleted as soon as your phone loses its connection.",
+   "It is checked once only, at the start of the session."
+  ],
+  "explanation": "A standing order is an instruction left with your broker, not something your phone watches for you. Once accepted it keeps working through the trading day whether you are looking or not."
+ },
+ "d_orders_05": {
+  "q": "The exchange has closed for the day and you place a market buy at 21:00. What happens next?",
+  "options": [
+   "It fills straight away at the price shown when the market closed.",
+   "It fills at the average of the prices traded during that day.",
+   "It waits, and is dealt with when the exchange next opens.",
+   "It fills overnight, because the matching computers never stop."
+  ],
+  "explanation": "Every trade needs somebody on the other side, and while the exchange is shut there is nobody there. Orders placed out of hours queue for the next session, and the opening price can be a long way from the last one you saw."
+ },
+ "d_orders_06": {
+  "q": "Your friend in Cape Town wants to buy a New York listed share the moment it opens. Why does the New York opening bell land in their afternoon?",
+  "options": [
+   "Exchanges open on their own local clock, and South Africa runs ahead.",
+   "Exchanges take turns, so only one of them is open at a time.",
+   "New York opens late so European traders can finish first.",
+   "Opening times are set by whichever country owns the most shares."
+  ],
+  "explanation": "An exchange keeps ordinary business hours in its own city. South Africa's clock runs several hours ahead of New York's, so a New York morning arrives during a South African afternoon."
+ },
+ "d_orders_07": {
+  "q": "Why does a stock exchange bother with set opening and closing times instead of running non-stop?",
+  "options": [
+   "So share prices have time to recover from bad news overnight.",
+   "Because trading in shares is not allowed after dark by law.",
+   "So companies can adjust their own share price while nobody watches.",
+   "Set hours bring buyers and sellers together at the same time."
+  ],
+  "explanation": "Packing everyone's orders into the same window means more buyers and sellers are present together, so orders match more easily and the price is more reliable. The closed hours also give exchanges and brokers time to process the day's trades."
+ },
+ "d_orders_08": {
+  "q": "A shock announcement sends a share you own sliding fast. Your stop-loss at 40 NT triggers and the sale completes at 37.30 NT. What has happened?",
+  "options": [
+   "The broker made an error and owes you the 2.70 NT difference.",
+   "The stop set the trigger, and the sale filled where buyers were.",
+   "The stop-loss failed, so it should be set again further down.",
+   "Stop-loss orders always complete a few NT below your level."
+  ],
+  "explanation": "A stop-loss says leave, it does not say leave at exactly this number. When a price is dropping quickly there may be no buyer left at your level, so the sale goes through at the best price actually available."
+ },
+ "d_orders_09": {
+  "q": "A share closes on Friday at 52 NT with your stop-loss sitting at 48 NT. Bad news breaks on Saturday. What can that stop-loss do over the weekend?",
+  "options": [
+   "Nothing, because no trading happens while the exchange is shut.",
+   "Sell at exactly 48 NT as soon as the news becomes public.",
+   "Cancel itself once the news is judged to be bad enough.",
+   "Sell at Friday's closing price of 52 NT to keep you safe."
+  ],
+  "explanation": "An order can only be carried out while the market it belongs to is trading. News that lands during a closed period shows up in the first prices of the next session, which may already sit well below your level."
+ },
+ "d_orders_10": {
+  "q": "You leave a limit buy at 50 NT overnight. The share opens the next morning at 47 NT. What price should you expect to pay?",
+  "options": [
+   "Exactly 50 NT, because that is the number you typed in.",
+   "The midpoint of 48.50 NT, halfway between the two prices.",
+   "About 47 NT, because a limit fills at your price or better.",
+   "Nothing at all, because a gap cancels the order overnight."
+  ],
+  "explanation": "A limit order sets the worst price you will accept, not a fixed one. If the market opens below your buy limit, the order can fill at the better price the market is genuinely offering."
+ },
+ "d_mindset_01": {
+  "q": "On Monday your portfolio gains 200 NT. On Tuesday it loses 200 NT, so you are back where you started. The Tuesday drop bothered you far more than the Monday rise pleased you. What does that tell you?",
+  "options": [
+   "A loss usually feels bigger than a gain of the same size",
+   "Your portfolio is worth less than it was on Monday morning",
+   "Tuesday's price was more accurate than Monday's price",
+   "A gain and a loss of the same size cancel out emotionally"
+  ],
+  "explanation": "Most people feel a loss more strongly than a gain of equal size, even when the maths is identical. Spotting that gap helps you notice when a feeling, rather than a number, is pushing you to act."
+ },
+ "d_mindset_02": {
+  "q": "You hold two shares. One is up 40 NT, the other is down 40 NT, and you need cash so one has to go. Most people in this spot sell the winner. Why?",
+  "options": [
+   "A risen share cannot fall back to where it started",
+   "Selling the loser would make the loss feel final",
+   "A falling share always recovers if you wait it out",
+   "Brokers charge a penalty for selling at a loss"
+  ],
+  "explanation": "While a falling share is still held, the loss stays on paper and feels undecided, so people avoid closing it. What you keep should depend on what each share is worth from here, not on which sale would sting more."
+ },
+ "d_mindset_03": {
+  "q": "A share jumps 25% in one morning after strong results, and you buy straight away because it is flying. What have you actually done?",
+  "options": [
+   "You have locked in the 25% rise for yourself",
+   "You have guaranteed the price will keep climbing",
+   "You paid a price that already includes the good news",
+   "You bought before the market could react to the news"
+  ],
+  "explanation": "The rise happened before your order, so you own the share at the new higher price, not the old one. The move you were chasing belongs to whoever was already holding."
+ },
+ "d_mindset_04": {
+  "q": "An account with a huge following posts that a tiny company is about to explode, with a screenshot of its own profit. What is the most important thing to notice?",
+  "options": [
+   "The profit screenshot proves the tip is accurate",
+   "A large following means the advice has been checked",
+   "A free post means the poster wants nothing from you",
+   "The poster gains if you buy, and losses go unposted"
+  ],
+  "explanation": "Anyone already holding a share benefits when other people pile in, and nobody posts screenshots of the trades that went wrong. Treat a tip as an advert until you have checked the company yourself."
+ },
+ "d_mindset_05": {
+  "q": "Before buying, you wrote down the price at which you would sell if it fell. It reaches that price and you feel certain it will bounce. Why was the number written down in advance?",
+  "options": [
+   "You chose it calmly, before fear and hope could pull at you",
+   "Writing a price in your notes commits your broker to it",
+   "Writing a level down stops the price falling past it",
+   "Written levels are ones the market tends to respect"
+  ],
+  "explanation": "The point of deciding early is that the calm version of you sets the rule and the anxious version only has to follow it. Moving the level while the price is falling is exactly the decision the plan existed to prevent."
+ },
+ "d_mindset_06": {
+  "q": "After buying a share you search for news about it, read three posts saying it will rise, and skip a long report arguing the opposite. What is the problem with that research?",
+  "options": [
+   "Reading more opinions always improves a decision",
+   "You gathered agreement instead of testing the idea",
+   "Three sources is the minimum any decision needs",
+   "Long reports are less reliable than short posts"
+  ],
+  "explanation": "Collecting only the views that match your own feels like research but cannot change your mind, which is what research is for. The useful move is to hunt for the strongest case against you and see whether your idea survives it."
+ },
+ "d_mindset_07": {
+  "q": "Your portfolio has fallen and you decide to wait and see rather than buy or sell anything. Which statement about that choice is true?",
+  "options": [
+   "Waiting means you have not taken a position either way",
+   "Waiting removes your risk until you choose to act again",
+   "Holding is a choice to stay invested at today's price",
+   "Waiting pauses both further gains and further losses"
+  ],
+  "explanation": "Choosing to hold is the same as choosing to buy the position again at today's price. Nothing is paused: your money stays fully exposed to whatever happens next, so doing nothing is a decision like any other."
+ },
+ "d_mindset_08": {
+  "q": "You have watched the market for an hour and nothing matches your plan, but you feel you should trade because you bothered to open the app. What is the strongest reason to sit still?",
+  "options": [
+   "The market stops accepting orders after the first hour",
+   "Trades placed later in the day always cost more to make",
+   "Prices only move once the trading day is nearly over",
+   "A trade taken to satisfy the urge is not in your plan"
+  ],
+  "explanation": "No trade is a perfectly valid outcome, and it is the correct one when nothing meets your rules. Trading because you feel you ought to is how a plan quietly gets replaced by a mood."
+ },
+ "d_mindset_09": {
+  "q": "A holding bought at 100 NT is now worth 50 NT. A friend says it only needs to gain 50% to get back to even. What rise is actually needed?",
+  "options": [
+   "50%",
+   "75%",
+   "100%",
+   "200%"
+  ],
+  "explanation": "Falling from 100 NT to 50 NT is a 50% drop, but climbing from 50 NT back to 100 NT is a 100% rise. A loss always needs a bigger percentage to undo than it took to create, which is why avoiding the big loss matters more than winning it back."
+ },
+ "d_scams_01": {
+  "q": "A post in a group chat says: turn 500 NT into 5,000 NT by Friday, guaranteed, zero risk. What is the single biggest problem with that offer?",
+  "options": [
+   "The timescale is short, so fees would eat into the gains",
+   "Friday is a quiet trading day, so gains tend to be smaller",
+   "Nobody can guarantee a return, and higher gains mean risk",
+   "The starting amount is too small to grow by that much"
+  ],
+  "explanation": "Return and risk travel together, so a large gain with no risk at all is not something anyone can honestly sell. The word guaranteed is the warning, not the reassurance."
+ },
+ "d_scams_02": {
+  "q": "A chat channel tells its 2,000 members to all buy the same tiny coin at exactly 9pm so the price jumps. Who most likely ends up with the money?",
+  "options": [
+   "The organisers, who sell into the buying they created",
+   "Everyone equally, because the price rises for all holders",
+   "The last buyers, because the momentum keeps prices high",
+   "Nobody, because coordinated buying cannot move a price"
+  ],
+  "explanation": "That is a pump and dump. The people who arranged the buying already hold the coin and sell into the rush, so whoever bought during the spike is left holding it on the way down."
+ },
+ "d_scams_03": {
+  "q": "A creator with a big following has posted about the same brand new coin every day for a week and says it is about to fly. What matters most before you take that seriously?",
+  "options": [
+   "How many followers the creator has gained this month",
+   "Whether the coin has risen five days in a row already",
+   "How confident and detailed the creator sounds on video",
+   "Whether they were paid to post it, or bought in early"
+  ],
+  "explanation": "Someone paid to promote a coin, or already holding a pile of it, profits at the moment you buy. That makes the post an advert, and an advert is not advice."
+ },
+ "d_scams_04": {
+  "q": "An account copying a famous person's name replies under their post: send 100 NT to this address and we send 200 NT straight back, first 500 people only. Why can this never work?",
+  "options": [
+   "Because the network fee would cancel out the profit",
+   "Because the payment goes one way, and nothing comes back",
+   "Because giveaways must be registered with an exchange",
+   "Because you would owe tax on anything sent back to you"
+  ],
+  "explanation": "The account is a copy of a famous name, and money sent to a stranger who promised to double it simply stays with them. A real giveaway never asks you to pay in first."
+ },
+ "d_scams_05": {
+  "q": "An email claiming to be from an app's security team says your account has been targeted and asks you to reply with your password so they can lock it. What should you do?",
+  "options": [
+   "Reply with the password, then change it straight after",
+   "Reply with only half of it, so it cannot be used alone",
+   "Never send it, real staff can lock accounts without it",
+   "Send it only if the sender's address looks about right"
+  ],
+  "explanation": "A real security team can lock or reset an account from its own side, so a request for your password is the attack, not the fix. Sender names and addresses are easy to fake, so open the app yourself and change the password there."
+ },
+ "d_scams_06": {
+  "q": "A stranger sends you an offer and adds that the window shuts in ten minutes and you should not mention it to anyone yet. Why do scammers add a deadline like that?",
+  "options": [
+   "To stop you checking it, or asking someone, before you act",
+   "Because good opportunities really do expire within minutes",
+   "Because trading systems shut at fixed times every evening",
+   "To make sure everyone invited gets a fair and equal chance"
+  ],
+  "explanation": "A deadline exists to remove your thinking time, and the secrecy exists to remove your second opinion. Pressure to act fast is itself the warning sign."
+ },
+ "d_scams_07": {
+  "q": "A coin normally trades a few hundred NT a day. One evening a chat group piles in together, the price rises 400% in an hour, then gives it all back by midnight. What best explains that shape?",
+  "options": [
+   "The project launched a product and then withdrew it again",
+   "A large exchange listed the coin and then removed it again",
+   "Trading fees on the coin rose sharply and then fell back",
+   "The market is thin, so a burst of buying moved it a long way"
+  ],
+  "explanation": "Where very few people trade something, a short burst of buying moves the price a long way, because there are hardly any sellers to absorb it. Once the burst stops and the early holders sell into it, nothing is holding the price up and it falls back."
+ },
+ "d_scams_08": {
+  "q": "You see two adverts for investments. Which detail points to an outright scam rather than to an ordinary risky investment?",
+  "options": [
+   "The advert warns the value can fall as well as rise",
+   "The advert promises a fixed 3% profit every single week",
+   "The company has not paid a dividend for the last five years",
+   "The share price has moved sharply over the last month"
+  ],
+  "explanation": "Risky and dishonest are not the same thing, and an honest advert admits the value can fall. Nothing real pays a fixed profit every week whatever the market does, so any money handed out is coming from other people's deposits rather than from profits."
+ },
+ "d_scams_09": {
+  "q": "A friend forwards a link offering free coins, and the page looks exactly like an app you use and asks you to log in to claim them. What is it?",
+  "options": [
+   "A referral page, which needs a login so it can credit you",
+   "A saved copy of the app, so it is safe to sign in as usual",
+   "An early test version of the app, worth a look before others",
+   "A copy built to capture the login details that you type in"
+  ],
+  "explanation": "A page that mimics an app and asks you to log in is phishing, and one wrong letter in the web address is easy to miss. Open the app you already have rather than following a link someone sent you."
+ },
+ "d_basics_11": {
+  "q": "A company you hold shares in buys back some of its own shares and cancels them. You sell none of yours. What happens to your slice of the company?",
+  "options": [
+   "It grows, because fewer shares now split the same company",
+   "It shrinks, because the company has spent its own cash",
+   "It stays exactly the same, because you sold nothing",
+   "It is cancelled too, along with the shares bought back"
+  ],
+  "explanation": "Cancelling shares divides the same business among fewer of them, so each remaining share is a bigger slice. You hold the same number of shares, but a larger percentage of the company."
+ },
+ "d_basics_12": {
+  "q": "What is an index, such as the JSE Top 40?",
+  "options": [
+   "A company that owns the forty biggest firms on the exchange",
+   "A fund the government runs to protect people's savings",
+   "A measure that tracks the prices of a set group of shares",
+   "A list of the forty safest shares to buy this year"
+  ],
+  "explanation": "An index is a scoreboard: it combines the prices of a defined group of shares, here the 40 largest on the JSE, into one number. You cannot buy an index itself, though funds that copy it exist."
+ },
+ "d_basics_13": {
+  "q": "An ETF holds 100 companies of similar size. One of them has a terrible year and halves in value while the rest barely move. Roughly what happens to the ETF?",
+  "options": [
+   "It falls a little, because that company is a small slice",
+   "It halves too, because one of its holdings halved",
+   "It closes down and pays everyone their money back",
+   "It stays flat, because ETFs are protected against any losses"
+  ],
+  "explanation": "An ETF spreads your money across everything it holds. If one of a hundred similar sized holdings halves, the fund falls by about half of one per cent, not by half."
+ },
+ "d_basics_14": {
+  "q": "A company's profits rise strongly this year, yet its share price falls when the results come out. Which explanation is most likely?",
+  "options": [
+   "Higher profits push share prices down as a general rule",
+   "The exchange lowers prices after unusually good results",
+   "Strong profits force the company to stop paying dividends",
+   "Investors had hoped for an even bigger rise than it made"
+  ],
+  "explanation": "Prices move on surprise, not on news alone. If buyers had already priced in a bigger rise, results that are good but below hopes can still send the price down."
+ },
+ "d_basics_15": {
+  "q": "What does it mean when a company is described as listed?",
+  "options": [
+   "It has been approved as a safe investment by the state",
+   "It appears on a list of companies that pay dividends",
+   "Its shares can be bought and sold on a stock exchange",
+   "It has more than one thousand people on its staff"
+  ],
+  "explanation": "A listed company has its shares admitted to trading on an exchange, so anyone with a trading account can buy or sell them. Being listed says nothing about whether it is a good investment."
+ },
+ "d_basics_16": {
+  "q": "Your shares trade at 18 NT. A bigger rival agrees to buy the whole company for 25 NT a share in cash. What usually happens to your holding?",
+  "options": [
+   "You receive 25 NT for each share once the deal completes",
+   "You are given shares in the rival at the old 18 NT price",
+   "Your shares are cancelled and you receive nothing back",
+   "You must sell before the deal or lose the extra 7 NT"
+  ],
+  "explanation": "In a cash takeover the buyer pays every shareholder the agreed price per share when the deal completes. That is why a share often jumps towards the offer price as soon as a bid is announced."
+ },
+ "d_basics_17": {
+  "q": "Two shares both rose 10% this year. One company sells 1 billion NT of goods a year, the other has no sales yet. What does the matching 10% tell you?",
+  "options": [
+   "They are equally good businesses with equal futures",
+   "The one with no sales took less risk to get there",
+   "The bigger company will rise another 10% next year",
+   "How their prices moved, not how the businesses did"
+  ],
+  "explanation": "A price change records what buyers paid, not a verdict on the business. Two very different companies can post the same return for completely different reasons."
+ },
+ "d_basics_18": {
+  "q": "A company has 10 million shares in issue, each trading at 15 NT. What is the company's total market value?",
+  "options": [
+   "15 million NT",
+   "25 million NT",
+   "150 million NT",
+   "1.5 billion NT"
+  ],
+  "explanation": "Market value, or market capitalisation, is the share price multiplied by the number of shares: 15 NT times 10 million shares is 150 million NT."
+ },
+ "d_basics_19": {
+  "q": "What do people mean by a bull market?",
+  "options": [
+   "A market where farming companies are bought and sold",
+   "A single day on which prices fall by more than 10%",
+   "A market that a few big investors are allowed to control",
+   "A long stretch in which prices broadly rise"
+  ],
+  "explanation": "A bull market is a long period of rising prices, and a bear market is a long fall, often counted as 20% or more from a recent high. Neither label tells you what happens next."
+ },
+ "d_basics_20": {
+  "q": "A friend says a share that has fallen from 90 NT to 30 NT must now be cheap. What is missing from that reasoning?",
+  "options": [
+   "Whether the business is worth more or less than 30 NT a share",
+   "Whether the share has ever traded above 90 NT at any point before",
+   "Whether the fall happened on a weekday or a weekend",
+   "Whether the share is listed on more than one exchange"
+  ],
+  "explanation": "A lower price is not the same as good value. If the company's prospects fell even further than its price, 30 NT can still be expensive; what matters is what the business is worth."
+ },
+ "d_charts_11": {
+  "q": "A line chart joins up one price for each day. Which price does it usually use?",
+  "options": [
+   "The highest price reached that day",
+   "The closing price of each day",
+   "The opening price of each day",
+   "The average price over the week"
+  ],
+  "explanation": "Most line charts plot each day's closing price and join the dots. That hides how far the price travelled during the day, which is what candles show."
+ },
+ "d_charts_12": {
+  "q": "A chart's price axis runs from 98 NT to 102 NT, so a small move fills the whole screen. Why check the axis before reacting?",
+  "options": [
+   "A tight axis makes a 2% wobble look like a crash",
+   "The axis shows the price the company expects next year",
+   "A narrow axis means the share has been suspended",
+   "The company sets the axis to flatter its own share"
+  ],
+  "explanation": "Charting apps zoom the axis to fit the data, so the same small move can look dramatic or flat. Read the numbers on the axis, not the slope on the screen."
+ },
+ "d_charts_13": {
+  "q": "A share rises from 10 NT to 20 NT, then from 20 NT to 30 NT. Which climb was bigger in percentage terms?",
+  "options": [
+   "The second, because it ended at a higher price",
+   "They match, because both rose by exactly 10 NT",
+   "The first, which was 100% against 50%",
+   "You cannot compare climbs made at different times"
+  ],
+  "explanation": "The first move doubled the price, a 100% gain, while the second added the same 10 NT to a bigger starting point, a 50% gain. Equal NT steps are not equal percentage steps."
+ },
+ "d_charts_14": {
+  "q": "A 50 day moving average line is drawn on a chart. What does each point on that line show?",
+  "options": [
+   "The price the share is expected to reach in 50 days",
+   "The highest price of the previous 50 days",
+   "The average closing price of the previous 50 days",
+   "The number of shares traded in the previous 50 days"
+  ],
+  "explanation": "A moving average smooths the price by averaging the last 50 closes at each point. It lags behind the price by design, so it describes the recent past rather than predicting the future."
+ },
+ "d_charts_15": {
+  "q": "A share's price crosses above its 50 day moving average. What is the honest way to read that?",
+  "options": [
+   "The share is now certain to keep on rising",
+   "The latest price is above its recent average",
+   "The company has just reported record profits",
+   "Sellers can no longer push the price down"
+  ],
+  "explanation": "Crossing a moving average is a fact about recent prices, nothing more. Some traders treat it as a signal, but it often reverses, and it says nothing certain about what comes next."
+ },
+ "d_charts_16": {
+  "q": "On most charts, what does a red candle mean?",
+  "options": [
+   "The company made a loss in that period",
+   "Trading in the share was stopped that day",
+   "The share fell below its lowest price ever",
+   "The share closed lower than it opened"
+  ],
+  "explanation": "On most charts a red candle means the closing price was below the opening price for that period. Some apps use other colours, so check the chart's own key."
+ },
+ "d_charts_17": {
+  "q": "A share has turned down from 80 NT several times as it rose towards it. What do traders call a level like that?",
+  "options": [
+   "Support",
+   "Resistance",
+   "Volume",
+   "A gap"
+  ],
+  "explanation": "A level where rising prices have repeatedly stalled is called resistance, because sellers have tended to appear there. The opposite, a floor where buyers keep stepping in, is support."
+ },
+ "d_charts_18": {
+  "q": "A ten year price chart of a share is almost flat. What important part of the return might the chart leave out?",
+  "options": [
+   "Any dividends paid, which may have given a real return",
+   "The share's trading hours, which explain the flat line",
+   "The number of staff, which is what drives the price",
+   "Nothing, because a flat price means a zero return"
+  ],
+  "explanation": "A price chart shows only the price. A share that paid a steady dividend for ten years may have returned a fair amount with a flat price; a total return chart adds those payments in."
+ },
+ "d_charts_19": {
+  "q": "A share falls 50% and then rises 50%. Where is it compared with where it started?",
+  "options": [
+   "Back where it started",
+   "25% lower than at the start",
+   "25% higher than at the start",
+   "50% lower than at the start"
+  ],
+  "explanation": "From 100 NT a 50% fall leaves 50 NT, and a 50% rise from 50 NT reaches only 75 NT. The gain is measured on the smaller amount, so it recovers less than the fall took away."
+ },
+ "d_charts_20": {
+  "q": "The bars along the bottom of a price chart show volume. What does each bar measure?",
+  "options": [
+   "How far the price rose or fell in that period",
+   "How many people own the share at that moment",
+   "How many shares changed hands in that period",
+   "How strongly analysts recommend the share"
+  ],
+  "explanation": "Volume counts the shares traded in each period. It shows how busy the market was, not which way the price went or why."
+ },
+ "d_risk_11": {
+  "q": "You invest 1,000 NT in a share and it falls 30%. How much is your holding worth now?",
+  "options": [
+   "300 NT",
+   "700 NT",
+   "970 NT",
+   "1,300 NT"
+  ],
+  "explanation": "A 30% fall removes 30% of 1,000 NT, which is 300 NT, leaving 700 NT."
+ },
+ "d_risk_12": {
+  "q": "Why do many people keep part of their savings in cash, even though cash earns little?",
+  "options": [
+   "Because cash grows faster than shares over long periods",
+   "Because cash keeps its buying power as prices rise",
+   "Because the law says every investor must keep some cash",
+   "So emergencies can be paid without selling in a slump"
+  ],
+  "explanation": "Cash is a buffer: if you need money while markets are down, you can use it instead of selling shares at a loss. Its weakness is that rising prices slowly eat its buying power."
+ },
+ "d_risk_13": {
+  "q": "A share has risen every month for a year. What does that tell you about next month?",
+  "options": [
+   "Very little, since past rises guarantee nothing",
+   "It must rise again, because the trend is now fixed",
+   "It must fall, because a drop is long overdue",
+   "It will move by exactly its average monthly gain"
+  ],
+  "explanation": "A run of rises describes the past. Prices respond to new information, and no streak obliges the next month to follow it, in either direction."
+ },
+ "d_risk_14": {
+  "q": "Your 2,000 NT portfolio is half shares and half cash. The shares fall 20%. How much has the whole portfolio fallen?",
+  "options": [
+   "20%",
+   "40%",
+   "10%",
+   "5%"
+  ],
+  "explanation": "Only the 1,000 NT in shares fell, losing 200 NT. That is 200 NT out of 2,000 NT, so the whole portfolio is down 10%."
+ },
+ "d_risk_15": {
+  "q": "Prices in the shops are rising 6% a year and your savings earn 2% a year. What is happening to what your money can buy?",
+  "options": [
+   "It is rising by about 2% a year",
+   "It is staying exactly the same",
+   "It is rising by about 8% a year",
+   "It is falling by about 4% a year"
+  ],
+  "explanation": "Your balance grows 2% while prices grow 6%, so each year your money buys roughly 4% less. Interest below the rate of price rises is still a loss in real terms."
+ },
+ "d_risk_16": {
+  "q": "In general, how do the possible return and the risk of an investment relate?",
+  "options": [
+   "Higher returns usually come with lower risk",
+   "Risk and return have nothing to do with each other",
+   "Higher possible returns usually come with more risk",
+   "Low risk investments usually pay the most"
+  ],
+  "explanation": "Investors demand a higher possible reward for taking on more uncertainty, so the chance of a big gain nearly always comes with the chance of a big loss. Anything promising high returns with no risk deserves suspicion."
+ },
+ "d_risk_17": {
+  "q": "You are saving for something you must pay for in six months. Why are shares a risky home for that money?",
+  "options": [
+   "Shares cannot be sold until they have been held a year",
+   "A fall in the next few months may not recover in time",
+   "Shares can be sold just once a month, on the last day",
+   "Shares lose value every month they are held under a year"
+  ],
+  "explanation": "Over a few months shares can fall sharply and there may not be time for them to recover before you need the money. Shares suit money you can leave invested for years."
+ },
+ "d_risk_18": {
+  "q": "Two shares have the same average yearly return, but one swings far more from year to year. Which is riskier in the usual sense?",
+  "options": [
+   "The one that swings less",
+   "They carry exactly the same risk",
+   "Neither, since the average is all that counts",
+   "The one that swings more"
+  ],
+  "explanation": "Volatility, how widely returns swing around their average, is the usual measure of risk. Bigger swings mean a wider range of outcomes, including bad ones at the moment you need to sell."
+ },
+ "d_risk_19": {
+  "q": "All your shares are in companies from one country, and a recession hits that country alone. What would spreading across countries have added?",
+  "options": [
+   "It would remove every chance of losing money",
+   "Foreign shares are guaranteed by their governments",
+   "Shares abroad cannot fall when home markets fall",
+   "Losses at home could be softened by other markets"
+  ],
+  "explanation": "Different economies do not all slow at once, so holding companies in several countries can soften a downturn in one. It reduces the damage; it does not remove risk."
+ },
+ "d_risk_20": {
+  "q": "You lose 10% one year and gain 10% the next. Where are you overall?",
+  "options": [
+   "1% down",
+   "Exactly even",
+   "1% up",
+   "10% up"
+  ],
+  "explanation": "100 NT falls to 90 NT, then a 10% gain adds 9 NT to reach 99 NT. Equal percentage losses and gains do not cancel out."
+ },
+ "d_crypto_11": {
+  "q": "What is the seed phrase, or private key, of a crypto wallet?",
+  "options": [
+   "The public address people use to send you coins",
+   "A password the exchange can reset for you if you forget it",
+   "The secret that controls the coins and must stay private",
+   "A code that shows how many coins exist in total"
+  ],
+  "explanation": "Whoever has the seed phrase controls the coins, and there is no help desk to undo a theft. Never type it into a website or share it with anyone, however official they look."
+ },
+ "d_crypto_12": {
+  "q": "You keep your coins on an exchange rather than in a wallet you control. What extra risk do you take on?",
+  "options": [
+   "If the exchange fails or is hacked, you may lose access",
+   "The coins stop counting towards the total supply",
+   "The coins cannot rise in price while on an exchange",
+   "The exchange can create new coins in your name"
+  ],
+  "explanation": "Coins left on an exchange are held by the exchange on your behalf. If it collapses, freezes withdrawals or is hacked, getting them back can be slow or impossible."
+ },
+ "d_crypto_13": {
+  "q": "A coin's price falls 30% in a day. A friend says the blockchain itself must be broken. What is more likely?",
+  "options": [
+   "The network has stopped recording any of its transactions",
+   "The coin's code has deleted 30% of all the coins",
+   "The exchange has taken 30% of everyone's coins",
+   "Buyers and sellers changed their minds about its value"
+  ],
+  "explanation": "A blockchain can carry on working perfectly while the price swings. Price is set by what people are willing to pay, and crypto prices can move a long way in a day."
+ },
+ "d_crypto_14": {
+  "q": "What does a crypto transaction fee usually pay for?",
+  "options": [
+   "The work of processing and recording the transaction",
+   "Insurance against the coin falling in price",
+   "A tax that goes straight to the government",
+   "A guarantee that the transfer can be reversed at any time"
+  ],
+  "explanation": "Fees reward the computers that process and record transactions on the network. They do not insure you, and a confirmed transfer still cannot be reversed."
+ },
+ "d_crypto_15": {
+  "q": "A coin you hold is listed on a big new exchange and its price jumps. What has changed about the coin itself?",
+  "options": [
+   "Its code now creates new coins faster",
+   "Its total supply has been cut in half",
+   "Nothing, more people can now trade it",
+   "It has become an official currency"
+  ],
+  "explanation": "A listing makes a coin easier to buy, which can lift demand and the price for a while. The coin's design and supply are exactly as they were."
+ },
+ "d_crypto_16": {
+  "q": "Crypto markets trade every hour of every day, weekends included. What does that mean for someone holding coins?",
+  "options": [
+   "Big moves can happen while you sleep or at weekends",
+   "Prices move slowly because trading is spread out",
+   "Losses are paused overnight until trading resumes",
+   "Weekend trades are reversed every Monday morning"
+  ],
+  "explanation": "There is no closing bell in crypto, so a large move can happen at 3am on a Sunday. Holders need a plan that does not depend on watching the screen."
+ },
+ "d_crypto_17": {
+  "q": "What is the main purpose of a stablecoin backed by cash reserves?",
+  "options": [
+   "To grow faster than ordinary coins over time",
+   "To pay everyone who holds it a guaranteed high interest rate",
+   "To let its owner mine new coins for free",
+   "To hold a steady value, usually matched to a currency"
+  ],
+  "explanation": "A stablecoin aims to stay level with a currency so people can move value on a blockchain without the price swings. It is only as stable as the reserves and the company behind it."
+ },
+ "d_crypto_18": {
+  "q": "What does the market capitalisation of a coin mean?",
+  "options": [
+   "The highest price the coin has ever reached",
+   "The number of people who hold the coin",
+   "The price per coin times the coins in circulation",
+   "The total sum the coin's creators raised at its launch"
+  ],
+  "explanation": "Market capitalisation is the price of one coin multiplied by the number in circulation. A coin priced at a fraction of 1 NT can still have a huge market value if billions exist."
+ },
+ "d_crypto_19": {
+  "q": "Why is the same coin sometimes priced slightly differently on two exchanges?",
+  "options": [
+   "Each exchange has its own buyers and sellers",
+   "One of the two exchanges must be a scam",
+   "Coins on different exchanges are different coins",
+   "Each exchange's owner sets the price by hand"
+  ],
+  "explanation": "Every exchange runs its own market, so its price depends on its own orders. Traders who buy on one and sell on the other usually keep the gap small."
+ },
+ "d_crypto_20": {
+  "q": "A coin's creators hold half of all its coins and can sell them whenever they like. Why does that matter to a buyer?",
+  "options": [
+   "It guarantees the creators will support the price",
+   "It means the coin's supply can never change",
+   "Their large sales could push the price down sharply",
+   "It makes the coin safer than one with wide ownership"
+  ],
+  "explanation": "When a few holders own a big share of a coin, their selling can swamp the market. Checking who holds the supply is one of the first things to do before buying a new coin."
+ },
+ "d_costs_10": {
+  "q": "An app charges 0.25% on every trade. You buy 2,000 NT of shares. What is the fee?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "25 NT",
+   "50 NT"
+  ],
+  "explanation": "0.25% is a quarter of one per cent. One per cent of 2,000 NT is 20 NT, and a quarter of that is 5 NT."
+ },
+ "d_costs_11": {
+  "q": "A fund charges 1% a year to manage your money. On 10,000 NT, roughly how much does it take in a year?",
+  "options": [
+   "1 NT",
+   "10 NT",
+   "100 NT",
+   "1,000 NT"
+  ],
+  "explanation": "One per cent of 10,000 NT is 100 NT, taken every year whether the fund rises or falls."
+ },
+ "d_costs_12": {
+  "q": "Fund A charges 0.2% a year and Fund B charges 2% a year. Both track the same index. Over many years, what usually happens?",
+  "options": [
+   "Fund B ends ahead, since paying more buys better results",
+   "Both end level, since yearly fees are too small to matter",
+   "Fund B ends ahead, since it trades the index more often",
+   "Fund A ends ahead, since lower fees leave more invested"
+  ],
+  "explanation": "When two funds hold the same shares, the cheaper one keeps more of every year's return, and that difference compounds. Over decades a gap of 1.8% a year adds up to a large sum."
+ },
+ "d_costs_13": {
+  "q": "An app charges a fixed 5 NT for every trade. Why is that harsh on a 50 NT trade?",
+  "options": [
+   "It costs 10% of the trade before the price moves",
+   "It costs 0.1% of the trade, which is very little",
+   "Fixed fees are refunded on small trades",
+   "It makes the share price fall by 5 NT"
+  ],
+  "explanation": "5 NT out of 50 NT is 10%, so the price has to rise 10% just to cover the buy fee. Fixed fees hurt small trades far more than big ones."
+ },
+ "d_costs_14": {
+  "q": "You trade 20 times a month and each trade costs 2 NT. How much do fees cost you over a year?",
+  "options": [
+   "24 NT",
+   "40 NT",
+   "480 NT",
+   "240 NT"
+  ],
+  "explanation": "20 trades at 2 NT is 40 NT a month, and 12 months of that is 480 NT."
+ },
+ "d_costs_15": {
+  "q": "Why can trading many times a day hurt a small account even when half the trades win?",
+  "options": [
+   "Fees and spreads are paid on every trade, win or lose",
+   "Winning trades are taxed at a higher rate than losses",
+   "The app blocks profits on accounts that trade often",
+   "Each trade lowers the share price for everyone else"
+  ],
+  "explanation": "Every trade pays a fee and crosses the gap between buy and sell prices. If wins and losses roughly cancel out, those costs are what is left, and they grow with every trade."
+ },
+ "d_costs_16": {
+  "q": "Buying a share priced in another currency costs a 1% conversion fee. You buy 500 NT worth. What does the conversion cost?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "50 NT",
+   "1 NT"
+  ],
+  "explanation": "One per cent of 500 NT is 5 NT. Conversion fees are easy to miss because they sit inside the exchange rate rather than on the trade."
+ },
+ "d_costs_17": {
+  "q": "Two funds both returned 8% before fees. One charges 0.5% a year and the other 1.5%. Roughly what did each investor keep?",
+  "options": [
+   "8% and 8%",
+   "8.5% and 9.5%",
+   "7.5% and 6.5%",
+   "0.5% and 1.5%"
+  ],
+  "explanation": "Fees come out of the return, so 8% less 0.5% leaves 7.5%, and 8% less 1.5% leaves 6.5%."
+ },
+ "d_costs_18": {
+  "q": "Why do fees matter more over 30 years than over one year?",
+  "options": [
+   "Fees go up by law every year you stay invested",
+   "Money lost to fees also loses all its future growth",
+   "Fees are first charged once you have held ten years",
+   "Costs are paid once, in a lump at the very end"
+  ],
+  "explanation": "Every NT paid in fees is an NT that can no longer grow. Over decades the lost growth on those fees can be much larger than the fees themselves."
+ },
+ "d_costs_19": {
+  "q": "A share costs 100 NT. You spend 1,000 NT and receive 9.95 shares. What does that tell you?",
+  "options": [
+   "The share price rose 5% while you were buying",
+   "The app rounded your order down to save money",
+   "You were charged 50 NT in fees on the trade",
+   "A fee of about 5 NT came out of your money"
+  ],
+  "explanation": "1,000 NT would buy 10 shares at 100 NT. Receiving 9.95 means about 995 NT bought shares, so roughly 5 NT, or 0.5%, went on the fee."
+ },
+ "d_income_10": {
+  "q": "A savings account pays 6% a year. You deposit 1,000 NT and leave the interest in. How much is there after exactly two years?",
+  "options": [
+   "1,060.00 NT",
+   "1,120.00 NT",
+   "1,123.60 NT",
+   "1,200.00 NT"
+  ],
+  "explanation": "Year one adds 6% of 1,000 NT, reaching 1,060 NT. Year two adds 6% of 1,060 NT, which is 63.60 NT, so the balance is 1,123.60 NT."
+ },
+ "d_income_11": {
+  "q": "What is a share's dividend yield?",
+  "options": [
+   "The total profit the company made last year",
+   "The yearly dividend as a percentage of the price",
+   "The number of new shares you receive each year",
+   "The price rise you can expect next year"
+  ],
+  "explanation": "Dividend yield divides a year's dividends by the share price. A 2 NT dividend on a 40 NT share is a 5% yield, and the yield moves whenever the price does."
+ },
+ "d_income_12": {
+  "q": "A rule of thumb says money doubles in about 72 divided by its yearly growth rate. At 8% a year, about how long does doubling take?",
+  "options": [
+   "About 9 years",
+   "About 6 years",
+   "About 12 years",
+   "About 72 years"
+  ],
+  "explanation": "72 divided by 8 is 9, so at 8% a year money roughly doubles in nine years. It is a shortcut, not an exact answer."
+ },
+ "d_income_13": {
+  "q": "A company pays out more in dividends than it earns, year after year. What is the risk?",
+  "options": [
+   "The share price is guaranteed to keep rising",
+   "Shareholders will be asked to pay the dividends back",
+   "The dividend may be cut, as profits do not cover it",
+   "The company must double its dividend next year"
+  ],
+  "explanation": "A company can only pay out more than it earns for so long, by spending savings or borrowing. Sooner or later the dividend usually has to come down to what the business can afford."
+ },
+ "d_income_14": {
+  "q": "From a saver's point of view, what is interest?",
+  "options": [
+   "A fee you pay a bank to keep your money safe",
+   "The tax charged on money held in a bank",
+   "Money a bank lends you without charge",
+   "What a bank pays you for the use of your money"
+  ],
+  "explanation": "When you deposit money, the bank lends it on to others. Interest is its payment to you for the use of that money, usually as a yearly percentage."
+ },
+ "d_income_15": {
+  "q": "What does a bond normally pay the person who holds it?",
+  "options": [
+   "Regular interest, then the original sum back at the end",
+   "A share of the company's profits plus a vote at meetings",
+   "A fixed price rise for every year it is held",
+   "Nothing at all unless the issuer goes bust"
+  ],
+  "explanation": "A bond is a loan to a company or government. The borrower pays interest on set dates and repays the original amount when the bond ends, unless it cannot pay."
+ },
+ "d_income_16": {
+  "q": "A company paid no dividend this year, but you still made money on its shares. How?",
+  "options": [
+   "Its share price rose, so your shares are worth more",
+   "It paid you interest on the shares you held",
+   "It returned the money you invested at the year end",
+   "It sent every holder a cash bonus along with its results"
+  ],
+  "explanation": "Shares can pay you in two ways: dividends and a rising price. A company that keeps its profits to grow can still reward holders through the share price."
+ },
+ "d_income_17": {
+  "q": "Simple interest is paid on the original sum alone, compound interest on the interest too. On 1,000 NT at 10% for 3 years, how much more does compound pay?",
+  "options": [
+   "0 NT",
+   "10 NT",
+   "31 NT",
+   "100 NT"
+  ],
+  "explanation": "Simple interest pays 100 NT a year, 300 NT in total. Compounding gives 100 NT, then 110 NT, then 121 NT, which is 331 NT, so 31 NT more."
+ },
+ "d_income_18": {
+  "q": "What is the main danger of buying whichever share has the highest dividend yield?",
+  "options": [
+   "High yield shares are protected from falls in their price",
+   "Dividends above 5% are banned in most countries",
+   "High yields are paid in coins rather than cash",
+   "A very high yield can be a sign the payout will be cut"
+  ],
+  "explanation": "A yield often looks high because the share price has fallen on bad news. If the company then cuts its dividend, the holder loses income and often more of the price too."
+ },
+ "d_income_19": {
+  "q": "Reinvesting dividends means using each payout to buy more of the same shares. Why can that speed up growth?",
+  "options": [
+   "Reinvested dividends are free of all tax, now and for ever",
+   "The new shares earn dividends of their own next time",
+   "The company pays double to holders who reinvest",
+   "It locks the share price so that it cannot fall"
+  ],
+  "explanation": "Each reinvested payout buys extra shares, and those shares earn their own dividends. Over time the growth builds on itself, the same way compound interest does."
+ },
+ "d_orders_11": {
+  "q": "What is a market order?",
+  "options": [
+   "Buy or sell at a price you choose in advance",
+   "Buy or sell once the market has closed",
+   "Buy or sell now at the best price available",
+   "Buy or sell a whole market index at once"
+  ],
+  "explanation": "A market order fills straight away at the best price available at that moment. It is quick, but you do not choose the exact price."
+ },
+ "d_orders_12": {
+  "q": "You want to buy a share, but only if it drops to 25 NT. Which order fits?",
+  "options": [
+   "A market buy",
+   "A limit buy at 25 NT",
+   "A stop-loss at 25 NT",
+   "A market sell"
+  ],
+  "explanation": "A limit buy waits until the price reaches 25 NT or lower, then buys. A market buy would fill at today's price straight away."
+ },
+ "d_orders_13": {
+  "q": "You own a share bought at 60 NT and want to sell automatically if it reaches 80 NT. Which order fits?",
+  "options": [
+   "A stop-loss at 80 NT",
+   "A market buy at 80 NT",
+   "A limit buy at 80 NT",
+   "A limit sell at 80 NT"
+  ],
+  "explanation": "A limit sell sits above the current price and sells once it is reached, locking in the gain. A stop-loss sits below the price and protects against a fall."
+ },
+ "d_orders_14": {
+  "q": "Why might a limit order never fill at all?",
+  "options": [
+   "The price never reached your limit",
+   "The app forgets orders after a minute",
+   "Limit orders work once a year",
+   "The exchange rejects every limit order"
+  ],
+  "explanation": "A limit order trades only at your price or better. If the market never gets there, nothing happens, which is the protection you asked for."
+ },
+ "d_orders_15": {
+  "q": "What does it mean when an order has been filled?",
+  "options": [
+   "The trade has gone through at a price",
+   "The order is waiting in a queue",
+   "The app has cancelled the order",
+   "The share hit its highest price"
+  ],
+  "explanation": "Filled means the trade has happened: you now own the shares, or have sold them, at the price shown in your history."
+ },
+ "d_orders_16": {
+  "q": "You try to buy 10 shares but only have enough money for 8. What should a well built app do?",
+  "options": [
+   "Buy 10 and leave your balance below zero",
+   "Borrow the rest from other users",
+   "Refuse the order or let you change it",
+   "Buy 10 and charge you next month"
+  ],
+  "explanation": "A trading app should never let a balance go negative. It refuses the order, or lets you reduce it to what you can afford."
+ },
+ "d_orders_17": {
+  "q": "Why do prices often move sharply in the first minutes after a market opens?",
+  "options": [
+   "Prices are reset to zero every morning",
+   "The exchange adds a fixed jump each day",
+   "Professionals are allowed to trade first",
+   "Orders built up overnight all meet at once"
+  ],
+  "explanation": "News that arrived overnight is reflected in a burst of orders at the open. Many traders wait a few minutes for prices to settle."
+ },
+ "d_orders_18": {
+  "q": "You set a normal stop-loss 10% below your buying price, then the share rises a long way. What does the stop-loss do?",
+  "options": [
+   "Rises with the share price on its own",
+   "Stays where you set it unless you move it",
+   "Cancels itself once you are in profit",
+   "Turns itself into a buy order"
+  ],
+  "explanation": "A normal stop-loss stays at the level you chose. If you want it to follow the price up and protect your gains, you have to move it yourself."
+ },
+ "d_orders_19": {
+  "q": "You want to sell 5,000 shares in a company where only a few hundred trade each day. What is the risk of a market sell?",
+  "options": [
+   "The app refuses to sell over 100 shares",
+   "Your sale may push the price down as it fills",
+   "The price is held fixed until all 5,000 have been sold",
+   "You are paid the day's highest price"
+  ],
+  "explanation": "In a thinly traded share there may not be enough buyers at the current price. A large market sell eats through the waiting bids, each at a lower price."
+ },
+ "d_orders_20": {
+  "q": "What is a good till cancelled order?",
+  "options": [
+   "One that cancels itself at the end of the day",
+   "One that is sure to fill at exactly the price you have set",
+   "One that stays open until it fills or you cancel it",
+   "One placed at the weekend for Monday's open"
+  ],
+  "explanation": "A good till cancelled order stays live day after day until it trades or you cancel it. A day order, by contrast, ends when the market closes."
+ },
+ "d_mindset_10": {
+  "q": "Your first three trades all made money, and now you feel you cannot lose. What is the danger?",
+  "options": [
+   "Three wins in a row prove that a strategy really works",
+   "Overconfidence can lead to bigger, riskier bets",
+   "A winning streak is bound to carry on",
+   "Feeling confident lowers the fees you pay"
+  ],
+  "explanation": "Three trades are far too few to show skill rather than luck. Feeling unbeatable tempts people into larger, riskier bets just when they know least."
+ },
+ "d_mindset_11": {
+  "q": "Half your class is buying the same share. What should matter most to your own decision?",
+  "options": [
+   "How many friends have already bought it",
+   "Whether it rose more than 10% this week",
+   "Which of your friends bought it first",
+   "Whether it fits your own plan and research"
+  ],
+  "explanation": "Popularity is not a reason to buy: many people piling in can push a price above what a business is worth. Decide on your own reasons and your own plan."
+ },
+ "d_mindset_12": {
+  "q": "Why do many experienced investors write down a plan before they trade?",
+  "options": [
+   "So they act on reasons rather than feelings at the time",
+   "Writing it down guarantees the trade will work",
+   "The exchange needs a written plan for each trade",
+   "It means they no longer have to pay any trading fees at all"
+  ],
+  "explanation": "In the moment, fear and excitement are loud. A plan written calmly beforehand, with reasons and exit points, gives you something better to follow."
+ },
+ "d_mindset_13": {
+  "q": "You check your portfolio every few minutes, all day. What is a likely effect?",
+  "options": [
+   "Your returns rise the more often you look",
+   "Checking often lowers the risk of a loss",
+   "Small swings feel bigger and push you to trade more",
+   "Prices tend to move your way while you are watching them"
+  ],
+  "explanation": "Short term prices jump about constantly. Watching every wiggle makes normal noise feel like a crisis and tempts you into trades you did not plan."
+ },
+ "d_mindset_14": {
+  "q": "After a big loss you want to win it all back quickly with one risky bet. What is that urge often called?",
+  "options": [
+   "Revenge trading",
+   "Diversifying",
+   "Rebalancing",
+   "Averaging in"
+  ],
+  "explanation": "Revenge trading is chasing a loss with bigger, rushed bets. It usually turns one loss into a larger one; stepping away and reviewing is the better move."
+ },
+ "d_mindset_15": {
+  "q": "A share doubled last year, and you think you knew it would. Why is that feeling misleading?",
+  "options": [
+   "It proves you should trust your gut on every single trade",
+   "It means the share is set to double again this year",
+   "It shows the market rewards confidence every time",
+   "After the fact, outcomes seem more obvious than they were"
+  ],
+  "explanation": "Hindsight makes the past look predictable because we remember the outcome. At the time there were many possible futures, and most hunches of that kind are wrong."
+ },
+ "d_mindset_16": {
+  "q": "Why is copying a famous investor's trades a week after they made them risky?",
+  "options": [
+   "Famous investors are not allowed to share their trades",
+   "Copying another person's trades is illegal in most places",
+   "The price may already have moved by the time you buy",
+   "Their trades tend to lose money after the first week"
+  ],
+  "explanation": "By the time a trade is public, others have often bought too and the price has moved. You also do not know their full plan, their timing or when they will sell."
+ },
+ "d_mindset_17": {
+  "q": "What is the sunk cost trap in investing?",
+  "options": [
+   "Holding a losing share because of what you already paid",
+   "Selling a share as soon as it makes even the smallest profit",
+   "Spending more on fees than the trade itself earns",
+   "Buying shares in companies that pay no dividend"
+  ],
+  "explanation": "The price you paid cannot be changed, so it should not decide what you do next. The useful question is whether you would buy the share today at today's price."
+ },
+ "d_mindset_18": {
+  "q": "A share you sold keeps on rising. What is the most useful response?",
+  "options": [
+   "Review whether your reason to sell was sound",
+   "Buy it back straight away to fix the mistake",
+   "Stop selling shares altogether from now on",
+   "Blame the app for the timing of your sale"
+  ],
+  "explanation": "A good decision can still be followed by a bad outcome. Check your reasoning: if it was sound, the rise is not a mistake to chase; if it was not, you have learnt something."
+ },
+ "d_mindset_19": {
+  "q": "You lost 50 NT of virtual money on a trade and feel bad about it. What is a healthy way to see it?",
+  "options": [
+   "Proof that investing is simply not for you",
+   "A sign the market is rigged against you",
+   "A cost of learning, if you work out what went wrong",
+   "A reason to stop learning about money"
+  ],
+  "explanation": "Losses happen to every investor. The value lies in understanding why it happened, and practising with virtual money means the lesson is cheap."
+ },
+ "d_scams_10": {
+  "q": "Someone online offers to recover crypto you lost to a scam, for an upfront fee. What is this most likely to be?",
+  "options": [
+   "A government service set up to help scam victims",
+   "A second scam aimed at people already scammed",
+   "A normal charge that every exchange makes",
+   "A refund the exchange is obliged to pay"
+  ],
+  "explanation": "Recovery scams target people who have just lost money, because they are desperate. Real help, such as the police or your bank, does not ask for a fee up front."
+ },
+ "d_scams_11": {
+  "q": "A message says you have won a prize but must pay a small fee to release it. What should you assume?",
+  "options": [
+   "It is genuine if the fee is under 50 NT",
+   "It is genuine because it used your name",
+   "It is safe if the message has a logo on it",
+   "It is a scam, as real prizes need no fee"
+  ],
+  "explanation": "A genuine prize never needs you to pay to receive it. The small fee is the scam, and paying it usually leads to more requests."
+ },
+ "d_scams_12": {
+  "q": "Which of these is a warning sign that an app or website may be fake?",
+  "options": [
+   "It has a privacy policy page",
+   "It asks you to set a strong password",
+   "Its web address is slightly misspelt",
+   "Its prices change during the day"
+  ],
+  "explanation": "Fake sites copy real ones and use addresses with a letter changed or added. Check the address carefully, or open the real app yourself rather than following a link."
+ },
+ "d_scams_13": {
+  "q": "Why should you turn on two step verification for your accounts?",
+  "options": [
+   "A stolen password alone is then not enough to get in",
+   "It makes your account load faster on every single visit",
+   "It stops prices moving against your holdings",
+   "It lets friends log in without needing a password"
+  ],
+  "explanation": "Two step verification asks for a second proof, such as a code on your phone. Even if someone steals your password, they cannot get in without it."
+ },
+ "d_scams_14": {
+  "q": "A friend messages from a new number asking you to send money urgently. What should you do first?",
+  "options": [
+   "Check with them another way, such as a call",
+   "Send it quickly, since they say it is urgent",
+   "Send half now and the other half later",
+   "Reply with your bank details so they can repay"
+  ],
+  "explanation": "Scammers pose as friends and family on new numbers. A quick call or a question only the real person could answer exposes most of these messages."
+ },
+ "d_scams_15": {
+  "q": "A trading course promises you will be rich in 30 days if you pay 2,000 NT to join. What is the clearest warning sign?",
+  "options": [
+   "That it charges a fee to join",
+   "That it is offered online",
+   "A promise of fast and certain riches",
+   "That it talks about shares"
+  ],
+  "explanation": "Plenty of honest courses charge fees and are online. What gives this one away is the promise: nobody can guarantee fast riches from trading."
+ },
+ "d_scams_16": {
+  "q": "What is phishing?",
+  "options": [
+   "Buying a share just before it rises",
+   "A legal way to lower your trading fees",
+   "A method of mining new crypto coins",
+   "Tricking you into giving away your login details"
+  ],
+  "explanation": "Phishing uses fake messages, sites or calls that look official to get your passwords or codes. The safest habit is never to log in through a link someone sent you."
+ },
+ "d_scams_17": {
+  "q": "Someone you met online offers to teach you to trade and asks you to deposit money on a site they recommend. What often happens next?",
+  "options": [
+   "The site is fake and the money cannot be taken out",
+   "The site turns out to be a bank, so the money is safe",
+   "Sites recommended by friends pay higher returns",
+   "The new friend must repay any loss you make"
+  ],
+  "explanation": "In this common scam the site shows large made up profits to encourage bigger deposits, then blocks withdrawals. The friendly stranger is part of the scheme."
+ },
+ "d_scams_18": {
+  "q": "Why is it risky to post a screenshot of your wallet or trading account?",
+  "options": [
+   "Screenshots lower the value of the coins shown",
+   "It can reveal details scammers use to target you",
+   "The app deletes your account if you do it",
+   "Posting it counts as a trade on your account"
+  ],
+  "explanation": "Balances, addresses and account details tell scammers who to target and how. Keep them private, and blur anything you do share."
+ },
+ "d_scams_19": {
+  "q": "A post says a famous celebrity backs a new coin and shows a photo of them. What should you do?",
+  "options": [
+   "Buy quickly before the price starts to rise",
+   "Share it so your friends can buy in too",
+   "Treat it as unproven and check official sources",
+   "Trust it, because the photo looks genuine"
+  ],
+  "explanation": "Celebrity photos and fake endorsements are easy to make. Check the person's own official channels, and remember that even a real endorsement does not make an investment safe."
+ },
+ "d_basics_21": {
+  "q": "What do you own when you buy a share?",
+  "options": [
+   "A loan you have made to a bank",
+   "A ticket to the company's events",
+   "A small part of a company",
+   "A promise of a fixed weekly payment"
+  ],
+  "explanation": "A share is a slice of ownership in a company. If the company does well, your slice can become worth more."
+ },
+ "d_basics_22": {
+  "q": "What is a stock exchange?",
+  "options": [
+   "A bank that lends money to brand new companies to grow",
+   "A shop that sells company products",
+   "A marketplace where shares are bought and sold",
+   "An office that sets every company's profits"
+  ],
+  "explanation": "A stock exchange, such as the JSE, is where buyers and sellers of shares are matched up."
+ },
+ "d_basics_23": {
+  "q": "What does JSE stand for?",
+  "options": [
+   "Joint Savings Enterprise",
+   "Junior Share Exchange",
+   "Johannesburg Savings Estate",
+   "Johannesburg Stock Exchange"
+  ],
+  "explanation": "The JSE is the Johannesburg Stock Exchange, the biggest stock exchange in Africa."
+ },
+ "d_basics_24": {
+  "q": "A share's price rises from 10 NT to 12 NT. By how much did it rise in NT?",
+  "options": [
+   "12 NT",
+   "20 NT",
+   "2 NT",
+   "1.2 NT"
+  ],
+  "explanation": "12 NT minus 10 NT is a rise of 2 NT, which is a 20% gain on the 10 NT starting price."
+ },
+ "d_basics_25": {
+  "q": "What is a shareholder?",
+  "options": [
+   "Someone who works at the stock exchange",
+   "Someone who lends money to a bank",
+   "Someone who sets a company's prices",
+   "Someone who owns shares in a company"
+  ],
+  "explanation": "Anyone who owns at least one share in a company is a shareholder, a part owner of that company."
+ },
+ "d_basics_26": {
+  "q": "What is an ETF?",
+  "options": [
+   "A type of bank account that pays fixed interest",
+   "A fund that holds many shares and trades like one share",
+   "A type of bank account that pays a fixed interest rate each year",
+   "A tax charged every time you sell a share"
+  ],
+  "explanation": "An exchange traded fund bundles many shares together, so one purchase spreads your money across all of them."
+ },
+ "d_basics_27": {
+  "q": "Why do companies sell shares to the public?",
+  "options": [
+   "To pay their staff's monthly wages",
+   "To lower the price of their products",
+   "To avoid having to make any profit",
+   "To raise money to grow the business"
+  ],
+  "explanation": "Selling shares brings in money the company can use to build, hire and expand, in return for giving buyers a slice of ownership."
+ },
+ "d_basics_28": {
+  "q": "You buy 4 shares at 25 NT each. How much do you spend, before any fee?",
+  "options": [
+   "29 NT",
+   "25 NT",
+   "125 NT",
+   "100 NT"
+  ],
+  "explanation": "4 shares times 25 NT each is 100 NT."
+ },
+ "d_basics_29": {
+  "q": "What is a bear market?",
+  "options": [
+   "A long period of falling prices",
+   "A market for zoo and animal companies",
+   "A day when prices hardly move",
+   "A market open only at night"
+  ],
+  "explanation": "A bear market is a long fall in prices, often 20% or more from a recent high. A bull market is the opposite."
+ },
+ "d_basics_30": {
+  "q": "What is a portfolio?",
+  "options": [
+   "A single share bought last week",
+   "All the investments a person holds",
+   "The fees an app charges each month",
+   "A report a company writes each year"
+  ],
+  "explanation": "Your portfolio is the full collection of what you own, such as shares, funds, coins and cash."
+ },
+ "d_basics_31": {
+  "q": "A share was 50 NT and is now 40 NT. Has it gone up or down, and by how much?",
+  "options": [
+   "Up by 10 NT",
+   "Down by 40 NT",
+   "Down by 10 NT",
+   "Up by 90 NT"
+  ],
+  "explanation": "It fell from 50 NT to 40 NT, a drop of 10 NT, which is 20% of the starting price."
+ },
+ "d_charts_21": {
+  "q": "On a price chart, what does a line going up from left to right usually show?",
+  "options": [
+   "The price has fallen over time",
+   "The company has hired more staff",
+   "The share has stopped trading",
+   "The price has risen over time"
+  ],
+  "explanation": "Charts run from older on the left to newer on the right, so a line rising to the right means the price went up."
+ },
+ "d_charts_22": {
+  "q": "On most price charts, what does the bottom axis show?",
+  "options": [
+   "Time, such as days or months",
+   "The company's number of staff",
+   "The price of other shares",
+   "The number of people watching"
+  ],
+  "explanation": "The horizontal axis is time and the vertical axis is price, so each point shows a price at a moment."
+ },
+ "d_charts_23": {
+  "q": "On most charts, what does a green candle mean?",
+  "options": [
+   "The price closed higher than it opened",
+   "The company is very environmentally friendly",
+   "Trading was stopped that day",
+   "The price fell more than 10%"
+  ],
+  "explanation": "A green candle shows the closing price was above the opening price for that period. Red means it closed lower."
+ },
+ "d_charts_24": {
+  "q": "What does the top of a candle's thin wick show?",
+  "options": [
+   "The opening price of that period",
+   "The average price of the year",
+   "The price expected tomorrow",
+   "The highest price in that period"
+  ],
+  "explanation": "The thin line above the body shows how high the price reached, even if it did not stay there."
+ },
+ "d_charts_25": {
+  "q": "A chart shows one year of prices. Which part shows the most recent price?",
+  "options": [
+   "The far left end",
+   "The very middle",
+   "The far right end",
+   "The bottom edge of the chart"
+  ],
+  "explanation": "Time moves left to right, so the newest price is at the right hand end of the line."
+ },
+ "d_charts_26": {
+  "q": "A share's chart has gone sideways for months, neither rising nor falling much. What does that tell you?",
+  "options": [
+   "Its price has stayed fairly steady",
+   "It is certain to jump sharply next week",
+   "The company has closed down",
+   "The chart has stopped working"
+  ],
+  "explanation": "A flat line means buyers and sellers have kept agreeing on similar prices. It says nothing certain about what comes next."
+ },
+ "d_charts_27": {
+  "q": "What does a 1D or 1 day chart show?",
+  "options": [
+   "How the price moved over one year",
+   "The price on the first day of trading",
+   "One day's worth of company news",
+   "How the price moved during one day"
+  ],
+  "explanation": "Chart buttons such as 1D, 1M and 1Y pick the time period shown, from one day up to a year or more."
+ },
+ "d_charts_28": {
+  "q": "A share's chart has a big spike up and straight back down in one day. What is a sensible first step?",
+  "options": [
+   "Look for news that might explain it",
+   "Buy as much as you possibly can right away",
+   "Assume the chart is broken",
+   "Sell everything you own at once"
+  ],
+  "explanation": "A sudden spike usually has a cause, such as news or a burst of trading. Find out why before deciding anything."
+ },
+ "d_charts_29": {
+  "q": "Can a price chart tell you for certain where a share will go next?",
+  "options": [
+   "Yes, if the line is going up",
+   "No, it only shows where the price has been",
+   "Yes, if you look back over a long enough period",
+   "Yes, if the chart is green"
+  ],
+  "explanation": "Charts record the past. Patterns can help you think, but no chart can promise the future."
+ },
+ "d_charts_30": {
+  "q": "A share went from 20 NT to 30 NT. What percentage gain is that?",
+  "options": [
+   "10%",
+   "50%",
+   "30%",
+   "150%"
+  ],
+  "explanation": "The rise is 10 NT, and 10 NT is half of the 20 NT starting price, so it is a 50% gain."
+ },
+ "d_charts_31": {
+  "q": "Why do people compare a 1 week chart with a 1 year chart of the same share?",
+  "options": [
+   "Because the 1 week chart is always wrong",
+   "To see short term moves against the bigger picture",
+   "To find out the company's profits",
+   "Because the one year chart updates more often than others"
+  ],
+  "explanation": "A short chart shows recent wiggles, a long chart shows the overall direction. Looking at both stops one bad week looking like a disaster."
+ },
+ "d_risk_21": {
+  "q": "What does it mean to diversify your investments?",
+  "options": [
+   "Put all your money into your favourite share",
+   "Only invest in companies from one country",
+   "Spread your money across different investments",
+   "Keep buying and selling the same share every single day"
+  ],
+  "explanation": "Diversifying means not putting all your eggs in one basket, so one bad investment cannot sink everything."
+ },
+ "d_risk_22": {
+  "q": "Can the price of a share go down as well as up?",
+  "options": [
+   "No, shares only ever go up over time",
+   "No, the exchange steps in to stop prices from falling",
+   "Yes, share prices can fall as well as rise",
+   "Only on weekends when markets close"
+  ],
+  "explanation": "Share prices move both ways. Anyone investing should be ready for falls as well as rises."
+ },
+ "d_risk_23": {
+  "q": "You put 100 NT into one share and it goes to zero. How much do you lose?",
+  "options": [
+   "50 NT",
+   "0 NT",
+   "200 NT",
+   "100 NT"
+  ],
+  "explanation": "If a share becomes worthless you lose what you put in, 100 NT here, but no more than that."
+ },
+ "d_risk_24": {
+  "q": "Which is usually riskier to hold: a single small company, or a fund of 100 large companies?",
+  "options": [
+   "The fund of 100 large companies",
+   "They are always exactly as risky",
+   "The single small company",
+   "Neither carries any risk at all"
+  ],
+  "explanation": "One small company can fail outright. A fund spreads your money across many companies, so one failure hurts much less."
+ },
+ "d_risk_25": {
+  "q": "What is a sensible rule for money you invest in shares?",
+  "options": [
+   "Invest all of your savings every time",
+   "Borrow money so you can invest more",
+   "Invest the money that has been set aside to pay the bills",
+   "Only invest money you will not need soon"
+  ],
+  "explanation": "Shares can fall for a while, so use money you can leave invested and will not need for everyday costs."
+ },
+ "d_risk_26": {
+  "q": "What does a stop-loss order help you do?",
+  "options": [
+   "Make sure that a share you hold always goes up in price",
+   "Avoid paying any trading fees",
+   "Buy shares before anyone else",
+   "Limit how much you lose if a price falls"
+  ],
+  "explanation": "A stop-loss sells automatically if the price drops to a level you chose, which helps cap a loss."
+ },
+ "d_risk_27": {
+  "q": "Your portfolio drops 5% in one day. What is the calmest first step?",
+  "options": [
+   "Sell everything at once to be safe",
+   "Borrow money straight away so you can buy much more",
+   "Delete the app and never look again",
+   "Check whether your plan has really changed"
+  ],
+  "explanation": "Daily drops are normal. Ask whether anything important has changed before acting on the feeling."
+ },
+ "d_risk_28": {
+  "q": "A friend says an investment cannot lose money. What should you think?",
+  "options": [
+   "It must be true if a friend says it",
+   "Only expensive investments can lose",
+   "Every investment carries some risk",
+   "Losses only happen to beginners"
+  ],
+  "explanation": "No real investment is risk free. A claim that you cannot lose is a reason to be more careful, not less."
+ },
+ "d_risk_29": {
+  "q": "Why might someone hold both shares and cash?",
+  "options": [
+   "So a fall in shares does not hit everything",
+   "Because cash always earns more than shares",
+   "Because shares cannot be sold for cash",
+   "Because the law requires both"
+  ],
+  "explanation": "Mixing shares with cash means a share market fall only affects part of your money."
+ },
+ "d_risk_30": {
+  "q": "You hold 5 shares worth 100 NT each. One falls to 50 NT. What is your total now?",
+  "options": [
+   "500 NT",
+   "250 NT",
+   "400 NT",
+   "450 NT"
+  ],
+  "explanation": "Four shares are still worth 100 NT each, 400 NT, plus 50 NT for the one that fell, making 450 NT."
+ },
+ "d_risk_31": {
+  "q": "What does volatile mean when people talk about a share?",
+  "options": [
+   "Its price never changes",
+   "Its price moves up and down a lot",
+   "It is guaranteed to rise",
+   "It pays a large dividend"
+  ],
+  "explanation": "A volatile share swings a lot in price. That can bring bigger gains but also bigger losses."
+ },
+ "d_crypto_21": {
+  "q": "What is Bitcoin?",
+  "options": [
+   "A gold coin kept in a bank vault",
+   "A share in one of the big American technology companies",
+   "A digital currency that runs on a blockchain",
+   "A type of credit card from a bank"
+  ],
+  "explanation": "Bitcoin is the first and best known cryptocurrency, recorded on a public blockchain rather than by a bank."
+ },
+ "d_crypto_22": {
+  "q": "What is a crypto wallet used for?",
+  "options": [
+   "Holding the keys that control your coins",
+   "Storing paper money safely at home",
+   "Paying for shares on the JSE",
+   "Keeping your bank card details safe for online shopping"
+  ],
+  "explanation": "A wallet holds the keys that let you send and receive coins. Whoever holds the keys controls the coins."
+ },
+ "d_crypto_23": {
+  "q": "Who controls the price of Bitcoin?",
+  "options": [
+   "The government of one country",
+   "A single company that owns it",
+   "Buyers and sellers trading it",
+   "The bank that created it"
+  ],
+  "explanation": "Like a share, a coin's price is set by what buyers will pay and sellers will accept."
+ },
+ "d_crypto_24": {
+  "q": "Compared with large company shares, how do crypto prices usually move?",
+  "options": [
+   "They swing up and down much more",
+   "They hardly ever move at all",
+   "They move exactly the same",
+   "They only move once a month"
+  ],
+  "explanation": "Crypto prices can rise or fall a long way in a single day, which makes them higher risk."
+ },
+ "d_crypto_25": {
+  "q": "Can a confirmed crypto transfer normally be cancelled?",
+  "options": [
+   "Yes, by phoning the network's help desk",
+   "Yes, if you contact the network within 30 days of sending",
+   "Yes, if you ask the person nicely",
+   "No, once confirmed it cannot be reversed"
+  ],
+  "explanation": "Crypto has no central bank to undo a payment, so always double check the address before sending."
+ },
+ "d_crypto_26": {
+  "q": "What is a blockchain?",
+  "options": [
+   "A chain that locks a bank's safe",
+   "A list of banned crypto coins",
+   "A shared record of transactions kept by many computers",
+   "A type of machine that is used to mine new crypto coins"
+  ],
+  "explanation": "A blockchain is a record copied across many computers, which makes it very hard for anyone to change past entries."
+ },
+ "d_crypto_27": {
+  "q": "Someone asks for your wallet's secret seed phrase to help you. What should you do?",
+  "options": [
+   "Send it, if they seem friendly",
+   "Send half of it to be safe",
+   "Refuse, and never share it",
+   "Post it publicly so others can check"
+  ],
+  "explanation": "Anyone with your seed phrase can take your coins. No genuine helper ever needs it."
+ },
+ "d_crypto_28": {
+  "q": "Bitcoin rises from 100,000 NT to 110,000 NT. What percentage rise is that?",
+  "options": [
+   "1%",
+   "11%",
+   "10%",
+   "110%"
+  ],
+  "explanation": "The rise is 10,000 NT, which is one tenth of 100,000 NT, so 10%."
+ },
+ "d_crypto_29": {
+  "q": "What is Ethereum?",
+  "options": [
+   "A blockchain network with its own coin, Ether",
+   "A bank that only stores Bitcoin",
+   "A share listed on the JSE",
+   "A rule that limits crypto prices"
+  ],
+  "explanation": "Ethereum is a blockchain where programs can run, and Ether is the coin used on it."
+ },
+ "d_crypto_30": {
+  "q": "Are crypto coins backed by a government like a normal currency?",
+  "options": [
+   "Yes, every single coin is backed by gold held in a vault",
+   "Most are not backed by any government",
+   "Yes, the United Nations backs them",
+   "Yes, each country backs its own coin"
+  ],
+  "explanation": "Most cryptocurrencies are not issued or protected by a government, which is part of why their prices swing so much."
+ },
+ "d_crypto_31": {
+  "q": "In the app, what can you trade with your virtual NT?",
+  "options": [
+   "Real coins that you can withdraw",
+   "Gift cards from crypto shops",
+   "Practice trades in coins and shares, with no real money",
+   "Shares in the NoobTrader app itself"
+  ],
+  "explanation": "NT is virtual money for learning. Trades here practise real decisions without risking real cash."
+ },
+ "d_costs_20": {
+  "q": "What is a trading fee?",
+  "options": [
+   "Money the company pays you each year",
+   "A charge you pay each time you buy or sell",
+   "Interest your savings earn each month",
+   "A reward the app gives you for holding shares a long time"
+  ],
+  "explanation": "Most platforms charge a fee on every trade. It is a cost on top of the price of the shares."
+ },
+ "d_costs_21": {
+  "q": "A trade costs 1 NT in fees and you make 10 trades. How much do you pay in fees?",
+  "options": [
+   "1 NT",
+   "10 NT",
+   "11 NT",
+   "100 NT"
+  ],
+  "explanation": "10 trades at 1 NT each is 10 NT in fees."
+ },
+ "d_costs_22": {
+  "q": "Why can lots of small trades be expensive?",
+  "options": [
+   "Small trades are taxed at double the rate",
+   "The app blocks profits on small trades",
+   "Prices rise each time you trade",
+   "Fees add up on every single trade"
+  ],
+  "explanation": "Each trade costs something, so trading often can eat into your money even if prices do not move."
+ },
+ "d_costs_23": {
+  "q": "A fee is 1% of the trade. You buy 300 NT of shares. What is the fee?",
+  "options": [
+   "1 NT",
+   "3 NT",
+   "30 NT",
+   "0.30 NT"
+  ],
+  "explanation": "One per cent of 300 NT is 3 NT."
+ },
+ "d_costs_24": {
+  "q": "You buy a share and sell it straight away at the same price. Why do you end up with less money?",
+  "options": [
+   "You paid fees on both the buy and the sale",
+   "The share price always drops after you buy",
+   "The app keeps half of every sale",
+   "Shares lose value while you hold them"
+  ],
+  "explanation": "Buying and selling each cost a fee, so a round trip at the same price leaves you slightly worse off."
+ },
+ "d_costs_25": {
+  "q": "What does the spread mean in trading?",
+  "options": [
+   "The total number of shares a company has issued to the public",
+   "A fee charged once a year on savings",
+   "The gap between the buy price and the sell price",
+   "How far a price moved in a month"
+  ],
+  "explanation": "You usually buy slightly above and sell slightly below the middle price. That gap, the spread, is a hidden cost."
+ },
+ "d_costs_26": {
+  "q": "Two apps offer the same shares. One charges 0.1% per trade and the other 1%. Which is cheaper?",
+  "options": [
+   "The one charging 0.1%",
+   "The one charging 1%",
+   "They cost exactly the same",
+   "You cannot tell from the fees"
+  ],
+  "explanation": "0.1% is one tenth of 1%, so for the same trade the first app takes far less."
+ },
+ "d_costs_27": {
+  "q": "You pay 2 NT to buy a share and 2 NT to sell it. How much must the price rise just to break even?",
+  "options": [
+   "Nothing, fees do not matter",
+   "Enough to cover the 4 NT in fees",
+   "Exactly 2 NT",
+   "Enough to double your money"
+  ],
+  "explanation": "Together the two fees cost 4 NT, so the share must gain at least 4 NT in value before you make anything."
+ },
+ "d_costs_28": {
+  "q": "Why is it worth checking fees before you choose where to trade?",
+  "options": [
+   "Higher fees always mean better shares",
+   "Lower fees leave more of your money invested",
+   "Fees only matter for very rich people",
+   "Fees are exactly the same on every trading app you can use"
+  ],
+  "explanation": "Fees come straight out of your money. Over many trades and years, lower costs make a real difference."
+ },
+ "d_costs_29": {
+  "q": "A fund charges 0.5% a year. You have 1,000 NT in it. Roughly how much is that a year?",
+  "options": [
+   "0.50 NT",
+   "5 NT",
+   "50 NT",
+   "500 NT"
+  ],
+  "explanation": "Half of one per cent of 1,000 NT is 5 NT a year."
+ },
+ "d_costs_30": {
+  "q": "Does holding a share for a long time usually cost more in trading fees than trading it every day?",
+  "options": [
+   "No, trading every day costs far more in fees",
+   "Yes, holding is always more expensive",
+   "Yes, fees grow the longer you hold",
+   "They cost exactly the same"
+  ],
+  "explanation": "You pay trading fees when you buy and sell. Trading daily means paying them again and again."
+ },
+ "d_income_20": {
+  "q": "What is a dividend?",
+  "options": [
+   "A fee you pay to buy a share",
+   "A share of profits a company pays its shareholders",
+   "A loan that a bank gives a company to help it grow bigger",
+   "A rise in a share's price"
+  ],
+  "explanation": "When a company makes a profit, it may pay part of it to shareholders as a dividend."
+ },
+ "d_income_21": {
+  "q": "A company pays a dividend of 2 NT per share. You own 10 shares. How much do you receive?",
+  "options": [
+   "20 NT",
+   "2 NT",
+   "12 NT",
+   "200 NT"
+  ],
+  "explanation": "2 NT for each of your 10 shares is 20 NT."
+ },
+ "d_income_22": {
+  "q": "What is compound interest?",
+  "options": [
+   "Earning interest on your interest as well",
+   "Interest paid only once in your life",
+   "A fee for taking money out early",
+   "Interest that gets smaller each year"
+  ],
+  "explanation": "With compound interest, the interest you earn is added to your balance and then earns interest too."
+ },
+ "d_income_23": {
+  "q": "You save 100 NT at 10% a year interest. How much interest do you earn in the first year?",
+  "options": [
+   "10 NT",
+   "1 NT",
+   "100 NT",
+   "110 NT"
+  ],
+  "explanation": "10% of 100 NT is 10 NT, so after a year you would have 110 NT."
+ },
+ "d_income_24": {
+  "q": "Why does starting to save early help so much?",
+  "options": [
+   "Banks pay more to younger people",
+   "Your money has more years to grow",
+   "Prices are lower for young savers",
+   "Savings stop growing after age 30"
+  ],
+  "explanation": "Compounding needs time. The earlier you start, the more years your money has to build on itself."
+ },
+ "d_income_25": {
+  "q": "Do all companies pay dividends?",
+  "options": [
+   "No, many keep their profits to grow",
+   "Yes, the law makes them all pay",
+   "Yes, every month without fail",
+   "Only companies that are losing money"
+  ],
+  "explanation": "Some companies pay dividends, others reinvest their profits to grow. Neither choice is always better."
+ },
+ "d_income_26": {
+  "q": "What is a savings account?",
+  "options": [
+   "An account for buying shares on the JSE",
+   "A loan you pay back each month",
+   "A wallet that is used for storing crypto coins safely",
+   "A bank account that pays you interest on your money"
+  ],
+  "explanation": "A savings account keeps your money at a bank and pays interest, usually with very low risk."
+ },
+ "d_income_27": {
+  "q": "You save 50 NT every month for a year. How much have you saved, before interest?",
+  "options": [
+   "50 NT",
+   "500 NT",
+   "600 NT",
+   "650 NT"
+  ],
+  "explanation": "50 NT times 12 months is 600 NT."
+ },
+ "d_income_28": {
+  "q": "What usually happens to a share's price on the day it stops carrying the right to a dividend?",
+  "options": [
+   "It doubles straight away",
+   "It stays exactly the same",
+   "It often drops by about the dividend",
+   "Trading in it is stopped"
+  ],
+  "explanation": "A new buyer no longer gets that payment, so the price usually falls by roughly the size of the dividend."
+ },
+ "d_income_29": {
+  "q": "Which grows money faster over many years, all else equal: 5% a year or 8% a year?",
+  "options": [
+   "5% a year",
+   "They grow the same",
+   "It depends on the day you start",
+   "8% a year"
+  ],
+  "explanation": "A higher yearly growth rate compounds faster, and the gap gets bigger every year."
+ },
+ "d_income_30": {
+  "q": "What does it mean to reinvest a dividend?",
+  "options": [
+   "Spend it on something you have wanted for a while",
+   "Give it back to the company",
+   "Leave it out of your account",
+   "Use it to buy more of the same shares"
+  ],
+  "explanation": "Reinvesting turns each dividend into more shares, which can then pay dividends of their own."
+ },
+ "d_orders_21": {
+  "q": "What does it mean to buy a share?",
+  "options": [
+   "Lend money to the stock exchange",
+   "Pay money to own part of a company",
+   "Sell part of a company you own",
+   "Pay a company to stop trading"
+  ],
+  "explanation": "Buying a share swaps your money for a slice of ownership in that company."
+ },
+ "d_orders_22": {
+  "q": "What does it mean to sell a share?",
+  "options": [
+   "Buy more shares in the same company",
+   "Lend the share to a bank",
+   "Give the share back for free",
+   "Swap the share you own for money"
+  ],
+  "explanation": "Selling hands your share to a buyer in return for money at the price agreed."
+ },
+ "d_orders_23": {
+  "q": "When is the JSE normally open for trading?",
+  "options": [
+   "On weekdays during the day",
+   "Every day of the year, all night",
+   "Only on weekends",
+   "Only on public holidays"
+  ],
+  "explanation": "The JSE trades Monday to Friday during South African business hours, and is closed at weekends and on public holidays."
+ },
+ "d_orders_24": {
+  "q": "You place an order when the market is closed. When can it be filled?",
+  "options": [
+   "Straight away, at night",
+   "Never, it is deleted",
+   "Only on the next weekend",
+   "When the market opens again"
+  ],
+  "explanation": "Orders placed outside trading hours wait until the market reopens before they can trade."
+ },
+ "d_orders_25": {
+  "q": "What is a limit order?",
+  "options": [
+   "An order that limits how many shares exist",
+   "An order to trade only at your chosen price or better",
+   "An order that must be filled straight away at any price at all",
+   "An order you can place once a year"
+  ],
+  "explanation": "A limit order sets the worst price you will accept. It only trades if the market reaches that price."
+ },
+ "d_orders_26": {
+  "q": "Which order type fills fastest?",
+  "options": [
+   "A limit order far from the price",
+   "A market order",
+   "A stop-loss that has not triggered",
+   "An order placed at the weekend"
+  ],
+  "explanation": "A market order trades straight away at the best price available, so it is the quickest to fill."
+ },
+ "d_orders_27": {
+  "q": "You own 10 shares and want to sell 4. How many will you have left?",
+  "options": [
+   "4 shares",
+   "6 shares",
+   "14 shares",
+   "10 shares"
+  ],
+  "explanation": "10 shares minus the 4 you sell leaves 6."
+ },
+ "d_orders_28": {
+  "q": "Can you sell a share that you do not own in the app's normal trading?",
+  "options": [
+   "Yes, as many as you like",
+   "No, you can only sell shares you hold",
+   "Yes, but only on Fridays",
+   "Yes, but only if the share price is falling at the time"
+  ],
+  "explanation": "In normal trading you can only sell what you own. The app refuses a sale bigger than your holding."
+ },
+ "d_orders_29": {
+  "q": "What is your order history?",
+  "options": [
+   "The full price history of every share listed on the JSE",
+   "A list of companies on the JSE",
+   "A list of the trades and orders you have made",
+   "The news about a share you own"
+  ],
+  "explanation": "Your history shows each buy and sell, with the price and the fee, so you can check what you did."
+ },
+ "d_orders_30": {
+  "q": "You want to buy a share now, whatever the exact price. Which order fits?",
+  "options": [
+   "A limit order",
+   "A market order",
+   "A stop-loss order",
+   "No order is needed"
+  ],
+  "explanation": "A market order buys straight away at the current best price, which suits you if speed matters more than the exact price."
+ },
+ "d_orders_31": {
+  "q": "Why should you check the price and number of shares before you confirm a trade?",
+  "options": [
+   "Because trades can be undone any time",
+   "Because the app changes it later",
+   "To make sure you are trading what you meant",
+   "Because prices never change"
+  ],
+  "explanation": "A quick check catches mistakes like an extra zero before they cost you."
+ },
+ "d_mindset_20": {
+  "q": "What is a good reason to buy a share?",
+  "options": [
+   "Someone you follow online said it is going to go up soon",
+   "You understand the company and it fits your plan",
+   "It has the coolest logo",
+   "Your friend bought it yesterday"
+  ],
+  "explanation": "Good decisions come from your own reasons and plan, not from hype or what others are doing."
+ },
+ "d_mindset_21": {
+  "q": "Why is patience useful when investing?",
+  "options": [
+   "Good investments can take years to grow",
+   "Prices only move once a year",
+   "Patient people pay no fees",
+   "The app rewards waiting with free shares"
+  ],
+  "explanation": "Share prices bounce around in the short term. Investors who can wait often give their investments time to grow."
+ },
+ "d_mindset_22": {
+  "q": "You feel very excited and want to put all your NT into one share right now. What should you do?",
+  "options": [
+   "Act quickly before the feeling fades",
+   "Borrow more NT to add to it",
+   "Pause and think before you act",
+   "Tell everyone to do the same"
+  ],
+  "explanation": "Strong excitement is a signal to slow down, not to rush. Decisions made calmly tend to be better."
+ },
+ "d_mindset_23": {
+  "q": "What is FOMO in investing?",
+  "options": [
+   "Fear of missing out, rushing in because others are",
+   "A type of order that sells at once",
+   "A fee charged on fast trades",
+   "A way to measure a company's profits"
+  ],
+  "explanation": "FOMO pushes people to buy just because a price is rising and others are joining in, often near the top."
+ },
+ "d_mindset_24": {
+  "q": "Is it normal to have some losing trades?",
+  "options": [
+   "No, good investors never lose",
+   "No, losses mean that something in the app must be broken",
+   "Only beginners ever lose money",
+   "Yes, every investor has losing trades"
+  ],
+  "explanation": "Even the best investors lose on some trades. What matters is how you manage the losses and learn from them."
+ },
+ "d_mindset_25": {
+  "q": "Why is it helpful to keep a short note of why you made each trade?",
+  "options": [
+   "Because the app deletes trades without one",
+   "Because notes make shares rise",
+   "Because the law requires it",
+   "So you can learn from what worked and what did not"
+  ],
+  "explanation": "Writing down your reasons lets you look back and see which ideas worked, so you improve over time."
+ },
+ "d_mindset_26": {
+  "q": "A share you own drops 3% today. What is usually the most sensible response?",
+  "options": [
+   "Panic and sell everything you own",
+   "Buy as much as you can with borrowed money",
+   "Stay calm, small daily drops are normal",
+   "Stop investing forever"
+  ],
+  "explanation": "Prices move every day. A small drop is rarely a reason to change a sensible plan."
+ },
+ "d_mindset_27": {
+  "q": "Why is practising with virtual money useful?",
+  "options": [
+   "Virtual profits can be withdrawn from the app as real cash",
+   "You can learn from mistakes without losing real cash",
+   "Virtual trades always make money",
+   "It lets you skip learning the basics"
+  ],
+  "explanation": "Practice lets you try ideas and make mistakes safely, so you are better prepared if you ever invest for real."
+ },
+ "d_mindset_28": {
+  "q": "Your friend made a big profit on a coin. Does that mean you will too if you buy it now?",
+  "options": [
+   "Yes, it will keep rising for everyone",
+   "Yes, if you buy more than they did",
+   "No, past gains do not promise future ones",
+   "Yes, because friends share luck"
+  ],
+  "explanation": "By the time you hear about a big gain, the price may already be high. What happened before is no promise of what comes next."
+ },
+ "d_mindset_29": {
+  "q": "What does it mean to have a long term view?",
+  "options": [
+   "Checking prices every few minutes",
+   "Selling as soon as there is any profit",
+   "Only buying the shares that have risen the most today",
+   "Thinking about how an investment does over years"
+  ],
+  "explanation": "A long term view looks past daily noise to how an investment might grow over many years."
+ },
+ "d_mindset_30": {
+  "q": "You do not understand how a company makes money. What is a sensible choice?",
+  "options": [
+   "Buy it anyway because it is popular",
+   "Learn more before you invest in it",
+   "Put all your money in it at once",
+   "Trust the first comment you read"
+  ],
+  "explanation": "If you cannot explain how a business makes money, it is hard to judge whether its price makes sense."
+ },
+ "d_scams_20": {
+  "q": "What should you do if someone asks for your password, even if they say they are from the app?",
+  "options": [
+   "Share it if they sound official",
+   "Share it by email only",
+   "Share it if they know your name",
+   "Never share it with anyone"
+  ],
+  "explanation": "Real staff never need your password. Anyone asking for it is trying to get into your account."
+ },
+ "d_scams_21": {
+  "q": "What makes a strong password?",
+  "options": [
+   "Your name and your birthday",
+   "The word password with a 1 on the end",
+   "A long mix of words, numbers and symbols",
+   "The same password you already use on all your other accounts"
+  ],
+  "explanation": "Long, unusual passwords are hard to guess. Use a different one for each account."
+ },
+ "d_scams_22": {
+  "q": "An offer promises to double your money in a week with no risk. What is it most likely to be?",
+  "options": [
+   "A great bank savings deal",
+   "A normal stock market return",
+   "A government savings scheme",
+   "A scam"
+  ],
+  "explanation": "No honest investment can promise to double your money quickly with no risk. That promise is the warning sign."
+ },
+ "d_scams_23": {
+  "q": "A stranger online wants to be your trading coach and asks you to send money first. What should you do?",
+  "options": [
+   "Send a small amount to test them",
+   "Say no and stop chatting with them",
+   "Send money if they seem kind",
+   "Give them your account login instead"
+  ],
+  "explanation": "Asking a stranger for money up front is a classic scam. Real learning does not start with paying someone you just met."
+ },
+ "d_scams_24": {
+  "q": "You get a link by text saying your account is locked. What is the safest move?",
+  "options": [
+   "Open the app yourself instead of the link",
+   "Tap the link straight away",
+   "Reply with your password",
+   "Forward the link to friends"
+  ],
+  "explanation": "Scam texts copy real companies. Going to the app directly avoids fake login pages."
+ },
+ "d_scams_25": {
+  "q": "Why is it unwise to use the same password on every site?",
+  "options": [
+   "One leak would unlock all your accounts",
+   "Websites refuse passwords you have used on other sites",
+   "It makes your passwords expire faster",
+   "It slows your phone down"
+  ],
+  "explanation": "If one site is hacked, criminals try the same password everywhere. Different passwords keep the damage to one account."
+ },
+ "d_scams_26": {
+  "q": "Someone shares a 'secret tip' that a share is about to rocket and tells you to buy now. What should you think?",
+  "options": [
+   "Be suspicious, it may be a trick to pump the price",
+   "Buy quickly before others hear",
+   "Borrow money to buy even more",
+   "Share the tip with everyone you know"
+  ],
+  "explanation": "Secret tips are often used to push a price up so the people behind them can sell. Treat them with caution."
+ },
+ "d_scams_27": {
+  "q": "A message says you must pay a fee to unlock your winnings. What is this?",
+  "options": [
+   "A scam, real winnings need no fee",
+   "A normal tax you must pay first",
+   "A bank's standard charge",
+   "A sign you have really won"
+  ],
+  "explanation": "Being asked to pay to receive a prize is a common scam. Genuine prizes do not need an upfront payment."
+ },
+ "d_scams_28": {
+  "q": "Who should you talk to if you think you have been scammed?",
+  "options": [
+   "A trusted adult, and report it",
+   "Nobody, keep it a secret",
+   "The scammer, to ask for it back",
+   "Only people online you do not know"
+  ],
+  "explanation": "Telling a trusted adult and reporting it quickly gives the best chance of limiting the harm."
+ },
+ "d_scams_29": {
+  "q": "What is a fake app?",
+  "options": [
+   "An app copying a real one to steal your details",
+   "An app with no adverts at all",
+   "An app that is still being tested before its full release",
+   "An app that only works offline"
+  ],
+  "explanation": "Fake apps look like real ones but are built to capture logins or money. Download apps only from official stores."
+ },
+ "d_scams_30": {
+  "q": "Why should you be careful sharing personal details like your school or address online?",
+  "options": [
+   "It makes your phone battery run down",
+   "Apps stop working if you share them",
+   "Scammers can use them to trick or target you",
+   "It lowers your trading fees"
+  ],
+  "explanation": "The more a stranger knows about you, the more convincing their tricks can be. Keep personal details private."
+ },
+ "d_scams_31": {
+  "q": "A website looks like your bank but the address has a spelling mistake. What should you do?",
+  "options": [
+   "Log in quickly to check your money",
+   "Enter your details to fix the mistake",
+   "Share the link to warn your bank",
+   "Leave it and go to the real site yourself"
+  ],
+  "explanation": "A misspelt address is a sign of a fake site. Close it and type the real address or use the official app."
+ },
+ "d_basics_32": {
+  "q": "What is a company's annual report?",
+  "options": [
+   "A yearly account of how the business did",
+   "A list of every trade its shareholders made that year",
+   "A forecast of next year's share price set by the exchange",
+   "A tax bill the company sends to each of its shareholders"
+  ],
+  "explanation": "Listed companies publish an annual report every year. It shows their sales, costs, profit and debts, and the managers explain how the year went, so owners can judge the business."
+ },
+ "d_basics_33": {
+  "q": "What is an IPO?",
+  "options": [
+   "A fee charged when you sell shares at a loss",
+   "A rule that stops a share trading after a big fall",
+   "The first sale of a company's shares to the public",
+   "A yearly meeting where all the shareholders vote"
+  ],
+  "explanation": "IPO stands for initial public offering. It is the moment a private company first offers its shares to outside investors and gets listed on an exchange."
+ },
+ "d_basics_34": {
+  "q": "Naspers trades on the JSE under the code NPN. What is a code like that called?",
+  "options": [
+   "A share certificate",
+   "A ticker symbol",
+   "A dividend number",
+   "A market index"
+  ],
+  "explanation": "A ticker symbol is a short code that identifies a share on an exchange, so you can find it quickly. It says nothing about the price or quality of the company."
+ },
+ "d_basics_35": {
+  "q": "A share starts the week at 50 NT. It rises 10 NT on Monday and falls 4 NT on Tuesday. What is it worth now?",
+  "options": [
+   "54 NT",
+   "60 NT",
+   "46 NT",
+   "56 NT"
+  ],
+  "explanation": "Add the rise and take away the fall: 50 + 10 = 60, then 60 - 4 = 56 NT."
+ },
+ "d_basics_36": {
+  "q": "What do people mean by a blue chip company?",
+  "options": [
+   "A new company that only listed on the exchange this year",
+   "A large, well established company with a long record",
+   "A company whose shares cost less than 1 NT each",
+   "A company that the government owns and runs itself"
+  ],
+  "explanation": "Blue chips are big, long running businesses with a solid record, such as large banks or food makers. They can still fall in price; the name describes their size and history, not a promise."
+ },
+ "d_basics_37": {
+  "q": "Shares in the same sector often move together. What is a sector?",
+  "options": [
+   "A group of companies in the same line of business",
+   "A part of the exchange building where trading happens",
+   "The time of day when a share trades the most",
+   "A set of shares that all cost about the same"
+  ],
+  "explanation": "Banking, mining and retail are examples of sectors. Companies in one sector face similar conditions, so news about that industry can move all of them at once."
+ },
+ "d_basics_38": {
+  "q": "JSE share prices are usually quoted in cents. A share shows 1,250 cents. What is that in rand?",
+  "options": [
+   "R1,250",
+   "R125",
+   "R12.50",
+   "R1.25"
+  ],
+  "explanation": "There are 100 cents in a rand, so 1,250 cents divided by 100 is R12.50."
+ },
+ "d_basics_39": {
+  "q": "What is the main job of a broker or trading app?",
+  "options": [
+   "To decide which shares you ought to own this year",
+   "To set the price that every share trades at",
+   "To make sure that every trade ends in a profit",
+   "To pass your buy and sell orders on to the market"
+  ],
+  "explanation": "A broker connects you to the market and carries out your orders. The choices are yours, prices come from buyers and sellers, and no broker can promise a profit."
+ },
+ "d_basics_40": {
+  "q": "You own 1% of a company. Its total value rises from 200 million NT to 220 million NT. What is your stake worth now?",
+  "options": [
+   "2 million NT",
+   "2.2 million NT",
+   "2.02 million NT",
+   "20 million NT"
+  ],
+  "explanation": "Your stake is 1% of the whole company. 1% of 220 million NT is 2.2 million NT, up from 2 million NT."
+ },
+ "d_basics_41": {
+  "q": "What is a share's 52 week high?",
+  "options": [
+   "The highest price the exchange will let it reach",
+   "The price it must reach before it can pay dividends",
+   "The highest price it reached over the past year",
+   "The highest price experts expect for next year"
+  ],
+  "explanation": "There are 52 weeks in a year, so the 52 week high is the top price of the last twelve months. It is a fact about the past, not a limit or a target."
+ },
+ "d_basics_42": {
+  "q": "What is a company's profit?",
+  "options": [
+   "All of the money that comes in from its sales",
+   "The total value of all of its shares on the stock exchange",
+   "The cash it raised by selling new shares",
+   "What is left from its sales after paying its costs"
+  ],
+  "explanation": "Sales, also called revenue, is everything that comes in. Profit is what remains once wages, rent, materials, interest and tax are paid. A company can have big sales and still make a loss."
+ },
+ "d_charts_32": {
+  "q": "A share was 40 NT a week ago and is 38 NT now. What does its one week chart show?",
+  "options": [
+   "A fall of 2 NT, which is 5%",
+   "A rise of 2 NT, which is 5%",
+   "A fall of 2 NT, which is 2%",
+   "A fall of 5 NT, which is 2%"
+  ],
+  "explanation": "The price dropped from 40 NT to 38 NT, a fall of 2 NT. As a percentage of the starting price, 2 divided by 40 is 5%."
+ },
+ "d_charts_33": {
+  "q": "A candle on a chart has a body but no wicks at all. What does that tell you?",
+  "options": [
+   "Nobody traded the share at all during that whole period",
+   "It opened and closed at that period's high and low",
+   "The price did not move at all during that period",
+   "The chart is missing the data for that period"
+  ],
+  "explanation": "Wicks show prices reached beyond the open and close. With no wicks, the open and close were the extremes: the price never went beyond them."
+ },
+ "d_charts_34": {
+  "q": "An app shows a share as +3.2% today. What is that change usually measured against?",
+  "options": [
+   "Yesterday's closing price",
+   "The price you paid for it",
+   "Its highest price ever",
+   "Its average price this year"
+  ],
+  "explanation": "The daily change compares the latest price with the previous day's close. Your own gain or loss is measured against what you paid, which is a different number."
+ },
+ "d_charts_35": {
+  "q": "Your holding shows -8%, yet the same share shows +2% today. How can both be true?",
+  "options": [
+   "The app must have made a mistake with one of the two numbers",
+   "Your holding lost 8% today while the share itself rose 2%",
+   "A holding always lags a few days behind the share's real price",
+   "One is against your buying price, the other against yesterday"
+  ],
+  "explanation": "Your holding's -8% compares today's price with what you paid. The +2% compares today's price with yesterday's close. A share can be up on the day and still below your buying price."
+ },
+ "d_charts_36": {
+  "q": "What do traders call a chart that keeps making lower highs and lower lows?",
+  "options": [
+   "An uptrend",
+   "A breakout",
+   "A downtrend",
+   "A sideways range"
+  ],
+  "explanation": "In a downtrend each bounce stops lower than the last one and each dip goes lower too. It describes the past and does not promise the next move."
+ },
+ "d_charts_37": {
+  "q": "A share has been stuck below 50 NT for months. It finally closes at 53 NT on heavy volume. What do traders call that move?",
+  "options": [
+   "A stock split",
+   "A dividend",
+   "A gap down",
+   "A breakout"
+  ],
+  "explanation": "A breakout is a move through a level the price kept failing to pass. Heavy volume shows many people traded it, but breakouts can still fail and fall back."
+ },
+ "d_charts_38": {
+  "q": "On a log scale chart, a rise from 10 NT to 20 NT looks just as tall as a rise from 100 NT to 200 NT. Why?",
+  "options": [
+   "The chart is drawn wrong",
+   "Both are a 10 NT rise",
+   "Both are a 100% rise",
+   "Log charts ignore big prices"
+  ],
+  "explanation": "A log scale spaces prices by percentage rather than by NT. Each of those moves doubled the price, so each gets the same height."
+ },
+ "d_charts_39": {
+  "q": "How does a 200 day moving average usually look next to a 20 day one?",
+  "options": [
+   "Jumpier, reacting to every move",
+   "Smoother, showing the longer trend",
+   "Exactly the same line as the 20 day",
+   "Always above the price of the share"
+  ],
+  "explanation": "Averaging 200 days of prices irons out short swings, so the line moves slowly and shows the bigger trend. A 20 day average follows recent moves more closely."
+ },
+ "d_charts_40": {
+  "q": "A share hit 120 NT in January and is 90 NT now. How far below that high is it, in percentage terms?",
+  "options": [
+   "25%",
+   "30%",
+   "33%",
+   "75%"
+  ],
+  "explanation": "It has fallen 30 NT from 120 NT. 30 divided by 120 is 0.25, so it is 25% below the high."
+ },
+ "d_charts_41": {
+  "q": "Two shares are drawn on one chart as percentage change from the same start date. Why is that useful?",
+  "options": [
+   "It shows which company has the larger total value",
+   "It compares their moves fairly, whatever their prices",
+   "It shows which share is going to rise more from here on",
+   "It adds their prices together into a single line"
+  ],
+  "explanation": "A 1,000 NT share and a 10 NT share cannot be compared well in NT. Showing both as percentage change from the same day puts them on equal terms."
+ },
+ "d_charts_42": {
+  "q": "What does a doji candle look like?",
+  "options": [
+   "A very tall body with no wicks sticking out of either end",
+   "A gap between this candle and the one before",
+   "A very thin body, as open and close are almost equal",
+   "A candle coloured half green and half red"
+  ],
+  "explanation": "A doji forms when a share closes at about the price it opened at. The body is just a line, often with wicks, showing buyers and sellers ended the period roughly even."
+ },
+ "d_costs_31": {
+  "q": "What is a fund's total expense ratio, or TER?",
+  "options": [
+   "Its yearly cost, as a percentage of your money in it",
+   "The fee you pay just once, and only on the day you join",
+   "The share of its profits it pays out as dividends",
+   "The percentage of its shares it sells each year"
+  ],
+  "explanation": "The TER bundles a fund's yearly charges into one percentage. A TER of 0.5% takes about 5 NT a year from every 1,000 NT invested, whether the fund goes up or down."
+ },
+ "d_costs_32": {
+  "q": "A trade makes 2 NT from the price moving your way, but the buy and sell fees add up to 3 NT. What is your result?",
+  "options": [
+   "A 1 NT profit",
+   "A 5 NT profit",
+   "A 2 NT profit",
+   "A 1 NT loss"
+  ],
+  "explanation": "Take the costs from the gain: 2 NT minus 3 NT leaves -1 NT. A winning price move can still end as a loss after fees."
+ },
+ "d_costs_33": {
+  "q": "Why do coins or shares that hardly anyone trades often have wide spreads?",
+  "options": [
+   "Exchanges charge extra on purpose for shares that are rare",
+   "The company behind them sets a wide spread to raise money",
+   "Spreads are always widest on the cheapest coins and shares",
+   "With few buyers and sellers, their prices sit further apart"
+  ],
+  "explanation": "The spread is the gap between the best buy and sell prices on offer. When few people are trading, there is less competition to narrow that gap, so you lose more crossing it."
+ },
+ "d_costs_34": {
+  "q": "An app charges 0.25% a trade, with a minimum fee of 2 NT. What is the fee on a 400 NT trade?",
+  "options": [
+   "1 NT",
+   "0.25 NT",
+   "2 NT",
+   "3 NT"
+  ],
+  "explanation": "0.25% of 400 NT is only 1 NT, which is below the minimum, so the app charges its minimum of 2 NT. Minimum fees bite hardest on small trades."
+ },
+ "d_costs_35": {
+  "q": "An account charges 10 NT a month just to keep it open. You have 200 NT in it. Why is that a problem?",
+  "options": [
+   "It takes 120 NT a year, which is 60% of the money",
+   "It only matters if you also make a lot of trades",
+   "It is paid by the shares you hold, not by you",
+   "It is small, as 10 NT is just 5% of the account"
+  ],
+  "explanation": "10 NT times 12 months is 120 NT a year. On a 200 NT account that is 60%, so the fee would eat most of the money even if prices never moved."
+ },
+ "d_costs_36": {
+  "q": "Fund A earned 7% and charges 1% a year. Fund B earned 6.5% and charges 0.2% a year. Which left more for its investors?",
+  "options": [
+   "Fund A, at 7% against 6.5%",
+   "Fund B, at 6.3% against 6%",
+   "Fund A, at 6% against 5.3%",
+   "They both left exactly the same"
+  ],
+  "explanation": "Subtract each fee from the return: 7% - 1% = 6% for A, and 6.5% - 0.2% = 6.3% for B. The fund with the lower headline return kept more for its investors."
+ },
+ "d_costs_37": {
+  "q": "Some countries charge a small tax on share trades, such as stamp duty in the UK. When is UK stamp duty charged?",
+  "options": [
+   "Only when you sell at a profit",
+   "Every month that you hold them",
+   "Only on the dividends you receive",
+   "When you buy shares"
+  ],
+  "explanation": "UK stamp duty on shares is charged on purchases, at 0.5% of the value bought. Like a fee, it is a cost the share has to rise to cover."
+ },
+ "d_costs_38": {
+  "q": "Why do some investors call fees the one certain loss in trading?",
+  "options": [
+   "Fees are refunded if the trade turns a profit",
+   "You pay them whatever the price does next",
+   "Fees only apply when a trade ends in a loss",
+   "The exchange keeps them only on falling shares"
+  ],
+  "explanation": "Price moves are uncertain, but the fee is charged on every trade, win or lose. That is why cutting costs is one of the few sure ways to keep more of your return."
+ },
+ "d_costs_39": {
+  "q": "Fund A charges 0.5% a year and Fund B charges 0.1% a year. On 2,000 NT, how much more does Fund A cost each year?",
+  "options": [
+   "8 NT",
+   "4 NT",
+   "10 NT",
+   "0.4 NT"
+  ],
+  "explanation": "Fund A takes 0.5% of 2,000 NT, which is 10 NT. Fund B takes 0.1%, which is 2 NT. The difference is 10 - 2 = 8 NT a year."
+ },
+ "d_costs_40": {
+  "q": "What is an inactivity fee?",
+  "options": [
+   "A fee for trading during the quiet hours before the market opens",
+   "A charge for each share that does not move in price all day",
+   "A charge some platforms make if you do not trade for a while",
+   "A refund paid to people who trade only once or twice a year"
+  ],
+  "explanation": "Some brokers charge a fee when an account sits unused for months. It is worth reading the fee list, because a quiet account can still shrink."
+ },
+ "d_costs_41": {
+  "q": "You make 10 trades. Each one costs 0.5 NT in fees and loses about 0.3 NT to the spread. What do they cost in total?",
+  "options": [
+   "5 NT",
+   "3 NT",
+   "0.8 NT",
+   "8 NT"
+  ],
+  "explanation": "Each trade costs 0.5 + 0.3 = 0.8 NT. Ten trades cost 10 times 0.8, which is 8 NT."
+ },
+ "d_crypto_32": {
+  "q": "What is a crypto exchange?",
+  "options": [
+   "A bank that guarantees the value of your coins",
+   "A platform where people buy and sell coins",
+   "A computer that creates new coins out of nothing",
+   "A government office that sets the price of coins"
+  ],
+  "explanation": "A crypto exchange matches buyers and sellers of coins, much like a stock exchange does for shares. It does not guarantee prices, and some exchanges have failed."
+ },
+ "d_crypto_33": {
+  "q": "According to its code, roughly how many bitcoins will ever exist?",
+  "options": [
+   "About 1 million",
+   "About 100 million",
+   "About 21 million",
+   "There is no limit"
+  ],
+  "explanation": "Bitcoin's rules cap the supply at just under 21 million coins, released slowly over time. A cap alone does not decide the price; demand does."
+ },
+ "d_crypto_34": {
+  "q": "What is an altcoin?",
+  "options": [
+   "Any coin other than Bitcoin",
+   "A coin that only works offline",
+   "A coin issued by a central bank",
+   "A coin that can never lose value"
+  ],
+  "explanation": "Altcoin is short for alternative coin. Ether and thousands of smaller coins are altcoins; many of the smaller ones are very risky."
+ },
+ "d_crypto_35": {
+  "q": "A coin falls from 2 NT to 0.50 NT. By what percentage has it fallen?",
+  "options": [
+   "25%",
+   "50%",
+   "75%",
+   "150%"
+  ],
+  "explanation": "It lost 1.50 NT of its 2 NT price. 1.50 divided by 2 is 0.75, so it fell 75%."
+ },
+ "d_crypto_36": {
+  "q": "What is the main difference between a hot wallet and a cold wallet?",
+  "options": [
+   "A hot wallet holds only Bitcoin, a cold one any coin",
+   "A hot wallet is free, a cold wallet charges yearly",
+   "A hot wallet earns interest, a cold wallet does not",
+   "A hot wallet is online, a cold wallet is kept offline"
+  ],
+  "explanation": "A hot wallet is connected to the internet, which is handy for spending but easier to attack. A cold wallet keeps the keys offline, which is safer for coins you are not using."
+ },
+ "d_crypto_37": {
+  "q": "What is a meme coin?",
+  "options": [
+   "A coin built around a joke or online trend",
+   "A coin backed by gold kept in a vault",
+   "A coin issued by a country's central bank",
+   "A coin that pays its holders fixed interest"
+  ],
+  "explanation": "Meme coins usually have little or no use beyond the joke behind them, so their prices depend on hype. They can rise fast and fall even faster."
+ },
+ "d_crypto_38": {
+  "q": "A coin you hold is delisted from an exchange. What does that mean?",
+  "options": [
+   "The coin is deleted from every wallet that holds it",
+   "That exchange stops letting people trade it",
+   "The coin's blockchain has been switched off for good",
+   "Its price is fixed at zero on every exchange"
+  ],
+  "explanation": "Delisting removes a coin from one exchange's market. The coin may still exist and trade elsewhere, but it often gets harder to sell and the price can drop."
+ },
+ "d_crypto_39": {
+  "q": "In crypto slang, what does HODL mean?",
+  "options": [
+   "Buying a coin the moment it launches",
+   "Sending a coin to another wallet",
+   "Splitting a coin into smaller parts",
+   "Holding a coin instead of selling it"
+  ],
+  "explanation": "HODL began as a typo of hold in an online post and became slang for keeping coins through ups and downs. Holding is a choice, not a guarantee of profit."
+ },
+ "d_crypto_40": {
+  "q": "One coin costs 50,000 NT. You buy 0.01 of a coin. How much do you pay, before fees?",
+  "options": [
+   "500 NT",
+   "5,000 NT",
+   "50 NT",
+   "5 NT"
+  ],
+  "explanation": "Coins can be bought in parts. 0.01 times 50,000 NT is 500 NT."
+ },
+ "d_crypto_41": {
+  "q": "What is the smallest unit of Bitcoin called?",
+  "options": [
+   "A wei",
+   "A cent",
+   "A satoshi",
+   "A block"
+  ],
+  "explanation": "One satoshi is one hundred millionth of a bitcoin, named after Bitcoin's creator, Satoshi Nakamoto. A wei is the smallest unit of Ether, not Bitcoin."
+ },
+ "d_crypto_42": {
+  "q": "What is a crypto airdrop?",
+  "options": [
+   "A fee paid to move coins from one wallet to another",
+   "Free tokens sent to many wallets, often to promote a coin",
+   "A sudden crash in the price of every coin at once",
+   "A way of storing coins offline on a paper card"
+  ],
+  "explanation": "Projects sometimes hand out free tokens to spread the word. Be careful: fake airdrops are a common trick to get people to connect their wallet to a scam site."
+ },
+ "d_income_31": {
+  "q": "What is inflation?",
+  "options": [
+   "A general rise in prices over time",
+   "A rise in the price of one share",
+   "The interest a bank pays on savings",
+   "A tax charged on shop purchases"
+  ],
+  "explanation": "Inflation means the same money buys a little less each year. If prices rise 5% a year, something costing 100 NT now costs about 105 NT a year later."
+ },
+ "d_income_32": {
+  "q": "What is a fixed deposit at a bank?",
+  "options": [
+   "An account you can take money from at any moment",
+   "A fee the bank charges each month to keep your money",
+   "A loan the bank gives you to buy shares on the market",
+   "Money locked away for a set time at a set interest rate"
+  ],
+  "explanation": "With a fixed deposit you agree to leave the money for, say, a year and get a known rate in return. Taking it out early may cost you some of the interest."
+ },
+ "d_income_33": {
+  "q": "A share rises from 50 NT to 54 NT over a year and also pays a 1 NT dividend. What is your total return?",
+  "options": [
+   "8%",
+   "2%",
+   "10%",
+   "5%"
+  ],
+  "explanation": "Total return counts both the price gain and the income. 4 NT of price gain plus 1 NT of dividend is 5 NT, and 5 divided by 50 is 10%."
+ },
+ "d_income_34": {
+  "q": "What is the regular interest payment on a bond often called?",
+  "options": [
+   "A dividend",
+   "A coupon",
+   "A premium",
+   "A spread"
+  ],
+  "explanation": "Old paper bonds had coupons you cut off and handed in to collect each payment, and the name stuck. Dividends are paid on shares, not bonds."
+ },
+ "d_income_35": {
+  "q": "What usually happens to the price of existing bonds when interest rates rise?",
+  "options": [
+   "It usually rises",
+   "It always stays the same",
+   "It doubles straight away",
+   "It usually falls"
+  ],
+  "explanation": "New bonds now pay more, so older bonds with lower interest are less attractive. Their prices drop until their return roughly matches the new rates."
+ },
+ "d_income_36": {
+  "q": "A company pays a dividend of 1.50 NT per share twice a year. You hold 40 shares. What do you receive in a year?",
+  "options": [
+   "60 NT",
+   "120 NT",
+   "80 NT",
+   "150 NT"
+  ],
+  "explanation": "Each payment is 1.50 NT times 40 shares, which is 60 NT. Two payments a year make 120 NT."
+ },
+ "d_income_37": {
+  "q": "What is meant by passive income?",
+  "options": [
+   "Money you earn from a part time job after school",
+   "Money that loses value because nobody is using it",
+   "Money that comes in without daily work, such as interest",
+   "Money a company owes you but has not yet paid"
+  ],
+  "explanation": "Interest, dividends and rent are examples of passive income. It usually needs money or effort put in first, and it is rarely risk free."
+ },
+ "d_income_38": {
+  "q": "What is a special dividend?",
+  "options": [
+   "A one off extra payment, on top of the usual ones",
+   "A dividend that is paid only to the company bosses",
+   "A dividend that is promised to grow every year",
+   "A payment shareholders make to the company"
+  ],
+  "explanation": "A company with spare cash, perhaps after selling part of its business, may pay a one off special dividend. Shareholders should not expect it to be repeated."
+ },
+ "d_income_39": {
+  "q": "A company has a payout ratio of 40%. What does that mean?",
+  "options": [
+   "Its share price has risen 40% this year",
+   "It pays out 40% of its profits as dividends",
+   "It keeps 40% of profits and pays out the rest",
+   "40% of its shareholders receive a dividend"
+  ],
+  "explanation": "The payout ratio is the share of profit handed to shareholders as dividends. At 40%, the company keeps the other 60% to run and grow the business."
+ },
+ "d_income_40": {
+  "q": "Central banks, such as the South African Reserve Bank with its repo rate, set a key interest rate. What is it mainly used for?",
+  "options": [
+   "To set the price of every share on the stock exchange",
+   "To decide how much each company pays in dividends",
+   "To steer borrowing costs and keep inflation in check",
+   "To fix the value of each coin on crypto exchanges"
+  ],
+  "explanation": "Raising the rate makes borrowing dearer, which tends to cool spending and slow price rises. Cutting it does the opposite. It affects loans, savings and markets, but does not set any share price."
+ },
+ "d_income_41": {
+  "q": "You borrow 1,000 NT at 20% interest a year and pay nothing back. How much interest do you owe after one year?",
+  "options": [
+   "200 NT",
+   "20 NT",
+   "120 NT",
+   "1,200 NT"
+  ],
+  "explanation": "20% of 1,000 NT is 200 NT. Interest works against you when you borrow, which is why expensive debt can grow quickly."
+ },
+ "d_mindset_31": {
+  "q": "In investing, what is anchoring?",
+  "options": [
+   "Buying more of a share every single time its price falls",
+   "Holding the same shares for many years",
+   "Copying the trades of a famous investor",
+   "Fixing on one number, such as the price you paid"
+  ],
+  "explanation": "Anchoring is when one number, like your buying price or an old high, sticks in your mind and drives your choice. The market does not know or care what you paid."
+ },
+ "d_mindset_32": {
+  "q": "Why set a goal before investing, such as saving 2,000 NT for a laptop by next year?",
+  "options": [
+   "It guarantees the market will rise in time for it",
+   "It means you never need to check your holdings",
+   "It lets you skip paying any fees on your trades",
+   "It helps you choose how much risk and time fits"
+  ],
+  "explanation": "Money needed soon should not sit in something that might fall at the wrong moment. A clear goal and date help you pick sensible investments for that money."
+ },
+ "d_mindset_33": {
+  "q": "A headline shouts that markets have crashed. You check, and the index is down 1.5% today. What is a calm reading?",
+  "options": [
+   "A 1.5% fall means a long slump has definitely begun",
+   "A 1.5% fall is a fairly normal sized daily move",
+   "You should sell everything before it falls further",
+   "Headlines are always exactly right about the size"
+  ],
+  "explanation": "Markets often move 1% or 2% in a day. Dramatic headlines catch attention; checking the actual numbers helps you react to facts rather than to the noise."
+ },
+ "d_mindset_34": {
+  "q": "Why compare your results with an index rather than with a friend's best trade?",
+  "options": [
+   "An index always beats every single investor",
+   "A friend's trades are never real or honest",
+   "An index shows what a simple spread of shares did",
+   "Indexes only ever go up over any single year of trading"
+  ],
+  "explanation": "An index is a fair yardstick: it shows what you could have earned by simply holding a broad spread over the same time. One lucky trade is not a fair comparison."
+ },
+ "d_mindset_35": {
+  "q": "What does the saying 'time in the market beats timing the market' mean?",
+  "options": [
+   "Staying invested for years matters more than the perfect day",
+   "You should only trade at one exact time each day",
+   "Markets are open for longer than most people think",
+   "Selling quickly is always better than holding on for years and years"
+  ],
+  "explanation": "Nobody reliably picks the best days to buy and sell. Investors who stay in through the ups and downs usually do better than those who jump in and out."
+ },
+ "d_mindset_36": {
+  "q": "You made a profit on a trade you did not really understand. What is the best lesson to take?",
+  "options": [
+   "You clearly have a gift for picking winners",
+   "A good result does not prove the decision was good",
+   "You should do the same thing again, but bigger",
+   "Understanding a trade is never really needed"
+  ],
+  "explanation": "Luck can make a poor choice turn out well, and bad luck can spoil a good one. Judge decisions by the reasons behind them, not only by how they ended."
+ },
+ "d_mindset_37": {
+  "q": "Why can chasing the shares at the top of today's biggest movers list be risky?",
+  "options": [
+   "Shares on that list are banned from trading tomorrow",
+   "Movers lists only ever show shares that went down",
+   "Big jumps can come with big risks and may reverse",
+   "The app chooses those shares to make you lose money"
+  ],
+  "explanation": "A share that jumped 20% today has already moved, often on news or hype. Prices that rise very fast can fall just as fast, so a big move is a reason to look closer, not to rush."
+ },
+ "d_mindset_38": {
+  "q": "You set a goal to learn one new idea a week instead of aiming to win every trade. Why is that a good goal?",
+  "options": [
+   "Learning goals make every trade a winner",
+   "Winning trades are not important at all",
+   "The market rewards people who read more",
+   "You control your learning, not the market"
+  ],
+  "explanation": "Nobody controls what prices do next. Goals about your own habits and learning are ones you can actually meet, and they make you a better investor over time."
+ },
+ "d_mindset_39": {
+  "q": "Why check more than one source before believing a story about a share?",
+  "options": [
+   "One source can be wrong, biased or out of date",
+   "News about shares is always false",
+   "The first source you see is always paid",
+   "More sources mean prices will rise"
+  ],
+  "explanation": "Even honest sources make mistakes, and some posts are written to move a price. Checking a second or third reliable source helps you spot errors and spin."
+ },
+ "d_mindset_40": {
+  "q": "What is overtrading?",
+  "options": [
+   "Buying a share at a higher price than you wanted",
+   "Holding a share for longer than a year",
+   "Trading more than one kind of investment",
+   "Trading far more often than your plan needs"
+  ],
+  "explanation": "Overtrading often comes from boredom or excitement rather than a reason. Each trade adds costs and chances for mistakes, so more trades rarely means better results."
+ },
+ "d_mindset_41": {
+  "q": "Someone says 'this time is different' about a market that has soared. Why are experienced investors wary of that phrase?",
+  "options": [
+   "It is a legal warning that prices will fall",
+   "It is often heard near the top of a bubble",
+   "It means the market is about to close",
+   "It is only ever said by the regulators"
+  ],
+  "explanation": "When prices rise far beyond what businesses earn, people often argue the old rules no longer apply. History shows that belief has come before many sharp falls."
+ },
+ "d_orders_32": {
+  "q": "What is the bid price of a share?",
+  "options": [
+   "The highest price a buyer is offering right now",
+   "The price the company paid when it first listed",
+   "The lowest price a seller will accept right now",
+   "The price that the share closed at yesterday"
+  ],
+  "explanation": "The bid is what buyers are willing to pay, and the ask is what sellers want. If you sell straight away with a market order, you usually get about the bid."
+ },
+ "d_orders_33": {
+  "q": "You place a limit sell at 30 NT while the share is trading at 33 NT. What usually happens?",
+  "options": [
+   "It waits until the price falls to 30 NT",
+   "The app rejects it as a mistake",
+   "It sells straight away, at about 33 NT",
+   "It sells at exactly 30 NT right away"
+  ],
+  "explanation": "A limit sell means sell at 30 NT or better. Buyers are already paying about 33 NT, which is better than your limit, so the order fills at once near that price."
+ },
+ "d_orders_34": {
+  "q": "What is a trailing stop?",
+  "options": [
+   "A stop that falls whenever the price of the share falls",
+   "An order that buys more shares each time the price drops",
+   "A stop that only works after the market has closed",
+   "A stop that rises as the price rises, keeping a set gap"
+  ],
+  "explanation": "A trailing stop follows the price up but never moves down. It aims to lock in part of a gain: if the price drops back by the set gap, the stop sells."
+ },
+ "d_orders_35": {
+  "q": "Your trailing stop sits 10% below the highest price reached. The share climbs from 50 NT to 70 NT. Where is the stop now?",
+  "options": [
+   "63 NT",
+   "45 NT",
+   "60 NT",
+   "70 NT"
+  ],
+  "explanation": "The highest price is now 70 NT. 10% of 70 NT is 7 NT, so the stop sits at 70 - 7 = 63 NT."
+ },
+ "d_orders_36": {
+  "q": "What does it mean when an order is partly filled?",
+  "options": [
+   "The order was cancelled halfway through",
+   "Only some of the shares have traded so far",
+   "You paid only part of the fee for the order",
+   "The app sent the order to two exchanges"
+  ],
+  "explanation": "If you ask for 100 shares and only 60 are available at your price, 60 trade and the other 40 wait. Large orders in quiet shares are often filled in pieces."
+ },
+ "d_orders_37": {
+  "q": "You buy 20 shares at 15 NT and later 20 more at 25 NT. What is your average price per share?",
+  "options": [
+   "15 NT",
+   "25 NT",
+   "20 NT",
+   "40 NT"
+  ],
+  "explanation": "You paid 300 NT plus 500 NT, which is 800 NT for 40 shares. 800 divided by 40 is 20 NT a share."
+ },
+ "d_orders_38": {
+  "q": "You cancel a limit order that has not filled yet. What happens?",
+  "options": [
+   "It fills straight away at market price",
+   "It is turned into a stop-loss order",
+   "It stays open until the next day",
+   "It is removed before any shares trade"
+  ],
+  "explanation": "An open order can be cancelled at any time before it trades. Shares that have already traded on a partly filled order are not undone."
+ },
+ "d_orders_39": {
+  "q": "A share's bid is 9.95 NT and its ask is 10.05 NT. You place a market buy. Around what price will it fill?",
+  "options": [
+   "9.95 NT",
+   "10.05 NT",
+   "10.00 NT",
+   "9.90 NT"
+  ],
+  "explanation": "A market buy takes the best price sellers are asking, which is the ask of 10.05 NT. Selling at market would get the bid of 9.95 NT instead."
+ },
+ "d_orders_40": {
+  "q": "You sell 30 shares at 12 NT each. How much do you receive, before fees?",
+  "options": [
+   "360 NT",
+   "42 NT",
+   "300 NT",
+   "400 NT"
+  ],
+  "explanation": "Multiply the shares by the price: 30 times 12 NT is 360 NT. Any fee would then be taken from that amount."
+ },
+ "d_orders_41": {
+  "q": "A day order has not filled by the time the market closes. What happens to it?",
+  "options": [
+   "It fills at the closing price anyway",
+   "It turns into a market order next day",
+   "It is cancelled at the end of the day",
+   "It stays open until you cancel it"
+  ],
+  "explanation": "A day order only lives for that trading day. An order that should stay open longer needs to be a good till cancelled order instead."
+ },
+ "d_orders_42": {
+  "q": "You set a stop-loss at 45 NT on a share you bought at 50 NT. If prices move smoothly, what is the most you plan to lose per share?",
+  "options": [
+   "About 45 NT",
+   "About 50 NT",
+   "About 10 NT",
+   "About 5 NT"
+  ],
+  "explanation": "The gap between your buying price and the stop is 50 - 45 = 5 NT. If the price jumps past the stop, the sale can fill lower, so this is a plan, not a promise."
+ },
+ "d_risk_32": {
+  "q": "You hold four shares, each 25% of your portfolio. One doubles and the other three do not move. How much does the whole portfolio rise?",
+  "options": [
+   "100%",
+   "50%",
+   "25%",
+   "4%"
+  ],
+  "explanation": "The share that doubled gained 100% on a quarter of your money. 100% of 25% is 25% of the whole portfolio."
+ },
+ "d_risk_33": {
+  "q": "What is a drawdown?",
+  "options": [
+   "The fall from a peak to a later low",
+   "Money you take out of your account",
+   "The fee charged when you sell",
+   "The first day a share is listed"
+  ],
+  "explanation": "If a portfolio climbs to 1,000 NT and then dips to 800 NT, the drawdown is 20%. It measures how deep the falls along the way have been."
+ },
+ "d_risk_34": {
+  "q": "Two portfolios each started with 1,000 NT. One fell 10%, the other fell 100 NT. Which lost more?",
+  "options": [
+   "The one that fell 10%",
+   "Neither, they both lost 100 NT",
+   "The one that fell 100 NT",
+   "You cannot tell from this"
+  ],
+  "explanation": "10% of 1,000 NT is 100 NT, so both lost the same amount. Percentages and NT are two ways of describing the same move."
+ },
+ "d_risk_35": {
+  "q": "Why can a company with very large debts be riskier to own?",
+  "options": [
+   "Its debt payments are due even when sales fall",
+   "Debt always pushes its share price higher",
+   "Lenders are paid only after the shareholders",
+   "Large debts are banned for listed companies"
+  ],
+  "explanation": "Interest and repayments must be made in good years and bad. If sales drop, the money left for shareholders can shrink fast, and in the worst case the company can fail."
+ },
+ "d_risk_36": {
+  "q": "You buy shares listed in another country. What is currency risk?",
+  "options": [
+   "The other country might ban you from selling the shares",
+   "Foreign shares always carry higher fees than local ones",
+   "Your bank might refuse to hold a foreign currency for you",
+   "Exchange rate moves can change what they are worth to you"
+  ],
+  "explanation": "Even if the share price stays put, a change in the exchange rate changes its value in your own currency. That can help or hurt."
+ },
+ "d_risk_37": {
+  "q": "What does it mean to rebalance a portfolio?",
+  "options": [
+   "To sell all your shares and hold cash",
+   "To trade back to the mix you planned",
+   "To move all your money into one share",
+   "To check your prices once every day"
+  ],
+  "explanation": "As prices move, your mix drifts away from your plan. Rebalancing means selling some of what grew and buying some of what shrank to get back to your chosen mix."
+ },
+ "d_risk_38": {
+  "q": "Your plan is half shares and half cash, 500 NT each. The shares rise to 700 NT. What would rebalancing to half and half involve?",
+  "options": [
+   "Selling 200 NT of shares, leaving 500 NT in each",
+   "Buying 200 NT more shares with some of the cash",
+   "Selling 100 NT of shares, leaving 600 NT in each",
+   "Selling every share and keeping all 1,200 NT in cash"
+  ],
+  "explanation": "The total is now 700 + 500 = 1,200 NT, so half is 600 NT. Selling 100 NT of shares leaves 600 NT of shares and 600 NT of cash."
+ },
+ "d_risk_39": {
+  "q": "What is position sizing?",
+  "options": [
+   "Deciding how much money to put into each trade",
+   "Deciding how many companies are on the exchange",
+   "Measuring how tall a candle is on a chart",
+   "Working out how long you should hold a share"
+  ],
+  "explanation": "Position sizing is about not betting too much on one idea. Keeping each holding a sensible size means one bad trade cannot wreck the whole portfolio."
+ },
+ "d_risk_40": {
+  "q": "A rule says never risk more than 2% of your account on one trade. With 5,000 NT, what is the most you would risk?",
+  "options": [
+   "250 NT",
+   "100 NT",
+   "50 NT",
+   "1,000 NT"
+  ],
+  "explanation": "2% of 5,000 NT is 100 NT. Rules like this keep any single loss small enough to recover from."
+ },
+ "d_risk_41": {
+  "q": "Which is usually the safer borrower to lend money to?",
+  "options": [
+   "A brand new small company",
+   "A company with huge debts",
+   "A large, stable government",
+   "A coin that launched last week"
+  ],
+  "explanation": "Large, stable governments can raise taxes and have long records of paying lenders back, so their bonds usually carry less risk. Less risk usually also means lower interest."
+ },
+ "d_risk_42": {
+  "q": "Share A typically moves 1% a day and Share B typically moves 5%. You hold 100 NT of each. On a typical day, which moves your money more?",
+  "options": [
+   "Share A, as it is the steadier share",
+   "Both move your money by the same amount",
+   "Neither, as daily moves average to zero",
+   "Share B, about 5 NT against 1 NT"
+  ],
+  "explanation": "1% of 100 NT is 1 NT, and 5% of 100 NT is 5 NT. The more a share swings, the bigger the daily ups and downs in your money."
+ },
+ "d_scams_32": {
+  "q": "What is a rug pull?",
+  "options": [
+   "A sudden fall in all markets on the same morning",
+   "A fee charged when you move coins to a new wallet",
+   "A rule that pauses trading after a large price jump",
+   "The makers of a coin take buyers' money and vanish"
+  ],
+  "explanation": "In a rug pull, the people behind a new coin hype it, collect buyers' money, then sell out or drain the funds and disappear. New coins with anonymous teams carry this risk."
+ },
+ "d_scams_33": {
+  "q": "What is a Ponzi scheme?",
+  "options": [
+   "A fund that tracks the top 40 shares on an exchange",
+   "A savings plan that the government insures for you",
+   "Early investors are paid with later investors' money",
+   "A way of buying shares in small monthly amounts"
+  ],
+  "explanation": "A Ponzi scheme pretends to earn returns but simply pays old investors with new money. It collapses once new money stops coming in, and most people lose."
+ },
+ "d_scams_34": {
+  "q": "What is SIM swapping?",
+  "options": [
+   "A scammer moving your number to their own SIM",
+   "Changing to a cheaper phone contract every single year",
+   "Sharing a SIM card with a family member",
+   "Swapping coins between two wallets you own"
+  ],
+  "explanation": "If a scammer convinces a phone company to move your number to their SIM, they receive your texts, including login codes. A PIN on your phone account and app based codes help protect you."
+ },
+ "d_scams_35": {
+  "q": "Why is an authenticator app usually safer than SMS codes for two step verification?",
+  "options": [
+   "It means you never need a password at all",
+   "The codes stay on your device, not your number",
+   "SMS codes are always sent to the wrong number",
+   "Authenticator apps are allowed to share codes"
+  ],
+  "explanation": "Codes sent by text can be stolen if someone takes over your phone number. An authenticator app makes the codes on your own device, so a SIM swap does not reveal them."
+ },
+ "d_scams_36": {
+  "q": "A video shows a famous billionaire promoting a trading app, but the lips do not quite match the words. What might it be?",
+  "options": [
+   "A normal advert with a slow internet connection",
+   "A deepfake made to trick viewers",
+   "Proof that the app is officially approved",
+   "A live interview that is safe to trust"
+  ],
+  "explanation": "Scammers use AI to fake videos of famous people backing their schemes. Check the person's official channels before believing any such endorsement."
+ },
+ "d_scams_37": {
+  "q": "An app that only shows share prices asks to read all your messages and contacts. What should you think?",
+  "options": [
+   "Every app needs that access to work properly",
+   "It must be safe because it is in an app store",
+   "It is fine as long as the app is free to use",
+   "It wants far more than it needs, so be wary"
+  ],
+  "explanation": "Apps should ask only for the access they need. A price app has no reason to read your messages, and those can include login codes."
+ },
+ "d_scams_38": {
+  "q": "Why is it risky to log in to a money account on free public Wi-Fi, like in a cafe?",
+  "options": [
+   "Others on that network may be able to snoop",
+   "Public Wi-Fi charges a fee for each login",
+   "Money apps are blocked on all public Wi-Fi",
+   "It makes your account balance show wrongly"
+  ],
+  "explanation": "On an open network a scammer can set up a fake hotspot or watch traffic. Use mobile data or a trusted network for anything to do with money or passwords."
+ },
+ "d_scams_39": {
+  "q": "A website address starts with https and shows a padlock. What does that tell you?",
+  "options": [
+   "The site has been checked and approved by the government",
+   "The site cannot be a scam, because scams lack the padlock",
+   "The connection is encrypted, not that the site is honest",
+   "The site is owned by a bank or another official body"
+  ],
+  "explanation": "The padlock means data travelling between you and the site is scrambled. Scam sites can get a padlock too, so still check the address is exactly right."
+ },
+ "d_scams_40": {
+  "q": "A stranger sends you a QR code and says scanning it lets you receive a payment. What should you know?",
+  "options": [
+   "Scanning any QR code is safe on a new phone",
+   "Scanning it may open a fake page or make you pay",
+   "It is the normal way people receive payments",
+   "QR codes can only ever open real bank websites"
+  ],
+  "explanation": "A QR code is just a hidden link. Scammers use them to send people to fake login pages or to payment screens that take money instead of giving it."
+ },
+ "d_scams_41": {
+  "q": "Why should you keep your phone and apps updated?",
+  "options": [
+   "Updates fix security holes that attackers use",
+   "Updates make your shares rise in value",
+   "Old apps cannot show any prices at all",
+   "Updates delete every scam message for you"
+  ],
+  "explanation": "Many updates patch weaknesses that criminals have found. An out of date phone or app is easier to break into."
+ },
+ "d_scams_42": {
+  "q": "What is identity theft?",
+  "options": [
+   "Losing your phone on the way home from school",
+   "Forgetting the password to one of your accounts",
+   "Choosing a nickname instead of your real name online",
+   "Someone using your personal details to pretend to be you"
+  ],
+  "explanation": "With your name, ID number and other details, a criminal may open accounts or take loans in your name. Keep personal details private and shred or delete old documents."
+ },
+ "d_scams_43": {
+  "q": "You get an unexpected email with an attachment called invoice.exe. What should you do?",
+  "options": [
+   "Open it to see what you owe",
+   "Forward it to your friends to check",
+   "Do not open it, and delete it",
+   "Reply and ask who sent it"
+  ],
+  "explanation": "A file ending in .exe is a program, not an invoice, and opening it could install malware. Unexpected attachments are a classic way to break into devices."
+ },
+ "d_basics_43": {
+  "q": "What is a CFD?",
+  "options": [
+   "A share that also pays a monthly dividend",
+   "A loan from the exchange to buy more shares",
+   "A contract that pays you the change in a price",
+   "A coin that follows the price of gold"
+  ],
+  "explanation": "CFD stands for contract for difference. You never own the share: you and the provider settle the difference between the price when you open and the price when you close. In the CFD Hub that is all virtual NT."
+ },
+ "d_basics_44": {
+  "q": "In the CFD Hub you choose Falls. When do you make money?",
+  "options": [
+   "When the price goes down after you open",
+   "When the price goes up after you open",
+   "Only if the price stays exactly the same",
+   "When the company pays a dividend"
+  ],
+  "explanation": "Falls is a short trade: you gain if the price drops after you open, and you lose if it climbs. Rises is the opposite."
+ },
+ "d_basics_45": {
+  "q": "With a normal share you only gain when the price rises. What does a CFD add?",
+  "options": [
+   "A promise that you cannot lose",
+   "Part ownership of the company",
+   "A vote at the company's yearly meeting",
+   "A way to gain when a price falls"
+  ],
+  "explanation": "A CFD lets you take either side of a price, Rises or Falls. It gives you no part of the company, no vote and no protection: a CFD can lose as easily as it can gain."
+ },
+ "d_risk_43": {
+  "q": "What does leverage do to a trade?",
+  "options": [
+   "Makes only the gains bigger, never the losses",
+   "Makes both gains and losses bigger",
+   "Removes the chance of a loss",
+   "Lowers the price of the share"
+  ],
+  "explanation": "Leverage lets a small deposit control a bigger trade. Every move is multiplied, the bad ones as much as the good ones."
+ },
+ "d_risk_44": {
+  "q": "You use 4x leverage and the price moves 5% against you. Roughly what happens to your deposit?",
+  "options": [
+   "It drops about 5%",
+   "It drops about 1%",
+   "It grows about 20%",
+   "It drops about 20%"
+  ],
+  "explanation": "With 4x leverage your trade is four times your deposit, so a 5% move against you costs about 4 x 5% = 20% of the deposit."
+ },
+ "d_risk_45": {
+  "q": "With 10x leverage, how big a move against you wipes out the whole deposit (before costs)?",
+  "options": [
+   "10%",
+   "1%",
+   "50%",
+   "100%"
+  ],
+  "explanation": "At 10x the trade is ten times the deposit, so a 10% move against you loses 10 x 10% = 100% of it. In practice the trade is closed out before it gets that far."
+ },
+ "d_risk_46": {
+  "q": "What is margin on a CFD?",
+  "options": [
+   "The fee for opening a share account",
+   "The gap between two candles on a chart",
+   "The deposit that keeps a leveraged trade open",
+   "The highest price a share reached today"
+  ],
+  "explanation": "Margin is the money you put down to hold a leveraged trade. If losses shrink it too far, the trade cannot stay open."
+ },
+ "d_risk_47": {
+  "q": "Losses on your CFD have eaten most of your deposit. What can happen next?",
+  "options": [
+   "The loss is cancelled",
+   "The trade is closed out for you",
+   "Your leverage is raised to win it back",
+   "The trade waits until the price comes back"
+  ],
+  "explanation": "When the margin left gets too small, the trade is closed out automatically at the current price. The loss is locked in, even if the price later turns around."
+ },
+ "d_risk_48": {
+  "q": "Why do many traders pick less leverage than the most on offer?",
+  "options": [
+   "So an ordinary dip does not close them out",
+   "Because low leverage pays a bonus",
+   "Because low leverage has no costs at all",
+   "Because high leverage only works on crypto"
+  ],
+  "explanation": "Prices wiggle every day. With high leverage even a normal dip can eat the margin and close the trade. Less leverage leaves room for the price to move."
+ },
+ "d_orders_43": {
+  "q": "What is a take-profit order?",
+  "options": [
+   "An order that buys more every month",
+   "An order that closes when the price falls to a line",
+   "An order that cancels a trade after one day",
+   "An order that closes at a profit target you chose"
+  ],
+  "explanation": "A take-profit closes your trade automatically when the price reaches the target you set, so the profit is banked even if you are not watching. Closing at a line below is a stop-loss."
+ },
+ "d_orders_44": {
+  "q": "You open Rises at 50 and set a take-profit at 55. When does it close?",
+  "options": [
+   "When the price falls to 45",
+   "When the price rises to 55",
+   "When the price falls back to 50",
+   "At the end of the day, whatever the price"
+  ],
+  "explanation": "A Rises trade gains as the price climbs, so its take-profit sits above the opening price. When the price reaches 55 the trade closes with the gain."
+ },
+ "d_orders_45": {
+  "q": "You open Falls at 200. Where does a take-profit go?",
+  "options": [
+   "Above 200",
+   "Exactly at 200",
+   "Below 200",
+   "Anywhere, the direction does not matter"
+  ],
+  "explanation": "A Falls trade gains as the price drops, so its profit target sits below the opening price, for example at 180."
+ },
+ "d_orders_46": {
+  "q": "You open Falls at 200. Where does your stop-loss go?",
+  "options": [
+   "Above 200",
+   "Below 200",
+   "Exactly at 200",
+   "You cannot set one on a Falls trade"
+  ],
+  "explanation": "On a Falls trade a rising price is the loss, so the stop-loss sits above the opening price, for example at 210. It is the mirror of a Rises trade."
+ },
+ "d_orders_47": {
+  "q": "A trade has a stop-loss at 90 and a take-profit at 120. The price reaches 120 first. What happens?",
+  "options": [
+   "It closes at 90 with a loss",
+   "Both fire and cancel each other",
+   "It closes at 120 with a profit",
+   "Nothing until it also touches 90"
+  ],
+  "explanation": "Whichever line the price touches first closes the trade. Once it closes at 120, the stop-loss at 90 has nothing left to protect."
+ },
+ "d_orders_48": {
+  "q": "Why put a stop-loss on a leveraged trade?",
+  "options": [
+   "To make the leverage bigger on the next trade",
+   "To cap the loss before the deposit is gone",
+   "To stop the price from moving",
+   "To collect a dividend"
+  ],
+  "explanation": "Leverage makes losses grow fast. A stop-loss closes the trade at a level you chose, so one bad move cannot take the whole deposit."
+ }
+}
