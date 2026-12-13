@@ -96,11 +96,25 @@
       try {
         var installed = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
         var ios = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-        if (installed || !(ios || 'onbeforeinstallprompt' in window)) return;
+        // Android installs the real app from Google Play (founder, 13 Dec
+        // 2026: "Android goto app store"), so no browser install offer there.
+        var android = /Android/i.test(navigator.userAgent);
+        if (installed || android || !(ios || 'onbeforeinstallprompt' in window)) return;
         var button = document.getElementById(buttonId), text = document.getElementById(textId);
         if (ios && text) text.textContent = 'Add to Home Screen';
         if (button) button.hidden = false;
       } catch (err) { /* the install script below shows it when it can */ }
+    };
+    // The Google Play button (founder, 13 Dec 2026: "for apple users they use
+    // web app for now. Android goto app store"). Shown to everyone in the
+    // HTML so it works without scripts; hidden the moment it is parsed on
+    // iPhone and iPad, which have no Play Store and use the web app.
+    window.__ntPlayStore = function (id) {
+      try {
+        var ios = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+        var el = document.getElementById(id);
+        if (ios && el) el.hidden = true;
+      } catch (err) { /* left visible: a Play link never hurts */ }
     };
   </script>
 
@@ -128,10 +142,11 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "NoobTrader",
-    "operatingSystem": "Any",
+    "operatingSystem": "Android, iOS, Windows, macOS",
+    "installUrl": "https://play.google.com/store/apps/details?id=za.co.noobtrader",
     "applicationCategory": "FinanceApplication",
     "browserRequirements": "Requires JavaScript. Works in any modern browser.",
-    "description": "Trade 900+ stocks across 21 global exchanges, 48 cryptos, 13 commodities & forex with virtual cash. Free trading simulator in 60 languages: earn XP, race in daily competitions or start one with friends. Play in any browser, or add it to your home screen.",
+    "description": "Trade 900+ stocks across 21 global exchanges, 48 cryptos, 13 commodities & forex with virtual cash. Free trading simulator in 60 languages: earn XP, race in daily competitions or start one with friends. Get the Android app on Google Play, or play in any browser.",
     "offers": {
       "@type": "Offer",
       "price": "0",
@@ -635,6 +650,28 @@
       box-shadow: none;
       border-color: var(--brand);
     }
+    /* Google Play button (13 Dec 2026): black store-style badge, the same
+       height as the buttons beside it. Hidden on iPhone by __ntPlayStore. */
+    .play-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 20px 9px 16px;
+      min-height: 48px;
+      border-radius: 12px;
+      background: #000;
+      color: #fff;
+      border: 1px solid #5f6368;
+      text-decoration: none;
+      line-height: 1;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .play-badge:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.35); }
+    .play-badge:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+    .play-badge .gp-logo { width: 22px; height: 24px; flex: none; }
+    .play-badge .gp-text { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; font-size: 18px; font-weight: 600; letter-spacing: 0.01em; }
+    .play-badge .gp-text small { font-size: 10px; font-weight: 500; letter-spacing: 0.06em; }
+    .download-box .play-badge { display: flex; width: fit-content; margin: 0 auto 14px; }
     .btn-outline {
       display: inline-flex;
       align-items: center;
@@ -1570,6 +1607,11 @@
         <h1 class="hero2-title">Trade like<br>a legend.<br><span class="gradient-text">Risk nothing.</span></h1>
         <p class="hero2-sub"><strong>No real money. Ever.</strong> Real market data, 900+ stocks across 21 exchanges, 48 cryptos, forex and commodities, plus 10,000 NT of virtual cash to learn with.</p>
         <div class="hero-buttons">
+          <a href="https://play.google.com/store/apps/details?id=za.co.noobtrader" class="play-badge" id="ntPlayStore" target="_blank" rel="noopener" aria-label="Get NoobTrader on Google Play">
+            <svg class="gp-logo" viewBox="0 0 24 26" aria-hidden="true"><path fill="#00D7FE" d="M1.2.6C.9.9.7 1.4.7 2v22c0 .6.2 1.1.5 1.4l.1.1L13.6 13.2v-.3L1.3.5z"/><path fill="#FFCE00" d="M17.7 17.3l-4.1-4.1v-.3l4.1-4.1.1.1 4.9 2.8c1.4.8 1.4 2.1 0 2.9l-4.9 2.8z"/><path fill="#FF3A44" d="M17.8 17.2L13.6 13 1.2 25.4c.5.5 1.2.5 2.1.1l14.5-8.3"/><path fill="#00F076" d="M17.8 8.8L3.3.5C2.4 0 1.7.1 1.2.6L13.6 13z"/></svg>
+            <span class="gp-text"><small>GET IT ON</small>Google Play</span>
+          </a>
+          <script>window.__ntPlayStore && window.__ntPlayStore('ntPlayStore');</script>
           <button id="ntInstall" class="btn-outline" hidden>
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             <span id="ntInstallText">Install app</span>
@@ -1580,7 +1622,7 @@
             Play in browser
           </a>
         </div>
-        <p class="hero2-micro">Free to play, on any phone or laptop. No app store, no download, no card.</p>
+        <p class="hero2-micro">Free to play. Android app on Google Play; iPhone, tablet and laptop play in the browser. No card.</p>
       </div>
       <div class="hero2-visual">
         <div class="hero2-card" id="heroCard">
@@ -1670,8 +1712,8 @@
     <div class="steps">
       <div class="step-card anim" style="--sk:#20C4FB" data-tilt>
         <div class="step-num">1</div>
-        <h3>Open it in your browser</h3>
-        <p>Nothing to download. Any phone, tablet or laptop will do.</p>
+        <h3>Get the app or open your browser</h3>
+        <p>Android: download it free from Google Play. iPhone, tablet or laptop: nothing to download, it runs in your browser.</p>
       </div>
       <div class="step-card anim anim-delay-1" style="--sk:#8B4EF9" data-tilt>
         <div class="step-num">2</div>
@@ -1697,6 +1739,11 @@
       <!-- The real install goes FIRST here: this section is titled
            "Ready to start?", and on Android and desktop Chrome one tap now
            puts the app on the home screen. -->
+      <a href="https://play.google.com/store/apps/details?id=za.co.noobtrader" class="play-badge" id="ntPlayStore2" target="_blank" rel="noopener" aria-label="Get NoobTrader on Google Play">
+        <svg class="gp-logo" viewBox="0 0 24 26" aria-hidden="true"><path fill="#00D7FE" d="M1.2.6C.9.9.7 1.4.7 2v22c0 .6.2 1.1.5 1.4l.1.1L13.6 13.2v-.3L1.3.5z"/><path fill="#FFCE00" d="M17.7 17.3l-4.1-4.1v-.3l4.1-4.1.1.1 4.9 2.8c1.4.8 1.4 2.1 0 2.9l-4.9 2.8z"/><path fill="#FF3A44" d="M17.8 17.2L13.6 13 1.2 25.4c.5.5 1.2.5 2.1.1l14.5-8.3"/><path fill="#00F076" d="M17.8 8.8L3.3.5C2.4 0 1.7.1 1.2.6L13.6 13z"/></svg>
+        <span class="gp-text"><small>GET IT ON</small>Google Play</span>
+      </a>
+      <script>window.__ntPlayStore && window.__ntPlayStore('ntPlayStore2');</script>
       <button id="ntInstall2" class="download-btn" hidden>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
         <span id="ntInstall2Text">Install app</span>
@@ -1707,11 +1754,11 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
         Play in browser
       </a>
-      <p class="download-size">Free &middot; works on any phone, tablet or laptop</p>
+      <p class="download-size">Free &middot; Android on Google Play &middot; iPhone, tablet and laptop in the browser</p>
 
       <p style="color: var(--text-sec); margin: 22px 0 10px; font-size: 14px;"
          id="ntInstallHint">
-        Want it on your home screen? Add it in two taps. No app store, no download.
+        On iPhone or a laptop? Add it to your home screen in two taps. No download.
       </p>
 
       <!-- Hidden by the script wherever the install button can do this in one
@@ -1729,7 +1776,7 @@
             </li>
             <li>
               <span class="step-dot">2</span>
-              <span><strong>Android / Chrome:</strong> tap the <strong>&#8942;</strong> menu, then <strong>"Add to Home screen"</strong> (or accept the install banner if it appears).</span>
+              <span><strong>Android:</strong> get the app from <a href="https://play.google.com/store/apps/details?id=za.co.noobtrader" target="_blank" rel="noopener">Google Play</a> instead. On a laptop in Chrome, accept the install banner or use the <strong>&#8942;</strong> menu.</span>
             </li>
             <li>
               <span class="step-dot">3</span>
@@ -1843,6 +1890,8 @@
         : isSafari ? 'safari' : 'other';
       const installed = window.matchMedia('(display-mode: standalone)').matches ||
         window.navigator.standalone === true;
+      // Android gets the real app from Google Play (founder, 13 Dec 2026).
+      const isAndroid = /Android/i.test(ua);
 
       const show = (label) => {
         buttons.forEach(({ btn, label: el }) => {
@@ -1858,17 +1907,22 @@
       };
       const hideAll = () => buttons.forEach(({ btn }) => { btn.hidden = true; });
 
+      if (isAndroid && steps) {
+        // The Google Play button is the install on Android.
+        steps.hidden = true;
+        if (hint) hint.textContent = 'On Android, get the app from Google Play: the button above.';
+      }
       if (installed) {
         // Already on the home screen — offering to install it again is noise.
         if (steps) steps.hidden = true;
         if (hint) hint.textContent = 'Already installed. Open it from your home screen any time.';
-      } else if (window.__ntInstallEvent) {
+      } else if (window.__ntInstallEvent && !isAndroid) {
         show();
       } else if (isIOS) {
         show('Add to Home Screen');
       }
       // Chrome can fire the event after first paint, so listen for it too.
-      window.addEventListener('nt-install-ready', () => { if (!installed) show(); });
+      window.addEventListener('nt-install-ready', () => { if (!installed && !isAndroid) show(); });
 
       const onClick = async (btn) => {
         const evt = window.__ntInstallEvent;
